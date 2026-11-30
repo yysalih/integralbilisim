@@ -67,6 +67,8 @@ function VideoCard({
   const videoRef = useRef<HTMLVideoElement>(null);
   const boxRef = useRef<HTMLDivElement>(null);
   const [inView, setInView] = useState(false);
+  // Kapak görseli: poster niteliği tembel yüklenmez, kart yaklaşınca verilir.
+  const [near, setNear] = useState(false);
   // Dosyalar büyük: kaynak ancak kart bir kez görünür olunca bağlanır.
   const [armed, setArmed] = useState(false);
   const reducedMotion = usePrefersReducedMotion();
@@ -82,7 +84,20 @@ function VideoCard({
       { threshold: 0.35 },
     );
     io.observe(el);
-    return () => io.disconnect();
+    const nearIo = new IntersectionObserver(
+      ([e]) => {
+        if (e.isIntersecting) {
+          setNear(true);
+          nearIo.disconnect();
+        }
+      },
+      { rootMargin: "300px" },
+    );
+    nearIo.observe(el);
+    return () => {
+      io.disconnect();
+      nearIo.disconnect();
+    };
   }, []);
 
   // Ekran dışına çıkan video susar; içerideyken kullanıcının tercihi geçerli.
@@ -111,7 +126,7 @@ function VideoCard({
         ref={videoRef}
         // armed olana kadar src verilmez; video indirilmez.
         src={armed ? mediaUrl(item.video) : undefined}
-        poster={item.poster}
+        poster={near ? mediaUrl(item.poster) : undefined}
         aria-label="Müşteri deneyimi videosu"
         className="h-full w-full object-cover"
         loop

@@ -95,7 +95,7 @@ export const FEATURED_WORK: FeaturedWork[] = [
       "iOS ve Android için markanıza özel mobil uygulamalar geliştiriyor, tasarımdan mağaza yayınına kadar süreci biz yürütüyoruz.",
     sector: "Mobil Uygulama",
     accent: "#6366F1",
-    poster: "/app/1.jpg",
+    poster: "/app/1_1.jpg",
     screens: ["/app/1_1.jpg", "/app/10.jpg", "/app/11.jpg"],
   },
   {

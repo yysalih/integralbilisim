@@ -2,6 +2,20 @@ import { useEffect, useState } from "react";
 import { Cookie, X } from "lucide-react";
 
 const KEY = "ib-analytics-consent";
+/** Footer'daki "Çerez tercihleri" düğmesi bu olayla bildirimi yeniden açar. */
+export const OPEN_COOKIE_SETTINGS = "ib:cookie-settings";
+
+/** Onay geri alınınca GA çerezleri (_ga, _ga_XXXX) bu alan adından silinir. */
+const clearAnalyticsCookies = () => {
+  const host = window.location.hostname;
+  const domains = ["", host, `.${host.replace(/^www\./, "")}`];
+  for (const name of document.cookie.split(";").map((c) => c.split("=")[0].trim())) {
+    if (!/^_ga(_|$)/.test(name)) continue;
+    for (const d of domains) {
+      document.cookie = `${name}=; Max-Age=0; path=/${d ? `; domain=${d}` : ""}`;
+    }
+  }
+};
 
 type Choice = "granted" | "denied";
 
@@ -29,6 +43,9 @@ export function CookieNotice({ ga4Id }: { ga4Id: string | null }) {
   useEffect(() => {
     setChoice(read());
     setReady(true);
+    const reopen = () => setChoice(null);
+    window.addEventListener(OPEN_COOKIE_SETTINGS, reopen);
+    return () => window.removeEventListener(OPEN_COOKIE_SETTINGS, reopen);
   }, []);
 
   useEffect(() => {
@@ -50,6 +67,11 @@ export function CookieNotice({ ga4Id }: { ga4Id: string | null }) {
   }, [choice, ga4Id]);
 
   const decide = (next: Choice) => {
+    // Daha önce verilmiş onay geri alındı: ölçümü durdur, çerezleri temizle.
+    if (next === "denied" && read() === "granted") {
+      window.gtag?.("consent", "update", { analytics_storage: "denied" });
+      clearAnalyticsCookies();
+    }
     try {
       localStorage.setItem(KEY, next);
     } catch {

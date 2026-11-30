@@ -4,6 +4,7 @@ import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 
 import { SERVICES } from "@/lib/services";
 import { mediaUrl } from "@/lib/media";
+import { useNearViewport } from "@/hooks/useNearViewport";
 
 const GAP = 16;
 /** Fare tekerleğinin tek "tık"ı; trackpad bunun altında kesirli değerler üretir. */
@@ -13,6 +14,7 @@ const EDGE = GAP + 8;
 
 /** Yatay scroll-snap hizmet rayı — 5.3 deseni. */
 export function ServicesRail() {
+  const { ref: sectionRef, near: railNear } = useNearViewport<HTMLElement>("400px");
   const railRef = useRef<HTMLDivElement>(null);
   const [canPrev, setCanPrev] = useState(false);
   const [canNext, setCanNext] = useState(false);
@@ -75,7 +77,7 @@ export function ServicesRail() {
   }, [nudge]);
 
   return (
-    <section className="bg-[#0a0a12] py-16 md:py-24">
+    <section ref={sectionRef} className="bg-[#0a0a12] py-16 md:py-24">
       <div className="container mx-auto px-4">
         <div className="mb-10 flex flex-wrap items-end justify-between gap-4">
           <div>
@@ -130,7 +132,8 @@ export function ServicesRail() {
               {s.image && (
                 <>
                   <img
-                    src={mediaUrl(s.image)}
+                    // Şerit ekrana yaklaşınca yüklenir; ilk ekranla bant genişliği paylaşılmaz.
+                    src={railNear ? mediaUrl(s.image) : undefined}
                     alt={s.title}
                     loading="lazy"
                     className="absolute inset-0 h-full w-full object-cover"

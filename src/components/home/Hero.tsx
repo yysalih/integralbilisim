@@ -4,7 +4,7 @@ import { useEffect, useRef, useState, type FormEvent } from "react";
 
 import { FEATURED_WORK, type FeaturedWork } from "@/lib/references";
 import { SERVICES } from "@/lib/services";
-import { mediaUrl } from "@/lib/media";
+import { SHOWCASE_SIZES, mediaSrcSet, mediaUrl } from "@/lib/media";
 import { cn } from "@/lib/utils";
 import { track } from "@/lib/track";
 import { usePrefersReducedMotion } from "@/hooks/usePrefersReducedMotion";
@@ -304,6 +304,7 @@ function WorkShowcase({
 }) {
   const work = FEATURED_WORK[active];
   const total = FEATURED_WORK.length;
+  const videoBudget = useVideoBudget();
 
   return (
     <div
@@ -328,6 +329,7 @@ function WorkShowcase({
               key={item.name}
               item={item}
               offset={offset}
+              videoBudget={videoBudget}
               onEnded={offset === 0 ? onEnded : undefined}
             />
           );
@@ -372,21 +374,59 @@ function WorkShowcase({
   );
 }
 
+/**
+ * Video indirme bütçesi. Tanıtım videoları 4-21 MB: sayfa açılışında indirilirse
+ * mobilde ana görselle bant genişliğini paylaşıp sayfayı saniyelerce geciktirir.
+ * - allow: veri tasarrufu açıksa ya da bağlantı 2G ise video hiç inmez, kapak görünür.
+ * - prefetchNext: sıradaki kartın videosu yalnızca geniş ekranda (orada arkadaki
+ *   kart görünür) ve sayfa yüklendikten birkaç saniye sonra hazırlanır.
+ */
+type VideoBudget = { allow: boolean; prefetchNext: boolean };
+
+function useVideoBudget(): VideoBudget {
+  const [budget, setBudget] = useState<VideoBudget>({ allow: true, prefetchNext: false });
+  useEffect(() => {
+    const conn = (
+      navigator as Navigator & { connection?: { saveData?: boolean; effectiveType?: string } }
+    ).connection;
+    if (conn?.saveData || /2g/.test(conn?.effectiveType ?? "")) {
+      setBudget({ allow: false, prefetchNext: false });
+      return;
+    }
+    if (!window.matchMedia("(min-width: 640px)").matches) return;
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    const arm = () => {
+      timer = setTimeout(() => setBudget({ allow: true, prefetchNext: true }), 3000);
+    };
+    if (document.readyState === "complete") arm();
+    else window.addEventListener("load", arm, { once: true });
+    return () => {
+      window.removeEventListener("load", arm);
+      if (timer) clearTimeout(timer);
+    };
+  }, []);
+  return budget;
+}
+
 function WorkCard({
   item,
   offset,
+  videoBudget,
   onEnded,
 }: {
   item: FeaturedWork;
   offset: number;
+  videoBudget: VideoBudget;
   onEnded?: () => void;
 }) {
   const videoRef = useRef<HTMLVideoElement>(null);
   const reducedMotion = usePrefersReducedMotion();
   const isActive = offset === 0;
-  // Dosyalar 5-21 MB: kaynak yalnızca kart öne geldiğinde bağlanır.
-  // Aktif kart ve hemen sıradaki hazırlanır; geçişte yükleme beklenmez.
-  const [armed, setArmed] = useState(offset <= 1);
+  // Dosyalar 4-21 MB: kaynak yalnızca kart öne geldiğinde bağlanır. Sıradaki
+  // kart yalnızca bütçe izin verince (geniş ekran, sayfa yüklendikten sonra) hazırlanır.
+  const shouldArm =
+    videoBudget.allow && (isActive || (offset === 1 && videoBudget.prefetchNext));
+  const [armed, setArmed] = useState(false);
   // İlerleme bir kez tetiklenir: "ended", sona yaklaşma ve güvenlik süresi
   // aynı geçişi üç kez başlatmasın.
   const advanced = useRef(false);
@@ -404,8 +444,8 @@ function WorkCard({
   }, [isActive]);
 
   useEffect(() => {
-    if (offset <= 1) setArmed(true);
-  }, [offset]);
+    if (shouldArm) setArmed(true);
+  }, [shouldArm]);
 
   useEffect(() => {
     const el = videoRef.current;
@@ -463,11 +503,11 @@ function WorkCard({
     >
       {item.screens ? (
         <PhoneShowcase screens={item.screens} accent={item.accent} />
-      ) : item.video && offset <= 1 ? (
+      ) : item.video && armed ? (
         <video
           ref={videoRef}
           src={armed ? mediaUrl(item.video) : undefined}
-          poster={item.poster}
+          poster={mediaUrl(item.poster)}
           aria-label={`${item.name} tanıtım videosu`}
           className="absolute left-0 top-1/2 w-full transition-transform duration-700"
           // Yatayda tam oturur, yükseklik doğal kalır: kırpma yalnızca üst/alttan olur.
@@ -492,9 +532,13 @@ function WorkCard({
         />
       ) : (
         <img
-          src={item.poster}
+          src={mediaUrl(item.poster)}
+          srcSet={mediaSrcSet(item.poster)}
+          sizes={SHOWCASE_SIZES}
           alt={`${item.name} web sitesi`}
           loading={isActive ? "eager" : "lazy"}
+          // Sayfanın en büyük öğesi (LCP): ağda öne alınır.
+          fetchPriority={isActive ? "high" : "auto"}
           className="h-full w-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.03]"
         />
       )}

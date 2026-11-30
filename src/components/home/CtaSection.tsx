@@ -30,8 +30,11 @@ export function CtaSection() {
         >
           <div className="rounded-3xl bg-[#101018] px-6 py-12 text-center md:px-16 md:py-16">
             <img
-              src="/logo-white.png"
+              src={mediaUrl("/logo-white.png")}
               alt="İntegral Bilişim"
+              width={134}
+              height={40}
+              loading="lazy"
               className="mx-auto mb-7 h-9 w-auto opacity-90 md:h-10"
             />
             <h2 className="text-3xl font-bold leading-tight tracking-tight text-white md:text-5xl">

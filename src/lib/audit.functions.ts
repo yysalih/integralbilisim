@@ -3,7 +3,8 @@ import { z } from "zod";
 import { lookup } from "node:dns/promises";
 import { isIP } from "node:net";
 
-import { attributionLines, attributionSchema } from "@/lib/attribution";
+import { attributionLines } from "@/lib/attribution";
+import { attributionSchema } from "@/lib/attribution.schema";
 import { analyzeHtml, type PageInput } from "@/lib/audit/analyze";
 import { psiToCategory, type PsiPayload } from "@/lib/audit/psi";
 import type { CategoryResult } from "@/lib/audit/types";

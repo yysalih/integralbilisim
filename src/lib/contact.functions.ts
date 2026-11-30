@@ -1,7 +1,8 @@
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 
-import { attributionLines, attributionSchema } from "@/lib/attribution";
+import { attributionLines } from "@/lib/attribution";
+import { attributionSchema } from "@/lib/attribution.schema";
 
 const contactSchema = z.object({
   name: z.string().min(2, "Adınızı yazın").max(120),

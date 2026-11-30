@@ -1,4 +1,5 @@
 import { usePrefersReducedMotion } from "@/hooks/usePrefersReducedMotion";
+import { mediaUrl } from "@/lib/media";
 import { cn } from "@/lib/utils";
 
 /**
@@ -79,7 +80,7 @@ function Phone({
         style={{ background: `linear-gradient(160deg, ${accent}55, #0b0b14 72%)` }}
       >
         <img
-          src={src}
+          src={mediaUrl(src)}
           alt=""
           aria-hidden="true"
           loading="lazy"

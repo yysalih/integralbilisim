@@ -9,6 +9,8 @@ import {
 import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
+// Ana yazı tipi ilk çizimde beklenmesin. Türkçe ek harfler (3 KB) CSS'e gömülü, ayrı istek yok.
+import interLatin from "../assets/fonts/inter-latin.woff2?url";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { WhatsAppFloatingButton } from "@/components/WhatsAppFloatingButton";
@@ -102,12 +104,7 @@ export const Route = createRootRoute({
         { rel: "icon", type: "image/png", sizes: "192x192", href: "/icon-192.png" },
         { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
         { rel: "manifest", href: "/site.webmanifest" },
-        { rel: "preconnect", href: "https://fonts.googleapis.com" },
-        { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
-        {
-          rel: "stylesheet",
-          href: "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap",
-        },
+        { rel: "preload", href: interLatin, as: "font", type: "font/woff2", crossOrigin: "anonymous" },
       ],
       scripts: [jsonLd(organizationSchema()), jsonLd(localBusinessSchema())],
     };
@@ -144,7 +141,7 @@ function RootComponent() {
       <main className="min-h-screen">
         <Outlet />
       </main>
-      <Footer />
+      <Footer ga4Id={ga4Id} />
       <WhatsAppFloatingButton />
       <CookieNotice ga4Id={ga4Id} />
     </>

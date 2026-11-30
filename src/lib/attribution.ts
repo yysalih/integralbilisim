@@ -1,26 +1,6 @@
-import { z } from "zod";
+import type { Attribution } from "@/lib/attribution.schema";
 
-const field = z.string().max(200).optional();
-
-/** Bir talebin hangi kanaldan geldiğini anlatan, formla birlikte gönderilen bilgi. */
-export const attributionSchema = z
-  .object({
-    channel: z.string().max(30),
-    referrer_host: field,
-    utm_source: field,
-    utm_medium: field,
-    utm_campaign: field,
-    utm_term: field,
-    utm_content: field,
-    /** Reklam tıklama kimliğinin türü (gclid, msclkid, fbclid); değeri saklanmaz. */
-    click_id: field,
-    landing_page: field,
-    form_page: field,
-    first_seen: field,
-  })
-  .optional();
-
-export type Attribution = NonNullable<z.infer<typeof attributionSchema>>;
+export type { Attribution };
 
 const KEY = "ib-attribution";
 const UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content"] as const;

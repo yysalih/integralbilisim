@@ -3,6 +3,7 @@ import { ChevronDown, ExternalLink, Menu, Phone, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
 import { COMPANY } from "@/lib/company";
+import { mediaUrl } from "@/lib/media";
 import { cn } from "@/lib/utils";
 
 /** Kurumsal menüsü. Tanıtım dosyası dış bağlantıdır. */
@@ -62,8 +63,10 @@ export function Header() {
         <Link to="/" className="flex items-center gap-2" aria-label="İntegral Bilişim ana sayfa">
           {/* Şeffaf başlıkta tamamen beyaz, solid başlıkta renkli varyant. */}
           <img
-            src={transparent ? "/logo-white.png" : "/logo-light.png"}
+            src={mediaUrl(transparent ? "/logo-white.png" : "/logo-light.png")}
             alt="İntegral Bilişim ve Tasarım"
+            width={134}
+            height={40}
             className="h-9 w-auto md:h-10"
           />
         </Link>

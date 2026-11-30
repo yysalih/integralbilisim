@@ -2,6 +2,8 @@ import { Link } from "@tanstack/react-router";
 import { Clock, Mail, MapPin, Phone } from "lucide-react";
 
 import { COMPANY } from "@/lib/company";
+import { mediaUrl } from "@/lib/media";
+import { OPEN_COOKIE_SETTINGS } from "@/components/CookieNotice";
 import { SERVICES } from "@/lib/services";
 
 const SOCIALS: { label: string; href: string }[] = [
@@ -12,7 +14,7 @@ const SOCIALS: { label: string; href: string }[] = [
   { label: "Pinterest", href: COMPANY.social.pinterest },
 ];
 
-export function Footer() {
+export function Footer({ ga4Id }: { ga4Id: string | null }) {
   return (
     <footer className="bg-[#0a0a12] text-white">
       <div className="container mx-auto px-4 py-16 md:py-20">
@@ -20,8 +22,11 @@ export function Footer() {
           {/* Marka */}
           <div>
             <img
-              src="/logo-dark.png"
+              src={mediaUrl("/logo-dark.png")}
               alt="İntegral Bilişim ve Tasarım"
+              width={134}
+              height={40}
+              loading="lazy"
               className="h-10 w-auto"
             />
             <p className="mt-5 text-sm leading-relaxed text-white/60">
@@ -137,6 +142,21 @@ export function Footer() {
         <div className="mt-14 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-7 text-xs text-white/40 md:flex-row">
           <p>
             © {new Date().getFullYear()} {COMPANY.fullName}. Tüm hakları saklıdır.
+          </p>
+          <p className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+            <Link to="/gizlilik-politikasi" hash="cerezler" className="hover:text-white">
+              Çerez politikası
+            </Link>
+            {/* Yalnızca çerez kullanan ölçüm açıksa: verilen onay buradan geri alınabilir. */}
+            {ga4Id && (
+              <button
+                type="button"
+                onClick={() => window.dispatchEvent(new Event(OPEN_COOKIE_SETTINGS))}
+                className="hover:text-white"
+              >
+                Çerez tercihleri
+              </button>
+            )}
           </p>
           <p>{COMPANY.foundedYear}'den beri dijital çözüm ortağınız.</p>
         </div>
