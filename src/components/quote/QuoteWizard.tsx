@@ -5,7 +5,7 @@ import { OptionCard } from "@/components/quote/OptionCard";
 import { QuoteProgress } from "@/components/quote/QuoteProgress";
 import { QuoteResult } from "@/components/quote/QuoteResult";
 import { ConsentFields } from "@/components/ConsentFields";
-import { mediaUrl } from "@/lib/media";
+import { mediaThumb } from "@/lib/media";
 import { SERVICES } from "@/lib/services";
 import { sendQuoteRequest } from "@/lib/quote.functions";
 import {
@@ -235,7 +235,9 @@ export function QuoteWizard({ initialServices }: { initialServices?: string }) {
                   media={
                     s.image ? (
                       <img
-                        src={mediaUrl(s.image)}
+                        src={mediaThumb(s.image)}
+                        width={44}
+                        height={44}
                         alt=""
                         loading="lazy"
                         className="h-11 w-11 rounded-xl object-cover"
@@ -258,13 +260,13 @@ export function QuoteWizard({ initialServices }: { initialServices?: string }) {
                       className="h-1.5 w-1.5 rounded-full"
                       style={{ background: service.accent }}
                     />
-                    <span className="text-[11px] font-semibold uppercase tracking-[0.18em] text-white/40">
+                    <span className="text-[11px] font-semibold uppercase tracking-[0.18em] text-white/55">
                       {service.title}
                     </span>
                   </div>
                   <h3 className="text-base font-semibold text-white">{question.label}</h3>
                   {question.hint && (
-                    <p className="mt-1 text-xs text-white/45">{question.hint}</p>
+                    <p className="mt-1 text-xs text-white/55">{question.hint}</p>
                   )}
                   <div className="mt-3 grid gap-2.5 sm:grid-cols-2">
                     {question.options.map((o) => (
@@ -437,7 +439,7 @@ function StepHint({ step }: { step: number }) {
         : step === 2
           ? "Üç soruyu da yanıtlayın"
           : "Zaman ve bütçeyi seçin";
-  return <span className="text-xs text-white/35">{text}</span>;
+  return <span className="text-xs text-white/55">{text}</span>;
 }
 
 /** Mobilde ekranın altına sabitlenen aksiyon çubuğu — tek elle kullanım için. */
@@ -522,7 +524,7 @@ function TextField({
         type={type}
         required={required}
         placeholder={placeholder}
-        className="w-full rounded-xl border border-white/12 bg-white/[0.04] px-4 py-3 text-sm text-white placeholder:text-white/25 outline-none transition-colors focus:border-accent focus:bg-white/[0.07]"
+        className="w-full rounded-xl border border-white/12 bg-white/[0.04] px-4 py-3 text-sm text-white placeholder:text-white/40 outline-none transition-colors focus:border-accent focus:bg-white/[0.07]"
       />
     </label>
   );

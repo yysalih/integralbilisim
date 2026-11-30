@@ -200,7 +200,14 @@ function seoCategory(root: HTMLElement, input: PageInput): CategoryResult {
 function mobileCategory(root: HTMLElement): CategoryResult {
   const viewport = attr(root, 'meta[name="viewport"]', "content");
   const imgs = root.querySelectorAll("img");
-  const missingAlt = imgs.filter((i) => !i.getAttribute("alt")?.trim()).length;
+  // Boş alt (alt="") süs görselinin doğru işaretidir (WCAG); yalnızca hiç alt
+  // niteliği olmayan, ekran okuyucudan gizlenmemiş görseller eksik sayılır.
+  const missingAlt = imgs.filter(
+    (i) =>
+      i.getAttribute("alt") === undefined &&
+      i.getAttribute("aria-hidden") !== "true" &&
+      i.getAttribute("role") !== "presentation",
+  ).length;
   const altRatio = imgs.length ? 1 - missingAlt / imgs.length : 1;
   const htmlLang = root.querySelector("html")?.getAttribute("lang") ?? "";
 

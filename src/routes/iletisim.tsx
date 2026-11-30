@@ -16,7 +16,7 @@ import { track } from "@/lib/track";
 export const Route = createFileRoute("/iletisim")({
   head: () => {
     const base = pageHead({
-      title: "İletişim | İntegral Bilişim",
+      title: "İletişim: Şişli / İstanbul | İntegral Bilişim",
       description:
         "Teklif almak veya sorularınız için bize ulaşın. Telefon, WhatsApp, e-posta. Şişli / İstanbul.",
       path: "/iletisim",
@@ -134,10 +134,11 @@ function ContactPage() {
                 <div className="grid gap-5 sm:grid-cols-2">
                   <Field label="Telefon (isteğe bağlı)" name="phone" placeholder="05xx xxx xx xx" />
                   <div>
-                    <label className="mb-1.5 block text-sm font-medium text-foreground">
+                    <label htmlFor="ct-subject" className="mb-1.5 block text-sm font-medium text-foreground">
                       Konu
                     </label>
                     <select
+                      id="ct-subject"
                       name="subject"
                       className="w-full rounded-xl border border-border bg-card px-4 py-3 text-sm text-foreground outline-none transition-colors focus:border-accent"
                       defaultValue="Genel Bilgi"
@@ -150,10 +151,11 @@ function ContactPage() {
                   </div>
                 </div>
                 <div>
-                  <label className="mb-1.5 block text-sm font-medium text-foreground">
+                  <label htmlFor="ct-message" className="mb-1.5 block text-sm font-medium text-foreground">
                     Mesajınız
                   </label>
                   <textarea
+                    id="ct-message"
                     name="message"
                     required
                     minLength={10}
@@ -224,7 +226,7 @@ function ContactPage() {
                 href={whatsappLink("Merhaba, bilgi almak istiyorum.")}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="block rounded-2xl bg-[#25D366] p-5 text-center text-sm font-semibold text-white shadow-lg transition-transform hover:scale-[1.02]"
+                className="block rounded-2xl bg-[#25D366] p-5 text-center text-sm font-semibold text-[#052e16] shadow-lg transition-transform hover:scale-[1.02]"
               >
                 WhatsApp'tan hemen yazın →
               </a>
@@ -253,8 +255,11 @@ function Field({
 }) {
   return (
     <div>
-      <label className="mb-1.5 block text-sm font-medium text-foreground">{label}</label>
+      <label htmlFor={`ct-${name}`} className="mb-1.5 block text-sm font-medium text-foreground">
+        {label}
+      </label>
       <input
+        id={`ct-${name}`}
         name={name}
         type={type}
         required={required}

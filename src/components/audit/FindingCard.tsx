@@ -19,7 +19,7 @@ export function FindingCard({ finding }: { finding: Finding & { category?: strin
           {meta.label}
         </span>
         {finding.category && (
-          <span className="text-[11px] font-medium text-white/35">{finding.category}</span>
+          <span className="text-[11px] font-medium text-white/55">{finding.category}</span>
         )}
       </div>
 
@@ -49,7 +49,7 @@ export function FindingCard({ finding }: { finding: Finding & { category?: strin
 function Row({ term, desc }: { term: string; desc: string }) {
   return (
     <div className="flex gap-2">
-      <dt className="w-[86px] shrink-0 text-xs font-medium text-white/35">{term}</dt>
+      <dt className="w-[86px] shrink-0 text-xs font-medium text-white/55">{term}</dt>
       <dd className="min-w-0 flex-1 text-white/70">{desc}</dd>
     </div>
   );

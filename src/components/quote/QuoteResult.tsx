@@ -69,8 +69,8 @@ export function QuoteResult({
           {PRICING_APPROVED ? (
             <>
               <div className="mt-5 text-4xl font-bold tracking-tight text-white md:text-5xl">
-                <Counter to={min} /> <span className="text-white/40">–</span> <Counter to={max} />
-                <span className="ml-2 text-base font-medium text-white/45">+ KDV</span>
+                <Counter to={min} /> <span className="text-white/55">–</span> <Counter to={max} />
+                <span className="ml-2 text-base font-medium text-white/55">+ KDV</span>
               </div>
               <p className="mt-4 max-w-xl text-sm leading-relaxed text-white/55">
                 Bu aralık verdiğiniz bilgilere göre otomatik hesaplandı. Kesin teklif, 1 iş günü
@@ -86,7 +86,7 @@ export function QuoteResult({
           )}
 
           <div className="mt-8 rounded-2xl border border-white/10 bg-black/20 p-5">
-            <h3 className="text-xs font-semibold uppercase tracking-[0.18em] text-white/40">
+            <h3 className="text-xs font-semibold uppercase tracking-[0.18em] text-white/55">
               Talebinizin özeti
             </h3>
             <ul className="mt-3 space-y-2">
@@ -99,7 +99,7 @@ export function QuoteResult({
             </ul>
           </div>
 
-          <p className="mt-4 text-xs leading-relaxed text-white/35">
+          <p className="mt-4 text-xs leading-relaxed text-white/55">
             Bu özet bağlayıcı teklif değildir. Kesin fiyat, kapsamın karşılıklı
             netleştirilmesinden sonra yazılı olarak iletilir.
           </p>
@@ -120,7 +120,7 @@ export function QuoteResult({
               className={
                 delivered
                   ? "inline-flex items-center gap-2 rounded-full border border-white/15 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/10"
-                  : "inline-flex items-center gap-2 rounded-full bg-[#25D366] px-6 py-3 text-sm font-semibold text-white transition-transform hover:scale-[1.03]"
+                  : "inline-flex items-center gap-2 rounded-full bg-[#25D366] px-6 py-3 text-sm font-semibold text-[#052e16] transition-transform hover:scale-[1.03]"
               }
             >
               <MessageCircle className="h-4 w-4" />

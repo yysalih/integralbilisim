@@ -11,7 +11,7 @@ import { MissionVision } from "@/components/home/MissionVision";
 import { ContactSection } from "@/components/home/ContactSection";
 import { CtaSection } from "@/components/home/CtaSection";
 import { FaqSection } from "@/components/home/FaqSection";
-import { faqSchema, jsonLd, pageHead } from "@/lib/seo";
+import { faqSchema, jsonLd, pageHead, websiteSchema } from "@/lib/seo";
 import { SHOWCASE_SIZES, mediaSrcSet, mediaUrl } from "@/lib/media";
 import { FEATURED_WORK } from "@/lib/references";
 import { FAQ_ITEMS } from "@/lib/faq";
@@ -47,7 +47,7 @@ export const Route = createFileRoute("/")({
     return {
       ...base,
       links: [...(base.links ?? []), ...lcpPreload],
-      scripts: [jsonLd(faqSchema(FAQ_ITEMS))],
+      scripts: [jsonLd(websiteSchema()), jsonLd(faqSchema(FAQ_ITEMS))],
     };
   },
   component: HomePage,

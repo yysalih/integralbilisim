@@ -56,7 +56,7 @@ export function ScoreDial({ score, size = 180 }: { score: number; size?: number 
       </svg>
       <div className="absolute inset-0 flex flex-col items-center justify-center">
         <span className="text-5xl font-bold tracking-tight text-white">{n}</span>
-        <span className="text-xs font-medium text-white/40">/ 100</span>
+        <span className="text-xs font-medium text-white/55">/ 100</span>
       </div>
     </div>
   );

@@ -11,7 +11,7 @@ export const Route = createFileRoute("/teklif")({
   }),
   head: () => ({
     ...pageHead({
-      title: "Teklif Alın | İntegral Bilişim",
+      title: "Teklif Alın: Web Sitesi Fiyatı Hesaplama | İntegral Bilişim",
       description:
         "Birkaç soruyla projenizin kapsamını netleştirin, talebinizi anında bize iletin. Web sitesi, e-ticaret, mobil uygulama ve dijital pazarlama için teklif.",
       path: "/teklif",
@@ -58,7 +58,7 @@ function QuotePage() {
 
           <ul className="mt-7 flex flex-wrap gap-x-6 gap-y-3">
             {ASSURANCES.map(({ icon: Icon, text }) => (
-              <li key={text} className="flex items-center gap-2 text-xs font-medium text-white/45">
+              <li key={text} className="flex items-center gap-2 text-xs font-medium text-white/55">
                 <Icon className="h-3.5 w-3.5 text-accent" />
                 {text}
               </li>

@@ -29,6 +29,7 @@
   --color-card: var(--card);
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
+  --color-accent-ink: var(--accent-ink);
   --color-accent: var(--accent);
   --color-border: var(--border);
 
@@ -42,9 +43,12 @@
   --foreground: oklch(0.145 0.04 270);
   --card: oklch(1 0 0);
   --muted: oklch(0.95 0.01 250);
-  --muted-foreground: oklch(0.55 0.04 260);
+  /* Pembe tonlu kartlarda da 4,5:1 kontrast için bir ton koyu. */
+  --muted-foreground: oklch(0.5 0.04 260);
   /* İntegral Bilişim marka rengi — logodaki ahududu pembesi (#C9436E) */
   --accent: oklch(0.58 0.17 10);
+  /* Açık/pembe zeminde küçük vurgu metni: --accent orada 4,1:1 kalıyordu. */
+  --accent-ink: oklch(0.52 0.16 8);
   --border: oklch(0.9 0.01 250);
 }
 

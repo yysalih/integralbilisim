@@ -102,16 +102,16 @@ function ToolsHub() {
 
             <div className="relative overflow-hidden rounded-3xl border border-dashed border-white/12 bg-white/[0.015] p-7">
               <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-white/[0.06]">
-                <Sparkles className="h-5 w-5 text-white/40" />
+                <Sparkles className="h-5 w-5 text-white/55" />
               </div>
               <h2 className="mt-5 text-xl font-bold text-white/70">
                 Yapay Zekaya Ne Kadar Görünürsünüz?
               </h2>
-              <p className="mt-2 text-sm leading-relaxed text-white/40">
+              <p className="mt-2 text-sm leading-relaxed text-white/55">
                 Markanızın ChatGPT, Claude ve Perplexity cevaplarında anılıp anılmadığını gerçek
                 sorgularla ölçer.
               </p>
-              <span className="mt-5 inline-block rounded-full border border-white/12 px-3 py-1 text-xs font-semibold text-white/45">
+              <span className="mt-5 inline-block rounded-full border border-white/12 px-3 py-1 text-xs font-semibold text-white/55">
                 Yakında
               </span>
             </div>

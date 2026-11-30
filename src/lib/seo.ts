@@ -1,4 +1,5 @@
 import { COMPANY, yearsInBusiness } from "@/lib/company";
+import { SERVICES } from "@/lib/services";
 
 /** Kanonik site adresi. Farklı bir adreste yayınlanacaksa VITE_SITE_URL ile geçilir. */
 export const SITE_URL = (import.meta.env.VITE_SITE_URL ?? "https://integralbilisim.com")
@@ -76,7 +77,32 @@ export const organizationSchema = () => ({
   email: COMPANY.email,
   telephone: COMPANY.phoneMobile,
   address: { "@type": "PostalAddress", ...COMPANY.addressParts },
+  contactPoint: {
+    "@type": "ContactPoint",
+    telephone: COMPANY.phoneMobile,
+    email: COMPANY.email,
+    contactType: "customer service",
+    areaServed: "TR",
+    availableLanguage: ["Turkish"],
+  },
+  // Arama motorları ve yapay zekâ asistanları için: bu kuruluş hangi konularda uzman.
+  knowsAbout: SERVICES.map((s) => s.title),
   sameAs: Object.values(COMPANY.social),
+});
+
+/**
+ * Site kimliği. Google arama sonucundaki site adını buradan alır; ana sayfada
+ * bulunması önerilir.
+ */
+export const websiteSchema = () => ({
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": `${SITE_URL}/#website`,
+  url: SITE_URL,
+  name: COMPANY.name,
+  alternateName: [COMPANY.fullName, new URL(SITE_URL).hostname],
+  inLanguage: "tr-TR",
+  publisher: { "@id": ORG_ID },
 });
 
 export const localBusinessSchema = () => ({
@@ -135,6 +161,7 @@ export const blogPostingSchema = (post: {
   excerpt: string;
   date: string;
   image: string;
+  category?: string;
   body: { heading?: string; text: string }[];
 }) => ({
   "@context": "https://schema.org",
@@ -147,9 +174,20 @@ export const blogPostingSchema = (post: {
   inLanguage: "tr-TR",
   mainEntityOfPage: { "@type": "WebPage", "@id": absoluteUrl(`/blog/${post.slug}`) },
   image: absoluteUrl(`/og/blog-${post.slug}.png`),
+  ...(post.category ? { articleSection: post.category } : {}),
+  isPartOf: { "@id": `${SITE_URL}/#website` },
   author: { "@type": "Organization", name: COMPANY.name, url: SITE_URL },
   publisher: { "@id": ORG_ID },
 });
+
+/**
+ * Arama sonucunda kesilmemesi için başlığa site adı yalnızca sığıyorsa eklenir
+ * (Google ~60 karakterden sonrasını kesiyor).
+ */
+export const titleWithBrand = (title: string, max = 60) => {
+  const branded = `${title} | ${COMPANY.name}`;
+  return branded.length <= max ? branded : title;
+};
 
 export const breadcrumbSchema = (trail: { name: string; path: string }[]) => ({
   "@context": "https://schema.org",

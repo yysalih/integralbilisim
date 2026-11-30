@@ -123,7 +123,7 @@ export function CookieNotice({ ga4Id }: { ga4Id: string | null }) {
             type="button"
             onClick={() => decide("denied")}
             aria-label="Kapat ve reddet"
-            className="-mr-1 -mt-1 rounded-full p-1.5 text-white/40 transition-colors hover:bg-white/10 hover:text-white"
+            className="-mr-1 -mt-1 rounded-full p-1.5 text-white/55 transition-colors hover:bg-white/10 hover:text-white"
           >
             <X className="h-4 w-4" />
           </button>

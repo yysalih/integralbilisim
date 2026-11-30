@@ -50,7 +50,7 @@ export function ContactMap() {
               <MapPin className="h-6 w-6" />
             </div>
             <p className="relative mt-5 text-lg font-semibold text-white">Şişli / İstanbul</p>
-            <p className="relative mt-1 max-w-sm text-xs leading-relaxed text-white/45">
+            <p className="relative mt-1 max-w-sm text-xs leading-relaxed text-white/55">
               Haritayı göstermek için Google Haritalar yüklenir.
             </p>
             <div className="relative mt-6 flex flex-wrap justify-center gap-3">

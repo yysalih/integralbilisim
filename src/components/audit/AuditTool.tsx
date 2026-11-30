@@ -140,14 +140,14 @@ export function AuditTool({ initialUrl }: { initialUrl?: string }) {
       <form onSubmit={start} className="relative">
         <div className="flex flex-col gap-3 sm:flex-row">
           <div className="relative flex-1">
-            <Search className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-white/30" />
+            <Search className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-white/55" />
             <input
               value={url}
               onChange={(e) => setUrl(e.target.value)}
               inputMode="url"
               placeholder="siteniz.com"
               aria-label="Analiz edilecek site adresi"
-              className="w-full rounded-full border border-white/12 bg-white/[0.04] py-4 pl-11 pr-4 text-sm text-white placeholder:text-white/25 outline-none transition-colors focus:border-accent focus:bg-white/[0.07]"
+              className="w-full rounded-full border border-white/12 bg-white/[0.04] py-4 pl-11 pr-4 text-sm text-white placeholder:text-white/40 outline-none transition-colors focus:border-accent focus:bg-white/[0.07]"
             />
           </div>
           <button
@@ -164,7 +164,7 @@ export function AuditTool({ initialUrl }: { initialUrl?: string }) {
             {phase === "running" ? "Analiz ediliyor" : "Analiz Et"}
           </button>
         </div>
-        <p className="mt-3 text-xs text-white/35">
+        <p className="mt-3 text-xs text-white/55">
           Ücretsiz, kayıt gerekmez. Yalnızca herkese açık sayfalar taranır.
         </p>
       </form>
@@ -195,7 +195,7 @@ export function AuditTool({ initialUrl }: { initialUrl?: string }) {
                 <span
                   className={cn(
                     "text-sm transition-colors",
-                    done ? "text-white/45" : active ? "text-white" : "text-white/25",
+                    done ? "text-white/55" : active ? "text-white" : "text-white/55",
                   )}
                 >
                   {label}
@@ -219,7 +219,7 @@ export function AuditTool({ initialUrl }: { initialUrl?: string }) {
 
           <h2 className="mt-10 text-xl font-bold text-white">
             {findings.length} bulgu
-            <span className="ml-2 text-sm font-medium text-white/40">
+            <span className="ml-2 text-sm font-medium text-white/55">
               en önemliden başlayarak
             </span>
           </h2>
@@ -258,7 +258,7 @@ export function AuditTool({ initialUrl }: { initialUrl?: string }) {
                     name="email"
                     required
                     placeholder="ornek@firma.com"
-                    className="mt-4 w-full rounded-xl border border-white/12 bg-white/[0.04] px-4 py-3 text-sm text-white placeholder:text-white/25 outline-none transition-colors focus:border-accent"
+                    className="mt-4 w-full rounded-xl border border-white/12 bg-white/[0.04] px-4 py-3 text-sm text-white placeholder:text-white/40 outline-none transition-colors focus:border-accent"
                   />
                   <input
                     type="text"
@@ -297,7 +297,7 @@ function ScoreCard({ result }: { result: AuditResult }) {
         <ScoreDial score={result.total} />
 
         <div className="min-w-0 flex-1 text-center md:text-left">
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-white/35">
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-white/55">
             {new URL(result.finalUrl).hostname}
           </p>
           <h2 className="mt-2 text-2xl font-bold text-white" style={{ color: band.color }}>
@@ -327,7 +327,7 @@ function ScoreCard({ result }: { result: AuditResult }) {
           </div>
 
           {result.unmeasured.length > 0 && (
-            <p className="mt-4 text-xs leading-relaxed text-white/35">
+            <p className="mt-4 text-xs leading-relaxed text-white/55">
               Hız ölçümü şu anda yapılamadı (Google'ın ücretsiz ölçüm kotası dolmuş olabilir).
               Skor, ölçülebilen kategoriler 100 üzerinden yeniden ağırlıklandırılarak
               hesaplandı.

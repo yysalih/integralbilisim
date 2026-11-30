@@ -52,7 +52,7 @@ export function ProofStrip() {
               <span className="text-accent">{s.suffix}</span>
             </div>
             <div className="mt-2 text-sm font-medium text-white/70">{s.label}</div>
-            <div className="mt-0.5 text-xs text-white/35">{s.note}</div>
+            <div className="mt-0.5 text-xs text-white/55">{s.note}</div>
           </div>
         ))}
       </div>

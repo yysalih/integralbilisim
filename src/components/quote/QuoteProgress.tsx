@@ -35,7 +35,7 @@ export function QuoteProgress({
               disabled={!done}
               className={cn(
                 "min-w-0 flex-1 truncate text-left text-[11px] font-medium transition-colors sm:text-xs",
-                active ? "text-white" : done ? "text-white/45 hover:text-white/80" : "text-white/25",
+                active ? "text-white" : done ? "text-white/55 hover:text-white/80" : "text-white/55",
                 done && "cursor-pointer",
               )}
             >

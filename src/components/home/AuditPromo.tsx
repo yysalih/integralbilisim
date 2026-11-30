@@ -69,14 +69,14 @@ export function AuditPromo() {
 
             <form onSubmit={submit} className="mt-8 flex flex-col gap-3 sm:flex-row sm:max-w-lg">
               <div className="relative flex-1">
-                <Search className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-white/30" />
+                <Search className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-white/55" />
                 <input
                   value={url}
                   onChange={(e) => setUrl(e.target.value)}
                   inputMode="url"
                   aria-label="Analiz edilecek site adresi"
                   placeholder="siteniz.com"
-                  className="w-full rounded-full border border-white/12 bg-white/[0.05] py-4 pl-11 pr-4 text-sm text-white placeholder:text-white/25 outline-none transition-colors focus:border-accent focus:bg-white/[0.09]"
+                  className="w-full rounded-full border border-white/12 bg-white/[0.05] py-4 pl-11 pr-4 text-sm text-white placeholder:text-white/40 outline-none transition-colors focus:border-accent focus:bg-white/[0.09]"
                 />
               </div>
               <button
@@ -88,7 +88,7 @@ export function AuditPromo() {
               </button>
             </form>
 
-            <p className="mt-3 text-xs text-white/35">
+            <p className="mt-3 text-xs text-white/55">
               Ücretsiz · kayıt gerekmez · ilk bulgular hemen ekranda
             </p>
           </div>
@@ -102,7 +102,7 @@ export function AuditPromo() {
                 transform: revealed ? "none" : "translateY(20px)",
               }}
             >
-              <span className="absolute right-5 top-5 rounded-full border border-white/12 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-white/35">
+              <span className="absolute right-5 top-5 rounded-full border border-white/12 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-white/55">
                 Örnek rapor
               </span>
 
@@ -112,7 +112,7 @@ export function AuditPromo() {
                   <p className="text-lg font-bold" style={{ color: "#F97316" }}>
                     Zayıf
                   </p>
-                  <p className="mt-1 text-xs leading-relaxed text-white/45">
+                  <p className="mt-1 text-xs leading-relaxed text-white/55">
                     Bu sitede 15 bulgu çıktı, 4'ü kritik.
                   </p>
                 </div>

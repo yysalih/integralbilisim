@@ -115,12 +115,18 @@ function Section({
       {section.list && (
         <dl className="mt-6 grid gap-x-8 gap-y-5 sm:grid-cols-2">
           {section.list.map((item) => (
-            <div key={item.label} className="flex gap-3">
-              <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full" style={{ backgroundColor: accent }} />
-              <div>
-                <dt className="font-semibold text-foreground">{item.label}</dt>
-                <dd className="mt-1 text-sm leading-relaxed text-muted-foreground">{item.detail}</dd>
-              </div>
+            <div key={item.label}>
+              <dt className="flex gap-3 font-semibold text-foreground">
+                <span
+                  aria-hidden="true"
+                  className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full"
+                  style={{ backgroundColor: accent }}
+                />
+                {item.label}
+              </dt>
+              <dd className="mt-1 pl-[18px] text-sm leading-relaxed text-muted-foreground">
+                {item.detail}
+              </dd>
             </div>
           ))}
         </dl>

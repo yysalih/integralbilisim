@@ -1,6 +1,7 @@
 import { COMPANY } from "@/lib/company";
 import { FAQ_ITEMS } from "@/lib/faq";
 import { SERVICES } from "@/lib/services";
+import { SERVICE_CONTENT } from "@/lib/service-content";
 import { SITE_URL } from "@/lib/seo";
 
 /** Sitemap ve llms.txt'e giren yazı bilgisi. */
@@ -97,7 +98,77 @@ ${SERVICES.map((s) => `- [${s.title}](${SITE_URL}/hizmetler/${s.slug}): ${s.shor
 ## Blog yazıları
 ${posts.map((p) => `- [${p.title}](${SITE_URL}/blog/${p.slug}) — ${p.date}`).join("\n")}
 
+## Tam içerik
+- [llms-full.txt](${SITE_URL}/llms-full.txt): hizmet sayfalarının, sık sorulan soruların ve blog yazılarının tam metni
+
 ## Sık sorulan sorular
 ${FAQ_ITEMS.map((f) => `### ${f.question}\n${f.answer}`).join("\n\n")}
 `;
+};
+
+/** llms-full.txt'in ihtiyaç duyduğu tam metinli yazı (seo-content.server.ts). */
+export interface FullFeedPost {
+  slug: string;
+  title: string;
+  date: string;
+  category: string;
+  excerpt: string;
+  body: { heading?: string; text: string }[];
+}
+
+/**
+ * Yapay zekâ asistanları için sitenin tam metni: her hizmetin sayfadaki içeriği,
+ * SSS ve blog yazıları. Yalnızca sitede zaten yayımlanmış metin kullanılır.
+ */
+export const renderLlmsFull = (posts: FullFeedPost[]): string => {
+  const out: string[] = [];
+  out.push(`# ${COMPANY.name} — tam içerik`, "");
+  out.push(
+    `> ${COMPANY.fullName}. ${COMPANY.foundedYear}'den beri İstanbul'da web tasarım, web yazılım, e-ticaret, grafik tasarım ve dijital pazarlama hizmetleri. Kısa özet: ${SITE_URL}/llms.txt`,
+    "",
+  );
+  out.push(
+    "## İletişim",
+    `- Adres: ${COMPANY.address}`,
+    `- Telefon / WhatsApp: ${COMPANY.phoneMobile}`,
+    `- E-posta: ${COMPANY.email}`,
+    `- Çalışma saatleri: ${COMPANY.workingHours}`,
+    `- Teklif: ${SITE_URL}/teklif`,
+    "",
+  );
+
+  out.push("## Hizmetler", "");
+  for (const s of SERVICES) {
+    const c = SERVICE_CONTENT[s.slug];
+    out.push(`### ${s.title}`, `Adres: ${SITE_URL}/hizmetler/${s.slug}`, "", s.short, "");
+    if (!c) continue;
+    out.push(...c.intro.flatMap((p) => [p, ""]));
+    for (const sec of c.sections) {
+      out.push(`#### ${sec.heading}`, "");
+      out.push(...sec.body.flatMap((p) => [p, ""]));
+      if (sec.list?.length) out.push(...sec.list.map((i) => `- ${i.label}: ${i.detail}`), "");
+    }
+    if (c.chips) out.push(`#### ${c.chips.heading}`, "", c.chips.intro, "", c.chips.items.join(", "), "");
+    if (c.process?.length) {
+      out.push("#### Süreç", "", ...c.process.map((st, i) => `${i + 1}. ${st.title}: ${st.detail}`), "");
+    }
+    if (c.faqs.length) {
+      out.push("#### Sık sorulanlar", "");
+      for (const f of c.faqs) out.push(`**${f.q}**`, f.a, "");
+    }
+  }
+
+  out.push("## Sık sorulan sorular", "");
+  for (const f of FAQ_ITEMS) out.push(`**${f.question}**`, f.answer, "");
+
+  out.push("## Blog yazıları", "");
+  for (const p of posts) {
+    out.push(`### ${p.title}`, `Adres: ${SITE_URL}/blog/${p.slug} · ${p.date} · ${p.category}`, "");
+    if (p.excerpt) out.push(p.excerpt, "");
+    for (const b of p.body) {
+      if (b.heading) out.push(`#### ${b.heading}`, "");
+      out.push(b.text, "");
+    }
+  }
+  return out.join("\n").replace(/\n{3,}/g, "\n\n");
 };

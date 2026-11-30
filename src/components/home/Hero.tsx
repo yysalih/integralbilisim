@@ -178,7 +178,7 @@ export function Hero() {
                     }}
                     className={cn(
                       "inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-semibold transition-all duration-300",
-                      tool === key ? "text-white" : "text-white/45 hover:text-white/75",
+                      tool === key ? "text-white" : "text-white/55 hover:text-white/75",
                     )}
                     style={tool === key ? { backgroundColor: `${work.accent}33` } : undefined}
                   >
@@ -206,7 +206,7 @@ export function Hero() {
                       onChange={(e) => setAuditUrl(e.target.value)}
                       inputMode="url"
                       placeholder="siteniz.com"
-                      className="min-w-0 flex-1 rounded-full border border-white/12 bg-white/[0.06] px-4 py-2.5 text-sm text-white placeholder:text-white/25 outline-none transition-colors focus:border-white/35 focus:bg-white/[0.1]"
+                      className="min-w-0 flex-1 rounded-full border border-white/12 bg-white/[0.06] px-4 py-2.5 text-sm text-white placeholder:text-white/40 outline-none transition-colors focus:border-white/35 focus:bg-white/[0.1]"
                     />
                     <button
                       type="submit"
@@ -217,7 +217,7 @@ export function Hero() {
                       <ArrowRight className="h-4 w-4" />
                     </button>
                   </div>
-                  <p className="mt-2 text-[11px] text-white/30">Ücretsiz · kayıt gerekmez</p>
+                  <p className="mt-2 text-[11px] text-white/55">Ücretsiz · kayıt gerekmez</p>
                 </form>
               ) : (
                 <div className="mt-3 animate-[showcase-fade-in_0.35s_ease-out]">
@@ -253,7 +253,7 @@ export function Hero() {
                       <ArrowRight className="h-3 w-3" />
                     </Link>
                   </div>
-                  <p className="mt-2 text-[11px] text-white/30">
+                  <p className="mt-2 text-[11px] text-white/55">
                     90 saniye · iletişim bilgisi en sonda
                   </p>
                 </div>
@@ -337,18 +337,24 @@ function WorkShowcase({
       </div>
 
       <div className="mt-5 flex items-center justify-between gap-4 md:mt-7">
-        <div className="flex items-center gap-2">
+        <div className="flex items-center">
           {FEATURED_WORK.map((item, i) => (
             <button
               key={item.name}
               onClick={() => onSelect(i)}
               aria-label={`${item.name} işini göster`}
-              className={cn(
-                "h-1.5 rounded-full transition-all duration-300",
-                i === active ? "w-7" : "w-2.5 bg-white/25 hover:bg-white/45",
-              )}
-              style={i === active ? { backgroundColor: work.accent } : undefined}
-            />
+              aria-current={i === active ? "true" : undefined}
+              // Görünen çubuk ince; dokunma alanı 24 px (WCAG 2.5.8).
+              className="group/dot flex h-6 min-w-6 items-center justify-center"
+            >
+              <span
+                className={cn(
+                  "block h-1.5 rounded-full transition-all duration-300",
+                  i === active ? "w-7" : "w-2.5 bg-white/25 group-hover/dot:bg-white/45",
+                )}
+                style={i === active ? { backgroundColor: work.accent } : undefined}
+              />
+            </button>
           ))}
         </div>
 

@@ -1,6 +1,7 @@
 import { Link, createFileRoute, notFound } from "@tanstack/react-router";
 import { mediaUrl } from "@/lib/media";
 import { ArrowRight, Check } from "lucide-react";
+import { accentInk } from "@/lib/utils";
 
 import { CtaSection } from "@/components/home/CtaSection";
 import { whatsappLink } from "@/lib/company";
@@ -84,7 +85,7 @@ function ServiceDetailPage() {
               >
                 {service.tagline}
               </span>
-              <span className="text-[11px] uppercase tracking-[0.25em] text-white/40">
+              <span className="text-[11px] uppercase tracking-[0.25em] text-white/55">
                 {CATEGORY_LABELS[service.category]}
               </span>
             </div>
@@ -120,7 +121,7 @@ function ServiceDetailPage() {
             <div className="lg:col-span-3">
               <span
                 className="rounded-full px-3 py-1 text-[11px] font-medium uppercase tracking-wider"
-                style={{ backgroundColor: `${accent}1a`, color: accent }}
+                style={{ backgroundColor: `${accent}1a`, color: accentInk(accent) }}
               >
                 Hizmet Detayı
               </span>

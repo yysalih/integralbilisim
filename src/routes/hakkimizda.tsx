@@ -14,7 +14,7 @@ import { breadcrumbSchema, jsonLd, pageHead } from "@/lib/seo";
 export const Route = createFileRoute("/hakkimizda")({
   head: () => {
     const base = pageHead({
-      title: "Hakkımızda | İntegral Bilişim",
+      title: "Hakkımızda: 2007'den Beri Web Ajansı | İntegral Bilişim",
       description:
         "2007'den beri İstanbul'da web tasarım, yazılım ve dijital pazarlama hizmetleri. Misyonumuz, vizyonumuz ve çalışma biçimimiz.",
       path: "/hakkimizda",

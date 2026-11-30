@@ -50,9 +50,9 @@ export function Footer({ ga4Id }: { ga4Id: string | null }) {
 
           {/* Hizmetler */}
           <div>
-            <h3 className="text-[11px] font-semibold uppercase tracking-[0.25em] text-white/50">
+            <h2 className="text-[11px] font-semibold uppercase tracking-[0.25em] text-white/60">
               Hizmetler
-            </h3>
+            </h2>
             <ul className="mt-5 grid grid-cols-1 gap-2.5 text-sm">
               {SERVICES.slice(0, 8).map((s) => (
                 <li key={s.slug}>
@@ -75,9 +75,9 @@ export function Footer({ ga4Id }: { ga4Id: string | null }) {
 
           {/* Kurumsal */}
           <div>
-            <h3 className="text-[11px] font-semibold uppercase tracking-[0.25em] text-white/50">
+            <h2 className="text-[11px] font-semibold uppercase tracking-[0.25em] text-white/60">
               Kurumsal
-            </h3>
+            </h2>
             <ul className="mt-5 space-y-2.5 text-sm">
               <li>
                 <Link to="/hakkimizda" className="text-white/60 hover:text-white">
@@ -109,12 +109,12 @@ export function Footer({ ga4Id }: { ga4Id: string | null }) {
 
           {/* İletişim */}
           <div>
-            <h3 className="text-[11px] font-semibold uppercase tracking-[0.25em] text-white/50">
+            <h2 className="text-[11px] font-semibold uppercase tracking-[0.25em] text-white/60">
               İletişim
-            </h3>
+            </h2>
             <ul className="mt-5 space-y-3.5 text-sm text-white/60">
               <li className="flex gap-3">
-                <Phone className="mt-0.5 h-4 w-4 shrink-0 text-white/40" />
+                <Phone className="mt-0.5 h-4 w-4 shrink-0 text-white/55" />
                 <span>
                   <a href={`tel:${COMPANY.phoneMobile.replace(/\s/g, "")}`} className="hover:text-white">
                     {COMPANY.phoneMobile}
@@ -122,24 +122,24 @@ export function Footer({ ga4Id }: { ga4Id: string | null }) {
                 </span>
               </li>
               <li className="flex gap-3">
-                <Mail className="mt-0.5 h-4 w-4 shrink-0 text-white/40" />
+                <Mail className="mt-0.5 h-4 w-4 shrink-0 text-white/55" />
                 <a href={`mailto:${COMPANY.email}`} className="hover:text-white">
                   {COMPANY.email}
                 </a>
               </li>
               <li className="flex gap-3">
-                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-white/40" />
+                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-white/55" />
                 <span>{COMPANY.address}</span>
               </li>
               <li className="flex gap-3">
-                <Clock className="mt-0.5 h-4 w-4 shrink-0 text-white/40" />
+                <Clock className="mt-0.5 h-4 w-4 shrink-0 text-white/55" />
                 <span>{COMPANY.workingHours}</span>
               </li>
             </ul>
           </div>
         </div>
 
-        <div className="mt-14 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-7 text-xs text-white/40 md:flex-row">
+        <div className="mt-14 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-7 text-xs text-white/55 md:flex-row">
           <p>
             © {new Date().getFullYear()} {COMPANY.fullName}. Tüm hakları saklıdır.
           </p>

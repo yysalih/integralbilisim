@@ -41,7 +41,7 @@ export function QuotePromo() {
           <div className="lg:col-span-6">
             <div className="inline-flex items-center gap-2 rounded-full border border-accent/25 bg-accent/[0.07] px-3 py-1.5">
               <Sparkles className="h-3.5 w-3.5 text-accent" />
-              <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-accent">
+              <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-accent-ink">
                 Teklif Sihirbazı
               </span>
             </div>

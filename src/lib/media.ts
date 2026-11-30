@@ -48,5 +48,13 @@ export const mediaSrcSet = (path: string) => {
   return `${p.replace(RASTER, `-${SMALL_WIDTH}.webp`)} ${SMALL_WIDTH}w, ${p.replace(RASTER, ".webp")} ${FULL_WIDTH}w`;
 };
 
+/** Küçük simge kopyası (160 px); yalnızca /images için üretilir. */
+export const mediaThumb = (path: string) => {
+  const p = normalize(path);
+  return p.startsWith("/images/") && RASTER.test(p)
+    ? p.replace(RASTER, "-160.webp")
+    : mediaUrl(p);
+};
+
 /** Hero vitrin kartının gösterim genişliği (lg: 8/12 sütun, üst sınır konteyner). */
 export const SHOWCASE_SIZES = "(min-width: 1280px) 820px, (min-width: 1024px) 60vw, 92vw";

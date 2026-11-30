@@ -61,7 +61,7 @@ export function ServiceExplorer() {
             >
               {service.tagline}
             </span>
-            <span className="text-[11px] uppercase tracking-wider text-white/40">
+            <span className="text-[11px] uppercase tracking-wider text-white/55">
               {CATEGORY_LABELS[service.category]}
             </span>
           </div>
@@ -87,7 +87,7 @@ export function ServiceExplorer() {
               <ArrowRight className="h-4 w-4" />
             </Link>
             <div className="flex items-center gap-3">
-              <span className="text-xs tabular-nums text-white/40">
+              <span className="text-xs tabular-nums text-white/55">
                 {String(active + 1).padStart(2, "0")} / {String(SERVICES.length).padStart(2, "0")}
               </span>
               <button

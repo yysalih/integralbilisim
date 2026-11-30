@@ -8,13 +8,13 @@ import { mediaUrl } from "@/lib/media";
 import { useMemo, useState } from "react";
 
 import { useRevealOnce } from "@/hooks/useRevealOnce";
-import { cn } from "@/lib/utils";
+import { cn, accentInk } from "@/lib/utils";
 import { breadcrumbSchema, jsonLd, pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/blog/")({
   head: () => {
     const base = pageHead({
-      title: "Blog | İntegral Bilişim",
+      title: "Web Tasarım ve Dijital Pazarlama Blogu | İntegral Bilişim",
       description:
         "Web tasarım, SEO, e-ticaret ve dijital pazarlama üzerine yazılar. İntegral Bilişim blog.",
       path: "/blog",
@@ -103,7 +103,7 @@ function BlogIndexPage() {
               >
                 {c}
                 {c !== "Tümü" && (
-                  <span className="ml-1.5 opacity-50">
+                  <span className="ml-1.5 font-normal">
                     {posts.filter((p) => p.category === c).length}
                   </span>
                 )}
@@ -170,7 +170,7 @@ function PostCard({ post, index }: { post: PostSummary; index: number }) {
 
       <span
         className="mt-5 inline-flex rounded-full px-3 py-1 text-[11px] font-semibold uppercase tracking-wider"
-        style={{ backgroundColor: `${post.accent}1a`, color: post.accent }}
+        style={{ backgroundColor: `${post.accent}1a`, color: accentInk(post.accent) }}
       >
         {post.category}
       </span>

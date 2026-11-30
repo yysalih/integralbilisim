@@ -77,7 +77,7 @@ function SiteAuditPage() {
 
           <ul className="mt-7 flex flex-wrap gap-x-6 gap-y-3">
             {PROMISES.map(({ icon: Icon, text }) => (
-              <li key={text} className="flex items-center gap-2 text-xs font-medium text-white/45">
+              <li key={text} className="flex items-center gap-2 text-xs font-medium text-white/55">
                 <Icon className="h-3.5 w-3.5 text-accent" />
                 {text}
               </li>

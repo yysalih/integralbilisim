@@ -5,8 +5,8 @@ import { CtaSection } from "@/components/home/CtaSection";
 import { formatPostDate } from "@/lib/blog";
 import { listPosts, readPost } from "@/lib/blog.data";
 import { mediaUrl } from "@/lib/media";
-import { cn } from "@/lib/utils";
-import { blogPostingSchema, breadcrumbSchema, jsonLd, pageHead } from "@/lib/seo";
+import { cn, accentInk } from "@/lib/utils";
+import { blogPostingSchema, breadcrumbSchema, jsonLd, pageHead, titleWithBrand } from "@/lib/seo";
 
 export const Route = createFileRoute("/blog/$slug")({
   loader: async ({ params }) => {
@@ -21,7 +21,7 @@ export const Route = createFileRoute("/blog/$slug")({
     const { post } = loaderData;
     return {
       ...pageHead({
-        title: `${post.title} | İntegral Bilişim`,
+        title: titleWithBrand(post.title),
         description: post.excerpt,
         path: `/blog/${post.slug}`,
         image: `/og/blog-${post.slug}.png`,
@@ -68,7 +68,7 @@ function BlogPostPage() {
 
           <span
             className="mt-7 block w-fit rounded-full px-3 py-1 text-[11px] font-semibold uppercase tracking-wider"
-            style={{ backgroundColor: `${post.accent}1a`, color: post.accent }}
+            style={{ backgroundColor: `${post.accent}1a`, color: accentInk(post.accent) }}
           >
             {post.category}
           </span>
@@ -145,7 +145,7 @@ function BlogPostPage() {
                   </div>
                   <p
                     className="mt-4 text-[11px] font-semibold uppercase tracking-wider"
-                    style={{ color: p.accent }}
+                    style={{ color: accentInk(p.accent) }}
                   >
                     {p.category}
                   </p>

@@ -9,7 +9,7 @@ import { breadcrumbSchema, jsonLd, pageHead } from "@/lib/seo";
 export const Route = createFileRoute("/referanslar")({
   head: () => {
     const base = pageHead({
-      title: "Referanslar | İntegral Bilişim",
+      title: "Referanslar: 153 Marka | İntegral Bilişim",
       description:
         "Zemin firmalarından hukuk bürolarına, restoranlardan teknoloji şirketlerine. Birlikte çalıştığımız 153 marka.",
       path: "/referanslar",

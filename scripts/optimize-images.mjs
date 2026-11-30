@@ -67,8 +67,14 @@ for (const name of LOGOS) {
   const src = join(PUB, name);
   if (existsSync(src)) jobs.push({ src, out: webpOf(src), width: LOGO_WIDTH });
 }
+/** Hizmet görselleri teklif sihirbazında 44 px simge olarak da gösterilir. */
+const THUMB_WIDTH = 160;
+const thumbOf = (p) => p.replace(RASTER, `-${THUMB_WIDTH}.webp`);
 for (const ref of cdnRefs()) {
   jobs.push({ remote: `${CDN}${ref}`, out: webpOf(join(PUB, ref)), width: MAX_WIDTH });
+  if (ref.startsWith("/images/")) {
+    jobs.push({ remote: `${CDN}${ref}`, out: thumbOf(join(PUB, ref)), width: THUMB_WIDTH });
+  }
 }
 
 const stale = (job) =>
