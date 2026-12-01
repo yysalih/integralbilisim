@@ -1,0 +1,130 @@
+{
+  "slug": "web-sitesi-yenilerken-seo-kaybi-nasil-onlenir",
+  "title": "Web Sitesi Yenilerken SEO Kaybı Nasıl Önlenir? KOBİ'ler İçin Rehber",
+  "category": "SEO",
+  "accent": "#3B82F6",
+  "excerpt": "Web sitenizi yenilerken Google'daki arama trafiğinizi nasıl korursunuz? URL eşleme, 301 yönlendirme, sitemap ve Search Console adımlarını sade bir dille anlatıyoruz.",
+  "body": [
+    {
+      "text": "Web sitenizi yenilemek, tasarımı ve içeriği daha iyi hale getirmek için iyi bir fırsattır. Ancak yanlış yapılırsa yıllardır Google'da bulunan sayfalarınız aramadan kaybolabilir. Bu yazıda, eski sitenizdeki arama trafiğini yeni sitede korumak için yapmanız gerekenleri sırasıyla anlatıyoruz. Doğru planlandığında hem yeni tasarımın faydasını alır hem de daha önce kazandığınız görünürlüğü korursunuz."
+    },
+    {
+      "heading": "Web sitesi yenilenince arama trafiği neden düşer?",
+      "text": "Arama trafiğindeki en yaygın kayıp, eski adreslerin yeni siteye bağlanmamasından kaynaklanır. Bir sayfanın adresi değiştiğinde Google o adresi yeniden bulup taramak zorundadır. Eski adres artık yoksa hem ziyaretçi hem de arama motoru bir hata sayfasıyla karşılaşır. Google'ın site taşıma dokümanı, adres değiştiren herkesin eski ve yeni adresler arasında bir eşleme hazırlamasını öneriyor."
+    },
+    {
+      "text": "Düşüşün diğer nedenleri de tanıdıktır: yeni tasarımda başlıkların ve içeriğin tamamen değişmesi, iç bağlantıların kopması, geliştirme sırasında eklenen noindex ya da robots engellerinin canlı sitede unutulması ve sitemap dosyasının eski adreslerle bırakılması. Google, değişiklikleri aynı anda değil tek tek yapmayı öneriyor. Bu yaklaşım, bir sorun çıktığında nedenini bulmayı da kolaylaştırır."
+    },
+    {
+      "heading": "Önce eski sitenizin tam envanterini çıkarın",
+      "text": "Yeni siteye geçmeden önce, eski sitenizde Google'ın bildiği ve ziyaret edilen bütün adresleri listelemeniz gerekir. Tek bir kaynağa güvenmeyin. Sitemap dosyanız, Google Search Console'daki sayfa raporları, analiz aracınızdaki açılış sayfaları ve bir site tarama aracının çıktısı birlikte kullanıldığında liste çok daha eksiksiz olur. Başka sitelerin size bağladığı ve basılı materyallerde yer alan adresler de bu listeye eklenmelidir."
+    },
+    {
+      "text": "Listeyi hazırlarken her adres için üç bilgiye bakın: sayfanın aldığı arama sorguları, aldığı ziyaret sayısı ve sayfaya bağlanan dış siteler. Ziyaret ve bağlantı alan sayfalar en büyük değeri taşır ve eşlemede en çok özen göstermeniz gereken sayfalardır. Trafik almayan eski sayfalar için de karar verin: yeni sitede karşılığı varsa taşıyın, yoksa bilinçli olarak kaldırın."
+    },
+    {
+      "heading": "URL eşleme tablosu nasıl hazırlanır?",
+      "text": "URL eşleme tablosu, her eski adresin yeni sitedeki en yakın karşılığını gösteren basit bir listedir. Hazırlarken aynı konuyu anlatan sayfaları birbiriyle eşleştirin. Örneğin eski sitedeki bir hizmet sayfası yeni sitede farklı bir adrese taşındıysa, bu iki adres tabloda birbirine bağlanmalıdır. Birden fazla eski sayfa tek bir yeni sayfada birleştirildiyse, bu eski adreslerin hepsi o yeni sayfaya yönlendirilebilir."
+    },
+    {
+      "text": "En önemli kural şudur: eski adreslerin hepsini yeni sitenin ana sayfasına toplu olarak yönlendirmeyin. Google, alakasız tek bir hedefe çok sayıda eski adres yönlendirmenin kullanıcıyı şaşırttığını ve bunun bir hata sayfası gibi değerlendirilebileceğini belirtiyor. Tablonuzdaki her satırın gerçekten ilgili bir hedefi olduğundan emin olun."
+    },
+    {
+      "heading": "301 yönlendirme nedir ve nasıl kurulur?",
+      "text": "301 yönlendirme, bir adresin kalıcı olarak başka bir adrese taşındığını tarayıcıya ve arama motoruna bildiren yönlendirme türüdür. Google, mümkün olduğunda sunucu tarafında 301 ya da 308 gibi kalıcı yönlendirmeler kullanmayı öneriyor. Geçici yönlendirme olan 302 ise taşınmanın kalıcı olmadığını belirtir ve yeni sitede kalıcı geçiş için uygun değildir."
+    },
+    {
+      "text": "Yönlendirmeler, sunucu ayarlarında (örneğin Apache sunucularda .htaccess dosyası, Nginx sunucularda sunucu bloğu) ya da kullandığınız yazılımın yönlendirme ayarlarında tanımlanır. Google'ın belirttiği gibi JavaScript yönlendirmeleri yalnızca sunucu tarafı ya da meta refresh yönlendirmesi uygulanamadığında kullanılmalıdır. Ayrıca bir adresten diğerine, oradan da üçüncü bir adrese giden yönlendirme zincirleri oluşturmayın. Eski adres doğrudan son hedefe gitmelidir."
+    },
+    {
+      "text": "Yönlendirmeleri kurduktan sonra mutlaka test edin. Her eski adresi tarayıcıda ya da bir tarama aracıyla açarak doğru yeni adrese gittiğini, durum kodunun 301 olduğunu ve sonucun 404 vermediğini kontrol edin. Yönlendirmeleri yayına almadan önce test ortamında denemek de mümkündür. Bu durumda test ortamı arama motorlarına kapalı, canlı site ise açık olmalıdır."
+    },
+    {
+      "heading": "İçerik, başlık ve iç bağlantılar nasıl korunur?",
+      "text": "Yeni tasarımda sayfa içeriğinin büyük kısmını korumak, arama görünürlüğünü korumanın en sağlam yoludur. Sayfanın ana metni, önemli başlıkları ve anlamlı görselleri mümkünse aynı kalmalıdır. Tasarım değişse bile bilgi kaybı yaşamamaya çalışın. Bir sayfanın içeriğini tamamen değiştirmek ve adresini de aynı anda değiştirmek, Google'ın hem değişikliği hem de sayfanın değerini anlamasını zorlaştırır."
+    },
+    {
+      "text": "Yeni sitedeki iç bağlantılar da yeni adreslere göre güncellenmelidir. Menüler, sayfa içi bağlantılar ve alt bilgi (footer) bağlantıları eski adreslere işaret ediyorsa her ziyaret bir yönlendirme üzerinden geçer. Her sayfanın kendi adresini gösteren canonical etiketinin de yeni adresi göstermesi gerekir. Yeni siteyi yayına almadan önce bu konuları bir tarama ile kontrol etmek, en sık yapılan hatalardan birini baştan önler."
+    },
+    {
+      "heading": "Yayına almadan önce noindex ve robots engellerini kaldırın",
+      "text": "Geliştirme sırasında yeni siteye konulan engeller canlıya çıkışta unutulabilir. Sayfa başlığındaki noindex etiketi ya da robots.txt dosyasındaki Disallow kuralı, Google'ın sayfaları taramasını ya da dizinlemesini engeller. Google, site taşırken eklenen engelleme ve noindex kurallarının kaldırılması gerektiğini özellikle belirtir. Canlıya çıkmadan önce robots.txt dosyanızın yalnızca gerçekten taranmasını istemediğiniz bölümleri engellediğini kontrol edin."
+    },
+    {
+      "heading": "Sitemap ve Search Console adımları nelerdir?",
+      "text": "Yeni sitenizin tüm kanonik adreslerini içeren güncel bir site haritası (sitemap) hazırlayın ve Google Search Console üzerinden gönderin. Google, eski sitemap'i kaldırabileceğinizi, ancak izleme amacıyla hem eski hem yeni sitemap'in gönderilmesini önerdiğini belirtiyor. Search Console hesabı kurulumunu adım adım görmek isterseniz Google Search Console Nasıl Kurulur? KOBİ'ler İçin Adım Adım Rehber yazımıza bakabilirsiniz."
+    },
+    {
+      "text": "Adres değişikliği aracı yalnızca alan adı değiştiğinde kullanılır; örneğin example.com adresinden example.org adresine geçerken. Google'ın yardım sayfasına göre bu araç, yönlendirmeler kurulup site taşındıktan sonra kullanılmalıdır. Eski ve yeni mülkün ikisinin de Search Console'da aynı hesapla doğrulanmış olması gerekir. HTTP'den HTTPS'e geçişte ya da www ile www olmayan adres arasında geçişte bu araç gerekmez. Ancak bu durumlarda da eski adreslerden yeni adreslere yönlendirme yine kurulmalıdır."
+    },
+    {
+      "text": "Taşıma sonrasında Google'ın yeni adresleri tanıması zaman alır. Google, orta ölçekli bir sitede bunun birkaç hafta ya da daha uzun sürebileceğini belirtiyor. Bu süre içinde Googlebot'un eski ve yeni sitedeki her adresi en az bir kez ziyaret etmesi gerekir. Bu yüzden yönlendirmeleri ve eski mülkünüzü kısa sürede kaldırmayın. Google, yönlendirmeleri mümkün olduğunca uzun, genellikle en az bir yıl tutmayı öneriyor."
+    },
+    {
+      "heading": "Geçiş sonrası ilk haftalarda neye bakmalısınız?",
+      "text": "Yayından sonraki ilk günlerde Search Console'daki indeksleme raporunu ve tarama istatistiklerini düzenli olarak kontrol edin. Hata veren adresler çoğunlukla eşleme tablonuzda karşılığı olmayan sayfalardır. Bunları uygun bir yeni sayfaya yönlendirin ya da bilinçli olarak kaldırıldıklarını not edin. Tıklamaları ve gösterimleri eski ve yeni sitede ayrı ayrı değil birlikte izleyin. Bir süre dalgalanma olması normaldir."
+    },
+    {
+      "text": "Analiz aracınızda açılış sayfalarını ve organik trafiği taşıma öncesiyle karşılaştırın. Kırık bağlantıları bir tarama aracıyla düzenli olarak arayın. Taşınmadan sonra yeni siteye gelen trafik artabileceği için sunucunuzun bu yükü kaldırabildiğinden emin olun. Google da geçişten sonra sitenin normalden daha yoğun taranacağını ve sunucunun buna hazır olması gerektiğini belirtiyor."
+    },
+    {
+      "heading": "Sık yapılan hatalar",
+      "text": "Bu süreçte en sık görülen hatalar şunlardır. Birincisi, eski adreslerin hepsini ana sayfaya yönlendirmek. İkincisi, yönlendirme zincirleri kurmak. Üçüncüsü, yayına alırken noindex ya da robots engelini kaldırmayı unutmak. Dördüncüsü, yeni sitede canonical etiketlerini ya da iç bağlantıları eski adreslerde bırakmak. Beşincisi, eski adresleri sitemap'te bırakmak ya da yeni sitemap'i göndermeyi ihmal etmek. Altıncısı, tasarım, içerik ve adres değişikliğini aynı anda yapıp hangi değişikliğin sorun yarattığını anlayamamak."
+    },
+    {
+      "text": "Son bir hata da eski alan adını ya da eski Search Console mülkünü hemen kapatmaktır. Yönlendirmeler çalıştığı sürece eski alan adını aktif tutmak, kullanıcıların eski bağlantılarını ve arama motorlarının eski adresleri yeniden taramasını kolaylaştırır. Eski mülkü hemen silerseniz, geçişe ilişkin bildirimleri ve verileri de kaybedebilirsiniz."
+    },
+    {
+      "heading": "KOBİ'ler için kısa kontrol listesi",
+      "text": "1. Eski sitenin tüm adreslerini sitemap, Search Console, analiz aracı ve tarama aracıyla birlikte listeleyin."
+    },
+    {
+      "text": "2. Her eski adres için yeni sitedeki en yakın karşılığı yazın. Karşılığı olmayanları ayrıca işaretleyin."
+    },
+    {
+      "text": "3. Yönlendirmeleri sunucu tarafında 301 olarak kurun ve zincir oluşturmayın."
+    },
+    {
+      "text": "4. Yayından önce test ortamının arama motorlarına kapalı, canlı sitenin açık olduğunu doğrulayın. Geliştirme sırasında eklenen noindex ve robots engellerini kaldırın."
+    },
+    {
+      "text": "5. İç bağlantıları ve canonical etiketlerini yeni adreslere göre güncelleyin."
+    },
+    {
+      "text": "6. Yeni sitemap'i Search Console'a gönderin. Alan adı değişiyorsa adres değişikliği aracını kullanın."
+    },
+    {
+      "text": "7. İlk haftalarda indeksleme raporunu, hata listesini ve trafiği düzenli izleyin, eksik yönlendirmeleri tamamlayın."
+    },
+    {
+      "text": "8. Yönlendirmeleri ve eski mülkü hemen kaldırmayın. Mümkünse en az bir yıl boyunca açık tutun."
+    },
+    {
+      "heading": "Bu işi kendiniz mi yapmalısınız, yoksa destek mi almalısınız?",
+      "text": "Sayfa sayısı az, sitesi küçük bir işletmeyseniz yukarıdaki adımları kendi ekibinizle yürütebilirsiniz. Ancak yüzlerce ürünü olan bir e-ticaret sitesinde ya da yıllara yayılmış bir içerik arşivinde envanter ve eşleme işi ciddi zaman alır. Küçük bir hata da büyük bir kayba yol açabilir. Bu durumda geçişi, web tasarım ve SEO konusunda deneyimli bir ekiple birlikte planlamak daha güvenlidir."
+    },
+    {
+      "text": "İntegral Bilişim olarak Kadıköy ve İstanbul'daki işletmelere web tasarım, hazır web sitesi, e-ticaret ve SEO hizmetleri veriyoruz. Mevcut sitenizin durumunu konuşmak ve size uygun bir yol haritası çıkarmak için iletişim sayfamızdan bize ulaşabilir ya da teklif talebi bırakabilirsiniz. Yenilemeye karar vermeden önce mevcut sitenizin arama görünürlüğünü birlikte değerlendirmek de iyi bir başlangıç olur."
+    },
+    {
+      "heading": "Sık sorulan sorular",
+      "text": "Ayrıca sık sorulan birkaç soruyu aşağıda yanıtladık."
+    },
+    {
+      "heading": "Web sitemi yenilersem Google'daki sıralamam düşer mi?",
+      "text": "Doğru yapılmış bir geçişte düşüş genellikle sınırlı kalır, ancak geçici dalgalanmalar olabilir. Google, geçişin tamamlanmasının birkaç hafta ya da daha uzun sürebileceğini belirtiyor. Asıl riski, eski adresleri yönlendirmeden yayına almak oluşturur."
+    },
+    {
+      "heading": "Eski sayfaları silsem olur mu?",
+      "text": "Sayfayı kaldırmanız gerekiyorsa yeni sitede en yakın konuyu anlatan bir sayfaya yönlendirmek en iyisidir. Hiçbir karşılığı olmayan sayfalar için hata döndürmek uygun olabilir. Ancak çok sayıda eski adresi alakasız tek bir sayfaya, özellikle ana sayfaya toplu olarak yönlendirmeyin."
+    },
+    {
+      "heading": "Alan adımı değiştirirsem Search Console'da ne yapmalıyım?",
+      "text": "Önce 301 yönlendirmelerini kurun. Ardından eski ve yeni mülkü Search Console'da doğrulayın ve adres değişikliği aracını kullanın. Yeni sitemap'i göndermeyi de unutmayın."
+    },
+    {
+      "heading": "HTTP'den HTTPS'e geçerken de aynı adımları izlemem gerekir mi?",
+      "text": "Adres değişikliği aracı bu geçiş için gerekmez. Ancak HTTP adreslerinden HTTPS adreslerine kalıcı yönlendirme kurmanız ve iç bağlantıları güncellemeniz yine önemlidir."
+    }
+  ]
+}
