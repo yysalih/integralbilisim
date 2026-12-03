@@ -1,0 +1,818 @@
+[
+  {
+    "slug": "ayas",
+    "name": "Ayaş",
+    "title": "Ayaş'ta Üretici ve Ilıca İşletmelerine Web Sitesi",
+    "description": "Ayaş domatesi üreticileri, ılıca çevresindeki tesisler ve yol üstü esnafı için sade web sitesi, Google İşletme Profili ve sipariş akışı kuruyoruz.",
+    "h1": "Ayaş domatesinin ve ılıcasının adını internette de duyurun",
+    "lead": "Ayaş'ta tarlasından ürün satan üretici, ılıca çevresinde konaklama veren işletme ya da çarşıdaki esnaf için küçük ama doğru kurulmuş bir dijital vitrin hazırlıyoruz. Görüşmeler telefon, WhatsApp ve görüntülü bağlantıyla yürüyor.",
+    "intro": [
+      "Ayaş adı, Ankara'da pek çok kişinin aklına önce domatesi getirir. Bu tanınırlık bir avantaj; ama yaz aylarında “Ayaş domatesi nereden alınır” diye arayan biri çoğu zaman karşısında bir üretici sitesi değil, dağınık sosyal medya paylaşımları bulur. Hasat dönemini bilen, ürününü kendi adıyla sunan bir üretici bu boşluğu kolayca doldurabilir.",
+      "İlçenin Ankara'dan Beypazarı'na uzanan yol üzerinde olması ve Ayaş İlıcası'nın hafta sonu ziyaretçisi çekmesi, satışın yalnızca tarlada değil yolda ve konaklamada da yapıldığını gösteriyor. İntegral Bilişim olarak 2007'den beri uzaktan çalıştığımız işletmelere uyguladığımız yöntemi burada da kullanıyoruz: önce ihtiyacı netleştiriyor, sonra bütçeye uyan küçük bir adımla başlıyoruz."
+    ],
+    "economy": {
+      "heading": "Bahçe tarımı, ılıca ve yol ticareti",
+      "text": "Ayaş ekonomisinin bel kemiği sebze ve meyve bahçeleridir; domates bunların en bilinenidir. Ürünün sezonu kısa olduğu için talep birkaç ayda yoğunlaşır ve alıcı, ürünün gerçekten Ayaş'tan geldiğinden emin olmak ister. Ilıca çevresindeki tesisler ise Ankara'dan günübirlik ya da hafta sonu gelen aileleri hedefler. Bu iki kitlenin ortak noktası, karar vermeden önce telefonda arama yapmalarıdır: hangi üretici kargo gönderiyor, tesis açık mı, yol tarifi nasıl. Bu sorulara internette net cevap veren işletme, komşusuna göre bir adım önde başlar."
+    },
+    "needs": [
+      {
+        "heading": "Hasat takvimine göre açılıp kapanan sipariş",
+        "text": "Domates ve diğer bahçe ürünlerini satan bir üretici için yıl boyu açık bir mağaza gerekmeyebilir. Sezon başında ürün ve teslimat bilgisini güncelleyen, sezon bitince ön kayıt formuna dönen basit bir sayfa çoğu zaman yeterlidir. WhatsApp sipariş butonu ve teslimat bölgesi bilgisi eklendiğinde Ankara'daki müşteriler aramadan sipariş bırakabilir."
+      },
+      {
+        "heading": "Ilıca ziyaretçisinin aradığı netlik",
+        "text": "Ilıca çevresinde hizmet veren bir işletmenin sitesinde çalışma saatleri, havuz ve oda seçenekleri, ulaşım tarifi ve güncel fotoğraflar ilk bakışta görünmelidir. Ziyaretçi bunları bulamazsa telefona sarılır ya da başka bir tesise geçer. Mobilde hızlı açılan tek bir sayfa bile bu soruların çoğunu karşılar."
+      },
+      {
+        "heading": "Kasa ve kutu üzerinde güven veren etiket",
+        "text": "Şehirdeki alıcı, “gerçek Ayaş ürünü mü” sorusunu etikete ve ambalaja bakarak cevaplar. Üreticinin adını, köyünü ve iletişim bilgisini taşıyan sade bir logo ve etiket, pazar tezgâhında da kargo kutusunda da aynı kimliği gösterir."
+      }
+    ],
+    "services": [
+      {
+        "slug": "hazir-web-site",
+        "why": "Sezonluk satış yapan bir üretici için sıfırdan yazılım yerine hazır altyapı daha hızlı ve daha az maliyetle yayına girer; ürün ve teslimat bilgisini kendiniz güncelleyebilirsiniz."
+      },
+      {
+        "slug": "logo-calismasi",
+        "why": "Ayaş ürününü pazarda ve kargoda tanınır kılan şey tutarlı bir isim ve işarettir; kasa etiketinden web sitesine kadar aynı logoyu kullanırsınız."
+      },
+      {
+        "slug": "google-ads-reklami",
+        "why": "Hasat başladığında Ankara içinde ürün arayanlara kısa süreli, sınırlı bütçeli bir arama kampanyası açmak, sezon dışında para harcamadan talebi yakalamanın yoludur."
+      }
+    ],
+    "localSeo": {
+      "heading": "Ayaş aramalarında haritada çıkmak",
+      "text": "Google İşletme Profili açarken işletme türünü gerçeğe uygun seçin: üretici için çiftlik ya da sebze satışıyla ilgili bir kategori, tesis için kaplıca veya pansiyon. Teslimat yaptığınız Ankara ilçelerini hizmet alanına ekleyin. İşletme açıklamasında köyünüzün ya da mevkinizin adını geçirin; Başbereket veya Uğurçayırı gibi bir yer adıyla arama yapan kişi sizi bu sayede bulur. Sezon başında yeni fotoğraf yüklemek ve alıcılardan kısa yorum istemek, profilinizin canlı olduğunu gösterir."
+    },
+    "neighborhoods": [
+      "Başbereket",
+      "Ortabereket",
+      "Uğurçayırı",
+      "Ayaş İlıcası"
+    ],
+    "faqs": [
+      {
+        "q": "Domatesimi yalnızca yazın satıyorum, yine de web sitesi gerekli mi?",
+        "a": "Gerekli olan, yıl boyu çalışan büyük bir mağaza değil, sezonda bulunabilir olmaktır. Kış aylarında “gelecek sezon haber ver” formu açık kalan, hasatla birlikte ürün listesine dönen bir sayfa kurgulayabiliriz. Böylece önceki yılın alıcılarına sezon başında doğrudan ulaşırsınız."
+      },
+      {
+        "q": "Ayaş'a gelip bahçemizi görmeden nasıl çalışacaksınız?",
+        "a": "Ankara'da ofisimiz yok ve yerinde ziyaret vaat etmiyoruz. Bahçenin, ürünün ve tesisin fotoğraflarını telefonla nasıl çekeceğinizi görüntülü görüşmede birlikte planlıyoruz; içerik taslağını WhatsApp üzerinden onayınıza sunuyoruz. Profesyonel çekim isterseniz bölgeden bir fotoğrafçıyla çalışmanızı öneririz."
+      },
+      {
+        "q": "Ilıca yakınındaki küçük tesisimiz için çevrim içi rezervasyon şart mı?",
+        "a": "Oda sayısı az olan bir tesiste telefon ve WhatsApp üzerinden alınan rezervasyon çoğu zaman yeterlidir. Önemli olan müsaitlik, fiyat aralığı ve iptal koşullarının sitede açıkça yazmasıdır. Talep arttığında çevrim içi rezervasyon modülü sonradan eklenebilir."
+      }
+    ]
+  },
+  {
+    "slug": "bala",
+    "name": "Bala",
+    "title": "Bala'da Tarım ve Hayvancılık İşletmelerine Dijital Destek",
+    "description": "Bala'daki tahıl üreticisi, besici, kooperatif ve çarşı esnafı için Google İşletme Profili, sade web sitesi ve tanıtım baskıları; düşük bütçeyle, uzaktan.",
+    "h1": "Bala'nın bozkırından internete açılan kısa bir yol",
+    "lead": "Bala'da işletmelerin çoğu tarla, ahır ya da çarşı merkezlidir; dijital adımların da bu ölçeğe uygun, bakımı kolay ve masrafı düşük olması gerekir. İhtiyacı telefonda ve görüntülü görüşmede birlikte belirliyoruz.",
+    "intro": [
+      "Ankara'nın güneydoğusunda geniş bir alana yayılan Bala, buğday ve arpa tarlaları, küçükbaş ve büyükbaş hayvancılığıyla bilinen bir kırsal ilçedir. Burada bir işletmenin müşterisi çoğu zaman tüccar, besi alıcısı ya da yakındaki ilçelerden gelen bir usta olur; perakende vitrin değil, güvenilir bir iletişim kanalı arar.",
+      "Bu nedenle Bala için önerdiğimiz ilk adımlar gösterişli değil: haritada doğru konumda görünen bir işletme kaydı, telefonu ve WhatsApp'ı öne çıkaran tek sayfalık bir site, kooperatif ya da üretici birliği için tutarlı bir isim ve logo. İntegral Bilişim bu işleri İstanbul Şişli'deki ofisinden yürütür; Bala'da ya da Ankara'nın başka bir yerinde ofisimiz bulunmuyor."
+    ],
+    "economy": {
+      "heading": "Tarla, ahır ve Kızılırmak",
+      "text": "İlçenin ekonomisi büyük ölçüde kuru tarım ve hayvancılığa dayanır. Kızılırmak ve üzerindeki Kesikköprü Barajı ilçenin doğusuna ayrı bir manzara katar. Ürünlerin önemli kısmı aracılar üzerinden satıldığı için üreticinin kendi adını duyurma fırsatı azdır. Dijital tarafta asıl kazanç, alıcının doğrudan size ulaşabilmesidir: hayvan satışında güncel fotoğraf ve kısa bilgi paylaşmak, yem, tohum ya da tarım makinesi satan bir bayinin ürün listesini telefonla sorulmadan göstermek gibi."
+    },
+    "needs": [
+      {
+        "heading": "Kooperatif ve birlikler için ortak bir yüz",
+        "text": "Üretici birlikleri ve tarım kooperatifleri, üyelerine duyuru yapmak, toplu alım ya da satış ilan etmek için çoğu zaman yalnızca mesajlaşma gruplarını kullanır. Basit bir kurumsal sayfa; yönetim bilgisini, iletişim adresini ve duyuruları tek yerde toplar, resmi yazışmalarda da gösterilebilecek bir adres olur."
+      },
+      {
+        "heading": "Hayvan ve ürün satışında görünür olmak",
+        "text": "Besi ya da süt hayvanı satan bir işletme, alıcıların çoğuna kulaktan kulağa ulaşır. Kurban dönemi gibi talebin arttığı haftalarda işletme profiline eklenen güncel fotoğraflar ve kısa açıklamalar, şehirden arayan alıcıya güven verir."
+      },
+      {
+        "heading": "Çarşı esnafının haritadaki yeri",
+        "text": "İlçe merkezindeki market, hırdavatçı, tamirci ya da lokanta için en düşük maliyetli adım, haritada doğru iğneyle ve doğru çalışma saatleriyle görünmektir. Yanlış konum ya da kapalı görünen bir kayıt, müşteriyi kolayca başka bir yere yönlendirir."
+      }
+    ],
+    "services": [
+      {
+        "slug": "kurumsal-kimlik",
+        "why": "Bala'daki bir kooperatif ya da üretici birliği için antetli kâğıt, logo ve tabela aynı dili konuştuğunda kurumsal görünüm resmi başvurularda da işe yarar."
+      },
+      {
+        "slug": "web-tasarim",
+        "why": "Duyuruları, ürün listesini ve iletişim bilgisini tek bir yerde toplayan, yönetim panelinden kolayca güncellenen sade bir site kuruyoruz."
+      },
+      {
+        "slug": "brosur-katalog-tasarimi",
+        "why": "Hayvan pazarında, tarım fuarında ya da bayi tezgâhında elden verilen bir broşür, internete az giren alıcıya ulaşmanın hâlâ etkili bir yoludur."
+      }
+    ],
+    "localSeo": {
+      "heading": "Bala'da yerel aramaya hazırlık",
+      "text": "Kırsal bir işletmede sık yapılan hata, haritadaki iğnenin köyde değil tarlanın ortasında durması ya da hiç olmamasıdır. Google İşletme Profili'nde adresinizi doğrulayın; tesisiniz köydeyse köy adını, örneğin Afşar ya da Karaali, açıklamada açıkça yazın. Hizmetinizi komşu ilçelere de veriyorsanız bunları hizmet alanı olarak ekleyin. Hayvan satışı, yem bayiliği ya da tarım makinesi gibi gerçek faaliyetinize uyan kategoriyi seçmek, alakasız aramalarda çıkmaktan daha değerlidir."
+    },
+    "neighborhoods": [
+      "Bala merkez",
+      "Afşar",
+      "Karaali",
+      "Kesikköprü"
+    ],
+    "faqs": [
+      {
+        "q": "Teknolojiyle aram yok; siteyi kim güncelleyecek?",
+        "a": "Teknik işlerle uğraşmak istemiyorsanız fotoğrafı ve metni WhatsApp'tan göndermeniz yeterli; güncellemeyi biz yaparız. Kendiniz yapmak isterseniz ekran paylaşımlı bir görüntülü görüşmede yönetim panelini birlikte kullanırız."
+      },
+      {
+        "q": "Kooperatifimiz için alan adı almak zorunlu mu?",
+        "a": "Zorunlu değil ama önerilir. Kooperatifin adını taşıyan bir alan adı ve o adla açılmış e-posta, resmi yazışmalarda ve alıcılarla iletişimde ciddiyet katar. Kayıt ve yenileme işlemlerini takip edebiliriz; alan adının sahibi her zaman kooperatifin kendisi olarak kalır."
+      },
+      {
+        "q": "Canlı hayvan satışını internetten yapmak mantıklı mı?",
+        "a": "Canlı hayvan satışında alıcı çoğu zaman hayvanı yerinde görmek ister; internet bu kararın yerini almaz ama ilk teması hızlandırır. Fotoğraflı bir ilan sayfası ve her zaman açılan bir telefon numarası, alıcının yola çıkmadan önce sizi seçmesini sağlar."
+      }
+    ]
+  },
+  {
+    "slug": "beypazari",
+    "name": "Beypazarı",
+    "title": "Beypazarı Konak Otel ve Yöresel Ürün Siteleri",
+    "description": "Beypazarı'nda konak otel, kurusu, telkari ve yöresel ürün satan işletmeler için doğrudan rezervasyon odaklı site, e-ticaret ve hafta sonu reklamları.",
+    "h1": "Tarihi Beypazarı sokaklarından gelen siparişleri kaçırmayın",
+    "lead": "Beypazarı'na hafta sonu gelen ziyaretçi, eve döndükten sonra da kurusu, havuçlu lokum ya da telkari takı arar. Konak otelinizi, dükkânınızı ya da atölyenizi bu ikinci alışverişe hazırlıyoruz.",
+    "intro": [
+      "Restore edilmiş Osmanlı evleri, Alaaddin Sokak'taki dükkânlar ve Hıdırlık Tepesi'nden görülen manzara, Beypazarı'nı Ankaralıların sık tercih ettiği bir hafta sonu durağı yaptı. Bu ziyaretçilerin çoğu yola çıkmadan önce telefonundan konaklama yeri, kahvaltı mekânı ve açık dükkânlara bakar. Sizi o kısa aramada bulamayan biri, sokakta yürürken de fark etmeyebilir.",
+      "İkinci önemli an ziyaret bittikten sonra gelir. Beypazarı kurusunu, havuç ürünlerini ya da gümüş telkari işini beğenen kişi birkaç hafta sonra tekrar sipariş vermek ister. Kargo yapan bir dükkânın küçük bir çevrim içi mağazası, turistin bir kerelik alışverişini düzenli müşteriliğe çevirebilir. Bu yapıyı İstanbul'daki ofisimizden, sizinle görüntülü görüşme ve WhatsApp üzerinden kuruyoruz."
+    ],
+    "economy": {
+      "heading": "Hafta sonu turizmi ve yöresel ürün ekonomisi",
+      "text": "Beypazarı'nın bugünkü ekonomisi tarım, turizm ve el sanatlarının iç içe geçtiği bir yapı gösterir. İlçe havuç üretimiyle tanınır ve bu ürün lokumdan reçele kadar pek çok yöresel ürüne dönüşür. Kurusu fırınları, maden suyu, gümüş telkari atölyeleri ve konak pansiyonları aynı ziyaretçiye hitap eder. Talebin hafta sonlarına ve bayramlara yığılması, hafta içinde boş kalan kapasiteyi dijital kanallarla doldurma ihtiyacını doğurur; erken rezervasyon, hafta içi fırsatı ya da çevrim içi satış bu boşluğu kapatmanın yollarıdır."
+    },
+    "needs": [
+      {
+        "heading": "Konak otellerde doğrudan rezervasyon",
+        "text": "Rezervasyon platformlarından gelen misafir değerlidir ama komisyonu da beraberinde getirir. Odalarınızı, kahvaltınızı ve evin hikâyesini anlatan kendi siteniz, tekrar gelen misafiri doğrudan size yönlendirir. Müsaitlik formu, WhatsApp butonu ve dar sokaklar için net bir yol tarifi bu sitenin temel parçalarıdır."
+      },
+      {
+        "heading": "Turistin dönüşte sipariş verebileceği mağaza",
+        "text": "Kurusu, havuç ürünleri, kurutulmuş meyve ya da telkari takı satan bir dükkân için küçük bir e-ticaret sitesi yeterlidir. Kasanın yanında duran QR kodlu bir kart, ziyaretçiyi eve döndüğünde doğrudan mağazanıza taşır."
+      },
+      {
+        "heading": "Yoğun dönemlere göre zamanlanan reklam",
+        "text": "Ziyaretçi akışının arttığı hafta sonları ve tatil dönemlerinden önce Ankara merkezli kısa reklam kampanyaları, “Beypazarı'nda nerede kalınır” gibi aramalarda görünmenizi sağlar. Hafta içi sosyal medyada yapılan paylaşımlar ise bir sonraki ziyaretin planlanmasına katkı verir."
+      }
+    ],
+    "services": [
+      {
+        "slug": "e-ticaret-web-siteleri",
+        "why": "Kurusu ve yöresel ürünlerinizi Türkiye'nin her yerine kargolamak istiyorsanız ödeme ve kargo entegrasyonu olan bir mağaza, satışın hafta sonuyla sınırlı kalmasını engeller."
+      },
+      {
+        "slug": "web-tasarim",
+        "why": "Konak otelin ya da pansiyonun tarihi dokusunu fotoğraf ağırlıklı, mobilde hızlı açılan bir sitede anlatmak doğrudan rezervasyonun ilk koşuludur."
+      },
+      {
+        "slug": "sosyal-medya-yonetimi",
+        "why": "Tarihi sokaklar, sabah kahvaltısı ve atölye görüntüleri Instagram'da doğal ilgi görür; planlı paylaşım, ziyaret kararını daha Ankara'dayken etkiler."
+      }
+    ],
+    "localSeo": {
+      "heading": "Ziyaretçinin harita aramasında öne çıkmak",
+      "text": "Beypazarı'nda aramaların büyük bölümü haritadan yapılır: kahvaltı, konak otel, kurusu ya da telkari yazan kişi önüne çıkan ilk birkaç işletmeye bakar. Google İşletme Profili'nde doğru kategoriyi seçin, çalışma saatlerinizi bayram ve hafta sonuna göre güncelleyin, mekânınızı farklı açılardan gösteren güncel fotoğraflar ekleyin. Açıklamada Alaaddin Sokak, Hıdırlık ya da İnözü Vadisi gibi bilinen yer adlarına yakınlığınızı belirtin. Misafirlerden yorum istemek ve yorumlara kibarca cevap vermek, turizm işletmelerinde görünürlüğü ve güveni birlikte etkiler."
+    },
+    "neighborhoods": [
+      "Alaaddin Sokak",
+      "Hıdırlık",
+      "İnözü Vadisi",
+      "Karaşar"
+    ],
+    "faqs": [
+      {
+        "q": "Rezervasyon platformlarındayız, ayrıca kendi sitemiz neden gerekli?",
+        "a": "Platformlar yeni misafir bulmada etkilidir ama her rezervasyondan pay alır ve misafir ilişkisini size bırakmaz. Kendi siteniz, sizi daha önce ziyaret etmiş ya da adınızı duymuş kişinin doğrudan size ulaşmasını sağlar. İki kanal birlikte çalışabilir; sitede yalnızca güncel ve doğru bilgi vermeniz yeterlidir."
+      },
+      {
+        "q": "Kurusu gibi ürünleri kargoyla göndermek için nelere dikkat etmeliyim?",
+        "a": "Ürünün raf ömrü, paketleme biçimi ve tahmini teslimat koşulları sitede açıkça yazmalıdır. Kırılabilir ya da çabuk bozulan ürünlerde teslimat bölgesini sınırlamak mantıklı olabilir. Mağazayı kurarken bu kuralları kargo ayarlarına işliyor, ürün sayfalarına da kısa açıklamalar ekliyoruz."
+      },
+      {
+        "q": "Konağımızın fotoğraflarını Beypazarı'na gelmeden nasıl hazırlayacaksınız?",
+        "a": "Ankara'da ekibimiz yok; fotoğrafları siz gönderirsiniz ya da yerel bir fotoğrafçıyla çekim yaptırmanızı öneririz. Hangi odaların, hangi açılardan ve günün hangi saatinde çekilmesi gerektiğini görüntülü görüşmede birlikte planlıyor, bir çekim listesi hazırlayıp WhatsApp'tan iletiyoruz."
+      }
+    ]
+  },
+  {
+    "slug": "camlidere",
+    "name": "Çamlıdere",
+    "title": "Çamlıdere Doğa Turizmi İşletmelerine Web Sitesi",
+    "description": "Çamlıdere'de çam ormanı ve baraj çevresinde konaklama, kahvaltı ve köy ürünü sunan işletmeler için sade site, harita kaydı ve mevsimlik sosyal medya planı.",
+    "h1": "Çam ormanlarının arasındaki işletmenizi bulunur hâle getirin",
+    "lead": "Çamlıdere'ye gelenlerin çoğu temiz hava, orman yürüyüşü ve sakin bir hafta sonu arar; ama nerede kalacağını ve ne yiyeceğini önceden internetten öğrenmek ister. Bu bilgiyi doğru veren bir dijital varlık kuruyoruz.",
+    "intro": [
+      "Ankara'nın kuzeyinde, ormanlarla çevrili Çamlıdere küçük nüfuslu ama doğası nedeniyle ilgi çeken bir ilçedir. Çamkoru Tabiat Parkı ve Ankara'ya içme suyu sağlayan Çamlıdere Barajı'nın çevresi, şehirden kaçmak isteyenlerin rotasındadır. Bu ziyaretçiler plan yapmadan önce yorumlara, fotoğraflara ve yol tarifine bakar.",
+      "İlçede işletmeler küçüktür: aile pansiyonları, köy kahvaltısı veren mekânlar, bal ya da köy ürünü satan üreticiler, yol üstü lokantalar. Bu ölçekte büyük bütçeli bir dijital proje gereksizdir. Çamlıdere için az sayfalı, bakımı kolay bir site ve iyi düzenlenmiş bir harita kaydıyla başlamayı öneriyoruz. Çalışmanın tamamı uzaktan yürür; görüşmeleri telefonla ya da görüntülü bağlantıyla yaparız."
+    ],
+    "economy": {
+      "heading": "Orman, su ve küçük ölçekli turizm",
+      "text": "Çamlıdere'nin ekonomisi ormancılık, hayvancılık, küçük ölçekli tarım ve doğa turizmi üzerine kuruludur. Ziyaretçi akışı havaya çok bağlıdır: ilkbahar ve yaz hafta sonları hareketli, kış ayları sakin geçer. Bu dalgalanma, dijital iletişimde zamanlamayı önemli kılar. Kar yağdığında yolun açık olup olmadığını, tesisin kışın hizmet verip vermediğini sitede ya da işletme profilinde belirtmek, boşuna yola çıkan misafirin olumsuz yorumunu önler."
+    },
+    "needs": [
+      {
+        "heading": "Mevsime göre güncellenen bilgi",
+        "text": "Çalışma saatleri, açık olan hizmetler ve fiyatlar mevsimle değişiyorsa bunu yansıtan kısa bir duyuru alanı şarttır. Güncel olmayan bilgi, küçük işletmelerde olumsuz yorumun en sık nedenlerinden biridir ve düzeltmesi birkaç dakika sürer."
+      },
+      {
+        "heading": "Fotoğrafla anlatılan doğa",
+        "text": "Orman manzarası, şömine başı ya da kahvaltı sofrası uzun metinlerden daha çok ikna eder. Galerisi düzenli, görselleri sıkıştırılmış ve mobilde hızlı açılan bir site, sinyalin zayıf olduğu yerlerde bile ziyaretçiyi bekletmez."
+      },
+      {
+        "heading": "Köy ürünlerinin şehre ulaşması",
+        "text": "Bal, reçel ya da kurutulmuş ürün satan bir üretici, ziyaretçinin dönüşte de sipariş verebilmesi için basit bir ürün listesine ve mesajla sipariş alınan bir hatta ihtiyaç duyar. Kargo koşullarının açık yazılması güveni artırır."
+      }
+    ],
+    "services": [
+      {
+        "slug": "hazir-web-site",
+        "why": "Birkaç odalı bir pansiyon ya da kahvaltı mekânı için hazır altyapıyla kurulan bir site, maliyeti düşük tutar ve mevsim duyurularını kendiniz eklemenize izin verir."
+      },
+      {
+        "slug": "sosyal-medya-yonetimi",
+        "why": "Sonbahar renkleri, karlı orman ya da yaz yürüyüşleri gibi mevsimlik görüntüler paylaşıldığında Ankara'daki takipçiye gelme fikri verir."
+      },
+      {
+        "slug": "domain-hosting",
+        "why": "İşletmenizin adını taşıyan bir alan adı ve kurumsal e-posta, rezervasyon yazışmalarında güven verir; barındırma ve yenileme tarihlerini sizin adınıza takip ederiz."
+      }
+    ],
+    "localSeo": {
+      "heading": "Çamlıdere'de haritada doğru yerde durmak",
+      "text": "Ormanlık alanlarda adres tarifi zordur; bu yüzden Google İşletme Profili'ndeki konum iğnesini kapınızın tam önüne yerleştirin ve yol tarifini kendiniz bir kez deneyin. Açıklamada Çamkoru Tabiat Parkı'na ya da baraja yakınlığınızı belirtmek, bu yerleri arayan kişinin sizi fark etmesini kolaylaştırır. Kategori olarak pansiyon, kahvaltı salonu ya da üretici gibi gerçek faaliyetinizi seçin. Kış aylarında özel çalışma saatleri tanımlamayı unutmayın."
+    },
+    "neighborhoods": [
+      "Çamlıdere merkez",
+      "Çamkoru Tabiat Parkı çevresi",
+      "Çamlıdere Barajı kıyısı",
+      "Orman köyleri"
+    ],
+    "faqs": [
+      {
+        "q": "Kışın neredeyse hiç misafirimiz olmuyor; site masrafı boşa gitmez mi?",
+        "a": "Alan adı ve barındırma yıllık sabit bir giderdir ve sayfa kış aylarında da çalışmaya devam eder; ilkbahar için erken rezervasyon ve bilgi talebi toplar. İsterseniz sakin dönemde yalnızca duyuru alanını güncelleyerek ek iş yükü oluşturmadan ilerleriz."
+      },
+      {
+        "q": "Ormanlık bölgede mobil internet zayıf; sitemiz ziyaretçide açılır mı?",
+        "a": "Görselleri sıkıştırıyor, gereksiz eklentileri kaldırıyor ve sayfaları mobil için hafif tutuyoruz. Böylece sinyalin zayıf olduğu yerlerde bile telefon numarası ve adres ilk anda yüklenir. Asıl ziyaretçiniz ise siteye çoğu zaman yola çıkmadan, şehirdeyken bakar."
+      },
+      {
+        "q": "Köy ürünlerimizi satmak için ayrı bir mağaza mı açmalıyız?",
+        "a": "Ürün çeşidiniz azsa ayrı bir mağazaya gerek yok; pansiyon sitesine eklenen bir ürün sayfası ve WhatsApp üzerinden sipariş yeterlidir. Ürün sayısı ve talep arttığında ödeme altyapısı olan bir mağazaya geçilebilir."
+      }
+    ]
+  },
+  {
+    "slug": "cubuk",
+    "name": "Çubuk",
+    "title": "Çubuk'ta Turşu Üreticilerine E-Ticaret ve Web Sitesi",
+    "description": "Çubuk turşusu ve sebze üreticileri, Esenboğa çevresi esnafı ve Karagöl yolundaki işletmeler için e-ticaret, etiket tasarımı ve yerel görünürlük.",
+    "h1": "Çubuk turşusunu sofradan sepete taşıyan dijital adımlar",
+    "lead": "Çubuk'un adı Türkiye'de turşuyla birlikte anılır; bu tanınırlığı satışa dönüştürmek için ürününüzü kendi markanızla, güvenle sipariş verilebilir biçimde sunmanız gerekir. Kurulumu uzaktan, adım adım yapıyoruz.",
+    "intro": [
+      "Turşuluk sebze yetiştiren bahçeleri, imalathaneleri ve turşu festivaliyle Çubuk, adını bir ürüne bağlamış bir ilçedir. Ancak “Çubuk turşusu” diye arama yapan kişi, çoğu zaman hangi üreticinin gerçekten Çubuk'ta üretim yaptığını ayırt edemez. Kendi sitesinde üretim yerini, malzemesini ve iletişim bilgisini açıkça gösteren üretici bu karışıklıktan kazançlı çıkar.",
+      "Çubuk aynı zamanda Esenboğa Havalimanı'na komşu ve Ankara merkeziyle gündelik bağı güçlü bir ilçe. Bu da çarşıdaki esnaf, yapı malzemecileri, oto servisleri ve yeme içme işletmeleri için yerel aramayı önemli kılıyor. Ankara'da ofisi olmayan, İstanbul'dan uzaktan çalışan bir ekip olarak bu iki farklı ihtiyaca ayrı çözümler öneriyoruz."
+    ],
+    "economy": {
+      "heading": "Sebze bahçelerinden imalathaneye",
+      "text": "İlçedeki sebze tarımı, ekonominin bilinen yüzüdür; bu ürünlerin bir kısmı turşuya dönüşerek hem yerel pazarda hem büyük şehirlerde satılır. Küçük aile imalathaneleri ile daha büyük üreticiler aynı pazarda yarışır. Dijital tarafta fark yaratan şey ölçek değil güvendir: üretim tarihi, içerik bilgisi, kargo koşulları ve gerekli izinlerin açıkça gösterilmesi. Çubuk Barajı ve Karagöl gibi gezi noktaları ise hafta sonu Ankara'dan gelen ziyaretçiyle yol üstü işletmelere ayrı bir müşteri kitlesi sunar."
+    },
+    "needs": [
+      {
+        "heading": "Kavanozlu ürün için güvenli çevrim içi satış",
+        "text": "Cam kavanozda gönderilen ürünlerde kırılma, sızıntı ve iade, üreticinin en çok çekindiği konulardır. Kargo bölgesini, asgari sipariş tutarını ve paketleme yöntemini en baştan netleştiren bir mağaza bu riskleri yönetilebilir hâle getirir."
+      },
+      {
+        "heading": "Ürünü anlatan etiket ve ambalaj",
+        "text": "Market rafında ya da kargo kutusunda ürününüzü komşu imalathaneden ayıran şey etikettir. Üretim yerini, içeriği ve iletişim bilgisini düzgün gösteren bir etiket ve logo, perakende satışta da çevrim içi satışta da aynı güveni verir."
+      },
+      {
+        "heading": "İlçe esnafı için harita kaydı",
+        "text": "Çarşıdaki lokanta, oto tamircisi ya da yapı malzemesi satıcısı için ilk müşteri teması çoğu zaman haritada gerçekleşir. Doğru kategori, telefon ve çalışma saatleri, yoldan geçen sürücünün sizi bulmasını sağlar."
+      }
+    ],
+    "services": [
+      {
+        "slug": "e-ticaret-web-siteleri",
+        "why": "Turşu, salça ya da konserve gönderen bir üretici için kargo kurallarını ve stok takibini barındıran bir mağaza, sipariş yükünü telefondan alıp düzenli bir akışa çevirir."
+      },
+      {
+        "slug": "grafik-tasarim",
+        "why": "Kavanoz etiketi, koli baskısı ve festival standı görselleri aynı tasarım dilinde hazırlandığında ürününüz hem rafta hem fotoğrafta tanınır."
+      },
+      {
+        "slug": "google-ads-reklami",
+        "why": "Turşu sezonunda ve kış öncesinde “Çubuk turşusu sipariş” gibi aramalarda sınırlı bütçeli bir kampanya, ürünü arayan kişinin karşısına doğrudan sizi çıkarır."
+      }
+    ],
+    "localSeo": {
+      "heading": "Çubuk'ta yerel aramalarda görünürlük",
+      "text": "Üretici olarak Google İşletme Profili'nde imalathanenizi ya da satış noktanızı kaydedin; kategori olarak gıda üreticisi ya da gıda mağazası gibi gerçek faaliyetinize yakın olanı seçin. İlçe merkezinde değilseniz bulunduğunuz yeri, örneğin Yukarıçavundur ya da Karagöl yönünü, açıklamada belirtin. Ürün bölümüne kavanoz fotoğraflarını ve fiyatları ekleyin. Kargo yapıyorsanız bunu açıkça yazın; haritada sizi bulan kişi aynı zamanda internetten sipariş vermek isteyebilir."
+    },
+    "neighborhoods": [
+      "Yukarıçavundur",
+      "Aşağıçavundur",
+      "Karagöl",
+      "Esenboğa"
+    ],
+    "faqs": [
+      {
+        "q": "Gıda ürünü satan bir sitede hangi bilgiler bulunmalı?",
+        "a": "İşletme unvanı, adres, iletişim bilgisi, mesafeli satış sözleşmesi, iade koşulları ve ürünlerin içerik bilgisi sitede yer almalıdır. Gıda işletmesi kaydınız gibi resmi belgeleri görünür kılmanız da güven verir. Yasal metinlerin size özel hâlini bir hukukçuya kontrol ettirmenizi öneririz; biz sayfa yapısını ve yerleşimini hazırlarız."
+      },
+      {
+        "q": "Pazaryerlerinde satarken ayrıca kendi mağazamız gerekir mi?",
+        "a": "Pazaryerleri hızlı satış getirir ama müşteri bilgisini ve markanızı sizinle paylaşmaz. Kendi mağazanız, tekrar sipariş veren müşteriyle doğrudan ilişki kurmanızı sağlar. Pek çok üretici ikisini birlikte kullanır; başlangıçta hangisine ağırlık verileceğini ürün çeşidinize göre birlikte belirleriz."
+      },
+      {
+        "q": "Turşu sezonundan önce siteyi yetiştirmek mümkün mü?",
+        "a": "Süre taahhüdü vermiyoruz; çünkü takvimi en çok içeriklerin hazır olması belirler. Ürün fotoğrafları, fiyatlar ve metinler erken toplanırsa hazır altyapıyla kurulan bir mağaza kısa sürede yayına alınabilir. Takvimi ilk görüntülü görüşmede gerçekçi biçimde birlikte çıkarıyoruz."
+      }
+    ]
+  },
+  {
+    "slug": "evren",
+    "name": "Evren",
+    "title": "Evren'de Küçük İşletmelere Düşük Bütçeli Dijital Başlangıç",
+    "description": "Hirfanlı Baraj Gölü kıyısındaki Evren'de üretici, esnaf ve göl çevresine hizmet veren işletmeler için harita kaydı, tek sayfalık site ve kartvizit tasarımı.",
+    "h1": "Küçük bir ilçede büyük fark: bulunabilir olmak",
+    "lead": "Evren, Ankara'nın en az nüfuslu ilçelerinden biri; burada dijital yatırımın amacı gösteriş değil, telefonunuzu ve adresinizi arayan kişinin karşısına doğru bilgiyle çıkmaktır. Bunu sade araçlarla, uzaktan kuruyoruz.",
+    "intro": [
+      "Kızılırmak üzerindeki Hirfanlı Barajı'nın göl kıyısında yer alan Evren, tarım ve hayvancılıkla geçinen sakin bir ilçedir. İşletme sayısı az olduğu için rekabet de sınırlıdır; bu, haritada doğru kaydı olan bir işletmenin ilçeyle ilgili aramalarda kolayca öne çıkabileceği anlamına gelir.",
+      "Evren gibi yerlerde önerimiz masrafı küçük tutmak: önce ücretsiz Google İşletme Profili, ardından gerekiyorsa tek sayfalık bir site ve basılı birkaç tanıtım malzemesi. İntegral Bilişim'in Ankara'da ofisi yok; süreci İstanbul'dan, telefon, WhatsApp ve görüntülü görüşmeyle yürütüyoruz."
+    ],
+    "economy": {
+      "heading": "Göl kıyısında tarım ve hayvancılık",
+      "text": "Evren'de geçim kaynakları büyük ölçüde hububat tarımı ve küçükbaş hayvancılıktır. Baraj gölü ve çevresindeki manzara, ilçeye zaman zaman dışarıdan ziyaretçi getirir. Nüfus küçük olduğu için esnaf hem yerel halka hem de yoldan geçenlere hizmet verir. Bu yapıda internetin rolü, uzaktan gelen alıcı ya da ziyaretçinin “orada kim var, nasıl ulaşırım” sorusunu hızlıca cevaplamaktır. Az sayıda ama doğru bilgi, kalabalık ilçelerdeki yoğun reklam yarışından daha fazla iş görür."
+    },
+    "needs": [
+      {
+        "heading": "Haritada var olmak",
+        "text": "Küçük ilçelerde işletmenin haritada hiç kaydının olmaması ya da yıllar önce başkasının açtığı sahipsiz bir kaydın bulunması sık rastlanan bir durumdur. Bu kaydı sahiplenmek ve bilgileri düzeltmek ücretsizdir ve etkisi kısa sürede görülür."
+      },
+      {
+        "heading": "Göl çevresine gelen ziyaretçiye bilgi",
+        "text": "Göl kıyısında yemek ya da konaklama hizmeti verenler için ziyaretçinin aradığı şey basittir: açık mı, nerede, nasıl yer ayırtılır. Bu üç sorunun cevabını veren tek bir sayfa çoğu zaman yeterlidir."
+      },
+      {
+        "heading": "Elden dağıtılan tanıtım",
+        "text": "İnternete daha az giren müşteriler için kartvizit ve küçük broşürler hâlâ işe yarar. Bu baskılara bir QR kod eklemek, genç müşteriyi de haritadaki kaydınıza yönlendirir."
+      }
+    ],
+    "services": [
+      {
+        "slug": "kartvizit-tasarimi",
+        "why": "Evren gibi herkesin birbirini tanıdığı bir yerde kartvizit, telefonunuzu ve haritadaki konumunuzu taşıyan en ucuz reklam aracıdır."
+      },
+      {
+        "slug": "hazir-web-site",
+        "why": "Tek sayfalık hazır bir site, işletmenizin ne yaptığını, nerede olduğunu ve nasıl ulaşılacağını düşük maliyetle internete taşır."
+      },
+      {
+        "slug": "domain-hosting",
+        "why": "Alan adını ve e-postayı kendi adınıza kaydettiriyor, yenilemeleri hatırlatıyoruz; böylece küçük bir işletme bile adresini kaybetme riskiyle karşılaşmaz."
+      }
+    ],
+    "localSeo": {
+      "heading": "Evren'de haritadaki kaydınızı sahiplenin",
+      "text": "Google Haritalar'da işletme adınızı aratın; kayıt varsa sahiplenme bağlantısını kullanın, yoksa yeni kayıt açın. Doğrulama için posta, telefon ya da video seçeneklerinden hangisinin sunulduğuna bakıp adımları birlikte izleyebiliriz. Hizmet alanına Evren ile birlikte müşteri aldığınız çevre yerleşimleri ekleyin. Açıklamada göl kıyısına yakınlığınızı ya da ilçe merkezindeki konumunuzu kısa ve net yazın; çalışma saatlerini tatil günlerine göre güncel tutun."
+    },
+    "neighborhoods": [
+      "Evren merkez",
+      "Hirfanlı Baraj Gölü kıyısı",
+      "Kızılırmak vadisi",
+      "Köy yerleşimleri"
+    ],
+    "faqs": [
+      {
+        "q": "Bu kadar küçük bir ilçede internete para harcamaya değer mi?",
+        "a": "Değer, ama doğru sırayla. Google İşletme Profili ücretsizdir ve çoğu zaman ilk ihtiyacı karşılar. Bir site ancak anlatacak daha fazla şeyiniz olduğunda, örneğin ürün listesi, konaklama ya da hizmet ayrıntıları, gündeme gelmelidir. Size gereksiz bir şey satmak yerine bu sırayı birlikte kuruyoruz."
+      },
+      {
+        "q": "İlk telefon görüşmesinde sizden neler istenecek?",
+        "a": "İşletmenizin adı, adresi, ne iş yaptığınız, çalışma saatleriniz ve birkaç fotoğraf ilk görüşme için yeterlidir. Gerisini WhatsApp yazışmasıyla tamamlarız. Ankara'da ofisimiz olmadığı için yüz yüze görüşme yerine görüntülü bağlantı öneriyoruz."
+      },
+      {
+        "q": "Haritada işletmemin konumu yanlış görünüyor, ne yapmalıyım?",
+        "a": "Kaydın sahibiyseniz yönetim panelinden iğneyi taşıyabilirsiniz; değilseniz önce sahiplenmeniz gerekir. Kırsal alanlarda adres bilgisi eksik olabileceği için iğnenin yerini uydu görüntüsü üzerinden kontrol etmek işe yarar. Bu adımları görüntülü görüşmede ekranınızı paylaşarak birlikte yapabiliriz."
+      }
+    ]
+  },
+  {
+    "slug": "gudul",
+    "name": "Güdül",
+    "title": "Güdül'de Köy Turizmi ve Üreticiler İçin Web Tasarım",
+    "description": "Güdül'de Kirmir Çayı vadisinde doğa gezisi, köy kahvaltısı ve bahçe ürünü sunan işletmeler için sade site, harita kaydı ve sosyal medya; uzaktan çalışıyoruz.",
+    "h1": "Kirmir vadisine gelen gezgine kapınızı internette açın",
+    "lead": "Güdül, kalabalıktan uzak bir doğa kaçamağı arayan Ankaralıların uğradığı sakin bir ilçe. Burada misafir ağırlayan ya da ürün satan işletmeler için az ama doğru dijital adımlar öneriyoruz.",
+    "intro": [
+      "Kirmir Çayı'nın açtığı vadi, eski köy evleri ve bahçeler Güdül'ün kimliğini oluşturur. Ayaş, Beypazarı ve Kızılcahamam arasında kalan konumu, ilçeyi bu yerleri birlikte gezen ziyaretçilerin güzergâhına sokar. Ancak bu ziyaretçiler Güdül'de duracak bir yer ararken çoğu zaman yeterli bilgiye ulaşamaz.",
+      "Bu boşluk küçük işletmeler için bir fırsat. Köy kahvaltısı sunan bir ev, yürüyüş rotası öneren bir pansiyon ya da bahçesinden sebze ve meyve satan bir aile, kendini internette doğru tanıttığında bu güzergâhın bir durağı olabilir. Tanıtımı İstanbul'daki ofisimizden, görüntülü görüşme ve WhatsApp ile birlikte hazırlıyoruz."
+    ],
+    "economy": {
+      "heading": "Vadi tarımı ve doğa gezisi",
+      "text": "Güdül'de ekonomi, vadideki bahçe tarımı ve hayvancılıkla şekillenir; doğa yürüyüşü, fotoğraf gezileri ve köy turizmi buna ek bir gelir kapısı açar. Ziyaretçi sayısı büyük turizm merkezleriyle kıyaslanamaz ama gelenler bilinçli bir tercihle gelir ve deneyimini paylaşmayı sever. Bu da yorumların ve sosyal medya paylaşımlarının Güdül'de sıradan bir reklamdan daha etkili olabileceği anlamına gelir. Küçük bir işletmenin her memnun misafiri, burada görünürlüğe doğrudan katkı yapar."
+    },
+    "needs": [
+      {
+        "heading": "Gezi planının bir parçası olmak",
+        "text": "Güdül'e gelen ziyaretçi günü genellikle birkaç durakla planlar. Sitenizde yakındaki yürüyüş alanlarını, yol durumunu ve size nasıl ulaşılacağını anlatmak, sizi bu planın içine yerleştirir."
+      },
+      {
+        "heading": "Yorum toplama alışkanlığı",
+        "text": "Az sayıda misafirin bıraktığı yorumlar, küçük bir işletmenin haritadaki görünürlüğünü belirgin biçimde etkiler. Misafir ayrılırken uzatılan QR kodlu küçük bir kart, yorum bırakmayı kolaylaştırır."
+      },
+      {
+        "heading": "Bahçe ürününe kendi adınızı vermek",
+        "text": "Sebze, meyve ya da kurutulmuş ürün satan bir aile, ürününe bir isim ve basit bir etiket verdiğinde, yol kenarındaki satış zamanla Ankara'dan gelen siparişlere dönüşebilir."
+      }
+    ],
+    "services": [
+      {
+        "slug": "web-tasarim",
+        "why": "Güdül'ün doğasını öne çıkaran, fotoğraf ağırlıklı ve rota bilgisi içeren bir site, misafirin sizi gezi planına eklemesini kolaylaştırır."
+      },
+      {
+        "slug": "sosyal-medya-yonetimi",
+        "why": "Vadide çekilen mevsimlik fotoğraflar ve kısa videolar, düzenli bir paylaşım takvimiyle Ankara'daki doğa meraklılarına ulaşır."
+      },
+      {
+        "slug": "logo-calismasi",
+        "why": "Köy kahvaltısı ya da bahçe ürünü için küçük bir logo; tabelayı, etiketi ve sosyal medya profilini aynı kimlik altında toplar."
+      }
+    ],
+    "localSeo": {
+      "heading": "Güdül'de haritada görünmenin yolları",
+      "text": "Güdül'ü gezen kişi genellikle “yakınımdaki kahvaltı” ya da “Güdül pansiyon” gibi aramalar yapar. Google İşletme Profili'nizde doğru kategoriyi seçin, konumu yol tarifinin doğru çalışacağı şekilde ayarlayın ve açıklamada Kirmir Vadisi'ne ya da bulunduğunuz köye yakınlığınızı belirtin. Ürünlerinizi teslim ediyorsanız hizmet alanına Ayaş ve Beypazarı gibi çevre ilçeleri ekleyebilirsiniz. Fotoğraflarınızı mevsim değiştikçe yenileyin; yaz yeşili ile kış manzarası arasındaki fark, aramadaki kişiye güncel olduğunuzu gösterir."
+    },
+    "neighborhoods": [
+      "Güdül merkez",
+      "Kirmir Vadisi",
+      "Tahtacıörencik",
+      "Vadi köyleri"
+    ],
+    "faqs": [
+      {
+        "q": "Misafirimiz az, sosyal medyaya ne kadar zaman ayırmalıyız?",
+        "a": "Her gün paylaşım yapmak gerekmez. Mevsim geçişlerinde, özel kahvaltı ya da hasat dönemlerinde yapılan düzenli birkaç paylaşım, hiç paylaşım yapmamaktan çok daha fazla ilgi toplar. Planı birlikte çıkarıyor, isterseniz paylaşımları sizin gönderdiğiniz fotoğraflarla biz hazırlıyoruz."
+      },
+      {
+        "q": "Güdül'deki küçük işletmemiz için çok sayfalı bir site şart mı?",
+        "a": "Çoğu küçük işletme için ana sayfa, fotoğraf galerisi, iletişim ve yol tarifinden oluşan birkaç sayfa yeterlidir. Önemli olan bu sayfaların telefonda hızlı açılması ve bilgilerin güncel olmasıdır. Sonradan rota önerileri ya da yazılar bölümü eklemek mümkündür."
+      },
+      {
+        "q": "Çevredeki diğer işletmelerle ortak tanıtım yapabilir miyiz?",
+        "a": "Evet. Birkaç pansiyon, kahvaltı mekânı ve üreticinin birlikte hazırladığı bir rota sayfası ya da ortak broşür, ziyaretçiye daha dolu bir gün vaat eder. Bu tür ortak işlerde tasarım ve içeriği tek elden hazırlayıp her işletmenin kendi kanalında kullanmasını sağlayabiliriz."
+      }
+    ]
+  },
+  {
+    "slug": "haymana",
+    "name": "Haymana",
+    "title": "Haymana Kaplıca Otelleri İçin Site ve Google Reklamı",
+    "description": "Haymana'daki kaplıca otelleri, termal pansiyonlar ve tarım üreticileri için fiyatı ve odaları net anlatan site, Google reklamları ve harita kaydı.",
+    "h1": "Haymana'da termal tatil arayanlar sizi bulsun",
+    "lead": "Haymana kaplıcaları, Ankara'dan kısa bir yolculukla ulaşılabilen termal tatil seçeneklerinden biri olarak bilinir. Tesisinizin oda, havuz ve fiyat bilgisini bu tatili planlayan kişinin önüne doğru zamanda çıkarıyoruz.",
+    "intro": [
+      "Haymana'nın termal suları çok eski dönemlerden beri kullanılır ve ilçe adını Ankara'da büyük ölçüde kaplıcalarıyla duyurur. Bugün ilçedeki termal oteller ve pansiyonlar Ankara'dan ve çevre illerden gelen misafirleri ağırlar. Bu misafirlerin önemli bir kısmı karar vermeden önce fiyat, oda ve havuz düzenini karşılaştırır.",
+      "Kaplıcanın yanında Haymana geniş tarım arazileri olan bir ilçe; buğday, arpa ve hayvancılık burada da ekonominin temelini oluşturur. Bu yüzden ilçede iki farklı dijital ihtiyaç yan yana durur: turizm işletmesinin rezervasyon ve tanıtım ihtiyacı, üreticinin ise alıcıya doğrudan ulaşma ihtiyacı. Her ikisi için de bütçeye göre ölçeklenen çözümleri uzaktan, görüntülü görüşmelerle planlıyoruz."
+    ],
+    "economy": {
+      "heading": "Termal turizm ve bozkır tarımı",
+      "text": "Haymana'da ekonomi iki kolda ilerler. Bir yanda termal otel, pansiyon, lokanta ve hediyelik eşya satan esnaftan oluşan kaplıca ekonomisi; öbür yanda hububat ekimi ve hayvancılık. Kaplıca tarafında rekabet yalnızca fiyatla sınırlı değildir; temizlik, havuz düzeni, aile ya da bireysel kullanım seçenekleri gibi ayrıntılar karar verdirir. Bu ayrıntıları fotoğraf ve kısa açıklamalarla dürüstçe gösteren işletme, misafirin beklentisini doğru kurar ve olumsuz yorum riskini azaltır."
+    },
+    "needs": [
+      {
+        "heading": "Oda ve havuz bilgisini net göstermek",
+        "text": "Termal tatil planlayan biri; odada termal su olup olmadığını, havuzların kullanım saatlerini, varsa ayrı seansları, kahvaltı ya da tam pansiyon seçeneklerini merak eder. Bu bilgiler sitenin ilk sayfalarında ve sorulmadan verilmelidir."
+      },
+      {
+        "heading": "Yoğun dönem öncesi reklam",
+        "text": "Hafta sonları, bayramlar ve okul tatilleri öncesinde açılan kısa süreli arama reklamları, “Haymana kaplıca otel” gibi aramalarda tesisinizi öne çıkarır. Bütçeyi yalnızca bu dönemlerde kullanmak, yıl boyu dağıtmaktan daha verimli olabilir."
+      },
+      {
+        "heading": "Memnun misafirle bağı sürdürmek",
+        "text": "Termal tatilden memnun kalan misafir aynı tesise dönmek isteyebilir. Misafirin onayıyla alınan iletişim bilgisine gönderilen dönemsel duyurular, ilk rezervasyon kadar değerli bir gelir kaynağına dönüşebilir."
+      }
+    ],
+    "services": [
+      {
+        "slug": "web-tasarim",
+        "why": "Oda tipleri, havuz saatleri, fiyat aralıkları ve fotoğraflarla misafirin sorularını önceden cevaplayan bir site, telefon trafiğinizi azaltır ve rezervasyonu hızlandırır."
+      },
+      {
+        "slug": "google-ads-reklami",
+        "why": "Ankara ve çevre illerde termal tatil arayanlara bayram ve hafta sonu öncesi kısa kampanyalar açarak bütçeyi yoğun dönemlerde kullanırız."
+      },
+      {
+        "slug": "facebook-reklamciligi",
+        "why": "Aileler ve emekliler gibi kaplıcaya ilgi duyan kitlelere Facebook ve Instagram üzerinden görsel ağırlıklı kampanyalarla ulaşmak mümkündür."
+      }
+    ],
+    "localSeo": {
+      "heading": "Haymana kaplıca aramalarında harita",
+      "text": "Kaplıca arayan kişi çoğu zaman harita sonuçlarına bakar ve puanlara göre seçim yapar. Google İşletme Profili'nde termal otel, kaplıca ya da pansiyon kategorilerinden size uyanı seçin; özellikler bölümüne havuz, otopark ve aile odası gibi bilgileri girin. Misafir yorumlarına, özellikle eleştirel olanlara, sakin ve açıklayıcı cevaplar verin. İşletme adınıza anahtar kelime eklemeyin; bu Google kurallarına aykırıdır ve kaydınızın askıya alınmasına yol açabilir."
+    },
+    "neighborhoods": [
+      "Haymana merkez",
+      "Kaplıca bölgesi",
+      "İlçe çarşısı",
+      "Köy yerleşimleri"
+    ],
+    "faqs": [
+      {
+        "q": "Fiyatlarımızı sitede yazmalı mıyız?",
+        "a": "Kesin fiyat yazmak istemiyorsanız en azından fiyat aralığını ve nelerin dahil olduğunu belirtin. Kaplıca misafiri karşılaştırma yaparak karar verir; fiyat bilgisi olmayan bir site telefonla sorulacak soruları çoğaltır ve bazı misafirleri başka tesise yönlendirir. Dönemsel fiyatları kolayca güncelleyebileceğiniz bir yapı kuruyoruz."
+      },
+      {
+        "q": "Termal suyun faydalarını sitede nasıl anlatmalıyız?",
+        "a": "Suyun belirli hastalıklara iyi geldiğini kesin bir dille söylemek hem yanıltıcı olabilir hem de reklam mevzuatı açısından sorun yaratabilir. Suyun özelliklerine dair resmi bir analiz raporunuz varsa ona atıf yapmanızı, yoksa konfor ve dinlenme odaklı bir dil kullanmanızı öneririz."
+      },
+      {
+        "q": "Haymana'da tarlamızdan ürün satıyoruz, bizim için hangi adım öncelikli?",
+        "a": "Üretici için ilk adım genellikle Google İşletme Profili ve bir WhatsApp hattıdır. Alıcılarınız tüccar ya da toptancıysa ürünlerinizi ve kapasitenizi anlatan tek sayfalık bir tanıtım sitesi ve bir broşür yeterlidir. Perakende satış düşünüyorsanız e-ticaret seçeneğini birlikte değerlendiririz."
+      }
+    ]
+  },
+  {
+    "slug": "kalecik",
+    "name": "Kalecik",
+    "title": "Kalecik'te Bağ ve Üzüm Üreticilerine Web Sitesi",
+    "description": "Kalecik karası üzümü yetiştiren bağlar, butik üreticiler ve üzüm ürünleri satan işletmeler için mevzuata uygun marka, web sitesi ve yerel görünürlük.",
+    "h1": "Kalecik karasının bağından dijital vitrine",
+    "lead": "Kalecik, Anadolu'nun tanınmış kırmızı üzüm çeşitlerinden birine adını vermiş bir ilçe. Bağınızı, üretiminizi ve hikâyenizi mevzuata uygun, sade bir dijital kimlikle anlatmanıza yardım ediyoruz.",
+    "intro": [
+      "Kızılırmak kıyısındaki Kalecik, tepedeki kalesi ve yamaçlardaki bağlarıyla tanınır. İlçenin adını taşıyan Kalecik karası üzümü, Türkiye'nin yerli şaraplık üzümleri arasında sıkça anılır ve farklı bölgelerdeki bağlarda da yetiştirilir. Bu tanınırlık, ilçede bağcılık yapan aileler ve küçük üreticiler için bir kimlik fırsatıdır: alıcı, ürünün gerçekten Kalecik'ten geldiğini bilmek ister.",
+      "Ancak bağcılığın dijital tarafı kendine özgü bir dikkat ister. Şarap gibi alkollü içkilerin internetten satışı ve tanıtımı Türkiye'de yasal olarak sıkı biçimde sınırlandırılmıştır. Bu yüzden Kalecik'te önce neyi anlatabileceğinizi ve neyi anlatamayacağınızı netleştiriyor, odağı bağ, üzüm, alkolsüz ürünler ve kurumsal kimlik üzerine kuruyoruz. Görüşmeleri telefonla ve görüntülü bağlantıyla yapıyoruz; Ankara'da ofisimiz bulunmuyor."
+    ],
+    "economy": {
+      "heading": "Bağcılık, kale ve Kızılırmak",
+      "text": "Kalecik'te tarımın öne çıkan kolu bağcılıktır; bunun yanında sebze ve meyve yetiştiriciliği ile hayvancılık da ilçe ekonomisinde yer tutar. Bağ bozumu dönemi, ilçeye ilgi duyan ziyaretçilerin arttığı bir zaman olabilir. Kale ve nehir manzarası ise kısa bir gezi arayanlar için ayrı bir neden oluşturur. Dijital tarafta asıl iş bu dağınık ilgiyi bir yerde toplamaktır: üreticinin kim olduğu, bağın nerede bulunduğu, hangi ürünlerin hangi kanaldan alınabileceği."
+    },
+    "needs": [
+      {
+        "heading": "Mevzuatla uyumlu tanıtım",
+        "text": "Alkollü içki üreten bir işletme için site içeriği, sosyal medya paylaşımları ve reklam kampanyaları farklı kurallara tabidir. İçerik planını bu kurallara göre hazırlamak ve gerektiğinde bir hukukçunun görüşünü almak, sonradan çıkabilecek sorunları önler."
+      },
+      {
+        "heading": "Alkolsüz bağ ürünlerinin satışı",
+        "text": "Bağdan elde edilen pekmez, sirke ya da kuru üzüm gibi alkolsüz ürünler için çevrim içi satış mümkündür. Bu ürünlerde kolay sipariş verilebildiğinde üreticinin geliri yalnızca hasat haftalarına bağlı kalmaz."
+      },
+      {
+        "heading": "Bağın hikâyesini anlatan kimlik",
+        "text": "Küçük bir bağın en güçlü yanı hikâyesidir: hangi aile, hangi yamaç, kaç kuşaktır süren bir emek. Bu hikâyeyi taşıyan bir logo, etiket ve web sitesi, üreticiyi büyük markalardan ayırır."
+      }
+    ],
+    "services": [
+      {
+        "slug": "kurumsal-kimlik",
+        "why": "Bağın adı, logosu, etiketleri ve basılı malzemeleri aynı kimlik altında toplandığında, üretici ürününü hangi kanalda sunarsa sunsun tanınır."
+      },
+      {
+        "slug": "web-tasarim",
+        "why": "Bağınızı, üretim anlayışınızı ve iletişim bilgilerinizi mevzuat sınırları içinde anlatan, gerektiğinde yaş doğrulaması gibi önlemleri gözeten bir kurumsal site tasarlıyoruz."
+      },
+      {
+        "slug": "marka-tescil",
+        "why": "Kalecik adının ve üzüm çeşidinin bilinirliği benzer isimli markaların ortaya çıkmasına yol açabilir; kendi markanızı tescil ettirmek emeğinizi korur."
+      }
+    ],
+    "localSeo": {
+      "heading": "Kalecik'te yerel aramada nasıl öne çıkılır",
+      "text": "Kalecik'i ziyaret etmeyi düşünen biri haritada bağ, üretici ya da kahvaltı gibi aramalar yapar. Google İşletme Profili'nde bağınızın ya da satış noktanızın konumunu doğru işaretleyin; ziyaretçi kabul ediyorsanız saatlerinizi ve randevu koşullarınızı yazın. Açıklamada Kalecik Kalesi'ne ya da bulunduğunuz köye göre yerinizi tarif edebilirsiniz. Alkollü ürünlerle ilgili kampanya ya da özendirici ifadeleri işletme profilinde kullanmaktan kaçının; kurallara uygun, bilgilendirici bir dil seçin."
+    },
+    "neighborhoods": [
+      "Kalecik merkez",
+      "Kale çevresi",
+      "Hasayaz",
+      "Kızılırmak kıyısı"
+    ],
+    "faqs": [
+      {
+        "q": "Şarabımızı web sitemizden satabilir miyiz?",
+        "a": "Türkiye'de alkollü içkilerin internet üzerinden satışı yasaktır ve tanıtımı da sıkı kurallara bağlıdır. Bu nedenle web sitenizi satış kanalı olarak değil, üreticiyi ve bağı tanıtan bir kurumsal sayfa olarak kurgulamanızı öneririz. İçerikte neyin kullanılabileceğine dair kesin karar için bir hukukçuya danışmanız gerekir."
+      },
+      {
+        "q": "Üzüm ve pekmez satışı için ayrı bir site mi açmalıyız?",
+        "a": "Bağ markanızla aynı çatı altında alkolsüz ürünler için ayrı bir bölüm açmak mümkün; ancak alkollü ürün tanıtımıyla karışmaması için içerikleri net biçimde ayırmak gerekir. Bazı üreticiler için ayrı bir alan adıyla açılmış küçük bir mağaza daha temiz bir çözümdür. Hangisinin size uyduğuna ürün yelpazenize bakarak birlikte karar veririz."
+      },
+      {
+        "q": "Bağ bozumu döneminde ziyaretçi kabul ediyoruz, bunu nasıl duyurmalıyız?",
+        "a": "Ziyaret koşullarını, randevu yöntemini ve ulaşım bilgisini sitede ve işletme profilinde sade bir dille yazın. Döneme yakın sosyal medya paylaşımları ve haritadaki güncel fotoğraflar ilgiyi toplar. Etkinlik alkollü ürün tadımı içeriyorsa duyuru dilini mevzuata göre birlikte düzenleriz."
+      }
+    ]
+  },
+  {
+    "slug": "kizilcahamam",
+    "name": "Kızılcahamam",
+    "title": "Kızılcahamam Otelleri İçin Rezervasyon Odaklı Web Tasarım",
+    "description": "Kızılcahamam'da termal otel, toplantı tesisi, Soğuksu çevresi pansiyon ve yöresel ürün işletmeleri için rezervasyon odaklı site, reklam ve harita kaydı.",
+    "h1": "Toplantıdan termal tatile: Kızılcahamam tesisleri için dijital plan",
+    "lead": "Kızılcahamam'a gelen misafirlerin bir kısmı ailesiyle termal tatile, bir kısmı kurum toplantısına, bir kısmı da Soğuksu'da yürüyüşe gelir. Her biri farklı şey arar; sitenizin ve reklamlarınızın da bu farkı görmesi gerekir.",
+    "intro": [
+      "Ankara'nın kuzeyinde, eski İstanbul yolunun üzerinde yer alan Kızılcahamam, termal suları ve çevresindeki ormanlarıyla bilinir. İlçedeki büyük otellerin bir kısmı kongre, eğitim ve kurum kampı gibi toplu etkinliklere de hizmet verir; bu nedenle Kızılcahamam adı Ankara'da toplantı ve kamp sözcükleriyle birlikte sık duyulur.",
+      "Bu çeşitlilik, tek tip bir dijital stratejiyi yetersiz kılar. Bir aile pansiyonu ile geniş toplantı salonları olan bir otelin müşterisi, arama dili ve karar süreci birbirinden farklıdır. Bu farkı gözeterek İstanbul'daki ofisimizden uzaktan çalışıyoruz; tanışma ve planlama görüşmelerini görüntülü bağlantıyla, ara yazışmaları e-posta ve WhatsApp üzerinden yürütüyoruz."
+    ],
+    "economy": {
+      "heading": "Termal sular, orman ve toplantı turizmi",
+      "text": "Kızılcahamam ekonomisinde termal turizm, ormancılık ve hizmet sektörü öne çıkar. Soğuksu Milli Parkı doğa yürüyüşü ve piknik için, Güvem'deki peri bacaları ise fotoğraf gezileri için ziyaretçi çeker. Kurumsal etkinlikte karar veren kişi genellikle bir satın alma ya da insan kaynakları sorumlusudur; salon kapasitesini, teknik donanımı ve konaklama paketini karşılaştırır. Aile misafiri ise havuza, odaya ve kahvaltıya bakar. Aynı otelin iki ayrı müşteriye iki ayrı sayfayla seslenmesi bu yüzden gereklidir."
+    },
+    "needs": [
+      {
+        "heading": "Kurumsal etkinlik sayfası",
+        "text": "Toplantı ve eğitim organizasyonu yapan bir tesis için salon ölçüleri, oturma düzenleri, teknik ekipman ve paket seçeneklerinin yer aldığı ayrı bir sayfa teklif sürecini hızlandırır. İndirilebilir bir tanıtım dosyası, kurum içinde onay almayı kolaylaştırır."
+      },
+      {
+        "heading": "Bireysel misafir için hızlı rezervasyon",
+        "text": "Hafta sonu termal tatil planlayan bir aile, birkaç dokunuşla müsaitlik sormak ister. Mobilde öne çıkan bir arama butonu, mesaj hattı ve sade bir rezervasyon formu bu kitle için yeterlidir."
+      },
+      {
+        "heading": "Doğa turizmine yönelik küçük işletmeler",
+        "text": "Soğuksu ve Güvem çevresinde kahvaltı ya da köy ürünü sunan küçük işletmeler için büyük bir site gerekmez; doğru kurulmuş bir harita kaydı ve tek sayfalık bir tanıtım işin büyük kısmını görür."
+      }
+    ],
+    "services": [
+      {
+        "slug": "brosur-katalog-tasarimi",
+        "why": "Etkinlik planlayan kurumlara gönderilen salon ve konaklama kataloğu, teklif aşamasında tesisinizin olanaklarını derli toplu ve karşılaştırılabilir biçimde sunar."
+      },
+      {
+        "slug": "google-ads-reklami",
+        "why": "Ankara'daki kurumların toplantı tesisi aradığı dönemlerde ve tatil öncesinde ayrı kampanyalar kurarak iki farklı kitleye ayrı mesaj veririz."
+      },
+      {
+        "slug": "web-tasarim",
+        "why": "Aile misafiri ve kurumsal müşteri için ayrı giriş noktaları olan, termal tesisin fotoğraf ve bilgi yükünü taşıyabilen bir site tasarlıyoruz."
+      }
+    ],
+    "localSeo": {
+      "heading": "Kızılcahamam'da harita ve arama görünürlüğü",
+      "text": "Termal otel arayan kişi haritada puanları ve fotoğrafları karşılaştırır; kurumsal müşteri ise genellikle “Kızılcahamam toplantı salonu” gibi doğrudan aramalar yapar. Google İşletme Profili'nde ana kategoriyi tesisinizin asıl işine göre seçin, toplantı hizmeti veriyorsanız bunu ek kategori ve hizmetler bölümünde belirtin. Açıklamada Soğuksu Milli Parkı'na, Güvem'e ya da ilçe merkezine göre konumunuzu tarif edin. Sitede ise kurumsal etkinlik ve termal tatil için ayrı, açık başlıklı sayfalar açın."
+    },
+    "neighborhoods": [
+      "Kızılcahamam merkez",
+      "Soğuksu",
+      "Güvem",
+      "Pazar"
+    ],
+    "faqs": [
+      {
+        "q": "Toplantı ve termal tatil için tek site mi, iki ayrı site mi?",
+        "a": "Genellikle tek site, iki ayrı bölümle yeterlidir. Ana sayfadan iki net yol açılır: biri aile ve bireysel misafire, diğeri kurum ve organizatörlere. Böylece marka bütünlüğü korunur, her kitle de kendi bilgisine hızla ulaşır."
+      },
+      {
+        "q": "Kurumlardan gelen teklif taleplerini nasıl takip edebiliriz?",
+        "a": "Sitedeki teklif formunu kurumsal e-posta adresinize ve isterseniz bir tabloya bağlayabiliriz. Formda katılımcı sayısı, tarih aralığı ve konaklama ihtiyacı gibi alanlar olduğunda ilk dönüşünüzü daha hızlı ve eksiksiz yaparsınız."
+      },
+      {
+        "q": "Soğuksu çevresinde küçük bir kahvaltı yerimiz var; reklam vermemiz gerekir mi?",
+        "a": "Çoğu zaman gerekmez. Haritada doğru kayıt, güncel fotoğraflar ve misafir yorumları küçük bir kahvaltı mekânına ilk aşamada yeter. Hafta sonu yoğunluğunu artırmak isterseniz sosyal medyada küçük bütçeli, yakın çevreye yönelik bir tanıtım denenebilir."
+      }
+    ]
+  },
+  {
+    "slug": "nallihan",
+    "name": "Nallıhan",
+    "title": "Nallıhan İşletmeleri İçin Web Sitesi, Harita ve Tanıtım",
+    "description": "Nallıhan'da Kuş Cenneti ziyaretçisine hizmet veren pansiyon ve lokantalar, Çayırhan esnafı ve yöresel üreticiler için site, harita kaydı ve sosyal medya.",
+    "h1": "Kuş Cenneti'ne gelen gezgin Nallıhan'da sizi bulsun",
+    "lead": "Nallıhan'ın renkli tepeleri ve kuş gözlem alanı, doğa fotoğrafçılarını ve hafta sonu gezginlerini ilçeye getiriyor. Konaklama, yemek ve yöresel ürün işletmeleri için bu ziyareti kalıcı bir ilişkiye çevirecek adımlar öneriyoruz.",
+    "intro": [
+      "Adını Osmanlı döneminden kalan tarihi bir handan alan Nallıhan, Ankara'nın batı ucunda, Sakarya Nehri çevresinde yer alır. Sarıyar Barajı'nın oluşturduğu sulak alandaki Nallıhan Kuş Cenneti ve çevresindeki çok renkli tepeler, ilçeyi kuş gözlemcileri ve fotoğraf meraklıları için bilinen bir adres yaptı.",
+      "İlçenin ikinci yüzü ise Çayırhan: termik santral ve linyit madeni çevresinde gelişen bu yerleşim, kendi esnafı ve hizmet işletmeleriyle farklı bir müşteri kitlesine sahiptir. Turizm ile enerji sektörünün bu kadar yakın durduğu bir ilçede her işletmenin dijital önceliği de farklıdır. Bu öncelikleri uzaktan, telefon ve görüntülü görüşmelerle sizinle birlikte belirliyoruz."
+    ],
+    "economy": {
+      "heading": "Doğa gezisi, tarih ve enerji",
+      "text": "Nallıhan'da tarım ve hayvancılık önemli bir yer tutar; Çayırhan'daki enerji tesisleri ise istihdamın ve ticaretin bir başka kaynağıdır. Kuş Cenneti, renkli tepeler ve tarihi yapılar, kuş göçü mevsimlerinde doğa fotoğrafçılarını ilçeye çeker. Gün doğumunda çekim yapmak isteyen bu ziyaretçiler bölgede konaklamayı tercih edebilir; küçük pansiyonlar ve köy evleri bu talebin doğal adresidir. Ancak internette görünmeyen bir pansiyon, bu ziyaretçinin listesine kolay kolay girmez."
+    },
+    "needs": [
+      {
+        "heading": "Fotoğrafçıya özel bilgi",
+        "text": "Kuş gözlemi ve manzara fotoğrafı için gelen misafir; gözlem noktalarına uzaklığı, erken kahvaltı imkânını ve araç park yerini merak eder. Bu soruları sitede önceden cevaplamak, sizi diğer konaklama seçeneklerinden ayırır."
+      },
+      {
+        "heading": "Çayırhan esnafının harita kaydı",
+        "text": "Çayırhan'da hizmet veren lokanta, market, oto servis ya da yapı malzemesi işletmelerinin müşterisi çoğunlukla yerel halk ve iş için bölgeye gelen kişilerdir. Doğru kategori ve çalışma saatleriyle açılmış bir harita kaydı bu işletmelerin ilk ihtiyacıdır."
+      },
+      {
+        "heading": "Yöresel ürünün tanıtımı",
+        "text": "Nallıhan çevresinde üretilen gıdalar ya da el emeği ürünler, ziyaretçinin dönüşte de sipariş vermek isteyebileceği ürünlerdir. Basit bir ürün sayfası ve düzenli kullanılan bir sosyal medya hesabı bu ilişkiyi sürdürür."
+      }
+    ],
+    "services": [
+      {
+        "slug": "sosyal-medya-yonetimi",
+        "why": "Kuş Cenneti'nde ve renkli tepelerde çekilen fotoğraflar sosyal medyada doğal ilgi görür; bu görüntüleri işletmenizin hesabında düzenli paylaşmak, ziyaret planlayanların dikkatini çeker."
+      },
+      {
+        "slug": "hazir-web-site",
+        "why": "Pansiyon ya da küçük lokanta için hazır altyapıyla kurulan, fotoğraf galerisi ve konum bilgisi içeren bir site düşük bütçeyle derli toplu bir görünüm sağlar."
+      },
+      {
+        "slug": "kartvizit-tasarimi",
+        "why": "Çayırhan'da ya da ilçe merkezinde iş yapan esnaf için QR kodlu bir kartvizit, müşterinin cüzdanında kalan ve haritadaki kaydınıza tek dokunuşla götüren bir hatırlatıcıdır."
+      }
+    ],
+    "localSeo": {
+      "heading": "Nallıhan ve Çayırhan için yerel arama önerileri",
+      "text": "Nallıhan'da yerel aramayı işletmenizin hangi kitleye hizmet verdiğine göre kurgulayın. Turizm tarafındaysanız açıklamada Kuş Cenneti'ne, Sarıyar Barajı'na ya da Davutoğlan çevresine yakınlığınızı belirtin; fotoğraflarınızda manzarayı öne çıkarın. Çayırhan'da hizmet veriyorsanız adresinizi Çayırhan olarak doğru yazın ve harita iğnesini kontrol edin, çünkü ilçe merkezi ile Çayırhan arasındaki karışıklık yanlış yönlendirmeye yol açabilir. Her iki durumda da yorum istemeyi alışkanlık hâline getirin."
+    },
+    "neighborhoods": [
+      "Nallıhan merkez",
+      "Çayırhan",
+      "Davutoğlan",
+      "Sarıyar"
+    ],
+    "faqs": [
+      {
+        "q": "Kuş gözlemcileri için sitemizde neler olmalı?",
+        "a": "Gözlem alanlarına yol tarifi, erken saatte kahvaltı ya da paket yemek imkânı, araç park yeri ve odaların manzara bilgisi bu kitlenin aradığı ayrıntılardır. Kuş türleri hakkında bilgi vermek isterseniz bunu güvenilir kaynaklara dayandırmanızı öneririz; yanlış bilgi bu meraklı kitlede güveni hızla zedeler."
+      },
+      {
+        "q": "Çayırhan'daki şubemiz için ayrı bir sayfa gerekir mi?",
+        "a": "Çayırhan'da ayrı bir şubeniz varsa her konum için ayrı bir harita kaydı açılmalı ve sitede iki adres açıkça gösterilmelidir. Tek konumdaysanız adresi doğru yazmanız yeterlidir; ayrı sayfa yerine iletişim bölümünde net bir yol tarifi daha işlevseldir."
+      },
+      {
+        "q": "Nallıhan'dan büyük şehirlere ürün satmak için nereden başlamalıyız?",
+        "a": "Önce ürün yelpazenizi ve kargo koşullarınızı netleştirin; ardından küçük bir ürün sayfası ve WhatsApp sipariş hattıyla talebi ölçün. Siparişler düzenli hâle geldiğinde ödeme altyapısı olan bir mağazaya geçmek daha az risklidir. Tüm bu adımları uzaktan birlikte planlayabiliriz."
+      }
+    ]
+  },
+  {
+    "slug": "sereflikochisar",
+    "name": "Şereflikoçhisar",
+    "title": "Şereflikoçhisar'da Tuz ve Tarım Firmalarına Web Sitesi",
+    "description": "Tuz Gölü kıyısındaki Şereflikoçhisar'da tuz işletmeleri, tarım üreticileri, yol üstü tesisler ve esnaf için web sitesi, ürün kataloğu ve harita kaydı.",
+    "h1": "Tuz Gölü kıyısından ürün ve hizmetinizi tanıtın",
+    "lead": "Şereflikoçhisar, Tuz Gölü ve tuz üretimiyle tanınan, Ankara–Aksaray yolu üzerindeki bir ilçe. Tuz işleyen firmalardan yol kenarındaki lokantalara kadar farklı işletmelerin dijital ihtiyaçlarını uzaktan planlıyoruz.",
+    "intro": [
+      "Türkiye'de tuz üretiminin önemli bir bölümünün yapıldığı Tuz Gölü'nün kıyısındaki Şereflikoçhisar, tuz üretimi ve işlenmesiyle bilinen bir ilçedir. Göl çevresindeki tuzlalarda üretilen ham tuz, işleme tesislerinde sofra tuzundan sanayi tuzuna kadar farklı ürünlere dönüşür. Bu ürünlerin alıcısı çoğunlukla toptancılar, gıda üreticileri ve sanayi firmalarıdır.",
+      "Ankara'yı Aksaray ve Adana yönüne bağlayan yol üzerinde bulunması ise ilçeye akaryakıt istasyonları, lokantalar ve dinlenme tesislerinden oluşan bir yol ekonomisi kazandırır. Göl manzarası ve tuz düzlükleri de fotoğraf için gelen ziyaretçilerin ilgisini çeker. Bu üç farklı kitleye hitap eden işletmelerle İstanbul'dan, görüntülü görüşme ve telefonla çalışıyoruz."
+    ],
+    "economy": {
+      "heading": "Tuz, hububat ve yol ekonomisi",
+      "text": "Şereflikoçhisar'da ekonomi tuz üretimi, hububat tarımı ve hayvancılık üzerine kuruludur. Tuz sektöründe satış çoğunlukla işletmeden işletmeye yapılır; alıcı ürün özelliklerini, ambalaj seçeneklerini ve sevkiyat imkânını sorgular. Bu kitle için gösterişli bir site değil, teknik bilgiyi düzenli sunan bir katalog ve güvenilir bir iletişim kanalı önemlidir. Tarım tarafında üreticiler kooperatifler ve tüccarlar üzerinden satış yapar; yol üstü işletmeler ise anlık, haritadan gelen müşteriye bağımlıdır."
+    },
+    "needs": [
+      {
+        "heading": "Tuz firmaları için teknik katalog",
+        "text": "Sofra tuzu, sanayi tuzu, yol tuzu ya da hayvan yalama tuzu gibi ürün gruplarını, ambalaj boyutlarını ve teknik özellikleri gösteren bir katalog hem sitede hem PDF olarak gönderilebildiğinde satış görüşmelerini kısaltır. Analiz belgelerini ve sertifikaları görünür kılmak kurumsal alıcının güvenini artırır."
+      },
+      {
+        "heading": "Yol üstü tesislerin haritadaki yeri",
+        "text": "Ankara ile güney illeri arasında yolculuk eden sürücü, mola yerini çoğu zaman yoldayken haritadan seçer. Doğru çalışma saatleri, menü fotoğrafları ve otopark, mescit gibi özelliklerin işaretli olması bu kısa kararı sizin lehinize çevirir."
+      },
+      {
+        "heading": "Tuz Gölü manzarasını tanıtıma dönüştürmek",
+        "text": "Göl kıyısında ya da yakınında hizmet veren bir işletme için gün batımı ve tuz düzlüğü fotoğrafları güçlü bir tanıtım malzemesidir. Bu görselleri sosyal medyada ve işletme profilinde kullanmak, göl için gelen ziyaretçiyi size yönlendirir."
+      }
+    ],
+    "services": [
+      {
+        "slug": "brosur-katalog-tasarimi",
+        "why": "Tuz ürünlerinin çeşitlerini, ambalajlarını ve teknik değerlerini gösteren basılı ve dijital katalog, toptancı ve sanayi alıcısıyla yapılan görüşmelerde elinizin altında olur."
+      },
+      {
+        "slug": "web-tasarim",
+        "why": "Kurumsal alıcıya yönelik, ürün grupları ve teklif formu içeren, Türkçe ve gerekirse İngilizce bir firma sitesi tasarlıyoruz."
+      },
+      {
+        "slug": "google-ads-reklami",
+        "why": "“Toptan sanayi tuzu” ya da “yol tuzu tedarikçisi” gibi ticari aramalarda görünmek, Şereflikoçhisar'daki bir tuz firmasına il dışından yeni alıcı getirebilir."
+      }
+    ],
+    "localSeo": {
+      "heading": "Şereflikoçhisar'da haritada ve aramada doğru konum",
+      "text": "Tuz işleme tesisleri çoğu zaman yerleşim alanının dışında, göle yakın noktalarda bulunur; harita iğnesinin tesis girişini gösterdiğinden emin olun, çünkü sevkiyat için gelen kamyon şoförü de bu kaydı kullanır. Yol üstü işletmeler için kategori, çalışma saatleri ve özellikler bölümü kritik önemdedir. Açıklamada Tuz Gölü'ne, Yavşan çevresine ya da ana yola göre konumunuzu belirtin. Ürün ve hizmet sayfalarında ilçe adını doğal biçimde kullanın; aynı ifadeyi tekrar tekrar yazmak yerine somut bilgi verin."
+    },
+    "neighborhoods": [
+      "Şereflikoçhisar merkez",
+      "Yavşan",
+      "Tuz Gölü kıyısı",
+      "Ankara–Aksaray yolu çevresi"
+    ],
+    "faqs": [
+      {
+        "q": "Tuz ürünlerimizi internetten perakende satmalı mıyız?",
+        "a": "Tuz ağır ve birim fiyatı düşük bir ürün olduğu için perakende kargoda gönderim maliyeti çoğu zaman ürünün önüne geçer. Özel ambalajlı ya da katma değerli ürünleriniz varsa küçük bir çevrim içi mağaza denenebilir; asıl satışınız toptansa kurumsal site ve katalog daha doğru bir yatırımdır."
+      },
+      {
+        "q": "Yurt dışına satış yapmak istiyoruz, sitemizi buna nasıl hazırlarız?",
+        "a": "İngilizce ürün sayfaları, teknik değerler, ambalaj seçenekleri ve kolay bir teklif formu ilk adımlardır. Alan adınız ve kurumsal e-postanız da yabancı alıcının güveninde rol oynar. Ek dil seçeneklerini talebe göre sonradan ekleyebiliriz."
+      },
+      {
+        "q": "Yol üstündeki lokantamız için web sitesi gerekli mi?",
+        "a": "Yoldan geçen sürücü siteye değil haritaya bakar; bu yüzden ilk yatırım Google İşletme Profili olmalıdır. Menü, fotoğraflar ve özellikler eksiksiz girildiğinde çoğu durumda bu yeterlidir. Grup ya da otobüs yemeği gibi organizasyonlar alıyorsanız bunları anlatan tek sayfalık bir site ek fayda sağlar."
+      }
+    ]
+  }
+]
