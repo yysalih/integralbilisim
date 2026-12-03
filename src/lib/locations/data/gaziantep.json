@@ -1,0 +1,74 @@
+{
+  "slug": "gaziantep",
+  "name": "Gaziantep",
+  "title": "Gaziantep İhracatçısı ve Gastronomi Markalarına Web",
+  "description": "Gaziantep'in halı, tekstil, ambalaj ve gıda ihracatçıları ile baklava ve fıstık markaları için çok dilli web sitesi, e-ticaret, katalog ve reklam.",
+  "h1": "Gaziantep'ten çıkan ürün için ihracata hazır dijital vitrin",
+  "lead": "Gaziantep'te üretilen halı, iplik, ambalaj ya da baklava sınırı geçmeden önce internette görücüye çıkıyor; o ilk izlenimi birlikte hazırlıyoruz.",
+  "intro": [
+    "Gaziantep, ticaret geleneğini sanayiyle birleştirmiş bir şehirdir. Tarihî İpek Yolu üzerindeki konumu, bugün yerini yakın coğrafyaya ve dünyaya yapılan ihracata bırakmıştır. Organize sanayi bölgelerinde makine halısından ipliğe, plastik ambalajdan bakliyata kadar çok çeşitli ürünler üretilir; şehrin mutfağı ise UNESCO'nun gastronomi alanındaki yaratıcı şehirler listesinde yer alacak kadar güçlüdür. Hal böyle olunca bir Antepli firmanın web sitesi hem uzak bir ülkedeki toptancıya hem de baklava sipariş etmek isteyen bir İstanbulluya hitap etmek zorunda kalır.",
+    "Biz İstanbul Şişli'deki ofisimizden Gaziantep'teki firmalarla uzaktan, görüntülü görüşme ve yazışma üzerinden çalışıyoruz. Çok dilli kurumsal siteler, gıda markaları için e-ticaret, ürün katalogları, Google ve Meta reklamları, logo ve ambalaj tasarımı ile marka tescili gibi hizmetleri tek ekipte sunuyoruz. Fuarda dağıtılan katalog, ürün etiketi ve web sitesi aynı tasarım ve bilgi kaynağından üretildiği için yabancı alıcı karşısında dağınık görünmezsiniz. Yazışmaların büyük kısmını WhatsApp üzerinden yürütmek isteyen firmalara da bu kanaldan hızla dönüyoruz."
+  ],
+  "economy": {
+    "heading": "Tezgâhtan ihracat kapısına",
+    "text": "Gaziantep Organize Sanayi Bölgesi, ülkenin büyük üretim merkezlerinden biridir. Makine halısı ve dokuma, iplik, plastik ve ambalaj, gıda işleme gibi sektörler burada yoğunlaşmıştır. Bulgur, mercimek ve diğer bakliyatlar işlenip paketlenerek dünyanın birçok ülkesine gönderilir. Antep fıstığı ve baklava şehrin adıyla birlikte anılır; coğrafi işaretli bu ürünler hem yurt içinde hem yurt dışında güçlü bir marka değeri taşır. Zeugma Mozaik Müzesi, Bakırcılar Çarşısı ve tarihî hanlar ise kültür turizmini besler. Şehrin ihracat ağırlıklı yapısı, dijital işlerin de baştan uluslararası düşünülmesini gerektirir."
+  },
+  "needs": [
+    {
+      "heading": "Halı ve tekstil alıcısına koleksiyon sunumu",
+      "text": "Makine halısı ya da iplik alıcısı desen, renk, ölçü, iplik tipi ve teslim seçeneklerini görmek ister. Koleksiyonları filtrelenebilir sayfalarda, yüksek kaliteli ama hızlı açılan görsellerle sunmak, fuar sonrası takipte ve yeni pazarlarda alıcı bulmakta sitenizi bir satış aracına dönüştürür. Alıcıya özel numune talep formu da satış ekibinin işini kolaylaştırır."
+    },
+    {
+      "heading": "Arapça, İngilizce ve Rusça sayfalar",
+      "text": "Gaziantep'in ihracat pazarlarının önemli bir kısmı Arapça konuşulan ülkelerdedir; Avrupa, Afrika ve Orta Asya pazarları da büyür. Arapça sayfaların sağdan sola yazım düzenine uygun hazırlanması, yalnızca metnin çevrilmesinden daha fazlasını gerektirir. Her dil için ayrı adres yapısı ve doğru arama motoru ayarları, o ülkedeki aramalarda görünürlüğün ön şartıdır. Rusça sayfalar ise özellikle Kafkasya ve Orta Asya'daki toptancılar için kapı açar."
+    },
+    {
+      "heading": "Baklava ve fıstık markalarında güvenli online satış",
+      "text": "Baklava, fıstık ve yöresel gıda internetten en çok sipariş edilen ürünler arasındadır; ancak bu pazarda taklit ve kalite şüphesi de yaygındır. Kendi alan adınızla açılmış, üretim sürecinizi ve coğrafi işaret bilginizi anlatan, soğuk zincir ya da özel paketleme gibi teslim koşullarını açıkça belirten bir e-ticaret sitesi, müşterinin güvenini kazanmanın en kalıcı yoludur."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Gaziantep'in ihracatçı firmaları için Arapça dahil çok dilli, koleksiyon ve katalog odaklı kurumsal siteler tasarlıyoruz."
+    },
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Baklava, fıstık ve bakliyat satan markalar için teslim bölgesi, paketleme seçeneği ve hediye notu gibi gıdaya özgü ayarları olan mağazalar kuruyoruz. Bayram öncesi yoğunluk için stok ve kargo kapasitesine göre sipariş kapatma ayarı da eklenebilir."
+    },
+    {
+      "slug": "marka-tescil",
+      "why": "Taklidin yaygın olduğu gıda ve halı sektöründe markanızı korumak için tescil başvurusunu doğru sınıflarla planlamanıza yardımcı oluyoruz."
+    },
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Yurt içi ve yurt dışı fuarlarda dağıtılan halı, ambalaj ve gıda kataloglarını web sitesindeki ürün bilgileriyle uyumlu biçimde hazırlıyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Antep aramasında da, Gaziantep aramasında da görünün",
+    "text": "Kullanıcılar şehri hem \"Antep\" hem \"Gaziantep\" diye arar; özellikle gıda ürünlerinde \"Antep baklavası\" ve \"Antep fıstığı\" kalıpları yaygındır. Sitenizde ve Google İşletme Profili açıklamanızda iki kullanımı da doğal biçimde geçirin. Şahinbey ve Şehitkamil gibi ilçe adlarını ve bilinen çarşı ya da caddeleri adres tarifinde kullanın. Satış mağazanız ile üretim tesisiniz farklı adreslerdeyse ayrı kayıtlar oluşturun. Yorumlara özellikle ürün tazeliği ve paketleme konusunda yanıt vermek, online sipariş veren yeni müşterinin kararını olumlu etkiler."
+  },
+  "workingTogether": {
+    "heading": "Gaziantep ile İstanbul arasında dijital iş birliği",
+    "text": "Gaziantep'te ofisimiz ya da temsilcimiz yok; bütün projeleri uzaktan yönetiyoruz. İlk görüşmede ürün gamınızı, ihracat pazarlarınızı ve satış kanallarınızı konuşuyoruz. Ürün fotoğrafları, koleksiyon listeleri ve teknik bilgiler çevrim içi klasör üzerinden geliyor. Yabancı dil metinlerini dış ticaret ekibinizle birlikte kontrol ediyor, tasarımları ekran paylaşımıyla gözden geçiriyoruz. Fuar ve bayram dönemleri gibi kritik tarihleri takvime en başta yerleştiriyoruz."
+  },
+  "faqs": [
+    {
+      "q": "Arapça web sitesi hazırlarken nelere dikkat ediyorsunuz?",
+      "a": "Sayfa düzenini sağdan sola okuma yönüne göre ayarlıyor, menü, form ve tablo gibi öğelerin doğru hizalanmasını kontrol ediyoruz. Çevirilerin anadili Arapça olan biri tarafından gözden geçirilmesini öneriyoruz."
+    },
+    {
+      "q": "Baklavayı kargo ile güvenle gönderebileceğimizi sitede nasıl anlatmalıyız?",
+      "a": "Paketleme yönteminizi fotoğraflarla gösteren, hangi bölgelere ne şekilde gönderim yaptığınızı açıkça yazan bir teslimat sayfası hazırlamak en etkili yoldur. Belirsiz vaatler yerine somut süreç anlatımı müşterinin güvenini artırır."
+    },
+    {
+      "q": "Halı koleksiyonumuz çok büyük; sitede nasıl düzenli gösterilir?",
+      "a": "Desen, renk, ölçü ve koleksiyon gibi filtrelerle çalışan bir ürün listesi kuruyoruz. Ürün bilgilerini tablo hâlinde topluca yükleyebiliyor, yeni sezonda eklemeleri panelden kendiniz yapabiliyorsunuz."
+    },
+    {
+      "q": "Markamızı taklitlere karşı nasıl koruyabiliriz?",
+      "a": "İlk adım marka tescilidir; logonuz ve ürün adınız doğru sınıflarda tescil edildiğinde hukuki koruma kazanır. Web sitenizde marka hikâyenizi ve resmî satış kanallarınızı açıkça belirtmek de müşterinin taklit ürünü ayırt etmesine yardımcı olur."
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "slug": "konya",
+  "name": "Konya",
+  "title": "Konya Sanayi ve Tarım Makinesi Üreticilerine Web Sitesi",
+  "description": "Konya'nın tarım makinesi, döküm ve yedek parça üreticileri ile bayi ağları için katalog, e-ticaret, yabancı dilde site ve reklam hizmeti.",
+  "h1": "Konya'da üretilen makineyi dünyaya anlatan web siteleri",
+  "lead": "Pulluktan römorka, dökümden yedek parçaya Konya'da üretilen ürünün alıcısı çoğu zaman uzaktadır; onu bulacak dijital katalogu birlikte kuruyoruz.",
+  "intro": [
+    "Konya, geniş ovası ve sanayisiyle iki farklı yüzü olan bir şehirdir. Bir yanda ülkenin tahıl ambarı sayılan Konya Ovası, diğer yanda bu ovanın ihtiyacından doğmuş ve zamanla yurt dışına açılmış bir tarım makineleri sanayisi bulunur. Pek çok firma işe bir atölyede başlamış, bugün onlarca ülkeye ekipman gönderir hâle gelmiştir. Bu büyümenin dijital tarafı ise çoğu zaman geriden gelir: ürün yelpazesi genişlemiş, ama web sitesi yıllar önceki birkaç fotoğrafla kalmıştır.",
+    "İntegral Bilişim, İstanbul Şişli'deki ofisinden Konya'daki üreticiler, bayiler ve esnafla uzaktan çalışır. Görüntülü görüşmeyle ihtiyacı netleştirir, ürün kataloğunu, web sitesini, yedek parça mağazasını, reklam kampanyalarını ve kurumsal kimliği aynı ekipte hazırlarız. Böylece bayinize gönderdiğiniz PDF ile sitenizdeki ürün sayfası arasında model adı, ölçü ya da görsel farkı kalmaz."
+  ],
+  "economy": {
+    "heading": "Ovanın ihtiyacından doğan sanayi",
+    "text": "Konya Organize Sanayi Bölgesi ve çevresindeki sanayi siteleri tarım makineleri, döküm, metal işleme, otomotiv yan sanayi ve değirmen ekipmanları gibi alanlarda yoğunlaşmıştır. Römork, pulluk, ekim makinesi, ilaçlama ve hasat ekipmanları burada üretilip hem yurt içindeki bayilere hem de yurt dışına gönderilir. Ovada buğday, arpa ve şeker pancarı gibi ürünler yetiştirilir; un, makarna ve şeker sanayi bu tarım tabanına dayanır. Şehrin bir diğer kimliği de kültür ve inanç turizmidir: Mevlana Müzesi ve her yıl aralık ayında düzenlenen Şeb-i Arus törenleri yerli ve yabancı ziyaretçiyi Konya'ya çeker. Etli ekmek ve fırın kebabı gibi yöresel lezzetler de restoran ve gıda işletmeleri için güçlü bir kimlik sunar."
+  },
+  "needs": [
+    {
+      "heading": "Model ve parça numarasıyla aranabilen katalog",
+      "text": "Tarım makinesi alan bir çiftçi ya da bayi, ürünü genellikle model adı, iş genişliği veya uyumlu traktör gücü gibi teknik ifadelerle arar. Her model için ayrı bir sayfa, teknik özellik tablosu, kullanım videosu ve indirilebilir broşür, hem arama motorlarında görünürlüğü hem de bayinin satış yaparken işini kolaylaştırır. Yedek parça listesini parça numarasıyla aranabilir hâle getirmek ise satış sonrası telefon trafiğini azaltır."
+    },
+    {
+      "heading": "Bayi ağını destekleyen ortak dijital malzeme",
+      "text": "Konyalı üreticilerin önemli bir kısmı Anadolu'nun farklı illerindeki bayilerle çalışır. Bayilerin kendi sosyal medya hesaplarında ve vitrinlerinde kullanabileceği hazır görseller, broşürler ve web sitesinde bir bayi bulucu sayfası, merkezin sunduğu mesajın tutarlı kalmasını sağlar. Bayiye özel şifreli bir doküman alanı da fiyat listesi gibi bilgilerin kontrollü paylaşımına imkân verir."
+    },
+    {
+      "heading": "İhracat pazarlarına uygun dil seçimi",
+      "text": "Tarım makinesi ihracatı genellikle Orta Asya, Orta Doğu, Afrika ve Balkanlar gibi pazarlara yönelir. Bu pazarlarda İngilizcenin yanında Rusça, Arapça veya Fransızca sayfalar alıcıya doğrudan ulaşmanızı sağlar. Hangi dilin önce ekleneceğine mevcut ihracat talepleriniz ve fuarlarda temas kurduğunuz ülkeler karar vermelidir."
+    }
+  ],
+  "services": [
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Konya'daki makine üreticileri için model bazlı, teknik tablolu ve fuarda dağıtılabilecek kataloglar ile bayilere gönderilecek tek sayfalık ürün broşürleri hazırlıyoruz."
+    },
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Yedek parça ve sarf malzemesi satan firmalar için parça numarası, uyumlu model ve stok bilgisi içeren bir online mağaza kurarak satış sonrası hizmeti güçlendiriyoruz."
+    },
+    {
+      "slug": "web-tasarim",
+      "why": "Çok dilli, ürün videolarını hızlı açan ve bayi bulucu içeren kurumsal siteler, Konya'dan ihracat yapan firmaların yurt dışı alıcıyla ilk temasını kolaylaştırır."
+    },
+    {
+      "slug": "marka-tescil",
+      "why": "Yurt dışına satılan makinelerde ürün adının ve logonun korunması önemlidir; başvuru sürecini planlayarak marka hakkınızı güvenceye almanıza yardımcı oluyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Sanayi sitesi, ilçe ve ürün adı birlikte",
+    "text": "Konya'da yerel aramalar çoğunlukla ürün ve konumu birlikte içerir: \"Konya römork imalatı\" veya \"Selçuklu oto yedek parça\" gibi. Google İşletme Profili'nde fabrika, satış mağazası ve servis noktası ayrı adreslerdeyse her biri için doğru kategoriyle ayrı kayıt oluşturun. Bulunduğunuz sanayi sitesi ya da organize sanayi bölgesinin adını adres tarifine ekleyin, çalışma saatlerini hasat döneminde değişiyorsa güncelleyin. Restoran ya da otel gibi turizme dönük bir işletmeyseniz Mevlana Müzesi'ne yakınlığınızı açıklamada doğal biçimde anmak, kültür turistlerinin aramalarında size görünürlük kazandırır."
+  },
+  "workingTogether": {
+    "heading": "Fabrikanız Konya'da, biz İstanbul'dayız",
+    "text": "Konya'da şubemiz yok ve yerinde ziyaret yapmıyoruz; tüm süreci uzaktan yönetiyoruz. İlk görüşmede ürün gamınızı, bayi yapınızı ve ihracat pazarlarınızı konuşuyoruz. Teknik çizimler, ürün fotoğrafları ve videolar paylaşılan bir klasöre yükleniyor, metinleri mühendislerinizle birlikte kontrol ediyoruz. Fuar dönemlerinden önce katalog ve web sitesini aynı takvimde bitirecek şekilde plan yapıyor, yayından sonra yeni model eklemelerini aynı kanallar üzerinden sürdürüyoruz."
+  },
+  "faqs": [
+    {
+      "q": "Yüzlerce yedek parçamız var; hepsini siteye tek tek mi girmemiz gerekiyor?",
+      "a": "Hayır. Elinizdeki parça listesini bir tablo hâlinde aldığımızda toplu yükleme yapabiliyoruz. Görseli olmayan parçalar için standart bir yer tutucu kullanılabilir, fotoğraflar zamanla eklenebilir."
+    },
+    {
+      "q": "Bayilerimizin fiyat listesini sitede herkes görmeden paylaşabilir miyiz?",
+      "a": "Evet. Bayilere özel kullanıcı girişi olan bir alan kurarak fiyat listelerini, teknik dokümanları ve kampanya görsellerini yalnızca yetkili kişilerin erişebileceği şekilde sunabiliriz."
+    },
+    {
+      "q": "Mevlana Müzesi'ne yakın restoranımız için hangi dijital adımla başlamalıyız?",
+      "a": "Önce Google İşletme Profili'nizi fotoğraflar, menü ve çalışma saatleriyle eksiksiz doldurun. Ardından yabancı ziyaretçiler için İngilizce menü içeren basit bir web sayfası, özellikle Şeb-i Arus dönemindeki yoğunlukta fark yaratır."
+    },
+    {
+      "q": "Tarım fuarlarından önce ne kadar erken hazırlığa başlamalıyız?",
+      "a": "Kesin süre işin kapsamına göre değişir, ama katalog baskısı ve web sitesindeki yeni model sayfaları aynı içerikten üretildiği için ikisini birlikte planlamak önemlidir. Fuar tarihini ilk görüşmede paylaşırsanız takvimi ona göre kurarız."
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "slug": "balikesir",
+  "name": "Balıkesir",
+  "title": "Balıkesir: Zeytinyağı, Turizm ve Süt Ürünlerine Web Sitesi",
+  "description": "Ayvalık ve Edremit'in zeytinyağı markaları, Körfez'in otelleri, Bandırma ile merkezdeki süt ve gıda firmaları için web sitesi, e-ticaret ve reklam.",
+  "h1": "İki denizli Balıkesir'de sezona ve hasada göre dijital plan",
+  "lead": "Balıkesir'in bir kıyısı Marmara'ya, öbür kıyısı Ege'ye bakıyor; ekonomisi de zeytin, süt ve tatil sezonuna göre nefes alıyor. Takviminize uygun bir site ve reklam planı hazırlıyoruz.",
+  "intro": [
+    "Edremit Körfezi'nde bir zeytinyağı üreticisinin yılı kasımdaki hasatla şekillenir; Akçay'daki bir pansiyonunki haziranla, Ayvalık'taki bir balık restoranınınki ise uzun hafta sonlarıyla. Balıkesir'de dijital işlerin zamanlaması bu yüzden en az içeriği kadar önemli. Yeni hasat yağını tanıtacağınız kampanya ekimde hazır olmalı, sezonluk bir otelin rezervasyon reklamı ise yaz gelmeden çok önce açılmalı. Planımızı bu takvime göre kuruyoruz.",
+    "Balıkesir'de bir ofisimiz ya da temsilcimiz yok; İntegral Bilişim, 2007'de kurulduğu günden bu yana İstanbul Şişli'den çalışıyor. Balıkesirli işletmelerle görüntülü görüşme, telefon ve WhatsApp üzerinden ilerliyoruz. Hasat ya da sezon yoğunluğunda toplantıya vakit ayıramadığınız haftalarda işi sesli mesajlar ve kısa yazışmalarla sürdürmek de mümkün."
+  ],
+  "economy": {
+    "heading": "Körfez'de zeytin ve turizm, iç kesimde süt ve tarım, kuzeyde liman",
+    "text": "Ayvalık, Edremit, Burhaniye ve Gömeç'i kapsayan Körfez bölgesi, Türkiye'nin tanınmış zeytinyağı havzalarından biri. Bu bölgede aile işletmesi zeytinyağı fabrikalarından butik markalara kadar geniş bir üretici yelpazesi var; zeytinyağlı sabun ve kozmetik de bu zincirin parçası. Aynı kıyı, Kazdağları'nın eteklerindeki Akçay ve Altınoluk ile Cunda Adası'yla yaz turizminin ve yazlık konutların da yoğun olduğu bir bölge. Marmara tarafında Erdek ve Marmara Adası'nın turizmi, Bandırma'nın limanı ve sanayisi öne çıkıyor; Marmara Adası mermeriyle de tanınıyor. İl merkezi Altıeylül ve Karesi ile çevresi ise hayvancılık ve süt ürünleri açısından güçlü; Susurluk ayranı ve höşmerim de Balıkesir'in adıyla anılan lezzetler arasında. Bu dağınık yapı, her ilçedeki işletmenin farklı bir müşteriye ve farklı bir sezona göre konuşması gerektiği anlamına geliyor."
+  },
+  "needs": [
+    {
+      "heading": "Zeytinyağı markası için hikâye anlatan bir mağaza",
+      "text": "Butik zeytinyağı satın alan müşteri, yağın hangi bahçeden, hangi zeytin çeşidinden ve hangi yöntemle elde edildiğini merak eder. Hasat yılı, asit değeri ve şişe seçenekleri gibi bilgileri açıkça gösteren, kurumsal hediye siparişleri için ayrı bir talep formu içeren bir e-ticaret sitesi kuruyoruz. Abonelik ya da yıllık sipariş modeli de düşünülebilir."
+    },
+    {
+      "heading": "Pansiyon ve butik oteller için doğrudan rezervasyon",
+      "text": "Ayvalık, Cunda, Akçay ve Erdek'teki konaklama işletmeleri çoğunlukla rezervasyon platformlarına bağımlı. Kendi sitenizde oda fotoğrafları, müsaitlik bilgisi ve doğrudan iletişim yolu sunmak, özellikle tekrar gelen misafirleri komisyonsuz karşılamanızı sağlar. Sezon dışı fiyatlarınızı ve kış dönemi açık olup olmadığınızı da açıkça yazmak gerekir."
+    },
+    {
+      "heading": "Süt ürünleri ve gıda firmaları için bayi ve market sunumu",
+      "text": "Peynir, yoğurt, ayran ve tatlı üreten firmaların sitesi çoğu zaman perakendeciye ve market zincirlerine yönelik bir vitrin işlevi görür. Ürün gamı, ambalaj boyutları, raf ömrü ve dağıtım yapılan bölgeler bu alıcıların aradığı bilgiler. Tüketiciye yönelik tarif ve kullanım önerileri de sosyal medyada paylaşılabilecek içerik üretir."
+    }
+  ],
+  "services": [
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Ayvalık ve Edremit zeytinyağını, zeytinyağlı sabunu ve yöresel ürünleri şehir dışına satan üreticiler için hasat yılı ve ürün özelliklerini öne çıkaran mağazalar kuruyoruz."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Körfez ve Erdek'teki konaklama işletmeleri için reklam bütçesini tatil planlamasının yapıldığı aylara yoğunlaştırıyor, sezon ortasında doluluğa göre kısıyoruz."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Zeytin hasadı, sabun yapımı ya da sabah kahvaltısı gibi görsel anları düzenli paylaşmak, Balıkesir'in kıyı işletmelerinin takipçisini müşteriye dönüştürmesine yardım ediyor."
+    },
+    {
+      "slug": "kurumsal-kimlik",
+      "why": "Dökme yağ satışından markalı şişeye geçen üreticiler için etiket, kutu, web sitesi ve sosyal medyanın aynı kimlikte buluşmasını sağlıyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Ayvalık, Cunda, Akçay ve Erdek gibi tatil adlarıyla aranmak",
+    "text": "Balıkesir'de tatile gelen kişi il adıyla değil, gideceği yerin adıyla arar: “Cunda otel”, “Akçay pansiyon”, “Erdek balık restoranı” gibi. Google İşletme Profili'nizde konumunuzu doğru işaretlemek, kategori olarak işinizi tam karşılayan seçeneği belirlemek ve sezon başında fotoğrafları yenilemek bu aramalarda öne çıkmanızın temel adımları. Zeytinyağı üreticileri için “Edremit Körfezi zeytinyağı” ya da “Ayvalık zeytinyağı” gibi bölge adlarını ürün sayfalarında doğal biçimde kullanmak önemli. Merkezde ise Altıeylül ve Karesi ilçe adları ile bilinen semtler, hizmet işletmeleri için hedeflenecek ana ifadeler. Kış aylarında kapalı olan işletmelerin profilde dönemsel çalışma saatlerini girmesi de müşterinin hayal kırıklığı yaşamasını önler."
+  },
+  "workingTogether": {
+    "heading": "Körfez'den, Marmara kıyısından ya da merkezden uzaktan iş birliği",
+    "text": "Projeye görüntülü bir görüşmeyle başlıyoruz ve işletmenizin yılını birlikte çiziyoruz: hasat, sezon açılışı, yoğun hafta sonları ve sakin aylar. Sitenin ve reklamların takvimini buna göre belirliyoruz. Fotoğraflarınızı ve metinlerinizi WhatsApp ya da e-posta ile alıyor, tasarım taslaklarını bir bağlantı üzerinden paylaşıyoruz. Balıkesir'e ekip göndermiyoruz; ancak İstanbul'a geldiğinizde Şişli'deki ofisimizde görüşmek mümkün. Sezon içinde fiyat, menü ya da kampanya güncellemeleri için kısa mesajla bize ulaşmanız yeterli."
+  },
+  "faqs": [
+    {
+      "q": "Yeni hasat zeytinyağı kampanyasına ne zaman hazırlanmalıyız?",
+      "a": "Hasat genellikle sonbaharda başladığı için ürün sayfalarını, fotoğrafları ve reklam görsellerini hasattan önce hazırlamak gerekir. Böylece ilk şişeler hazır olduğu anda kampanyayı açabilir, ön sipariş toplamak isterseniz bunu da sezonun başında başlatabilirsiniz."
+    },
+    {
+      "q": "Yazlıkçılara hizmet veren bir işletmeyiz, kışın sitemiz ne yapmalı?",
+      "a": "Sezon dışında siteyi kapatmak yerine açık kalmak gerekir. Kış döneminde açık olmadığınızı, rezervasyonların hangi tarihte başlayacağını ve gelecek sezonun yeniliklerini duyurmak, arama motorundaki yerinizi korumanıza ve erken rezervasyon almanıza yardım eder."
+    },
+    {
+      "q": "Bandırma'daki sanayi firmamız için turistik bir dil mi kullanmalıyız?",
+      "a": "Hayır. Liman ve sanayiyle çalışan firmalar için teknik, sade ve güven veren bir dil gerekir. Balıkesir'in kıyı turizmine özgü sıcak anlatım, otel ve restoranlar için uygundur; bir makine ya da nakliye firması için hizmetleri, belgeleri ve iletişim bilgilerini net sunmak daha önemlidir."
+    },
+    {
+      "q": "Höşmerim ya da peynir gibi ürünleri online satabilir miyiz?",
+      "a": "Dayanıklı ve vakumlu paketlenebilen ürünler için evet. Soğuk zincir gerektiren ürünlerde kargo firmanızın koşullarına göre gönderim günlerini ve bölgelerini sınırlıyoruz; böylece ürün müşteriye taze ulaşır."
+    }
+  ]
+}

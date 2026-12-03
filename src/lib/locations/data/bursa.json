@@ -1,0 +1,75 @@
+{
+  "slug": "bursa",
+  "name": "Bursa",
+  "title": "Bursa Web Sitesi: Otomotiv, Tekstil ve Mobilya Sektörü",
+  "description": "Bursa'nın otomotiv yan sanayisi, havlu ve ev tekstili üreticileri, İnegöl mobilyacıları için katalog odaklı web sitesi, e-ticaret ve reklam hizmeti.",
+  "h1": "Bursa'da üreten firmalar için internette satış ve tanıtım",
+  "lead": "Bursa'nın fabrikaları ürününü çoğunlukla başka bir firmaya satar; biz o alıcının aradığı bilgiyi düzenli, hızlı ve güven veren bir web sitesinde topluyoruz.",
+  "intro": [
+    "Bursa denince akla önce sanayi gelir. Otomobil fabrikalarının çevresinde yüzlerce yan sanayi tedarikçisi, ipek ve havludan döşemelik kumaşa uzanan bir tekstil geleneği ve İnegöl'de ülkenin önemli mobilya üretim merkezlerinden biri bulunur. Bu firmaların çoğu yıllardır aynı müşterilerle çalıştığı için web sitesini ikinci plana atmıştır. Oysa yeni bir ana sanayi tedarikçisi arayan satın almacı, yurt dışından gelen mobilya alıcısı ya da toptan havlu talep eden otel zinciri ilk araştırmayı internette yapar.",
+    "İntegral Bilişim olarak İstanbul Şişli'deki ofisimizden Bursa'daki müşterilerimizle görüntülü görüşme, telefon ve e-posta yoluyla çalışıyoruz. Kurumsal site, e-ticaret, katalog ve broşür, alan adı ve kurumsal e-posta, Google Ads ve sosyal medya yönetimini tek ekipte yürüttüğümüz için fabrikanızın tanıtım dosyası ile web sitesi aynı içerikten beslenir ve bir yerde yapılan güncelleme diğerine de yansır."
+  ],
+  "economy": {
+    "heading": "Bantların, tezgâhların ve atölyelerin şehri",
+    "text": "Bursa Organize Sanayi Bölgesi, Nilüfer ve Demirtaş'taki organize sanayi bölgeleri otomotiv, makine, metal işleme ve tekstil üretiminin merkezidir. Şehirdeki büyük otomobil fabrikalarına parça, kalıp ve hizmet sağlayan yan sanayi, Bursa ekonomisinin omurgasını oluşturur. Tekstilde ipek, havlu, bornoz ve ev tekstili köklü bir geleneğe dayanır; Koza Han ve Kapalıçarşı bu mirasın perakende yüzüdür. İnegöl mobilyası yurt içinde ve yurt dışında bilinir. Bunlara Gemlik zeytini, kestane şekeri ve İskender gibi yöresel lezzetler ile Uludağ'ın kış turizmi eklenince, Bursa'da hem endüstriyel hem tüketiciye dönük güçlü bir ekonomi ortaya çıkar."
+  },
+  "needs": [
+    {
+      "heading": "Yan sanayi için kabiliyet ve kalite sayfaları",
+      "text": "Otomotiv tedarik zincirine parça üreten bir firmanın sitesi, satın almacının ön değerlendirmesini kolaylaştırmalıdır. Hangi süreçleri yaptığınız, hangi malzemelerle çalıştığınız, test ve ölçüm imkânlarınız ve sahip olduğunuz kalite belgeleri ayrı başlıklarda verilmelidir. İngilizce sürüm, yabancı sermayeli ana sanayi firmalarının mühendisleri için de sitenizi okunabilir kılar. Kapasite ve teslim esnekliği gibi bilgileri rakam vermeden de anlatabilir, ayrıntıyı teklif aşamasına bırakabilirsiniz."
+    },
+    {
+      "heading": "Mobilya ve ev tekstilinde görsel ağırlıklı katalog",
+      "text": "İnegöl'deki bir mobilya firması ya da Bursa'daki bir havlu üreticisi için ürünün kendisi en güçlü satış argümanıdır. Yüksek çözünürlüklü ama hızlı yüklenen fotoğraflar, koleksiyon bazlı sayfalar, ölçü ve kumaş seçenekleri ve bayilere ya da toptan alıcılara özel bir talep formu, sitenin satış temsilcisi gibi çalışmasını sağlar. Aynı görselleri basılı katalogda ve sosyal medyada da kullanmak üretim maliyetini düşürür."
+    },
+    {
+      "heading": "Yöresel ürünlerde internetten perakende satış",
+      "text": "Kestane şekeri, Gemlik zeytini ya da ipek eşarp gibi Bursa'yla özdeşleşmiş ürünleri satan işletmeler için e-ticaret doğrudan bir gelir kanalıdır. Kargoya dayanıklı paketleme, hediye seçenekleri ve bayram dönemlerine göre planlanan kampanyalar bu tür mağazalarda belirleyici olur."
+    }
+  ],
+  "services": [
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Yan sanayi ürün kataloglarından İnegöl mobilya koleksiyon broşürlerine kadar fuarda ve satış görüşmesinde kullanılan basılı malzemeyi web sitesiyle aynı dilde hazırlıyoruz."
+    },
+    {
+      "slug": "web-tasarim",
+      "why": "Bursa'daki üreticilerin sitelerini, satın almacının aradığı teknik bilgiye birkaç tıklamada ulaşacağı şekilde, Türkçe ve İngilizce olarak kurguluyoruz."
+    },
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Havlu, bornoz, ev tekstili ve yöresel gıda ürünleri satan Bursa firmaları için varyantlı ürün yapısı ve kargo entegrasyonu olan mağazalar kuruyoruz."
+    },
+    {
+      "slug": "logo-calismasi",
+      "why": "Kendi markasıyla perakendeye açılmak isteyen fason üreticiler için ürün ambalajında ve mağazada kullanılacak yeni bir logo tasarlıyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Organize sanayi bölgenizi ve ilçenizi yazmaktan çekinmeyin",
+    "text": "Bursa'da tedarikçi aramaları sıklıkla bölge adıyla yapılır; \"Nilüfer OSB kalıphane\" ya da \"İnegöl yemek odası takımı\" gibi. Fabrikanızın bulunduğu organize sanayi bölgesini, parsel bilgisine gerek olmadan, iletişim sayfanızda ve hakkımızda metninde belirtin. Google İşletme Profili'nde fabrika ile satış mağazası farklı adreslerdeyse iki ayrı kayıt açmayı değerlendirin. Perakende mağazanız Osmangazi'deki çarşı bölgesinde ya da Nilüfer'deki bir caddedeyse açılış saatlerini ve otopark bilgisini güncel tutun; bayram ve tatil günlerindeki değişiklikleri de profilinize işleyin. Uludağ'daki bir konaklama işletmesiyseniz, kayak merkezi ve otel bölgesi adını profil açıklamanızda geçirmek kış aramalarında fark yaratır."
+  },
+  "workingTogether": {
+    "heading": "Bursa'yla çalışma şeklimiz",
+    "text": "Bursa'da şubemiz ya da temsilcimiz bulunmuyor; projeleri İstanbul'dan uzaktan yürütüyoruz. İlk görüşmede ürün gamınızı, hedef müşterilerinizi ve mevcut tanıtım malzemelerinizi inceliyoruz. Teknik çizimler, ürün fotoğrafları ve belgeler bize çevrim içi klasörle ulaşıyor. Taslakları ekran paylaşımıyla birlikte gözden geçiriyor, onaylanan sayfaları adım adım yayına alıyoruz. Fuar ya da yeni sezon gibi bir tarih hedefiniz varsa, katalog ve web sitesini aynı takvim içinde planlıyoruz ki baskıya giden dosyayla sitedeki bilgi aynı gün hazır olsun."
+  },
+  "districtsIntro": "Bursa'nın ilçe yapısı oldukça çeşitlidir: merkezde ticaretin ve konutun yoğunlaştığı büyük ilçeler, mobilyayla ünlü İnegöl, kıyıda zeytin ve liman ekonomisi, iç kesimlerde ise tarım ve küçük ölçekli üretim. İlçe sayfalarında her bölgenin iş dünyasını ve dijital önceliklerini kendi koşulları içinde anlattık.",
+  "faqs": [
+    {
+      "q": "Yan sanayi firmasıyız; sitemizde müşteri isimlerini yazmalı mıyız?",
+      "a": "Ana sanayi müşterileriniz izin vermişse logo ve isim kullanmak güven verir. İzin yoksa müşteri adı yerine sektörü ve üretilen parça türünü anlatmak hem gizlilik anlaşmalarına uygun hem de satın almacı için yeterince açıklayıcıdır."
+    },
+    {
+      "q": "İnegöl'deki mobilya firmamız için yabancı alıcıya yönelik site yapabilir misiniz?",
+      "a": "Evet. Koleksiyonları İngilizce ve Arapça gibi dillerde sunabilir, ölçü ve malzeme bilgilerini tablo hâlinde gösterebilir, toptan talep formunu doğrudan satış ekibinize yönlendirebiliriz."
+    },
+    {
+      "q": "Basılı kataloğumuzu da web sitesiyle birlikte hazırlatabilir miyiz?",
+      "a": "Bunu özellikle öneriyoruz. Fotoğraf çekimi, ürün metinleri ve teknik bilgiler bir kez hazırlanır; aynı içerikten hem baskıya uygun katalog hem de web sitesi sayfaları üretilir. Bu yöntem tutarsız bilgi riskini de azaltır."
+    },
+    {
+      "q": "Uludağ'daki otelimiz için sezon reklamlarını ne zaman başlatmalıyız?",
+      "a": "Kış tatili planları genellikle kar yağışından önce yapıldığı için kampanyaları sonbaharda başlatmak, ilk kar haberleriyle birlikte bütçeyi artırmak iyi bir yaklaşımdır. Yaz için doğa ve yayla turizmine yönelik ayrı bir kampanya da düşünülebilir."
+    }
+  ]
+}

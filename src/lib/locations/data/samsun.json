@@ -1,0 +1,74 @@
+{
+  "slug": "samsun",
+  "name": "Samsun",
+  "title": "Samsun'da Bölgeye Satan Firmalar İçin Web Sitesi",
+  "description": "Samsun'dan Karadeniz'e satış yapan toptancılar, Bafra ve Çarşamba üreticileri, Atakum'un hizmet işletmeleri için web sitesi ve yerel reklam.",
+  "h1": "Karadeniz'in ticaret kavşağı Samsun'da internette güçlü durmak",
+  "lead": "Samsun'daki bir toptancının müşterisi Ordu'da, Sinop'ta ya da Çorum'da olabilir. Bölge çapında satış yapan firmalara, o geniş alanı internette de kapsayan bir yapı kuruyoruz.",
+  "intro": [
+    "Samsun, Orta Karadeniz'in ticaret ve dağıtım merkezi olarak çalışır. Gıda, yapı malzemesi, otomotiv yedek parça ve tarım girdisi satan pek çok firma buradan çevre illere mal gönderir. Bu firmaların müşterileri de ürün ararken artık önce telefonuna bakıyor; hangi toptancının stokta ne tuttuğunu, hangi bayinin hangi markayı sattığını internette öğrenmek istiyor. Ürün yelpazenizi, teslimat yaptığınız bölgeleri ve sipariş yolunu anlatan bir site, saha satış ekibinizin yükünü de hafifletir.",
+    "Samsun'da bir ofisimiz bulunmuyor; 2007'den bu yana tek adresimiz İstanbul Şişli. Samsunlu firmalarla görüntülü görüşme, telefon ve WhatsApp üzerinden çalışıyoruz. Site, alan adı, hosting, sosyal medya ve reklam işlerini tek bir ekipten yürüttüğümüz için birden fazla tedarikçiyle uğraşmanız gerekmiyor."
+  ],
+  "economy": {
+    "heading": "Liman, verimli ovalar ve büyüyen bir sanayi",
+    "text": "Samsun Limanı, Karadeniz'e kıyısı olan ülkelerle ticarette uzun süredir önemli bir rol oynuyor; limana bağlı nakliye, gümrük ve depolama firmaları şehrin iş hayatının bir parçası. Bafra ve Çarşamba ovaları ise ilin tarım gücünü oluşturuyor: sebze ve çeltik bu ovalardan çıkıyor, ilin doğusundaki Terme ve Salıpazarı gibi ilçelerde fındık da yetiştiriliyor. Sanayide tıbbi cihaz üretimi son yıllarda Samsun'u öne çıkaran alanlardan biri hâline geldi; makine, gıda işleme ve yapı malzemesi üreticileri de organize sanayi bölgelerinde faaliyet gösteriyor. Ondokuz Mayıs Üniversitesi ve Samsun Üniversitesi, Atakum'un sahil şeridindeki konut ve hizmet sektörünü canlandırıyor. Atatürk'ün 19 Mayıs 1919'da Samsun'a çıkışıyla özdeşleşen şehir, Bandırma Gemisi Müzesi gibi noktalarıyla yerli ziyaretçi de ağırlıyor; Bafra pidesi ve nokul da sofra kültürünün bilinen ürünleri."
+  },
+  "needs": [
+    {
+      "heading": "Toptancı ve bayiler için ürün listesi ve sipariş kanalı",
+      "text": "Çevre illerdeki perakendeci müşterileriniz için ürün kataloğu, marka listesi ve teslimat bölgelerinizi gösteren bir site, telefon trafiğini düzenler. İsterseniz bayilere özel giriş alanında fiyat listesi ve toplu sipariş formu da sunabiliriz; perakende müşteri ise yalnızca tanıtım sayfalarını görür."
+    },
+    {
+      "heading": "Tıbbi cihaz ve makine üreticileri için teknik içerik",
+      "text": "Medikal ürünlerde alıcılar belge, standart ve ürün özelliklerine çok dikkat eder. Ürün sayfalarını teknik çizim, kullanım alanı ve indirilebilir dokümanlarla destekliyor, yurt dışı pazarlar için İngilizce sürüm hazırlıyoruz. Reklam metinlerinde ise sağlık ürünlerine dair platform kurallarına uygun ifadeler kullanıyoruz."
+    },
+    {
+      "heading": "Atakum ve İlkadım'daki hizmet işletmeleri için randevu",
+      "text": "Diş klinikleri, güzellik salonları, spor merkezleri ve özel kurslar için online randevu ya da ön kayıt formu, öğrenci ve genç nüfusun yoğun olduğu bu ilçelerde müşteriyi kaçırmamanın kolay bir yolu. Instagram hesabınızla siteyi birbirine bağlamak da bu kitleye ulaşmanızı hızlandırır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Samsun'dan Orta Karadeniz geneline mal ve hizmet satan firmalar için ürün yelpazesini, teslimat bölgelerini ve bayi bilgilerini düzenli sunan kurumsal siteler kuruyoruz."
+    },
+    {
+      "slug": "facebook-reklamciligi",
+      "why": "Atakum'daki öğrenci ve genç nüfusa hitap eden kafe, kurs ve spor salonu gibi işletmeler için Instagram ve Facebook reklamlarını semt bazında hedefliyoruz."
+    },
+    {
+      "slug": "mobil-uygulama",
+      "why": "Çevre illerdeki bayilerinden düzenli sipariş alan dağıtım firmaları için sipariş ve cari takibini kolaylaştıran mobil uygulama ihtiyacını birlikte değerlendiriyoruz."
+    },
+    {
+      "slug": "kartvizit-tasarimi",
+      "why": "Sahada sürekli bayi ziyaret eden satış temsilcileri için firmanızın kimliğine uygun, QR kodla siteye ya da WhatsApp hattına yönlendiren kartvizitler tasarlıyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Samsun merkezde ve çevre illerde aynı anda görünmek",
+    "text": "Samsun'da yerel aramalar merkezde İlkadım, Atakum, Canik ve Tekkeköy adlarıyla, ilçelerde ise Bafra, Çarşamba, Terme ve Vezirköprü gibi adlarla yapılıyor. Google İşletme Profili'nizde mağaza ya da depo adresinizi doğru işaretleyin; çevre illere teslimat yapıyorsanız hizmet alanına Ordu, Amasya, Sinop ve Çorum'u ekleyin. Sitenizde her il için ayrı ve gerçekten bilgi veren bir teslimat sayfası açmak, “Ordu toptan gıda” gibi aramalarda karşılık bulmanızı sağlar; bu sayfalarda teslimat günlerinizi ve sipariş yöntemlerinizi açıkça yazmak gerekir. Sahil şeridindeki işletmeler için Atakum'un mahalle adlarını ve sahile yakınlığı içerikte belirtmek de yakın çevre aramalarında yarar sağlar."
+  },
+  "workingTogether": {
+    "heading": "Samsun'daki işletmenizle telefondan, ekrandan, yazışmadan",
+    "text": "Samsun'da temsilcimiz ya da ofisimiz yok; projeyi baştan sona uzaktan yürütüyoruz. Önce kısa bir telefon görüşmesiyle ihtiyacınızı dinliyor, ardından görüntülü bir toplantıda örnek siteler üzerinden beğendiğiniz ve beğenmediğiniz yapıları konuşuyoruz. Ürün listelerinizi Excel dosyası olarak, fotoğraflarınızı paylaşımlı klasörle alabiliyoruz. Yayın sonrasında ürün eklemek, kampanya duyurmak ya da fiyat güncellemek gibi işler için WhatsApp hattımız açık. İstanbul'a geldiğinizde Şişli'deki ofisimize de uğrayabilirsiniz."
+  },
+  "faqs": [
+    {
+      "q": "Çevre illere dağıtım yapan bir toptancıyız, bayi girişi nasıl çalışır?",
+      "a": "Bayileriniz kendilerine verilen kullanıcı adı ve şifreyle giriş yaparak size özel fiyatları, stok durumunu ve sipariş formunu görür. Herkese açık bölümde ise yalnızca ürün tanıtımı ve iletişim bilgileri yer alır. Bu yapıyı ürün sayınıza ve sipariş alışkanlıklarınıza göre ölçeklendiriyoruz."
+    },
+    {
+      "q": "Bafra'da sebze üreticisiyiz, sitemiz hangi alıcıya hitap etmeli?",
+      "a": "Çoğu üretici için hedef, hal komisyoncuları, market zincirleri ve toplu yemek firmalarıdır. Ürettiğiniz ürünler, hasat dönemleri, ambalaj seçenekleri ve sevkiyat imkânlarınızı anlatan sade bir site bu alıcıların aradığı bilgiyi verir."
+    },
+    {
+      "q": "Medikal ürünlerimiz için Google reklamı verebilir miyiz?",
+      "a": "Pek çok medikal ürün için reklam verilebilir, ancak bazı ürün grupları kısıtlamalara tabidir ve sertifika gerektirebilir. Kampanyayı kurmadan önce ürünlerinizin politika durumunu kontrol ediyor, uygun olanlar için kampanya planı çıkarıyoruz."
+    },
+    {
+      "q": "Rus ve Gürcü alıcılar için ayrı dil gerekir mi?",
+      "a": "Karadeniz ülkelerine satış yapıyor ya da yapmayı hedefliyorsanız Rusça sürüm, alıcının sizi ilk incelemesinde fark yaratabilir. Önce İngilizce ile başlayıp talep gördükçe yeni dil eklemek de mümkün."
+    }
+  ]
+}

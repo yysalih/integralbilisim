@@ -1,0 +1,74 @@
+{
+  "slug": "aydin",
+  "name": "Aydın",
+  "title": "Aydın'da İncir İhracatçısına, Otele ve Emlakçıya Web Sitesi",
+  "description": "Aydın'da kuru incir ve zeytinyağı ihracatçıları, Kuşadası ve Didim'in otelleri ile emlak ofisleri için çok dilli web sitesi ve sezonluk reklam.",
+  "h1": "Menderes ovasından Ege kıyısına Aydın işletmeleri internette",
+  "lead": "Aydın'da bir firma inciri Almanya'ya, bir diğeri Didim'deki daireyi İngiliz alıcıya satıyor. Müşterisi yabancı olan işletmelere, o müşterinin diliyle konuşan siteler kuruyoruz.",
+  "intro": [
+    "Aydın'ın en bilinen ürünü olan kuru incirin büyük bölümü yurt dışına gidiyor. Germencik, İncirliova ve Köşk çevresindeki bahçelerden toplanan incir, kurutma ve işleme tesislerinden geçip Avrupa'daki alıcılara ulaşıyor. Kıyıda ise Kuşadası ve Didim, hem yerli hem yabancı tatilcinin, bir kısmı da kalıcı olarak yerleşen yabancıların tercih ettiği yerler. Bu iki dünyanın ortak noktası, müşterinin büyük ihtimalle sizi Türkçe dışında bir dilde araması. Sitenizin bu aramaya cevap verebilmesi, Aydın'da dijital işin ilk şartı.",
+    "Aydın'da ofisimiz bulunmuyor. İntegral Bilişim olarak 2007'den beri İstanbul Şişli'deki tek ofisimizden çalışıyor, Aydınlı müşterilerimizle görüntülü görüşme, telefon ve WhatsApp üzerinden ilerliyoruz. Hasat ve turizm sezonunun yoğunluğunu bildiğimiz için toplantıları kısa tutuyor, onayları mümkün olduğunca yazılı ve hızlı alıyoruz."
+  ],
+  "economy": {
+    "heading": "İncir, zeytin, pamuk ve antik kentlerle örülü bir ekonomi",
+    "text": "Büyük Menderes Ovası, Aydın'ın tarım gücünün kalbi. İncirin yanı sıra zeytin, zeytinyağı ve pamuk ilin bilinen ürünleri arasında; Söke ve Nazilli gibi ilçeler bu ürünlerin ticaretinde ve işlenmesinde önemli merkezler. Germencik çevresindeki jeotermal enerji santralleri ve seralar da ilin ekonomisine farklı bir boyut katıyor. Turizmde Kuşadası, kruvaziyer limanı ve Efes'e yakınlığıyla yabancı ziyaretçinin uğrak yeri; Didim ise Apollon Tapınağı ve plajlarıyla, Güzelçamlı da Dilek Yarımadası Millî Parkı ile biliniyor. Karacasu'daki Afrodisias, Söke yakınındaki Priene ve Didim'e yakın Milet antik kentleri, kültür turizmini il geneline yayıyor. Bu tablo içinde emlak sektörü de kıyı ilçelerinde öne çıkan bir iş alanı; yabancı alıcıya konut satan ofisler için çok dilli ve güven veren bir site neredeyse zorunlu. Aydın Adnan Menderes Üniversitesi ise Efeler'deki hizmet sektörünü besliyor."
+  },
+  "needs": [
+    {
+      "heading": "Kuru incir ve zeytinyağı ihracatçıları için alıcı odaklı site",
+      "text": "Avrupalı bir gıda ithalatçısı ürün sınıflarınızı, boyutlandırma seçeneklerinizi, ambalaj türlerinizi, hasat dönemini ve gıda güvenliği belgelerinizi görmek ister. Bu bilgileri net başlıklar altında, Almanca ve İngilizce gibi hedef pazarınızın dillerinde sunuyoruz. Numune talep formu ve fuar takviminiz de bu sitenin doğal parçaları."
+    },
+    {
+      "heading": "Kuşadası ve Didim emlak ofisleri için portföy yönetimi",
+      "text": "Yabancı alıcıya konut satan emlak ofisleri için ilan ekleme ve düzenleme kolaylığı, filtrelenebilir portföy, harita üzerinde konum ve birden fazla dil desteği temel ihtiyaçlar. Tapu süreci, oturma izni gibi sık sorulan konuları anlatan rehber sayfalar da alıcının güvenini artırır; bu sayfaların içeriğini mevzuata uygun olarak sizin onayınızla hazırlıyoruz."
+    },
+    {
+      "heading": "Sezonluk turizm işletmeleri için zamanında reklam",
+      "text": "Kuşadası'ndaki bir otel ya da Didim'deki bir tekne turu firması için rezervasyonların büyük kısmı sezon öncesinde planlanır. Reklam kampanyalarını hedef ülkelerin tatil planlama dönemine göre başlatmak, yaz ortasında ise boş kalan tarihlere odaklanmak bütçeyi daha verimli kullanmanızı sağlar."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "İncir, zeytinyağı ve pamuk ihracatçıları ile yabancı alıcıya çalışan emlak ofisleri için Almanca, İngilizce ya da Rusça sürümleri olan kurumsal siteler tasarlıyoruz."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Kuşadası ve Didim'deki otel, tur ve emlak işletmeleri için kampanyaları hedef ülke ve dil bazında ayırıyor, sezon takvimine göre bütçeyi yönetiyoruz."
+    },
+    {
+      "slug": "logo-calismasi",
+      "why": "Dökme incir satışından kendi markalı ambalajına geçen üreticiler için raf ve ihracat ambalajında okunaklı duran logolar tasarlıyoruz."
+    },
+    {
+      "slug": "facebook-reklamciligi",
+      "why": "Kıyı ilçelerinde yaşayan yabancıların sosyal medya gruplarında aktif olduğunu düşünerek, emlak ve hizmet işletmeleri için dil ve ilgi alanına göre hedeflenmiş reklamlar kuruyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Efeler, Kuşadası, Didim ve Söke'de haritada doğru yerde durmak",
+    "text": "Aydın'da yerel arama, ilçeye göre değişen bir dil gerektiriyor. Efeler, Nazilli ve Söke'de hizmet işletmeleri için ilçe adı ve mahalle adları önemliyken, Kuşadası ve Didim'de aramaların bir kısmı İngilizce ya da Almanca yapılıyor. Google İşletme Profili'nizde işletme açıklamasını birden fazla dilde yazamasanız bile, sitenizin dil sürümlerini profile bağlamak ve yabancı dilde gelen yorumlara aynı dilde yanıt vermek görünürlüğünüzü destekler. Emlak ofisleri için Altınkum, Güzelçamlı ya da Davutlar gibi semt adlarını portföy sayfalarında doğal biçimde kullanmak, bölge adıyla yapılan aramalarda yer almanızı sağlar. Restoran ve kafeler için ise menüde İngilizce karşılıklar bulunması, turist ziyaretçinin karar vermesini kolaylaştırır."
+  },
+  "workingTogether": {
+    "heading": "Aydın'daki firmanızla dil, sezon ve mesafeyi birlikte yönetmek",
+    "text": "Aydın'a ekip göndermiyoruz; bütün süreci görüntülü görüşme, telefon ve yazışmayla yürütüyoruz. İlk konuşmada müşterilerinizin hangi ülkelerden geldiğini ve hangi dillerin gerektiğini netleştiriyoruz. Çeviriyi sizin çalıştığınız bir çevirmen yapabilir ya da profesyonel çeviri için yönlendirme yapabiliriz; sayfa yapısını ve teknik ayarları biz hazırlıyoruz. Tasarım taslaklarını bağlantıyla paylaşıyor, düzeltmeleri WhatsApp'tan topluyoruz. İstanbul'a yolunuz düşerse Şişli'deki ofisimizde de görüşebiliriz."
+  },
+  "faqs": [
+    {
+      "q": "İncir ihracatı yapıyoruz; sitemiz hangi dillerde olmalı?",
+      "a": "Mevcut ve hedef alıcılarınızın ülkesine bakmak gerekir. Avrupa'ya satış yapan firmalar için İngilizce ve Almanca sık tercih edilen dillerdir. Her dil sürümünü ayrı adres yapısıyla kurduğumuz için o ülkedeki alıcının aramalarında da karşılık bulabilirsiniz."
+    },
+    {
+      "q": "Didim'de yabancılara emlak satan bir ofis için hangi özellikler gerekli?",
+      "a": "Çok dilli ilan sayfaları, fiyat ve özellik filtreleri, harita üzerinde konum, WhatsApp ile hızlı iletişim butonu ve satın alma sürecini anlatan rehber sayfalar temel ihtiyaçlardır. İlanları kendiniz ekleyip güncelleyebileceğiniz bir yönetim paneli de kuruyoruz."
+    },
+    {
+      "q": "Kuşadası'ndaki otelimiz için reklama hangi aylarda başlamalıyız?",
+      "a": "Yabancı misafirler tatillerini genellikle aylar önceden planlar, yerli misafirler ise daha kısa süre önce karar verir. Bu nedenle yabancı pazarlar için kış sonu ve ilkbahar başı, yerli pazar için ise sezona yakın dönem kampanyaları planlamak yaygın bir yaklaşımdır."
+    },
+    {
+      "q": "Kendi zeytinyağı markamızı tescil ettirmemiz gerekir mi?",
+      "a": "Markalı ürünle rafa çıkmayı ya da ihracat yapmayı düşünüyorsanız marka adınızı ve logonuzu tescil ettirmeniz uzun vadede sizi korur. Başvurudan önce benzer markaların olup olmadığını araştırıyor, başvuru sürecini takip ediyoruz."
+    }
+  ]
+}

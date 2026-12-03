@@ -1,0 +1,75 @@
+{
+  "slug": "antalya",
+  "name": "Antalya",
+  "title": "Antalya Otel, Turizm ve Sera İşletmelerine Web Sitesi",
+  "description": "Antalya'da otel, acente, restoran ve seracılık işletmelerine çok dilli web sitesi, sezona göre planlanan reklam, sosyal medya ve e-ticaret hizmeti.",
+  "h1": "Antalya'da sezonu internetten karşılayın",
+  "lead": "Misafiriniz tatilini aylar önce, kendi dilinde ve telefonundan araştırıyor; Antalya'daki işletmenizin o aramada hazır olması için çalışıyoruz.",
+  "intro": [
+    "Antalya'da bir işletmenin takvimi diğer şehirlerden farklı işler. Otel, pansiyon, restoran, tekne turu ya da transfer firması için yılın büyük kısmının geliri birkaç ay içinde kazanılır; o aylarda sitenin çökmesi, rezervasyon formunun çalışmaması ya da reklamın geç açılması telafisi zor bir kayıptır. Öte yandan şehrin ikinci büyük ekonomisi olan seracılık ve narenciye, yılın tamamına yayılan ve çoğu zaman yurt dışına satış yapan bir sektördür. Bu ikili yapı, aynı il içinde birbirinden çok farklı dijital ihtiyaçlar doğurur.",
+    "Biz İstanbul Şişli'den, Antalya'daki işletmelerle tamamen uzaktan çalışıyoruz: görüntülü görüşme, telefon, WhatsApp ve e-posta. Çok dilli web sitesi, alan adı ve barındırma, Google Ads ve Meta reklamları, sosyal medya yönetimi, menü ve broşür tasarımı gibi işleri tek ekipte yürüttüğümüz için sezon hazırlığını tek bir plan üzerinden yapabiliyoruz."
+  ],
+  "economy": {
+    "heading": "Sahil şeridi ve sera ovası",
+    "text": "Konyaaltı ve Lara'dan başlayıp batıda Kemer, Kaş ve Kalkan'a, doğuda Belek, Side ve Alanya'ya uzanan sahil, Türkiye turizminin en yoğun bölgelerinden biridir. Belek golf sahalarıyla, Kaleiçi tarihi dokusuyla, Kaş dalış noktalarıyla ayrı birer kitleye hitap eder. Turizmin hemen yanında, Kumluca, Demre ve Finike çevresinde örtü altı sebzecilik ve narenciye üretimi güçlüdür; Finike portakalı bilinen bir üründür. Antalya Organize Sanayi Bölgesi ve Serbest Bölge, şehrin üretim ve dış ticaret tarafını tamamlar. Havalimanının uluslararası bağlantıları da hem turizmi hem de taze ürün ihracatını besler."
+  },
+  "needs": [
+    {
+      "heading": "Misafirin dilinde rezervasyon sayfası",
+      "text": "Antalya'ya gelen yabancı ziyaretçiler Almanca, Rusça, İngilizce ve diğer dillerde arama yapar. Sitenizin yalnızca menü başlıklarının değil, oda açıklamalarının, iptal koşullarının ve ulaşım bilgisinin de bu dillerde olması güven verir. Doğrudan rezervasyon ya da talep formu, platform komisyonlarını azaltmanın en somut yoludur. Ödeme ve iptal politikasını açık yazmak, özellikle ilk kez gelecek misafirin tereddüdünü giderir; transfer ve havalimanı ulaşımı hakkında kısa bir bölüm de sık gelen soruları azaltır."
+    },
+    {
+      "heading": "Sezona göre açılıp kapanan reklam planı",
+      "text": "Yaz sezonu için tatil planlaması kışın, hatta bir önceki sonbaharda başlar. Erken rezervasyon dönemine yönelik kampanyalar, sezon içinde son dakika fırsatları ve kış aylarında kongre, golf ya da sağlık turizmi gibi alternatif kitleler için ayrı reklam grupları kurmak bütçeyi boşa harcamadan yıl boyunca talep toplamanızı sağlar. Reklam metinlerinde ve açılış sayfalarında aynı dili kullanmak, örneğin Almanca reklamdan Almanca sayfaya gelinmesi, dönüşümü belirgin biçimde etkiler."
+    },
+    {
+      "heading": "Seracılık ve tarım ihracatında kurumsal görünüm",
+      "text": "Kumluca'da ya da Aksu'da sebze üreten, paketleyen veya ihraç eden bir firma için web sitesi yurt dışındaki alıcının ilk kontrol noktasıdır. Ürün takvimi, ambalaj tipleri, sertifikalar ve lojistik bilgisi düzenli biçimde sunulursa, alıcı numune istemeden önce firmanızı ciddiye alır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Otel ve acenteler için çok dilli, mobilde hızlı açılan, fotoğraf ağırlıklı ve rezervasyon talebini kolaylaştıran sayfalar kuruyoruz."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Antalya'nın sezonluk talebine göre bütçeyi aylara dağıtıyor, yurt dışı hedeflemeyi dil ve ülke bazında ayrı kampanyalarla yönetiyoruz."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Restoran, beach club ve tekne turu gibi görselliğin satış yaptığı işletmeler için sezon boyunca düzenli paylaşım ve hikâye planı hazırlıyoruz. Kısa videolar ve misafir paylaşımları, Antalya'daki işletmeler için en doğal içerik kaynağıdır."
+    },
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Otel içi tanıtım broşürleri, çok dilli restoran menüleri ve tarım ihracatçıları için ürün katalogları tasarlıyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Bölge adı, yabancı dil profili ve güncel fotoğraf",
+    "text": "Turistler genellikle şehir adı yerine bölge adıyla arar: Lara, Konyaaltı, Kaleiçi, Belek ya da Side gibi. Google İşletme Profili'nizde bulunduğunuz bölgeyi açıklamada belirtin, yabancı dilde de kısa bir tanıtım ekleyin ve fotoğrafları her sezon başında yenileyin. Yorumlara misafirin yazdığı dilde yanıt vermek, profilinizi ziyaret eden diğer yabancı kullanıcılar için de güçlü bir işarettir. Sitenizde havalimanına ve önemli noktalara uzaklığı kesin rakam yerine tarif olarak vermek, yanıltıcı bilgi riskini ortadan kaldırır."
+  },
+  "workingTogether": {
+    "heading": "Antalya'daki işletmelerle çalışma takvimimiz",
+    "text": "Antalya'da ofisimiz bulunmuyor; her şeyi uzaktan, çevrim içi yürütüyoruz. Turizm işletmeleriyle yoğun çalışmayı sezon dışına, yani kış aylarına planlıyoruz: tasarım, yabancı dil içerikleri ve reklam kurulumları o dönemde tamamlanıyor. Sezon içinde ise sizden en az zaman isteyen işlere odaklanıyoruz: fiyat ve müsaitlik güncellemeleri, kampanya ayarları ve sosyal medya paylaşımları. Tarım ve ihracat firmalarıyla ise hasat takvimini göz önünde tutarak ilerliyoruz. İletişimi sizin için en pratik kanaldan, çoğu zaman WhatsApp üzerinden sürdürüyor, acil durumlarda telefonla hızlıca ulaşılabilir oluyoruz. Yaptığımız her değişikliği kısa notlarla size bildiriyoruz."
+  },
+  "districtsIntro": "Antalya'nın ilçeleri iki farklı dünyaya bölünür: bir tarafta sahil boyunca uzanan, turizmle yaşayan ilçeler, diğer tarafta seracılık, narenciye ve hayvancılıkla geçinen iç ve batı ilçeleri. Merkez ilçeler ise ikisinin arasında ticaret, hizmet ve konut ekonomisini taşır. İlçe sayfalarında her bölgenin kendine özgü sezonunu ve müşteri profilini dikkate alarak öneriler sunduk.",
+  "faqs": [
+    {
+      "q": "Otel sitemizin hangi dillerde olması gerekiyor?",
+      "a": "Bu, misafirlerinizin büyük kısmının hangi ülkelerden geldiğine bağlı. Rezervasyon kayıtlarınıza bakarak en çok gelen iki üç dili seçmenizi, her dili özenle çevrilmiş metinlerle yayınlamanızı öneriyoruz."
+    },
+    {
+      "q": "Kış aylarında reklamı tamamen kapatmalı mıyız?",
+      "a": "Kapatmak yerine küçültmek daha doğru olabilir. Erken rezervasyon aramaları kışın başlar; ayrıca kongre, golf ya da uzun konaklama gibi kış kitleleri varsa onlara yönelik ayrı kampanyalar yıl boyunca gelir sağlayabilir."
+    },
+    {
+      "q": "Seradan ürün ihraç ediyoruz; sitemizde fiyat vermeli miyiz?",
+      "a": "Taze üründe fiyat dönemsel değiştiği için sabit fiyat yerine ürün takvimi, ambalaj seçenekleri ve teklif formu sunmak daha sağlıklıdır. Alıcı bu bilgilerle ciddi bir talep gönderebilir. Gerekirse belirli alıcılara özel, şifreli bir fiyat listesi sayfası da hazırlanabilir."
+    },
+    {
+      "q": "Antalya'ya gelip otelimizin fotoğraflarını çekebilir misiniz?",
+      "a": "Antalya'da ekibimiz yok ve yerinde çekim yapmıyoruz. Profesyonel fotoğrafları yerel bir fotoğrafçıyla çektirmenizi, hangi kareleri ve açıları istediğimizi içeren bir çekim listesini ise bizim hazırlamamızı öneriyoruz."
+    }
+  ]
+}

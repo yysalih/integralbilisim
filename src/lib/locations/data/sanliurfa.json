@@ -1,0 +1,74 @@
+{
+  "slug": "sanliurfa",
+  "name": "Şanlıurfa",
+  "title": "Şanlıurfa'da Tarım ve İnanç Turizmine Dijital Hizmet",
+  "description": "Harran Ovası'nın üreticileri, isot ve fıstık işleyenler, Balıklıgöl ve Göbeklitepe çevresindeki otel ve restoranlar için web sitesi ve reklam desteği.",
+  "h1": "Harran Ovası'ndan Göbeklitepe'ye, Urfa işletmeleri internette",
+  "lead": "Şanlıurfa'da biri topraktan, diğeri tarihten beslenen iki ekonomi var; ikisinin de müşterisi artık ilk adımı ekranda atıyor.",
+  "intro": [
+    "Şanlıurfa'yı ziyaret eden biri genellikle iki şeyi hatırlar: Balıklıgöl'ün çevresindeki kalabalık ve sofradaki isotlu yemekler. Bu iki hatıra, şehrin ekonomisini de iyi özetler. GAP ile sulamaya açılan Harran Ovası pamuk, mısır ve buğday üretiminde ülkenin önemli bölgelerinden biri hâline gelmiş; isot ve Antep fıstığı gibi ürünler ise şehrin adıyla anılır olmuştur. Öte yanda Göbeklitepe'nin dünya çapında tanınması, zaten güçlü olan inanç turizmine arkeoloji meraklılarını da eklemiştir.",
+    "İntegral Bilişim olarak İstanbul Şişli'den Şanlıurfa'daki işletmelerle uzaktan çalışıyoruz; görüşmeler görüntülü ya da telefonla, dosya paylaşımı WhatsApp ve e-postayla yürüyor. Yöresel ürün satan bir üreticinin e-ticaret mağazasını, bir otelin çok dilli tanıtım sitesini, bir restoranın menü tasarımını ya da bir tarım firmasının kurumsal kimliğini aynı ekipte, birbiriyle uyumlu biçimde hazırlıyoruz."
+  ],
+  "economy": {
+    "heading": "Su gelen ova ve taş tepeler",
+    "text": "Atatürk Barajı ve Şanlıurfa tünellerinden gelen suyla Harran Ovası'nda sulu tarım yaygınlaşmış, pamuk ilin en belirgin ürünlerinden biri olmuştur. Pamuğun yanında mısır, buğday, mercimek ve Antep fıstığı yetiştirilir; çırçır tesisleri, un fabrikaları ve gıda işleme işletmeleri bu üretimin etrafında gelişmiştir. Şanlıurfa Organize Sanayi Bölgesi tekstil ve gıda ağırlıklı üretime ev sahipliği yapar. Turizm tarafında Balıklıgöl ve Hz. İbrahim'in doğduğuna inanılan mağara yılın her döneminde ziyaretçi çeker. UNESCO Dünya Mirası listesine giren Göbeklitepe ve çevresindeki Karahantepe gibi Taş Tepeler kazıları, Harran'ın kümbet evleri ve siyah gülüyle bilinen Halfeti ise şehre kültür ve doğa turizmi açısından ayrı bir derinlik katar."
+  },
+  "needs": [
+    {
+      "heading": "Yöresel ürünü kendi markasıyla satmak",
+      "text": "İsot, pul biber, Antep fıstığı, kuru patlıcan ya da Urfa'ya özgü baharatlar internette yoğun talep gören ürünlerdir. Ancak bu pazarda tüketici kaliteyi ancak markaya güvenerek ayırt edebilir. Ürünün nereden geldiğini anlatan bir hikâye, temiz bir ambalaj tasarımı ve kargoya dayanıklı paketlemeyle birlikte kurulan bir e-ticaret sitesi, aracıya bağımlı kalmadan doğrudan tüketiciye satış yapmanın yoludur."
+    },
+    {
+      "heading": "İnanç ve kültür turizminde farklı ziyaretçiye farklı sayfa",
+      "text": "Balıklıgöl'ü ziyarete gelen bir aile ile Göbeklitepe'yi görmek için yola çıkan bir arkeoloji meraklısı aynı şeyi aramaz. Otel ve tur işletmeleri için ziyaretçi tipine göre ayrılmış sayfalar, yakın noktalar hakkında tarif niteliğinde bilgiler ve Türkçenin yanında İngilizce ile Arapça sayfalar, doğru misafirin doğrudan size ulaşmasını kolaylaştırır."
+    },
+    {
+      "heading": "Tarım işletmelerinde kurumsal güven",
+      "text": "Çırçır, tohum, gübre ya da tarım makinesi bayiliği yapan Şanlıurfa firmalarının müşterileri çiftçiler, kooperatifler ve diğer illerdeki tüccarlardır. Bu müşteriler firmayı genellikle bir tavsiye üzerine duyar ve doğrulamak için internete bakar. Ürünlerin, iletişim kişilerinin ve depo ya da tesis konumunun açıkça yer aldığı sade bir site, telefonla gelen ilk aramanın daha bilgili yapılmasını sağlar. Hasat döneminde değişen çalışma saatlerini de sitede ve harita kaydında güncel tutmak gerekir."
+    }
+  ],
+  "services": [
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "İsot, fıstık ve baharat gibi Şanlıurfa ürünlerini satan üreticiler için gramaj seçenekli ürün sayfaları ve kargo entegrasyonu olan bir mağaza kuruyoruz."
+    },
+    {
+      "slug": "logo-calismasi",
+      "why": "Ürününü dökme olarak satmak yerine kendi adıyla paketlemek isteyen işletmeler için ambalajda ve mağazada iyi görünen bir logo tasarlıyoruz."
+    },
+    {
+      "slug": "web-tasarim",
+      "why": "Balıklıgöl çevresindeki ve Göbeklitepe güzergâhındaki otel ve tur işletmeleri için çok dilli, fotoğraf ağırlıklı tanıtım siteleri hazırlıyoruz."
+    },
+    {
+      "slug": "facebook-reklamciligi",
+      "why": "Yöresel ürünlerin bayram ve kış dönemindeki talebini Instagram ve Facebook kampanyalarıyla büyükşehirlerdeki tüketiciye ulaştırıyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Haritada Balıklıgöl'e, Göbeklitepe yoluna yakın görünmek",
+    "text": "Şehre gelen ziyaretçi konaklama ve yemek için büyük ölçüde haritaya güvenir. Google İşletme Profili'nizde Balıklıgöl, Haleplibahçe ya da Göbeklitepe gibi bilinen noktalara yakınlığınızı açıklamada belirtin, ama kesin mesafe yerine tarif kullanın. Restoranlar için menüyü ve sıra gecesi gibi özel etkinlikleri profile eklemek, fotoğrafları düzenli yenilemek ve yorumlara yanıt vermek öne çıkmanıza yardım eder. Yöresel ürün satıyorsanız e-ticaret sitenizde ürün açıklamalarına \"Urfa isotu\" ya da \"Şanlıurfa fıstığı\" gibi tüketicinin gerçekten aradığı ifadeleri doğal biçimde yerleştirin."
+  },
+  "workingTogether": {
+    "heading": "Şanlıurfa'daki işletmenizle uzaktan çalışma",
+    "text": "Şanlıurfa'da ofisimiz ya da temsilcimiz bulunmuyor; tüm işleri İstanbul'dan, çevrim içi yürütüyoruz. Görüntülü görüşme, telefon ve WhatsApp, ihtiyaçları konuşmak ve taslakları birlikte incelemek için yeterli oluyor. Ürün fotoğraflarını ya da otel görsellerini sizin çektirdiğiniz kareler üzerinden kullanıyor, gerektiğinde hangi açılardan çekim yapılacağına dair bir liste hazırlıyoruz. Bayram ve hasat dönemleri gibi yoğun zamanları baştan konuşarak teslim tarihlerini gerçekçi planlıyoruz."
+  },
+  "faqs": [
+    {
+      "q": "İsot ve fıstık satışı için hangi platformda mağaza açmalıyız?",
+      "a": "Pazar yerleri hızlı başlangıç sağlar ama komisyon ve rekabet yüksektir. Kendi alan adınızla açılan bir e-ticaret sitesi ise müşteriyi size bağlar ve tekrar siparişi kolaylaştırır. Birçok üretici ikisini birlikte kullanıyor; biz kendi sitenizi kurarken pazar yeri ürün bilgilerinizle uyumlu kalmasına da dikkat ediyoruz."
+    },
+    {
+      "q": "Göbeklitepe'yi gezmeye gelen turistlere nasıl ulaşabiliriz?",
+      "a": "Bu ziyaretçiler genellikle yola çıkmadan önce konaklama ve tur araştırması yapar. İngilizce ve Arapça sayfalar, tur programını anlatan net içerikler ve arama reklamlarında bölgeye özgü ifadeler kullanmak, bu kitleye ulaşmanın somut yollarıdır."
+    },
+    {
+      "q": "Çırçır işletmemiz için web sitesi gerçekten gerekli mi?",
+      "a": "Müşterileriniz sizi tavsiyeyle duysa bile firmanın gerçek olduğunu ve nerede bulunduğunu internetten kontrol eder. Birkaç sayfadan oluşan sade bir kurumsal site ve kurumsal e-posta adresi, tüccarlarla yapılan yazışmalarda da ciddiyet katar."
+    },
+    {
+      "q": "Restoranımızın menüsünü yabancı dilde de hazırlayabilir misiniz?",
+      "a": "Evet. Menüyü Türkçe, İngilizce ve Arapça gibi dillerde tasarlayıp hem baskıya hem de QR kodla açılabilecek çevrim içi bir sayfaya uygun hâle getiriyoruz. Fiyat değiştiğinde çevrim içi menüyü baskıyı yenilemeden güncelleyebilirsiniz."
+    }
+  ]
+}

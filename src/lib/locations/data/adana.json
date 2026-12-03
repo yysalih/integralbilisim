@@ -1,0 +1,74 @@
+{
+  "slug": "adana",
+  "name": "Adana",
+  "title": "Adana'da Tarım, Gıda ve Tekstil Firmalarına Dijital Destek",
+  "description": "Çukurova'nın pamuk, narenciye ve gıda üreticileri, Adana'nın tekstil firmaları ve kebapçıları için web sitesi, e-ticaret, reklam ve kurumsal kimlik.",
+  "h1": "Çukurova'nın bereketini internete taşıyan işler",
+  "lead": "Tarladan çıkan pamuğun iplik, portakalın ihraç kolisi, kebabın da şehrin markası olduğu Adana'da her işletmenin dijital ihtiyacı başka.",
+  "intro": [
+    "Adana'nın ekonomisini anlamak için önce Çukurova'ya bakmak gerekir. Seyhan ve Ceyhan nehirlerinin beslediği verimli ova, yüzyıllardır pamuk, narenciye, mısır ve sebze üretir. Bu tarım tabanı şehirde güçlü bir işleme sanayisi doğurmuş, pamuktan iplik ve kumaşa, meyveden meyve suyuna uzanan bir zincir kurulmuştur. Bugün bir Adanalı firmanın müşterisi çoğunlukla başka bir şehirde ya da başka bir ülkededir ve bu müşteri firmayı ilk kez internette görür.",
+    "İntegral Bilişim, İstanbul Şişli'den Adana'daki işletmelerle tamamen uzaktan çalışır; görüşmeler görüntülü, yazışmalar WhatsApp ve e-posta üzerinden yürür. Kurumsal web sitesi, e-ticaret mağazası, Google ve Meta reklamları, sosyal medya yönetimi, logo ve ambalaj tasarımı ile alan adı ve e-posta altyapısını tek elden sunuyoruz. Böylece ihracat kataloğunuz, ürün etiketiniz ve web sitenizin aynı kurumsal dili konuşması kolaylaşır."
+  ],
+  "economy": {
+    "heading": "Pamuktan ipliğe, portakaldan koliye",
+    "text": "Adana Hacı Sabancı Organize Sanayi Bölgesi tekstil, gıda, plastik ve kimya gibi sektörlere ev sahipliği yapar; şehrin tekstil geleneği pamuk ipliği ve dokuma üzerine kuruludur. Çukurova'nın narenciyesi, özellikle portakal ve limon, paketlenip yurt içine ve yurt dışına gönderilir. Mısır, buğday ve karpuz da ovanın önemli ürünleridir. Ceyhan'daki enerji terminali ve limanlar bölgeyi lojistik açıdan da öne çıkarır. Perakende ve hizmet tarafında ise Adana kebabı şehrin en bilinen markasıdır; kebapçılar, şalgam üreticileri ve yöresel gıda işletmeleri bu kimlikten beslenir. Her nisan düzenlenen Uluslararası Portakal Çiçeği Karnavalı da şehrin narenciyeyle kurduğu bağın kültürel bir yansımasıdır."
+  },
+  "needs": [
+    {
+      "heading": "Gıda ve narenciye ihracatçıları için güven veren profil",
+      "text": "Taze meyve ya da işlenmiş gıda ihraç eden bir firma için yabancı alıcının ilk sorusu güvenilirliktir. Paketleme tesisinin fotoğrafları, ürün takvimi, ambalaj seçenekleri, sertifikalar ve iletişim kişileri açıkça verilmelidir. Bu bilgilerin İngilizce ve hedef pazarın diliyle sunulması, alıcının numune talebine geçmesini hızlandırır."
+    },
+    {
+      "heading": "Tekstil üreticisinde koleksiyon ve kapasite anlatımı",
+      "text": "İplik ya da kumaş üreten bir Adana firmasının alıcısı genellikle bir konfeksiyon atölyesi ya da markadır. Bu alıcı ürünün kompozisyonunu, gramajını, renk seçeneklerini ve numune sürecini bilmek ister. Kapasite gibi bilgileri kesin rakam vermeden de anlatmak mümkündür; önemli olan teklif talebinin kolayca gönderilebilmesidir."
+    },
+    {
+      "heading": "Kebapçı ve restoranlarda harita ile sipariş",
+      "text": "Adana'ya gelen ziyaretçi kebapçıyı genellikle haritada arar, yorumlara bakar ve oraya gider. Şehir içindeki müşteri ise paket sipariş için telefonu açar. Güncel menü, fotoğraflar, çalışma saatleri ve tek dokunuşla arama ya da WhatsApp sipariş bağlantısı, bu işletmeler için bir web sitesinden çok daha önce gelen önceliktir. Yoğun saatlerde telefonu açamayan işletmeler için sipariş formunu kısa tutmak ve teslimat yapılan mahalleleri açıkça listelemek de yanlış beklentileri önler."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Adana'daki gıda ve tekstil ihracatçıları için ürün takvimi, sertifika ve teklif formu içeren çok dilli kurumsal siteler tasarlıyoruz."
+    },
+    {
+      "slug": "kurumsal-kimlik",
+      "why": "Narenciye kolisinden meyve suyu etiketine, kamyon giydirmesinden teklif dosyasına kadar ürünün yolculuğu boyunca tutarlı bir marka görünümü kuruyoruz."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Kebapçı, tatlıcı ve kafeler gibi görselliği ve yerel sadakati yüksek işletmelerin hesaplarını düzenli paylaşım ve kampanya takvimiyle yönetiyoruz."
+    },
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Şalgam, pul biber, kurutulmuş meyve veya ev tekstili gibi kargoya uygun Adana ürünlerini satmak isteyen işletmeler için online mağaza kuruyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Seyhan mı, Çukurova mı: ilçenizi belirtin",
+    "text": "Adana'da yerel aramalar çoğu zaman ilçe ya da cadde adıyla yapılır; Seyhan, Çukurova, Yüreğir veya Sarıçam gibi. Google İşletme Profili'nde kategoriyi doğru seçin, örneğin kebap restoranı ile genel restoran arasındaki farkı önemseyin. Menünüzü profile ekleyin, fotoğrafları düzenli yenileyin ve özellikle hafta sonu yoğunluğunda yorumlara yanıt verin. Sanayi firmasıysanız organize sanayi bölgesi adını adres tarifine eklemek, lojistik ve tedarikçi firmaların sizi daha kolay bulmasını sağlar. Portakal Çiçeği Karnavalı gibi şehrin kalabalıklaştığı dönemlerden önce profil fotoğraflarını ve çalışma saatlerini kontrol etmek, ziyaretçi akınını karşılamaya hazır olmanızı sağlar."
+  },
+  "workingTogether": {
+    "heading": "Adana ile uzaktan nasıl ilerliyoruz",
+    "text": "Adana'da ofisimiz, şubemiz ya da temsilcimiz yok. İlk görüşmeyi görüntülü yaparak firmanızı, ürünlerinizi ve hedef kitlenizi tanıyoruz. Ardından site yapısını ve içerik ihtiyacını yazılı bir listeyle paylaşıyoruz. Fotoğraflar ve ürün bilgileri bize çevrim içi klasörle ulaşıyor; tasarımları ekran paylaşımıyla birlikte inceliyoruz. Hasat ya da ihracat sezonunun yoğun olduğu dönemleri baştan konuşup teslim takvimini ona göre ayarlıyoruz."
+  },
+  "faqs": [
+    {
+      "q": "Narenciye ihracatı yapıyoruz; sitemizde hangi bilgiler öne çıkmalı?",
+      "a": "Ürün çeşitleri ve hasat dönemleri, paketleme seçenekleri, sahip olduğunuz sertifikalar, tesis fotoğrafları ve teklif talep formu öne çıkmalı. Bu bilgilerin alıcının dilinde sunulması da güveni artırır. Sezon dışında da sitenin güncel görünmesi için hasat haberlerini kısa notlarla paylaşabilirsiniz."
+    },
+    {
+      "q": "Kebapçımız için web sitesi şart mı, yoksa Google profili yeterli mi?",
+      "a": "Başlangıç için iyi doldurulmuş bir Google İşletme Profili ve aktif bir sosyal medya hesabı çoğu zaman yeterlidir. Şube sayınız artıyor ya da online sipariş almak istiyorsanız, menü ve şube bilgilerini toplayan bir web sitesi ikinci adım olur."
+    },
+    {
+      "q": "Tekstil firmamızın kumaş koleksiyonunu online gösterebilir miyiz?",
+      "a": "Evet. Her kumaş için kompozisyon, gramaj, renk kartı ve numune talep butonu içeren bir koleksiyon sayfası kurabiliriz. Fiyat bilgisini herkese açık göstermek istemezseniz yalnızca teklif üzerinden ilerleyebilirsiniz."
+    },
+    {
+      "q": "Ürün ambalajımızın tasarımını da yapıyor musunuz?",
+      "a": "Etiket, koli ve broşür gibi grafik tasarım işlerini yapıyoruz. Baskı ve üretim için matbaanızın istediği teknik ölçülere uygun dosyaları hazırlıyor, gerekirse ambalaj tasarımını logo ve kurumsal kimlik çalışmasıyla birlikte ele alıyoruz."
+    }
+  ]
+}

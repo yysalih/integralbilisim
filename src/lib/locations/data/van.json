@@ -1,0 +1,74 @@
+{
+  "slug": "van",
+  "name": "Van",
+  "title": "Van'da Kahvaltı, Turizm ve Ticaret İçin Dijital Tanıtım",
+  "description": "Van'ın kahvaltı salonları, göl kıyısı otelleri, İran ile ticaret yapan firmaları ve şehir esnafı için web sitesi, çok dilli içerik ve sosyal medya.",
+  "h1": "Van Gölü kıyısındaki işletmeler için internette görünür olmak",
+  "lead": "Van'a gelen ziyaretçi kahvaltıyı, Akdamar'ı ve göl manzarasını çoğu zaman yola çıkmadan telefonundan araştırıyor. Bu araştırmanın sonunda sizin adınızın çıkmasını sağlıyoruz.",
+  "intro": [
+    "Van kahvaltısı artık şehrin sınırlarını aşan bir marka. Otlu peynir, murtuğa, kavut ve cacıktan oluşan bu sofrayı Van'da yerinde deneyimlemek isteyen yerli turistlerin sayısı arttıkça, kahvaltı salonları, oteller ve tur firmaları için internetteki görünürlük de belirleyici hâle geldi. Öte yandan İran sınırına yakınlığı, Van'ı alışveriş için gelen İranlı ziyaretçiler ve sınır ticareti yapan firmalar için de önemli bir merkez yapıyor. Aynı şehirde hem Türkçe hem Farsça arama yapan bir müşteri kitlesi olduğunu unutmamak gerekiyor.",
+    "Uzaktan çalışıyoruz: İntegral Bilişim'in tek ofisi İstanbul Şişli'de ve Van'da şubemiz ya da temsilcimiz yok. 2007'den bu yana farklı şehirlerdeki işletmelerle yürüttüğümüz gibi, Vanlı müşterilerimizle de görüntülü görüşme, telefon ve WhatsApp üzerinden ilerliyoruz. Kış aylarında yollar zorlaştığında bile iletişimimiz aynı hızda sürüyor."
+  ],
+  "economy": {
+    "heading": "Göl, sınır ve sofra: Van'ın iş dünyasını şekillendirenler",
+    "text": "Van'ın ekonomisinde üç unsur öne çıkıyor. İlki turizm: Van Gölü, Akdamar Adası'ndaki kilise, Van Kalesi ve Muradiye Şelalesi yerli ziyaretçiyi çekiyor; Ferit Melen Havalimanı bu trafiğin kapısı. Kahvaltı kültürü ise kendi başına bir sektör yarattı; Van kedisi de şehrin bilinen simgelerinden. İkincisi sınır ticareti: Kapıköy Gümrük Kapısı üzerinden İran'la yapılan ticaret, lojistik, toptan satış ve döviz işlemleriyle ilgili pek çok firmaya iş sağlıyor; özellikle Nevruz döneminde İranlı ziyaretçilerin şehirdeki alışverişi canlandırdığı biliniyor. Üçüncüsü hayvancılık ve tarım: geniş meralarda yapılan küçükbaş hayvancılık, otlu peynir ve diğer süt ürünlerinin hammaddesini sağlıyor; göldeki inci kefali de bölgeye özgü bir tür. Van Yüzüncü Yıl Üniversitesi ise Tuşba ve İpekyolu ilçelerinde hizmet sektörünü besleyen önemli bir kurum."
+  },
+  "needs": [
+    {
+      "heading": "Kahvaltı salonu ve restoranlar için menü ve yol tarifi",
+      "text": "Kahvaltı için Van'a gelen kişi çoğunlukla bir öneri listesi ya da harita üzerinden seçim yapar. Sofranızdaki ürünleri tanıtan fotoğraflı bir menü sayfası, çalışma saatleri, rezervasyon telefonu ve yol tarifi içeren mobil uyumlu bir site, Instagram hesabınızla birlikte bu seçimde öne çıkmanızı sağlar. Grup rezervasyonu alan işletmeler için ayrı bir talep formu da faydalı olur."
+    },
+    {
+      "heading": "İranlı alıcılar için Farsça içerik",
+      "text": "İran'dan gelen alıcılara ya da İranlı ticari ortaklara hitap eden mağazalar, toptancılar ve oteller için Farsça sayfalar ciddi bir fark yaratabilir. Farsça sağdan sola yazılan bir dil olduğu için sayfa düzenini buna göre kuruyor, çeviri metninin anadili Farsça olan biri tarafından kontrol edilmesini öneriyoruz."
+    },
+    {
+      "heading": "Otlu peynir ve yöresel ürünleri şehir dışına göndermek",
+      "text": "Van'dan ayrılan ziyaretçiler ve gurbetteki Vanlılar, otlu peyniri ve diğer yöresel ürünleri yeniden sipariş etmek istiyor. Soğuk zincire uygun paketleme, gönderim günlerinin sınırlanması ve kargo bölgelerine göre ücretlendirme içeren bir online mağaza, bu talebi düzenli satışa dönüştürür."
+    }
+  ],
+  "services": [
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Van kahvaltısı ve göl manzarası görsel olarak çok güçlü; kahvaltı salonları ve oteller için düzenli paylaşım planı ve yorum yönetimi doğrudan müşteri getiriyor."
+    },
+    {
+      "slug": "web-tasarim",
+      "why": "Sınır ticareti yapan firmalar ve İranlı misafir ağırlayan oteller için Türkçe, İngilizce ve Farsça sürümleri olan, sağdan sola yazımı doğru destekleyen siteler tasarlıyoruz."
+    },
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Otlu peynir, bal ve kurutulmuş otlar gibi Van ürünlerini Türkiye geneline satmak isteyen üreticilere kargo kurallarına uygun bir mağaza kuruyoruz."
+    },
+    {
+      "slug": "grafik-tasarim",
+      "why": "Kahvaltı salonlarının menü kartlarından otellerin tanıtım görsellerine kadar, Van'ın renklerini taşıyan basılı ve dijital tasarımlar hazırlıyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "İpekyolu, Tuşba ve Edremit adıyla aranırken bulunmak",
+    "text": "Van'da yerel aramalar şehir merkezi için İpekyolu ve Tuşba, göl kıyısındaki yerleşim için Edremit ilçe adlarıyla yapılıyor; turistik aramalarda ise Akdamar, Gevaş ve Van Kalesi gibi yer adları öne çıkıyor. Google İşletme Profili'nizde kategoriyi doğru seçmek, kahvaltı salonuysanız menüyü ve fotoğrafları düzenli eklemek, misafirlerinizden yorum istemek temel adımlar. Kahvaltı Sokağı gibi herkesin bildiği bir yerdeyseniz bunu açıklamada belirtmek, ziyaretçinin sizi bulmasını kolaylaştırır. Farsça arama yapan ziyaretçileri hedefliyorsanız profil açıklamasına kısa bir Farsça not eklemek ve Farsça yorumlara aynı dilde yanıt vermek de güven verir. Reklam tarafında ise turizm sezonunu ve Nevruz gibi dönemleri önceden planlamak bütçenizi verimli kullanmanıza yardım eder."
+  },
+  "workingTogether": {
+    "heading": "Van'daki işletmenizle mesafeye rağmen yakın çalışmak",
+    "text": "Van'a ekip göndermiyoruz; tüm süreci uzaktan yürütüyoruz. İlk görüşmede işletmenizi ve müşterilerinizi dinliyor, sitenin hangi dillerde olacağına birlikte karar veriyoruz. Fotoğraflarınızı WhatsApp ile, metinlerinizi sesli mesaj ya da yazılı olarak iletebiliyorsunuz; biz bunları düzenleyip sayfalara dönüştürüyoruz. Taslağı bir bağlantı üzerinden telefonunuzdan inceleyip onaylıyorsunuz. İstanbul'a gelmeniz gerekirse Şişli'deki ofisimizde yüz yüze görüşmek de mümkün."
+  },
+  "faqs": [
+    {
+      "q": "Kahvaltı salonumuz için web sitesi mi yoksa Instagram mı daha önemli?",
+      "a": "İkisi farklı işler görür. Instagram ilgi uyandırır, web sitesi ve Google haritası ise karar anında adres, saat ve telefon bilgisini verir. Küçük bir işletme için sade bir site, düzenli bir Instagram hesabı ve güncel bir Google kaydı birlikte en dengeli yapıdır."
+    },
+    {
+      "q": "Farsça site kurmak ne kadar zahmetli?",
+      "a": "Teknik olarak sağdan sola yazım desteği ve doğru yazı tipi seçimi gerekiyor; bunu biz hallediyoruz. Asıl önemli olan çevirinin doğal olması. Çeviriyi sizin güvendiğiniz bir kişiye yaptırabilir ya da profesyonel bir çevirmenle çalışmanızı öneririz."
+    },
+    {
+      "q": "Akdamar ve göl turları düzenleyen bir firmayız, nasıl görünür oluruz?",
+      "a": "Her tur için ayrı bir sayfa, tur programı, kalkış noktası, fiyat bilgisi ve iletişim yolu temel unsurlar. Bu sayfaları “Akdamar turu” ya da “Van Gölü tekne turu” gibi ifadelerle doğal biçimde başlıklandırmak ve fotoğraflarla desteklemek arama sonuçlarında karşılık bulur."
+    },
+    {
+      "q": "Otlu peynir kargoyla güvenle gönderilebilir mi?",
+      "a": "Paketleme yönteminiz ve kargo firmanızın koşulları bunu belirler. Site tarafında sıcak dönemlerde gönderim günlerini sınırlayabilir, uzak bölgeler için ek bilgi notu gösterebiliriz. Böylece müşteri sipariş verirken ne zaman teslim alacağını önceden bilir."
+    }
+  ]
+}

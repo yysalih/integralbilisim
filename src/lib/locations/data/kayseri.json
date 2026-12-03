@@ -1,0 +1,74 @@
+{
+  "slug": "kayseri",
+  "name": "Kayseri",
+  "title": "Kayseri Mobilya ve Sanayi Firmalarına Web ve E-Ticaret",
+  "description": "Kayseri'nin mobilya üreticileri, OSB firmaları, pastırmacıları ve çarşı esnafı için hesabı kitabı yapılmış web sitesi, e-ticaret ve reklam yönetimi.",
+  "h1": "Ticareti ciddiye alan Kayseri için ölçülebilir web projeleri",
+  "lead": "Kayserili tüccar her kuruşun nereye gittiğini bilmek ister. Biz de sitenin, reklamın ve sosyal medyanın size ne getirdiğini rakamla görebileceğiniz bir düzen kuruyoruz.",
+  "intro": [
+    "Kayseri'nin ticaret geleneği Türkiye'de neredeyse bir deyim hâline gelmiştir. Kapalıçarşı ve bedestenden bugünün organize sanayi bölgesine uzanan bu çizgi, şehirdeki iş insanlarının dijital yatırıma da aynı soğukkanlılıkla baktığını gösterir: “Bu site bana kaç müşteri getirecek?” Bu soruyu haklı buluyoruz. Yaptığımız her işte form gönderimlerini, telefon tıklamalarını ve satışları ölçülebilir hâle getiriyor, kararınızı tahmine değil veriye dayandırmanızı sağlıyoruz.",
+    "Ekibimiz İstanbul'da, Şişli Esentepe'deki ofiste çalışıyor; 2007'de kurulduk ve Kayseri'de şubemiz yok. Kayserili firmalarla görüntülü görüşme, telefon ve WhatsApp üzerinden çalışıyoruz. Teklifi, kapsamı ve takvimi baştan yazılı olarak paylaşıyor, sürecin her adımında neyin bittiğini ve neyin kaldığını açıkça gösteriyoruz."
+  ],
+  "economy": {
+    "heading": "Mobilyadan pastırmaya, Kayseri'nin üretim ve ticaret haritası",
+    "text": "Kayseri Organize Sanayi Bölgesi, Türkiye'nin büyük sanayi bölgelerinden biri ve mobilya, yatak, metal, makine ve tekstil gibi sektörlerde yoğun üretime ev sahipliği yapıyor. Özellikle mobilya ve yatak üretimi Kayseri adını ülke genelinde ve yurt dışında tanıtan alanların başında geliyor; bu üreticilerin çevresinde kumaş, sünger, ahşap ve aksesuar tedarikçileri de var. Şehrin bir de serbest bölgesi bulunuyor. Gıdada pastırma, sucuk ve mantı Kayseri ile özdeşleşmiş durumda; Bünyan'ın halı dokumacılığı da bilinen yerel değerlerden. Erciyes Kayak Merkezi kış turizmini, Kapadokya'ya yakınlık ise havalimanından geçen yolcu trafiğini canlı tutuyor. Erciyes Üniversitesi ve Abdullah Gül Üniversitesi de Melikgazi ile Kocasinan'daki hizmet sektörünü besleyen öğrenci kitlesini oluşturuyor. Bu çeşitlilik, Kayseri'de tek bir dijital reçetenin işlemediği anlamına geliyor: sanayicinin ihtiyacı bayi ve ihracat kanalı, çarşı esnafının ihtiyacı ise yakın çevrede bulunabilir olmak."
+  },
+  "needs": [
+    {
+      "heading": "Mobilya üreticileri için koleksiyon odaklı katalog siteleri",
+      "text": "Bayilerinize ve son kullanıcıya ürünlerinizi göstermenin en güçlü yolu, koleksiyonlara ayrılmış, ölçü ve renk seçeneklerini net veren, yüksek kaliteli fotoğraflarla desteklenmiş bir katalog sitesidir. Bayi bulucu harita ve bayilik başvuru formu eklemek, satış ağınızı genişletmek isteyen üreticiler için ayrıca işe yarar. Ürün sayfalarında kumaş ve renk seçeneklerini aynı sayfada değiştirilebilir hâle getirmek, müşterinin mağazaya gelmeden önce karar vermesine yardımcı olur."
+    },
+    {
+      "heading": "Pastırma ve sucuk gibi ürünleri online satmak",
+      "text": "Kayseri pastırmasını şehir dışından sipariş eden müşteri kitlesi geniş. Vakumlu paket seçenekleri, gramaj bazlı fiyatlandırma, kargo süresine göre gönderim günü ayarı ve bayram dönemleri için kampanya altyapısı içeren bir mağaza kuruyoruz. Kurumsal hediye siparişleri için toplu sipariş formu da eklenebilir. Ürün açıklamalarında çemenin içeriğini, kesim türünü ve saklama koşullarını yazmak, ilk kez sipariş veren müşterinin aklındaki soruları yanıtlar."
+    },
+    {
+      "heading": "Reklam bütçesinin karşılığını görmek",
+      "text": "Google Ads ve sosyal medya reklamlarında hangi kampanyanın satışa, hangisinin yalnızca tıklamaya dönüştüğünü ayırmak için dönüşüm takibini baştan kuruyoruz. Aylık raporlarda harcamanızı ve geri dönüşü sade bir dille özetliyoruz; düşük performanslı kampanyaları kapatmayı da biz öneriyoruz."
+    }
+  ],
+  "services": [
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Pastırma, sucuk ve mantı üreticileri ile doğrudan tüketiciye satış yapmak isteyen mobilya ve yatak firmaları için ödeme, kargo ve stok yönetimi kurulmuş mağazalar hazırlıyoruz."
+    },
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Bayi toplantılarında ve mobilya fuarlarında dağıtılan koleksiyon kataloglarını, web sitesindeki ürün düzeniyle birebir uyumlu olacak şekilde tasarlıyoruz."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Kayseri'nin hesap soran iş kültürüne uygun olarak kampanyaları dönüşüm takibiyle kuruyor, her ay harcamanın ne getirdiğini raporluyoruz."
+    },
+    {
+      "slug": "marka-tescil",
+      "why": "Kendi markasıyla mobilya ya da gıda ürünü satan firmaların marka adını ve logosunu tescil ettirmesi, bayilik ve ihracat görüşmelerinde elinizi güçlendirir."
+    }
+  ],
+  "localSeo": {
+    "heading": "Melikgazi, Kocasinan ve Talas aramalarında haritada yer almak",
+    "text": "Kayseri merkezde aramaların büyük kısmı Melikgazi, Kocasinan ve Talas ilçe adlarıyla ya da bilinen semtlerle yapılıyor. Mobilya mağazanız bir sanayi sitesinde ya da mobilyacıların yoğun olduğu bir caddede bulunuyorsa, Google İşletme Profili'nde mağaza fotoğraflarını düzenli yenilemek ve ürün kategorilerini profile eklemek, “yatak odası takımı Kayseri” gibi aramalarda görünmenize yardım eder. Pastırmacı ve şarküteriler için kapalı çarşı ya da merkez çarşıya yakınlığı içerikte belirtmek, şehre gelen ziyaretçinin “nereden pastırma alınır” sorusuna cevap verir. Erciyes'e yakın konaklama ve kayak kiralama işletmelerinde sezon açılışından önce profil bilgilerini güncellemek ve kar durumuyla ilgili paylaşımlar yapmak etkilidir."
+  },
+  "workingTogether": {
+    "heading": "Kayseri'deki firmanızla şeffaf ve uzaktan bir iş akışı",
+    "text": "Kayseri'ye ekip göndermiyoruz; görüşmeleri görüntülü olarak yapıyoruz. İlk toplantıda hedeflerinizi ve bütçenizi konuşuyor, ardından kapsamı, takvimi ve teslim edilecekleri maddeler hâlinde yazılı olarak gönderiyoruz. Ürün fotoğraflarınızı ve katalog dosyalarınızı e-posta ya da paylaşımlı bir klasör üzerinden alıyoruz. Geliştirme sırasında siteyi test adresinde canlı olarak görebiliyor, notlarınızı WhatsApp'tan iletebiliyorsunuz. İstanbul'da bir mobilya fuarına geldiğinizde Şişli'deki ofisimizde de buluşabiliriz."
+  },
+  "faqs": [
+    {
+      "q": "Mobilya firmamızın sitesinde fiyat göstermeli miyiz?",
+      "a": "Bayi ağıyla satış yapıyorsanız fiyatları gizleyip bayiye yönlendirmek, doğrudan tüketiciye satıyorsanız fiyat ve kampanya göstermek daha uygun olabilir. İki modeli birlikte yürüten firmalar için bayi girişli ayrı bir fiyat alanı da kurgulanabilir."
+    },
+    {
+      "q": "Pastırma kargoyla yaz aylarında da gönderilebilir mi?",
+      "a": "Bu kararı kargo firmanızın koşulları ve ürünün paketlenme biçimi belirler. Site tarafında sıcak aylarda gönderim günlerini sınırlamak, hafta sonuna kalan siparişleri pazartesiye ertelemek ve müşteriye bunu açıkça bildirmek mümkün."
+    },
+    {
+      "q": "Kayseri OSB'deki bir makine firması için İngilizce site şart mı?",
+      "a": "İhracat yapıyor ya da yapmayı planlıyorsanız evet. Yalnızca yurt içine satış yapıyorsanız önce Türkçe sitenizi sağlam kurmak, İngilizce sürümü ihracat hedefleriniz netleştiğinde eklemek de makul bir yol. Mevcut alıcılarınızın hangi ülkelerden geldiğine bakmak, ilk eklenecek dili seçmeyi kolaylaştırır."
+    },
+    {
+      "q": "Reklam harcamamızın ne getirdiğini nasıl göreceğiz?",
+      "a": "Form gönderimleri, telefon aramaları ve online satışlar için dönüşüm takibini kuruyoruz. Her ayın sonunda harcama, dönüşüm sayısı ve dönüşüm başına maliyeti içeren kısa bir rapor gönderiyor, bir sonraki ay için önerilerimizi paylaşıyoruz."
+    }
+  ]
+}

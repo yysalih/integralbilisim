@@ -1,0 +1,74 @@
+{
+  "slug": "manisa",
+  "name": "Manisa",
+  "title": "Manisa OSB Tedarikçileri ve Üreticilere Web Tasarım",
+  "description": "Manisa OSB'ye parça üreten firmalar, Alaşehir-Salihli bağcıları ve Akhisar zeytin üreticileri için kurumsal site, katalog ve reklam yönetimi.",
+  "h1": "Fabrika ile bağ arasında: Manisa firmaları için dijital iş",
+  "lead": "Manisa'da bir yanda beyaz eşya ve elektronik üreten dev tesisler, öbür yanda kuşaklardır işlenen bağlar var. İki dünyanın da müşterisini internette karşılayacak altyapıyı kuruyoruz.",
+  "intro": [
+    "Manisa Organize Sanayi Bölgesi, beyaz eşya ve elektronik üretiminin Türkiye'deki önemli merkezlerinden biri. Büyük fabrikaların çevresinde ise kalıp, plastik enjeksiyon, metal işleme, ambalaj, bakım-onarım ve nakliye yapan pek çok orta ölçekli firma çalışıyor. Bu firmaların satış süreci çoğu zaman bir satın alma uzmanının internette yaptığı kısa bir araştırmayla başlar. Makine parkurunuzu, sertifikalarınızı ve çalıştığınız malzemeleri net anlatan bir site, tedarikçi listesine girmenin ön koşulu hâline geldi.",
+    "İntegral Bilişim, 2007'den bu yana İstanbul Şişli'deki ofisinden çalışıyor; Manisa'da ofisimiz ya da temsilcimiz yok. Manisalı firmalarla görüntülü görüşme, telefon ve WhatsApp üzerinden ilerliyoruz. Vardiya düzeninde çalışan bir üretim müdürü de, hasat döneminde bağdan çıkamayan bir üretici de taslakları kendi uygun olduğu saatte telefonundan inceleyebiliyor."
+  ],
+  "economy": {
+    "heading": "Sanayi bölgesi, Gediz havzasının bağları ve Akhisar'ın zeytini",
+    "text": "Manisa'nın ekonomisi iki güçlü damardan besleniyor. Birincisi sanayi: Manisa OSB'deki beyaz eşya ve elektronik üretimi, geniş bir istihdam yaratıyor ve çok sayıda yan sanayi firmasına iş sağlıyor. Turgutlu ve Salihli'de de kendi sanayi bölgeleri ve üreticileri var. İkincisi tarım: Gediz havzasında Alaşehir, Salihli, Sarıgöl ve Turgutlu çevresinde yetiştirilen sultaniye üzümü, hem sofralık hem kuru üzüm olarak ihraç ediliyor. Akhisar zeytin ve zeytinyağıyla, kuzeydeki ilçeler tütün ve tahıl ekimiyle biliniyor. Kültürel tarafta Mesir Macunu Festivali ve Spil Dağı, Kula'da ise volkanik arazisiyle tanınan jeopark bölgesi ziyaretçi çekiyor. İzmir'e yakınlığı, Manisa'daki firmaların müşteri ve tedarikçi ağının çoğu zaman il sınırını aştığı anlamına geliyor."
+  },
+  "needs": [
+    {
+      "heading": "Yan sanayi için teknik kabiliyet sayfaları",
+      "text": "Satın alma ekipleri tedarikçi ararken genel tanıtım yazılarından çok somut bilgi ister: hangi tezgâhlar, hangi toleranslar, hangi malzemeler, hangi kalite belgeleri. Bu bilgileri hizmet başlıklarına ayrılmış, fotoğraf ve tablolarla desteklenmiş sayfalarda sunuyoruz. İngilizce sürüm, yabancı ortaklı fabrikalara teklif verirken işinizi kolaylaştırır."
+    },
+    {
+      "heading": "Kuru üzüm ve zeytin ihracatçıları için ürün kataloğu",
+      "text": "Yurt dışındaki gıda alıcısı ürün sınıflarını, ambalaj seçeneklerini, hasat dönemini ve sertifikalarınızı görmek ister. Bu bilgileri hem web sitesinde hem de fuarlarda dağıtılabilecek basılı ya da PDF bir katalogda tutarlı biçimde hazırlıyoruz."
+    },
+    {
+      "heading": "Sanayi çalışanlarına hizmet veren şehir esnafı",
+      "text": "Fabrikalarda çalışan geniş bir kitle Manisa merkezde ve Yunusemre, Şehzadeler ilçelerinde yaşıyor. Restoran, spor salonu, kurs merkezi ve oto servis gibi işletmeler için haritada görünmek, menü veya fiyat listesini sitede yayımlamak ve vardiya çıkışlarına uygun çalışma saatlerini duyurmak doğrudan müşteri getirir."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Manisa OSB'deki büyük üreticilere tedarik veren firmalar için makine parkuru, kalite belgeleri ve teknik yetkinlikleri öne çıkaran kurumsal siteler hazırlıyoruz."
+    },
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Sultaniye üzümü ve Akhisar zeytini gibi ürünleri yurt dışına satan firmalar için fuarda ve e-postada kullanılabilecek, ürün sınıflarını açık gösteren kataloglar tasarlıyoruz."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Endüstriyel hizmetlerde arama hacmi düşük ama değerli olduğundan, kampanyaları dar ve teknik anahtar kelimelerle kurarak bütçenin boşa harcanmasını önlüyoruz."
+    },
+    {
+      "slug": "marka-tescil",
+      "why": "Kendi ambalajlı zeytinyağını ya da kuru üzümünü markalı satmaya başlayan üreticilerin, ürün adını tescil ettirerek ileride sorun yaşamamasına yardımcı oluyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Manisa'da ilçe, OSB ve ürün adıyla bulunmak",
+    "text": "Manisa'da yerel aramalar üç şekilde yoğunlaşır: merkez ilçe adlarıyla (Yunusemre, Şehzadeler), büyük ilçe adlarıyla (Akhisar, Turgutlu, Salihli, Soma, Alaşehir) ve sanayi bölgesiyle ilgili ifadelerle. OSB içinde bir firmaysanız Google İşletme Profili'nde adresinizi parsel düzeyinde doğru işaretlemek, ziyaretçi ve tır şoförlerinin sizi bulmasını kolaylaştırır. Profilde birincil kategoriyi asıl gelir kaleminize karşılık gelen tek bir başlık olarak seçin; ek kategorileri gerçekten yaptığınız işlerle sınırlayın. Tarım ve gıda firmalarında ise “Akhisar zeytinyağı” ya da “Alaşehir sultaniye üzümü” gibi yer ve ürün adını birlikte içeren sayfalar, hem perakende hem toptan aramalarda karşılık bulur. Müşteri yorumlarında hangi ürünü aldıklarını yazmalarını rica etmek de bu eşleşmeyi güçlendirir."
+  },
+  "workingTogether": {
+    "heading": "Manisa'daki fabrikanıza ya da bağınıza gelmeden nasıl ilerliyoruz?",
+    "text": "Manisa'da ofisimiz bulunmuyor ve yerinde ziyaret yapmıyoruz. Bunun yerine işe görüntülü bir tanışma toplantısıyla başlıyoruz; firmanızın kim olduğunu, kime sattığını ve sitenin neyi başarması gerektiğini konuşuyoruz. Teknik dokümanlarınızı, belgelerinizi ve fotoğraflarınızı e-posta ya da WhatsApp ile alıyor, içerik taslağını size onaya gönderiyoruz. Tasarım ve yazılım aşamasında her adımı bir bağlantı üzerinden takip edebiliyorsunuz. İstanbul'da bir fuar ya da toplantı için bulunduğunuzda Şişli'deki ofisimizde yüz yüze de görüşebiliriz."
+  },
+  "faqs": [
+    {
+      "q": "OSB'deki büyük bir fabrikaya tedarikçi olmak için sitemizde neler bulunmalı?",
+      "a": "Kalite belgeleriniz, makine ve ekipman listeniz, çalıştığınız sektörler, kapasiteniz hakkında genel bilgi ve iletişim kuracak kişilerin bilgileri temel unsurlardır. Gizlilik sözleşmesi olan müşterilerinizin adını vermeden yaptığınız iş türlerini anlatmak da mümkündür."
+    },
+    {
+      "q": "Bağcılık yapan bir aile işletmesinin web sitesine ihtiyacı var mı?",
+      "a": "Ürününüzü yalnızca tüccara satıyorsanız şart değil. Ama kendi markanızla kuru üzüm, pekmez ya da sirke satmaya başladıysanız, ürünü kimin ve nerede ürettiğini anlatan bir site güven verir ve doğrudan sipariş almanızı sağlar."
+    },
+    {
+      "q": "Mesir Macunu Festivali döneminde reklam vermek mantıklı mı?",
+      "a": "Festival şehre çok sayıda ziyaretçi getirdiği için restoran, otel, hediyelik ve yöresel ürün satan işletmeler için iyi bir fırsattır. Reklamları festivalden birkaç hafta önce açıp konum hedeflemesini Manisa ve çevresiyle sınırlamak bütçeyi verimli kullanmanızı sağlar."
+    },
+    {
+      "q": "İzmir'deki müşterileri de hedefleyebilir miyiz?",
+      "a": "Elbette. Manisa'daki birçok firma İzmir pazarına da satış yapıyor. Google Ads kampanyalarında her iki ili ayrı hedefleyerek hangi şehirden daha çok talep geldiğini ölçebilir, bütçeyi buna göre dağıtabilirsiniz."
+    }
+  ]
+}

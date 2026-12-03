@@ -1,0 +1,74 @@
+{
+  "slug": "kocaeli",
+  "name": "Kocaeli",
+  "title": "Kocaeli ve Gebze'de Sanayi Firmalarına Web Sitesi",
+  "description": "Gebze, Dilovası ve İzmit körfezindeki sanayi firmaları, OSB tedarikçileri ve lojistik şirketleri için teknik web sitesi, katalog ve B2B reklam desteği.",
+  "h1": "Fabrika, liman ve OSB'lerin ili Kocaeli için dijital çözümler",
+  "lead": "Kocaeli'de satın almacı tedarikçisini çoğu zaman bir arama motoru sorgusuyla bulur; o sorguda teknik olarak ikna edici görünmeniz için çalışıyoruz.",
+  "intro": [
+    "Kocaeli'nin ekonomisi neredeyse baştan sona sanayiden oluşur. Gebze'den Gölcük'e uzanan körfez boyunca otomotiv fabrikaları, kimya ve petrokimya tesisleri, makine üreticileri ve bunlara hizmet veren binlerce küçük firma sıralanır. Bu yoğunluk, tedarikçiler arasında ciddi bir rekabet yaratır. Yeni bir ana sanayi projesi açıldığında satın alma ekibi önce kısa bir liste çıkarır; bu listeye girmenin ilk koşulu, firmanızın internette yetkin ve düzenli görünmesidir.",
+    "İntegral Bilişim, İstanbul Şişli'den Kocaeli'deki sanayi firmalarıyla uzaktan çalışır. Teknik içerikli kurumsal siteler, ürün ve hizmet katalogları, İngilizce sayfalar, kurumsal e-posta ve alan adı yönetimi, B2B odaklı Google Ads kampanyaları ve kurumsal kimlik tasarımını aynı ekipte yürütürüz. Böylece fuar standınızdaki görsel, LinkedIn sayfanız ve web siteniz aynı mühendislik ciddiyetini yansıtır."
+  ],
+  "economy": {
+    "heading": "Körfez boyunca uzanan üretim hattı",
+    "text": "Gebze Organize Sanayi Bölgesi, Dilovası'ndaki organize sanayi bölgeleri ve Şekerpınar'daki otomotiv yan sanayi odaklı TOSB, ilin batı yakasını Türkiye'nin en yoğun sanayi kuşaklarından birine dönüştürür. İzmit ve Körfez çevresinde rafineri ve petrokimya tesisleri, Gölcük ve Kocaeli'nin doğusunda otomotiv fabrikaları bulunur. Körfez boyunca sıralanan limanlar, ilin lojistik ve dış ticaret açısından da kritik olmasını sağlar. Gebze Teknik Üniversitesi, TÜBİTAK Gebze yerleşkesi ve Bilişim Vadisi Ar-Ge tarafını güçlendirir. Kartepe'nin kış turizmi ve İzmit'in pişmaniyesi ise ilin sanayi dışındaki tanınan yüzleridir. Bu yapı, ilde dijital pazarlamanın tüketiciden çok firmalara yönelik kurgulanmasını gerektirir."
+  },
+  "needs": [
+    {
+      "heading": "Mühendisin okuyacağı teknik sayfalar",
+      "text": "Kocaeli'de bir tedarikçi sitesini çoğu zaman bir satın almacı değil, bir proje ya da kalite mühendisi inceler. Bu kişi pazarlama cümleleri yerine süreç kabiliyetlerini, tolerans aralıklarını, malzeme listelerini, test imkânlarını ve sertifikaları arar. Her hizmet ya da ürün grubunu ayrı bir sayfada teknik dille anlatmak, indirilebilir veri sayfaları sunmak ve iletişimde doğru departmana ulaşılmasını sağlamak bu ziyaretçiyi ikna eder. Gizlilik anlaşmaları nedeniyle müşteri adı veremiyorsanız, iş türünü ve sektörü anlatmak çoğu zaman yeterlidir."
+    },
+    {
+      "heading": "Lojistik ve liman hizmetlerinde hızlı teklif",
+      "text": "Depolama, gümrük müşavirliği, nakliye ve liman hizmeti veren firmalar için müşteri genellikle acil bir ihtiyaçla gelir. Hizmet bölgelerini, araç ve depo türlerini açıkça gösteren, birkaç alanla doldurulabilen bir teklif formu ve tek dokunuşla arama butonu, ilk saatte gelen talebi kaçırmamanızı sağlar. Çalışılan limanları ve gümrük noktalarını listelemek, uygun hizmet sağlayıcıyı arayan ithalatçının sizi doğru değerlendirmesine yardımcı olur."
+    },
+    {
+      "heading": "Gebze'deki teknoloji firmaları için ürün odaklı anlatım",
+      "text": "Teknoparklarda ve üniversite çevresinde çalışan yazılım, otomasyon ve Ar-Ge firmaları, ürünlerini sanayiciye anlatmakta zorlanabilir. Problem, çözüm ve uygulama örneği sırasıyla ilerleyen sayfalar, kısa demo videoları ve sanayi müşterisinin diliyle yazılmış metinler, bu firmaların satış görüşmelerini kolaylaştırır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Kocaeli'deki sanayi firmaları için kabiliyet, makine parkı ve kalite belgelerini düzenli sunan, Türkçe ve İngilizce kurumsal siteler kuruyoruz."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Teknik hizmet ve endüstriyel ürünlerde, yalnızca Marmara sanayi bölgesindeki ve gerçekten satın alma niyetiyle yapılan aramalara odaklanan B2B kampanyalar yönetiyoruz."
+    },
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Fuar ve tedarikçi günlerinde dağıtılacak teknik katalogları, ürün föylerini ve firma tanıtım dosyalarını mühendislik içeriğine uygun biçimde tasarlıyoruz."
+    },
+    {
+      "slug": "domain-hosting",
+      "why": "Ana sanayi müşterilerinin güvenlik beklentilerine uygun, SSL sertifikalı barındırma ve kendi alan adınızla çalışan kurumsal e-posta altyapısı sağlıyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "OSB adınız, aramadaki anahtar kelimeniz",
+    "text": "Kocaeli'de tedarikçi aramaları sık sık bölge adıyla yapılır; \"Gebze OSB\", \"Dilovası\" veya \"TOSB\" gibi ifadeler satın almacıların sorgularında geçer. Bulunduğunuz organize sanayi bölgesini iletişim sayfanızda ve hakkımızda metninizde doğal biçimde belirtin. Google İşletme Profili'nde fabrika kapısının konumunu doğru işaretleyin; tır ve kurye girişinin farklı olması gibi bilgileri açıklamaya eklemek ziyaretçinin işini kolaylaştırır. İzmit merkezinde hizmet veren bir işletmeyseniz Yahya Kaptan ya da Kuruçeşme gibi semt adlarını kullanmak yerel aramalarda fark yaratır."
+  },
+  "workingTogether": {
+    "heading": "İstanbul'a komşu ama yine uzaktan",
+    "text": "Kocaeli İstanbul'a yakın olsa da ilde ofisimiz yok ve yerinde ziyaret vaat etmiyoruz; projeleri görüntülü görüşme, telefon ve e-postayla yürütüyoruz. Sanayi firmalarında karar süreci genellikle birkaç departmanı kapsadığı için toplantılara satış, kalite ve yönetim temsilcilerinin birlikte katılmasını öneriyoruz. Teknik içerikleri mühendislerinizle birlikte gözden geçiriyor, onaylanan sayfaları aşamalı olarak yayına alıyoruz. Yayından sonra yeni sertifika, yeni makine ya da yeni ürün grubu eklemek istediğinizde aynı ekiple, aynı kanallardan devam edersiniz; sitenin teknik bakımı ve yedeklemesi de bu süreçte bizim sorumluluğumuzda kalır."
+  },
+  "faqs": [
+    {
+      "q": "Gebze'deki fabrikamız için İngilizce site şart mı?",
+      "a": "Yabancı sermayeli ana sanayi firmalarıyla çalışıyor ya da ihracat yapıyorsanız İngilizce sürüm büyük fayda sağlar. Teknik terimlerin doğru çevrilmesi için metinleri kendi mühendislerinizle birlikte kontrol etmenizi öneriyoruz."
+    },
+    {
+      "q": "Endüstriyel hizmetler için Google Ads işe yarar mı?",
+      "a": "Doğru kurulduğunda evet. Hedefi dar bir bölgeyle sınırlamak, bilgi amaçlı aramaları dışarıda bırakmak ve teklif formu ya da telefon aramasını dönüşüm olarak ölçmek, endüstriyel kampanyalarda bütçenin boşa gitmesini önler. Bu tür aramaların hacmi düşük ama değeri yüksektir; bu yüzden sabırla optimize edilen küçük bütçeler bile anlamlı talep getirebilir."
+    },
+    {
+      "q": "Kurumsal e-postalarımız sık sık spama düşüyor, bununla da ilgileniyor musunuz?",
+      "a": "Evet. Alan adınızın e-posta doğrulama kayıtlarını düzenleyerek gönderdiğiniz e-postaların alıcı sunucular tarafından güvenilir kabul edilmesine yardımcı oluyoruz. Bu, özellikle teklif ve fatura gönderen sanayi firmaları için önemlidir."
+    },
+    {
+      "q": "Kartepe'deki konaklama işletmemiz için de çalışıyor musunuz?",
+      "a": "Evet. Kış ve yayla turizmine yönelik bir tanıtım sitesi, sezon öncesi sosyal medya ve reklam planı hazırlayabiliriz. Kartepe'nin İstanbul'dan hafta sonu kaçamağı arayan ziyaretçilerini hedefleyen kampanyalar bu işletmeler için genellikle verimlidir."
+    }
+  ]
+}

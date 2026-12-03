@@ -1,0 +1,74 @@
+{
+  "slug": "tekirdag",
+  "name": "Tekirdağ",
+  "title": "Çorlu, Çerkezköy ve Tekirdağ Sanayisine Kurumsal Web",
+  "description": "Çorlu ve Çerkezköy'deki fabrikalar, Ergene havzasının tedarikçileri, Şarköy bağları ve Süleymanpaşa esnafı için kurumsal web sitesi ve dijital destek.",
+  "h1": "Trakya'nın sanayi koridorunda firmanızı doğru tanıtın",
+  "lead": "Tekirdağ'da fabrika sayısı arttıkça tedarikçi, çalışan ve müşteri bulmak da internete taşındı. Üretim yapan firmanıza teklif, eleman başvurusu ve bayi talebi getiren bir site kuruyoruz.",
+  "intro": [
+    "Çorlu, Çerkezköy ve Kapaklı hattı, İstanbul'dan taşan sanayinin önemli bir bölümünü üstlenmiş durumda. Tekstil, gıda, ambalaj, kimya, metal ve plastik üreticileri organize sanayi bölgelerinde yan yana çalışıyor. Bu firmaların internetteki ihtiyacı yalnızca müşteri bulmakla sınırlı değil: nitelikli eleman bulmak, tedarikçilerle düzenli iletişim kurmak ve yabancı ortaklara kurumsal bir yüz göstermek de aynı derecede önemli. Bir fabrikanın sitesi bugün hem satış broşürü hem kariyer kapısı hem de kurumsal kimlik belgesi gibi çalışıyor.",
+    "Tekirdağ'da ofisimiz yok; İntegral Bilişim 2007'den beri İstanbul'da, Şişli Esentepe'deki ofisinde çalışıyor. Tekirdağlı firmalarla çoğunlukla görüntülü görüşme, telefon ve WhatsApp üzerinden ilerliyoruz. İstanbul'a sık gelen yöneticiler için Şişli'deki ofisimizde yüz yüze toplantı da her zaman bir seçenek."
+  ],
+  "economy": {
+    "heading": "Ergene havzasının fabrikaları, Trakya'nın tarlaları ve Marmara kıyısı",
+    "text": "Tekirdağ ekonomisi kuzeydeki sanayi ile güneydeki kıyı ve tarım şeridi arasında bölünmüş görünüyor. Çorlu ve Çerkezköy organize sanayi bölgeleri, Ergene ve Kapaklı ile birlikte ilin üretim yükünü taşıyor; tekstil ve konfeksiyon uzun süredir bu bölgenin öncü sektörleri arasında, gıda, ambalaj ve kimya da güçlü. Çorlu'daki havalimanı ve D-100 karayolu ile TEM otoyoluna yakınlık, bölgeyi lojistik açısından da önemli kılıyor. Tarımda Trakya'nın geniş ayçiçeği ve buğday tarlaları, Hayrabolu, Malkara ve Muratlı çevresinde göze çarpıyor. Şarköy ve Mürefte'deki bağlar ise bölgenin şarapçılık geleneğini sürdürüyor. Merkez ilçe Süleymanpaşa'da Tekirdağ köftesi şehrin simgesi; Tekirdağ Namık Kemal Üniversitesi de merkezdeki hizmet sektörünü besliyor. Marmaraereğlisi ve Şarköy kıyıları ise yaz aylarında İstanbullu yazlıkçılarla doluyor."
+  },
+  "needs": [
+    {
+      "heading": "Fabrikalar için kariyer sayfası ve başvuru formu",
+      "text": "Organize sanayi bölgelerinde nitelikli eleman bulmak sürekli bir ihtiyaç. Açık pozisyonları listeleyen, vardiya düzenini ve servis güzergâhlarını anlatan, özgeçmiş yüklenebilen bir kariyer sayfası, insan kaynakları ekibinizin işini kolaylaştırır. Başvuruların kişisel veri koruma mevzuatına uygun toplanması için açık rıza metni ve aydınlatma metnini de sayfaya ekliyoruz."
+    },
+    {
+      "heading": "Yabancı ortaklı firmalar için iki dilli kurumsal site",
+      "text": "Avrupalı markalara fason üretim yapan ya da yabancı ortaklı tekstil ve gıda firmaları için İngilizce sürüm, kalite belgeleri, sürdürülebilirlik ve üretim süreçlerini anlatan sayfalar önemli. Denetim ve tedarikçi değerlendirmesi sırasında istenen bilgilere sitenizden hızla ulaşılabilmesi, görüşmeleri kolaylaştırır."
+    },
+    {
+      "heading": "Süleymanpaşa esnafı ve kıyı işletmeleri için yerel görünürlük",
+      "text": "Köfteci, kafe, eczane ya da sahil restoranı gibi işletmelerin ihtiyacı farklı: haritada görünmek, menüyü ve çalışma saatlerini güncel tutmak, yazın gelen yazlıkçılara ulaşmak. Sade bir site, güncel bir Google kaydı ve sezona göre ayarlanmış küçük bir reklam bütçesi bu işletmeler için yeterli bir başlangıç."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Çorlu ve Çerkezköy'deki üreticiler için ürün grupları, kalite belgeleri, kariyer sayfası ve İngilizce sürümü bir arada sunan kurumsal siteler tasarlıyoruz."
+    },
+    {
+      "slug": "kurumsal-kimlik",
+      "why": "Büyüyen bir fabrikanın logosundan iş elbisesi baskısına, araç giydirmeden sunum şablonuna kadar tüm uygulamalarda tutarlı bir görünüm oluşturuyoruz."
+    },
+    {
+      "slug": "domain-hosting",
+      "why": "Kurumsal e-posta adresleri, güvenli sertifika ve düzenli yedekleme gerektiren sanayi firmaları için alan adı ve barındırma hizmetini tek elden yönetiyoruz."
+    },
+    {
+      "slug": "hazir-web-site",
+      "why": "Süleymanpaşa'daki bir köfteci ya da Şarköy'deki bir pansiyon gibi küçük işletmeler için hızla yayına alınabilen, kolay güncellenen hazır siteler sunuyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Çorlu, Çerkezköy ve Süleymanpaşa'da harita sonuçlarına girmek",
+    "text": "Tekirdağ'da yerel aramalar büyük ölçüde ilçe adlarıyla yapılıyor ve en yoğunları Çorlu, Çerkezköy, Kapaklı ve Süleymanpaşa. Sanayi firmaları için Google İşletme Profili'nde OSB içindeki konumu doğru işaretlemek, kamyon girişinin ve ziyaretçi kapısının nerede olduğunu açıklamaya yazmak pratik bir fayda sağlar. Tedarikçi olarak bulunmak istiyorsanız sitenizde her ürün grubu için ayrı ve detaylı sayfa açmak, “Çerkezköy plastik enjeksiyon” gibi teknik aramalarda karşılık bulmanızı kolaylaştırır. Süleymanpaşa'daki esnaf için ise sahil şeridine ve merkez çarşıya yakınlığı belirtmek, Tekirdağ köftesi gibi ürün adlarını menüde açıkça yazmak ve yaz başında profili yenilemek önemli adımlar. Şarköy ve Mürefte'deki bağ evleri ve şarap evleri de bölge adını sayfa başlıklarında kullanarak ziyaretçi çekebilir."
+  },
+  "workingTogether": {
+    "heading": "Tekirdağ'daki firmanızla uzaktan, gerektiğinde İstanbul'da yüz yüze",
+    "text": "Tekirdağ'a ekip göndermiyor, yerinde ziyaret yapmıyoruz. Çalışmanın büyük kısmı görüntülü toplantılar ve yazışmalarla ilerliyor: önce ihtiyaç analizi, sonra site haritası ve içerik listesi, ardından tasarım taslağı ve geliştirme. Fabrika fotoğrafları, belgeler ve ürün bilgileri e-posta ya da paylaşımlı klasör üzerinden toplanıyor. İstanbul'a iş için gelen yöneticiler isterse Şişli'deki ofisimizde toplantı yapabiliriz. Yayından sonra içerik güncellemesi, kurumsal e-posta desteği ve reklam yönetimi aynı ekip tarafından sürdürülüyor."
+  },
+  "faqs": [
+    {
+      "q": "Fabrikamızın sitesinde kariyer bölümü olmalı mı?",
+      "a": "Organize sanayi bölgelerinde eleman ihtiyacı sürekli olduğundan çoğu fabrika için evet. Açık pozisyonları siz panelden ekleyip kaldırabiliyorsunuz; başvurular insan kaynakları ekibinize e-posta olarak düşüyor. Kişisel verilerin korunmasıyla ilgili metinleri de sayfaya ekliyoruz."
+    },
+    {
+      "q": "Çerkezköy'deki tekstil firmamız yabancı markalarla çalışıyor, site neyi göstermeli?",
+      "a": "Üretim kapasiteniz hakkında genel bilgi, kalite ve sosyal uygunluk belgeleriniz, üretim süreçleriniz ve iletişim bilgileriniz önceliklidir. Gizlilik nedeniyle müşterilerinizin adını yazamıyorsanız, çalıştığınız ürün türlerini ve pazarları anlatmak da yeterli bir güven sinyali verir."
+    },
+    {
+      "q": "Şarköy'deki bağ evimiz için hangi dijital adımlar önce gelir?",
+      "a": "Google İşletme Profili, fotoğraflı ve sade bir site, rezervasyon ya da tadım randevusu için iletişim yolu ilk adımlardır. Alkollü içkilerin tanıtımı ve satışıyla ilgili yasal sınırlamalar bulunduğu için içerik ve reklam planını bu kurallara uygun şekilde hazırlamak gerekir."
+    },
+    {
+      "q": "İstanbul'a yakın olduğumuz için toplantıları ofisinizde yapabilir miyiz?",
+      "a": "Evet, isterseniz Şişli Esentepe'deki ofisimizde görüşebiliriz. Ancak sürecin büyük bölümü görüntülü toplantılarla rahatça yürüdüğü için yalnızca önemli aşamalarda, örneğin ilk tanışmada ve tasarım onayında yüz yüze görüşmek çoğu firmaya yetiyor."
+    }
+  ]
+}
