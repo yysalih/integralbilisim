@@ -7,6 +7,13 @@ import { nitro } from "nitro/vite";
 
 export default defineConfig({
   server: { port: 3000 },
+  build: {
+    // Rolldown sunucu girişini paylaşılan parçanın içine koyabiliyor; parçalar
+    // birbirini döngüsel içe aktarınca modüller yanlış sırada çalışıp
+    // (ör. COMPANY henüz tanımsızken Footer) her sayfa 500 veriyordu.
+    // Bu ayar modüllerin kaynak koddaki sırayla çalışmasını garanti eder.
+    rolldownOptions: { output: { strictExecutionOrder: true } },
+  },
   plugins: [
     tsConfigPaths(),
     tailwindcss(),

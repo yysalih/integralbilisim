@@ -22,6 +22,21 @@ Site `http://localhost:3000` adresinde açılır.
 | `src/lib/media.ts` | `mediaUrl()` — tüm asset URL'leri buradan geçer |
 | `src/components/home/` | Ana sayfa bölümleri |
 | `src/routes/` | Sayfalar (dosya bazlı yönlendirme) |
+| `src/lib/locations/` | Hizmet bölgeleri: 20 il + ilk 5 ilin ilçeleri (aşağıya bakın) |
+
+## Hizmet bölgeleri (yerel SEO sayfaları)
+
+`/hizmet-bolgeleri` altında nüfusça en büyük 20 il ve İstanbul, Ankara, İzmir,
+Bursa, Antalya'nın tüm ilçeleri için ayrı sayfalar var (toplam 150 sayfa + dizin).
+
+- Adlar ve sıra: `src/lib/locations/index.ts` (menü, sitemap, iç bağlantılar).
+- Metinler: `src/lib/locations/data/<il>.json` ve `data/<il>/<ilce>.json`.
+  Her sayfa ayrı yazıldı; şehir adı değiştirilmiş şablon değildir.
+- Kurallar: başka şehirde ofis/şube iddiası yok (ofis yalnızca Şişli), uydurma
+  müşteri, rakam, fiyat yok. Yapısal veri `Service` + `areaServed` kullanır;
+  her ilde sahte `LocalBusiness` adresi açılmaz.
+- Metin ekleyip değiştirdikten sonra: `npm run check:bolgeler`. Şemayı,
+  uzunlukları ve sayfalar arası benzerliği (6 kelimelik diziler, en çok %8) denetler.
 
 ## Medya
 
