@@ -70,6 +70,42 @@ Aynı görsel hizmet detay sayfasının hero'sunda da arka plan olarak kullanıl
 Kart üzerinde metin okunabilirliği için scrim `from-black/95 via-black/75`
 seviyesindedir. Yeni görsel eklerken alt üçte birin sade olmasına dikkat edin.
 
+### Blog kapakları
+
+Her yazının kendi kapağı var: eski kapakların markalı kalıbı (düz renk zemin,
+logo, site adresi, büyük başlık, alttaki iletişim satırı) korunur; sağda yazının
+konusunu anlatan bir çizim ve üç anahtar kavram etiketi yer alır.
+
+```bash
+npx tsx scripts/gen-blog-covers.ts           # eksik kapakları üretir
+npx tsx scripts/gen-blog-covers.ts <slug>    # tek yazıyı yeniden üretir
+npx tsx scripts/gen-blog-covers.ts --force   # hepsini yeniden üretir
+```
+
+Betik `src/lib/blog.ts` ve `content/blog-yazilari/*.json` içindeki yazıları okur;
+`public/blog/<slug>-kapak.jpg/.webp` (1600x1080), `public/og/blog-<slug>.png`
+(paylaşım kartı) ve `src/lib/blog-covers.ts` (kapak yolu + alt metin) üretir.
+Yeni yazının çizimi ve etiketleri betikteki `SPECS` kaydından gelir; kayıt
+yoksa yazının başlık, özet ve ara başlıklarındaki kavramlardan seçilir
+(`TOPIC_RULES`), renk kategorinin paletinden gelir.
+
+**Otomatik:** `.github/workflows/blog-kapaklari.yml`, `main`'e
+`content/blog-yazilari/` altında yeni yazı geldiğinde kapağı üretip aynı dala
+commit eder (`npm run covers`). Kapak dosyaları ve `blog-covers.ts` sitenin
+kodunun parçası olduğu için **kapağın canlıda görünmesi için site yeniden
+yayına alınmalıdır** (`npm run pack:directadmin`).
+
+Site, veritabanındaki `image` alanı yerine bu kapağı gösterir; yalnızca
+panelden yüklenmiş görsel (`/uploads/...`) kapağın önüne geçer.
+
+### Görsel alt metinleri
+
+İçerik taşıyan her görselin açıklayıcı bir `alt` metni vardır (hizmet
+görselleri `services.ts` → `imageAlt`, blog kapakları `blog-covers.ts`).
+Yalnızca süs amaçlı arka planlar (koyu katman altındaki bölüm görselleri,
+teklif sihirbazındaki küçük simgeler) bilinçli olarak `alt=""` taşır; ekran
+okuyucu bunları atlar. Yeni görsel eklerken bu ayrımı koruyun.
+
 ### Bölüm arka planları
 
 Bunny'de `/covers/1.jpeg` … `/covers/5.jpeg`. **Dosya numarası bölüm sırasıyla

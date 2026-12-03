@@ -65,8 +65,7 @@ function ServiceDetailPage() {
           <>
             <img
               src={mediaUrl(service.image)}
-              alt=""
-              aria-hidden="true"
+              alt={service.imageAlt ?? service.title}
               className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-80"
             />
             <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(105deg,rgba(10,10,18,.95)_0%,rgba(10,10,18,.86)_38%,rgba(10,10,18,.5)_72%,rgba(10,10,18,.7)_100%)]" />
@@ -204,8 +203,7 @@ function ServiceDetailPage() {
                   <>
                     <img
                       src={mediaUrl(s.image)}
-                      alt=""
-                      aria-hidden="true"
+                      alt={s.imageAlt ?? s.title}
                       loading="lazy"
                       className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105"
                     />

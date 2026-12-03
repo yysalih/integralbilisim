@@ -137,10 +137,14 @@ const excerptOf = (body) => {
 let poolIndex = 0;
 const entries = kept.map((p) => {
   const [category, accent] = classify(p.title);
-  const local = `public/blog/${p.slug}.jpg`;
-  const image = existsSync(resolve(ROOT, local))
-    ? `/blog/${p.slug}.jpg`
-    : `/images/${POOL[poolIndex++ % POOL.length]}.jpeg`;
+  // Önce yazıya özel kapak (scripts/gen-blog-covers.ts), sonra eski kapak, en son katalog.
+  const cover = `/blog/${p.slug}-kapak.jpg`;
+  const local = `/blog/${p.slug}.jpg`;
+  const image = existsSync(resolve(ROOT, `public${cover}`))
+    ? cover
+    : existsSync(resolve(ROOT, `public${local}`))
+      ? local
+      : `/images/${POOL[poolIndex++ % POOL.length]}.jpeg`;
   return {
     slug: p.slug,
     title: p.title,

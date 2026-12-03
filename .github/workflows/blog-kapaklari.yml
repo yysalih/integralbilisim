@@ -1,0 +1,62 @@
+# Blog kapaklarını otomatik üretir.
+#
+# Otomasyon content/blog-yazilari/ altına yeni yazı (JSON) commit ettiğinde
+# ya da src/lib/blog.ts değiştiğinde çalışır; kapağı olmayan yazılar için
+# kapak + WebP + paylaşım kartı üretir ve aynı dala commit eder.
+# Elle çalıştırmak için: Actions > Blog kapakları > Run workflow
+# ("hepsi" işaretlenirse bütün kapaklar yeniden çizilir).
+name: Blog kapakları
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "content/blog-yazilari/**"
+      - "src/lib/blog.ts"
+      - "scripts/gen-blog-covers.ts"
+  workflow_dispatch:
+    inputs:
+      hepsi:
+        description: "Bütün kapakları yeniden üret"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: blog-kapaklari-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  kapak:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      # package-lock.json package.json ile birebir eşleşmediği için `npm ci` yerine.
+      - run: npm install --no-audit --no-fund
+
+      - run: npx playwright install --with-deps chromium
+
+      - name: Kapakları üret
+        run: npm run covers -- ${{ inputs.hepsi && '--force' || '' }}
+
+      - name: Değişiklik varsa commit et
+        run: |
+          git add public/blog public/og src/lib/blog-covers.ts
+          if git diff --cached --quiet; then
+            echo "Yeni kapak yok."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "blog: kapak görselleri (otomatik)"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push

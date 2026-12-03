@@ -54,6 +54,7 @@ function AboutPage() {
         heading="Neden profesyonel bir web sitesi?"
         paragraphs={STORY_ONE}
         image="/covers/5.jpeg"
+        imageAlt="Gece havadan İstanbul: ışıklar içindeki şehir ve Boğaz"
         imageFirst={false}
         topSpacing
       />
@@ -61,6 +62,7 @@ function AboutPage() {
         heading="Sitenizin nasıl göründüğü, sizin nasıl göründüğünüzdür."
         paragraphs={STORY_TWO}
         image="/images/b.jpeg"
+        imageAlt="Ahşap masada profesyonel bir web sitesi açık dizüstü bilgisayar"
         imageFirst
       />
       <ApproachBlock />
@@ -132,12 +134,14 @@ function StoryBlock({
   heading,
   paragraphs,
   image,
+  imageAlt,
   imageFirst,
   topSpacing = false,
 }: {
   heading: string;
   paragraphs: string[];
   image: string;
+  imageAlt: string;
   imageFirst: boolean;
   /** Hero'dan hemen sonra gelen blok için üst boşluk. */
   topSpacing?: boolean;
@@ -185,8 +189,7 @@ function StoryBlock({
           >
             <img
               src={mediaUrl(image)}
-              alt=""
-              aria-hidden="true"
+              alt={imageAlt}
               loading="lazy"
               className="aspect-[4/3] w-full object-cover"
             />

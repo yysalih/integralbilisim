@@ -94,8 +94,10 @@ function BlogPostPage() {
           >
             <img
               src={mediaUrl(post.image)}
-              alt=""
-              aria-hidden="true"
+              alt={post.imageAlt ?? `${post.title} yazısının kapak görseli`}
+              width={1600}
+              height={900}
+              fetchPriority="high"
               className="aspect-[16/9] w-full object-cover"
             />
           </div>
@@ -134,8 +136,9 @@ function BlogPostPage() {
                   <div className="overflow-hidden rounded-2xl ring-1 ring-black/[0.06]">
                     <img
                       src={mediaUrl(p.image)}
-                      alt=""
-                      aria-hidden="true"
+                      alt={p.imageAlt ?? `${p.title} yazısının kapak görseli`}
+                      width={800}
+                      height={600}
                       loading="lazy"
                       className={cn(
                         "aspect-[4/3] w-full object-cover",

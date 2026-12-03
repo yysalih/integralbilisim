@@ -134,7 +134,7 @@ export function ServicesRail() {
                   <img
                     // Şerit ekrana yaklaşınca yüklenir; ilk ekranla bant genişliği paylaşılmaz.
                     src={railNear ? mediaUrl(s.image) : undefined}
-                    alt={s.title}
+                    alt={s.imageAlt ?? s.title}
                     loading="lazy"
                     className="absolute inset-0 h-full w-full object-cover"
                   />
