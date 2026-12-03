@@ -1,0 +1,1180 @@
+[
+  {
+    "slug": "buyukorhan",
+    "name": "Büyükorhan",
+    "title": "Büyükorhan'da Üreticiye Web Sitesi ve Sosyal Medya",
+    "description": "Büyükorhan'da hayvancılık, ormancılık ve meyve üretimiyle geçinen aileler ile kooperatifler için sade web sitesi, logo ve sosyal medya; uzaktan, adım adım.",
+    "h1": "Dağ yöresinin ürününü ekrana taşımak: Büyükorhan için dijital başlangıç",
+    "lead": "Büyükorhan'da iş çoğu zaman bir ahırda, bir meyve bahçesinde ya da orman kenarındaki küçük bir tarlada döner. Biz bu emeğin internette de bulunabilmesi için yalın, bakımı kolay çözümler hazırlıyoruz.",
+    "intro": [
+      "Büyükorhan, Bursa'nın güneybatısında, ormanlarla çevrili, yüksek rakımlı bir dağ ilçesidir. Burada ekonomi büyük ölçüde büyükbaş ve küçükbaş hayvancılığa, orman ürünlerine ve son yıllarda desteklenen yaban mersini gibi yeni meyve denemelerine dayanır. Üreticinin çoğu aile işletmesidir; ürün ya tüccara verilir ya da şehirdeki akrabalar ve tanıdıklar üzerinden satılır.",
+      "Bu tabloda dijital iş, büyük bir kurumsal site kurmaktan çok, “beni bulan güvensin” ihtiyacına cevap vermektir. İstanbul Şişli'deki ofisimizden Büyükorhan'a gelmiyoruz; bütün süreci telefonla, WhatsApp yazışmalarıyla ve gerektiğinde görüntülü görüşmeyle yürütüyoruz. Fotoğrafları siz çekip gönderiyorsunuz, metni birlikte konuşarak yazıyoruz."
+    ],
+    "economy": {
+      "heading": "Ahırdan pazara: Büyükorhan'ın üretim yapısı",
+      "text": "İlçenin geniş orman örtüsü ve engebeli arazisi, ovadaki gibi büyük ölçekli tarımı sınırlar; bu yüzden hayvancılık, süt ve süt ürünleri, arıcılık ve ormancılık ön plana çıkar. Büyükşehir ve ilçe belediyesinin fidan, tohum ve yem bitkisi destekleri de yeni ürün denemelerini teşvik ediyor. Dijital açıdan bunun anlamı şu: alıcı, ürünü görmeden önce üreticiyi tanımak ister. Kim olduğunuzu, nerede ürettiğinizi ve nasıl ulaşılacağınızı gösteren tek bir sayfa bile, kulaktan kulağa satışın güvenini artırır."
+    },
+    "needs": [
+      {
+        "heading": "Köy ürününü şehirdeki alıcıya anlatmak",
+        "text": "Peynir, bal, tereyağı ya da meyve satan bir aile için en önemli şey, Bursa merkezindeki veya İstanbul'daki alıcının ürünün kaynağını görebilmesidir. Birkaç fotoğraf, kısa bir hikâye ve WhatsApp sipariş butonu bu işi görür."
+      },
+      {
+        "heading": "Kooperatif ve birlikler için ortak görünüm",
+        "text": "Üretici birlikleri ve kooperatifler, ortak bir logo ve basit bir tanıtım sitesiyle hem destek başvurularında hem de toptan alıcı görüşmelerinde daha derli toplu görünür."
+      },
+      {
+        "heading": "Düşük bütçe, kolay güncelleme",
+        "text": "Dağ yöresindeki işletmelerin ayrı bir bilgi işlem çalışanı yoktur. Bu yüzden kendi telefonunuzdan fiyat ve stok bilgisini değiştirebileceğiniz hazır altyapılar, sıfırdan yazılım yerine daha mantıklıdır."
+      }
+    ],
+    "services": [
+      {
+        "slug": "hazir-web-site",
+        "why": "Büyükorhan'daki bir aile işletmesi için kısa sürede yayına alınan, ürün fotoğraflarını ve iletişim bilgilerini toplayan hazır bir site, ilk adım olarak yeterlidir."
+      },
+      {
+        "slug": "logo-calismasi",
+        "why": "Kavanoz etiketi, kasa üstü baskı ya da kooperatif tabelası için kullanılacak sade bir logo, ürünü pazar tezgâhında ve internette aynı kimlikle tanıtır."
+      },
+      {
+        "slug": "sosyal-medya-yonetimi",
+        "why": "Hasat, sağım ya da yayla mevsimini gösteren kısa paylaşımlar, şehirdeki müşterinin üreticiyi takip etmesini sağlar; içerik planını sizinle birlikte kuruyoruz."
+      }
+    ],
+    "localSeo": {
+      "heading": "Haritada ve aramada köyünüzün adıyla görünün",
+      "text": "Google İşletme Profili açarken hizmet bölgesi olarak yalnızca Büyükorhan'ı değil, ürün gönderdiğiniz Bursa merkez ilçelerini de ekleyin. Profil açıklamasında köy veya mahalle adınızı (ör. Orhan, Mazlumlar, Geynik) ve ürettiğiniz ürünü açıkça yazın; “Büyükorhan köy peyniri” gibi aramalar bu kelimelerle eşleşir. Gerçek müşterilerinizden kısa yorum istemek, küçük bir işletmenin güvenilirliğini en hızlı artıran adımdır."
+    },
+    "neighborhoods": [
+      "Orhan",
+      "Mazlumlar",
+      "Karalar",
+      "Geynik",
+      "Piribeyler",
+      "Çökene"
+    ],
+    "faqs": [
+      {
+        "q": "Köyde internet bağlantım zayıf; siteyi yine de yönetebilir miyim?",
+        "a": "Evet. Yönetim panelini cep telefonundan, az veriyle kullanılacak şekilde sade tutuyoruz. Fotoğrafları bağlantınızın iyi olduğu bir anda WhatsApp'tan göndermeniz de yeterli; yüklemeyi biz yapabiliriz."
+      },
+      {
+        "q": "Ürünlerimi internetten satmak için mutlaka e-ticaret sitesi mi gerekir?",
+        "a": "Gerekmez. Az çeşit ürün satan bir üretici için ürün sayfası ve WhatsApp sipariş bağlantısı çoğu zaman yeterlidir. Sipariş hacmi büyüdüğünde ödeme altyapılı bir mağazaya geçmek mümkündür."
+      },
+      {
+        "q": "Kooperatifimiz için logo ve broşürü birlikte hazırlatabilir miyiz?",
+        "a": "Hazırlatabilirsiniz. Önce logoyu netleştiriyoruz, ardından aynı renk ve yazı karakterleriyle fuar ya da destek başvurularında kullanılacak broşürü tasarlıyoruz. Toplantıları görüntülü yapıyoruz."
+      }
+    ]
+  },
+  {
+    "slug": "gemlik",
+    "name": "Gemlik",
+    "title": "Gemlik Web Tasarım: Liman, Lojistik ve Zeytin İşletmeleri",
+    "description": "Gemlik'te liman ve serbest bölge çevresindeki lojistik firmaları, zeytin üreticileri ve sahil işletmeleri için iki dilli web sitesi ve dijital tanıtım.",
+    "h1": "Gemlik Körfezi'nden dünyaya açılan işletmeler için dijital vitrin",
+    "lead": "Gemlik'te bir yanda konteyner gemileri ve serbest bölge, öbür yanda zeytinlikler ve yazlık sahiller var. Bu iki farklı dünyanın dijital ihtiyacı da farklı; biz ikisine de ayrı ayrı bakıyoruz.",
+    "intro": [
+      "Gemlik, Bursa'nın Marmara'ya açılan ticari kapısıdır. Gemport başta olmak üzere limanlar, Bursa Serbest Bölgesi ve çevresindeki depolama, gümrük ve nakliye firmaları ilçenin ekonomisine yön verir. Aynı zamanda “Gemlik zeytini” adıyla bilinen siyah sofralık zeytin, ilçenin yüzyıllık tarımsal kimliğidir. Kurşunlu ve Kumla tarafında ise yaz aylarında canlanan pansiyonlar, restoranlar ve kamp alanları vardır.",
+      "Bu kadar çeşitli bir ekonomide tek tip bir web sitesi işe yaramaz. Bir gümrük müşavirliği firmasının yabancı alıcıya güven vermesi, bir zeytin işletmesinin ürününü şehir dışına göndermesi ve bir sahil pansiyonunun sezonu doldurması farklı araçlar ister. Ofisimiz İstanbul'da; Gemlik'teki firmalarla toplantılarımızı görüntülü yapıyor, dosya ve onayları e-postayla paylaşıyoruz."
+    ],
+    "economy": {
+      "heading": "Liman, serbest bölge ve zeytinlik: üç ayaklı bir ekonomi",
+      "text": "Liman ve serbest bölge çevresinde çalışan lojistik, depolama, gümrük ve dış ticaret firmalarının müşterileri çoğunlukla yurt dışındadır; bu firmalar web sitesine bir kurumsal kartvizit gibi bakar ve İngilizce içerik olmadan eksik kalır. Zeytin ve zeytinyağı üreticileri ise hem toptan alıcıya hem de son tüketiciye ulaşmak ister. Sahil tarafındaki konaklama ve yeme-içme işletmeleri için mevsimsellik belirleyicidir; dijital tanıtımın zamanlaması burada sitenin kendisi kadar önemlidir."
+    },
+    "needs": [
+      {
+        "heading": "Yabancı alıcıya hitap eden çok dilli kurumsal site",
+        "text": "Nakliye, gümrük ve depolama firmalarının sitesinde hizmet kapsamı, sertifikalar ve iletişim bilgileri hem Türkçe hem İngilizce olmalı. Teklif formunun yük tipi ve rota bilgisini istemesi, gereksiz yazışmayı azaltır."
+      },
+      {
+        "heading": "Zeytin ve zeytinyağı için doğrudan satış",
+        "text": "Hasat sonrası ürünü şehir dışındaki tüketiciye kargoyla göndermek isteyen üreticiler için ürün sayfaları, kalibre ve salamura bilgisini açıkça veren küçük bir online mağaza iyi çalışır."
+      },
+      {
+        "heading": "Sezona göre zamanlanmış sahil tanıtımı",
+        "text": "Kurşunlu ve Kumla'daki pansiyon ve restoranların rezervasyonu ilkbaharda başlar. Reklam ve sosyal medya paylaşımlarını bu takvime göre planlamak, bütçeyi boş aylarda harcamamayı sağlar."
+      }
+    ],
+    "services": [
+      {
+        "slug": "web-tasarim",
+        "why": "Liman çevresindeki lojistik ve dış ticaret firmaları için iki dilli, hizmetleri ve referans belgeleri düzenli sunan kurumsal bir site, yabancı muhatabın ilk baktığı yerdir."
+      },
+      {
+        "slug": "e-ticaret-web-siteleri",
+        "why": "Gemlik zeytinini kendi markasıyla satmak isteyen üreticiler için kargo, kalibre ve ambalaj seçeneklerini yöneten bir online mağaza kuruyoruz."
+      },
+      {
+        "slug": "google-ads-reklami",
+        "why": "Yaz öncesinde “Kurşunlu pansiyon” gibi aramalarda görünmek için kısa süreli, bölge hedefli reklam kampanyaları sezon işletmeleri için verimli bir başlangıçtır."
+      }
+    ],
+    "localSeo": {
+      "heading": "Gemlik'te aramada bulunmak için pratik adımlar",
+      "text": "Lojistik firmaları Google İşletme Profili'nde kategori olarak nakliye, gümrük müşavirliği veya depolama hizmetini doğru seçmeli; serbest bölge içindeki adresin haritada doğru noktada durduğunu kontrol etmelidir. Sahil işletmeleri profillerine Kurşunlu, Küçükkumla ya da Umurbey gibi semt adlarını eklemeli, mevsimlik çalışma saatlerini güncel tutmalıdır. Zeytin üreticileri için “Gemlik zeytini satın al” gibi ürün odaklı ifadeler, sayfa başlıklarında ve ürün açıklamalarında doğal biçimde yer almalıdır."
+    },
+    "neighborhoods": [
+      "Kurşunlu",
+      "Küçükkumla",
+      "Büyükkumla",
+      "Umurbey",
+      "Karacaali"
+    ],
+    "faqs": [
+      {
+        "q": "Serbest bölgedeki firmamız için İngilizce ve Türkçe site birlikte yapılabilir mi?",
+        "a": "Yapılabilir. Siteyi baştan iki dilli kuruyoruz; her sayfanın İngilizce karşılığı ayrı adreste durur, böylece yurt dışından yapılan aramalarda da doğru dil gösterilir. Metinlerin teknik doğruluğunu sizin onayınızla netleştiriyoruz."
+      },
+      {
+        "q": "Zeytin satışı yaparken coğrafi işaretten sitede nasıl söz edebiliriz?",
+        "a": "Ürününüz coğrafi işaret şartlarını karşılıyorsa bunu belgeleriyle birlikte ürün sayfasında belirtebilirsiniz. Belgesi olmayan bir iddiayı siteye koymayı önermiyoruz; tüketici güveni burada her şeydir."
+      },
+      {
+        "q": "Pansiyonumuz yalnızca yazın açık; sitenin kışın bir faydası olur mu?",
+        "a": "Olur. Pek çok misafir yaz tatilini kış sonunda planlar. Kışın sitede fotoğrafları ve fiyat bilgisini güncel tutmak, ilkbaharda gelen rezervasyon taleplerini artırır."
+      }
+    ]
+  },
+  {
+    "slug": "gursu",
+    "name": "Gürsu",
+    "title": "Gürsu'da İmalatçı ve Meyve Üreticisine Dijital Tanıtım",
+    "description": "Gürsu'daki atölye, depo ve imalat firmaları ile meyve, sera üreticileri için web sitesi, katalog ve Google İşletme Profili desteği. Uzaktan, net bir süreçle.",
+    "h1": "Ova ile sanayinin buluştuğu Gürsu'da işinizi internette görünür kılın",
+    "lead": "Gürsu, Bursa ovasının doğu ucunda hem meyve bahçelerinin hem de büyüyen sanayi ve depo alanlarının ilçesi. İşinizin hangisine yakın olduğuna göre farklı bir dijital yol çiziyoruz.",
+    "intro": [
+      "Gürsu, Yıldırım ve Kestel arasında, ovanın verimli topraklarına kurulmuş bir ilçedir. Uzun yıllar meyve üretimiyle anılan bölgede, kent büyüdükçe atölyeler, depolar ve küçük-orta ölçekli imalathaneler de çoğaldı. Ağaköy, Kumlukalan ve Adaköy çevresinde bugün tarım arazileri ile depo ve iş yerleri yan yana durur; İğdir tarafında ise seracılık gelişmiştir.",
+      "Bu karma yapı, Gürsu'daki işletmelerin dijital ihtiyacını da ikiye ayırıyor: imalatçı ve depo işletmecisi müşteriye ciddiyet göstermek ister, meyve ve sebze üreticisi ise alıcıyla doğrudan bağ kurmak. Şişli'deki ofisimizden Gürsu'ya uzaktan hizmet veriyoruz; brif, taslak sunumu ve revizyon turları görüntülü görüşmeyle ilerliyor."
+    ],
+    "economy": {
+      "heading": "Meyve bahçelerinden atölyelere uzanan değişim",
+      "text": "Gürsu'nun ekonomisi tarım ile sanayi arasında bir geçiş hâlinde. Meyve üretiminin bir kısmı ihracata gider; seracılık ve soğuk depolama da bu zincirin parçasıdır. Öte yandan Bursa'nın sanayi merkezlerine yakınlık, ilçeye yan sanayi atölyeleri, tekstil ve metal işleme firmaları ile depolama işletmeleri çekiyor. Bu firmaların müşterisi çoğu zaman bir satın alma sorumlusudur; internette ilk baktığı şey firmanın gerçekten var olup olmadığı, ne ürettiği ve nasıl ulaşılacağıdır."
+    },
+    "needs": [
+      {
+        "heading": "Atölye ve imalathaneler için güven veren kurumsal sayfa",
+        "text": "Makine parkı, üretim kapasitesi yerine yapılan iş türleri, fotoğraflar ve açık adres bilgisi içeren düzenli bir site, ana sanayiye ya da toptancıya teklif verirken firmanın ciddiyetini gösterir."
+      },
+      {
+        "heading": "Depo ve soğuk hava işletmeleri için kiralama tanıtımı",
+        "text": "Depo veya soğuk hava deposu kiraya veren işletmeler için alan büyüklüğü, ulaşım kolaylığı ve iletişim bilgisi tek sayfada toplanırsa, arayan kişi telefon açmadan ön elemeyi yapabilir."
+      },
+      {
+        "heading": "Sera ve meyve üreticileri için alıcı ilişkisi",
+        "text": "Toptan alıcı ve ihracatçıyla çalışan üreticiler, ürün takvimini ve ürün çeşitlerini gösteren basit bir katalogla görüşmelere daha hazırlıklı gider."
+      }
+    ],
+    "services": [
+      {
+        "slug": "web-tasarim",
+        "why": "Gürsu'daki imalat ve depolama firmaları için iş türlerini, tesis fotoğraflarını ve teklif formunu içeren, mobilde hızlı açılan bir kurumsal site hazırlıyoruz."
+      },
+      {
+        "slug": "brosur-katalog-tasarimi",
+        "why": "Ürün çeşitlerini ve hasat dönemlerini gösteren bir katalog, meyve ve sera üreticilerinin toptancı ve ihracatçı görüşmelerinde elinde tutabileceği somut bir araçtır."
+      },
+      {
+        "slug": "kurumsal-kimlik",
+        "why": "Aile atölyesinden kurumsal firmaya geçiş yapan işletmeler için antetli kâğıttan fatura şablonuna kadar tutarlı bir kimlik, büyük müşterilerle çalışırken fark yaratır."
+      }
+    ],
+    "localSeo": {
+      "heading": "Gürsu'da haritada doğru yerde durmak",
+      "text": "Depo ve atölyelerin büyük kısmı ana cadde üzerinde değil, ara yollarda veya tarla içindeki parsellerde. Google İşletme Profili'nde iğnenin tam giriş kapısına konması ve tesise ulaşımı anlatan bir fotoğraf eklenmesi, tır ve kamyon şoförlerinin işini kolaylaştırır. Açıklamada Ağaköy, Kumlukalan veya Hasanköy gibi mahalle adını belirtin; hizmet bölgesine Yıldırım ve Kestel'i de ekleyin, çünkü müşteriniz çoğu zaman bu ilçelerden arama yapar."
+    },
+    "neighborhoods": [
+      "Ağaköy",
+      "Adaköy",
+      "Kumlukalan",
+      "Hasanköy",
+      "İğdir",
+      "Kurtuluş"
+    ],
+    "faqs": [
+      {
+        "q": "Atölyemizin fotoğrafları pek düzenli değil; siteye ne koymalıyız?",
+        "a": "Tezgâh, makine ve bitmiş ürün fotoğraflarını gün ışığında, telefonla çekmeniz yeterli. Size neyi nasıl çekeceğinizi anlatan kısa bir liste gönderiyoruz; seçimi ve düzenlemeyi birlikte yapıyoruz."
+      },
+      {
+        "q": "Soğuk hava depomuzu kiraya vermek için ayrı bir sayfa mantıklı mı?",
+        "a": "Mantıklı. Kiralama arayan kişi, alan, ısı aralığı ve erişim bilgisini hızlıca görmek ister. Bu bilgileri tek sayfada toplayıp arama motorlarında bulunur hâle getirmek, telefon trafiğini de azaltır."
+      },
+      {
+        "q": "Meyve ihracatı yapan alıcılara İngilizce katalog hazırlayabilir misiniz?",
+        "a": "Hazırlayabiliriz. Ürün adları ve teknik bilgiler sizden gelir, tasarımı ve İngilizce düzenlemeyi biz yaparız. Katalog hem basılı hem de e-postayla gönderilebilecek PDF olarak teslim edilir."
+      }
+    ]
+  },
+  {
+    "slug": "harmancik",
+    "name": "Harmancık",
+    "title": "Harmancık İşletmelerine Sade Web Sitesi ve Logo",
+    "description": "Harmancık'ta madencilik, hayvancılık ve küçük ölçekli tarımla uğraşan işletmeler ile esnaf için sade site, logo ve tanıtım materyali; telefon ve WhatsApp ile.",
+    "h1": "Harmancık'ta küçük işletmeye büyük şehir kadar düzgün bir dijital görünüm",
+    "lead": "Harmancık, Bursa'nın Kütahya ve Balıkesir sınırına yakın, sakin bir dağ ilçesi. Burada dijital iş, gösterişten çok doğru bilgiye ve kolay ulaşılabilirliğe dayanır.",
+    "intro": [
+      "Harmancık'ın ekonomisi madencilik, hayvancılık ve aile ihtiyacına yönelik küçük ölçekli tarım üzerine kuruludur. İlçe, özellikle krom yataklarıyla bilinir; madencilik faaliyetleri çevresinde nakliye, iş makinesi, yedek parça ve yemek gibi hizmetler oluşur. Köylerde ise büyükbaş ve küçükbaş hayvancılık önemli bir geçim kaynağıdır.",
+      "Bu ölçekte bir yerde işletmeler genellikle birbirini tanır; dışarıdan gelen müşteri ise sizi önce internette arar. Bir nakliyecinin, bir lokantanın ya da hayvan ürünleri satan bir ailenin telefon numarasının ve adresinin doğru görünmesi bile çok şey değiştirir. İntegral Bilişim olarak Harmancık'taki işletmelerle tamamen uzaktan, çoğunlukla WhatsApp üzerinden çalışıyoruz."
+    ],
+    "economy": {
+      "heading": "Maden sahası, mera ve köy ekonomisi",
+      "text": "Madencilik, ilçeye dışarıdan mühendis, şoför ve tedarikçi getirir; bu kişiler kalacak yer, yemek, araç tamiri ve yedek parça için internette arama yapar. Hayvancılıkla uğraşan aileler ise süt, peynir, et ve yün gibi ürünleri çoğunlukla yakın çevreye satar. Tarım arazisinin sınırlı olması, ürün çeşitliliğini azaltır ama kalite hikâyesini güçlendirir. Dijital tarafta öncelik, bu küçük işletmelerin haritada ve aramada eksiksiz, güncel bilgiyle yer almasıdır."
+    },
+    "needs": [
+      {
+        "heading": "Madencilik çevresindeki hizmet firmalarının bulunabilirliği",
+        "text": "Nakliye, iş makinesi kiralama, oto tamir ve yedek parça işletmeleri için güncel telefon, çalışma saatleri ve konum bilgisi, dışarıdan gelen ekiplerin ilk aradığı şeydir."
+      },
+      {
+        "heading": "Hayvansal ürünleri tanıtmak",
+        "text": "Peynir, tereyağı veya kurban dönemi satışı yapan aileler, ürünlerini ve iletişim bilgilerini gösteren tek sayfalık bir tanıtımla şehirdeki müşteriye ulaşabilir."
+      },
+      {
+        "heading": "Basılı materyalle desteklenen tanıtım",
+        "text": "Yaşlı nüfusun yoğun olduğu kırsal bölgelerde kartvizit ve el ilanı hâlâ işe yarar. Basılı malzemenin internet bilgileriyle aynı olması karışıklığı önler."
+      }
+    ],
+    "services": [
+      {
+        "slug": "hazir-web-site",
+        "why": "Harmancık'taki küçük bir işletme için teknik bakım gerektirmeyen, telefon numarası ve konumu öne çıkaran hazır bir site, maliyet açısından en makul başlangıçtır."
+      },
+      {
+        "slug": "kartvizit-tasarimi",
+        "why": "Maden sahasındaki ekiplere ya da pazarda müşteriye verilen bir kartvizit, QR kod ile web sitesine ve WhatsApp hattına yönlendirerek basılı ile dijitali birleştirir."
+      },
+      {
+        "slug": "domain-hosting",
+        "why": "Kendi alan adınız ve kurumsal e-posta adresiniz, madencilik şirketleri gibi kurumsal müşterilere teklif gönderirken daha güvenilir görünmenizi sağlar."
+      }
+    ],
+    "localSeo": {
+      "heading": "Küçük bir ilçede haritada eksiksiz olmak",
+      "text": "Harmancık'ta rakip sayısı az olduğu için Google İşletme Profili'ni eksiksiz dolduran işletme kolayca öne çıkar. Doğru kategori, gerçek fotoğraflar, güncel telefon ve çalışma saatleri yeterli bir başlangıçtır. Köy veya mahalle adınızı (ör. Akpınar, Dedebali, Gökçeler) açıklamaya ekleyin; dışarıdan gelen ziyaretçinin yol tarifi alabilmesi için iğnenin doğru yerde olduğundan emin olun."
+    },
+    "neighborhoods": [
+      "Akpınar",
+      "Alutça",
+      "Bekdemirler",
+      "Dedebali",
+      "Gökçeler",
+      "Gülözü",
+      "Nalbant"
+    ],
+    "faqs": [
+      {
+        "q": "Harmancık gibi küçük bir yerde web sitesine gerçekten ihtiyaç var mı?",
+        "a": "Her işletmenin tam bir siteye ihtiyacı yok. Bazen eksiksiz bir Google İşletme Profili ve tek sayfalık bir tanıtım yeterlidir. Hangisinin size uygun olduğunu ilk görüşmede birlikte değerlendiriyoruz."
+      },
+      {
+        "q": "Madencilik firmalarına teklif verirken nasıl bir sunum hazırlamalıyım?",
+        "a": "Araç ve ekipman listesi, daha önce yaptığınız iş türleri, sigorta ve belge bilgileri ile iletişim kanallarını içeren kısa bir PDF tanıtım dosyası işinizi görür. Tasarımını ve düzenini biz hazırlarız."
+      },
+      {
+        "q": "Bilgisayar kullanmıyorum; süreci telefonla yürütebilir miyiz?",
+        "a": "Yürütebiliriz. Fotoğraf ve bilgileri WhatsApp'tan gönderirsiniz, taslağı da telefonunuza ekran görüntüsü olarak yollarız. Onayı sesli mesajla vermeniz bile yeterli."
+      }
+    ]
+  },
+  {
+    "slug": "inegol",
+    "name": "İnegöl",
+    "title": "İnegöl Mobilya Firmalarına E-Ticaret, Katalog ve Web",
+    "description": "İnegöl'deki mobilya üreticileri, showroom'lar ve köfteciler için ürün kataloğu, çok dilli web sitesi, e-ticaret ve reklam. Uzaktan, düzenli bir süreç.",
+    "h1": "Mobilyanın başkentinde ürünü fotoğraftan satışa taşıyan dijital altyapı",
+    "lead": "İnegöl'de koltuk takımından yemek odasına kadar binlerce model üretiliyor; asıl zorluk, bu ürünlerin internette düzgün sergilenmesi. Biz katalogdan mağazaya, reklamdan sosyal medyaya bu işi tek elden yürütüyoruz.",
+    "intro": [
+      "İnegöl, Türkiye'nin mobilya üretiminde en önemli merkezlerinden biridir. İlçedeki sanayinin büyük bölümü mobilya ve ağaç işlerine dayanır; İnegöl Mobilya Ağaç İşleri İhtisas OSB, atölyeler ve showroom'lar bu ekosistemin parçalarıdır. Üreticilerin bir kısmı yurt içi bayilere, bir kısmı doğrudan ihracata çalışır. Öte yandan İnegöl köftesi, ilçenin adını mutfakta da tanınır kılan bir markadır; Oylat kaplıcaları da ilçeye ziyaretçi çeker.",
+      "Mobilya sektöründe dijital iş, birkaç güzel fotoğraftan çok daha fazlasıdır: yüzlerce modelin ölçüleri, kumaş ve renk seçenekleri, bayi ağı ve yurt dışı alıcıları için düzenli bir sunum gerekir. İstanbul'daki ofisimizden İnegöl'deki üreticilerle görüntülü toplantılar yapıyor, ürün verisini tablo ve klasörlerle paylaşarak ilerliyoruz."
+    ],
+    "economy": {
+      "heading": "Mobilya üretimi ve onun etrafında dönen ticaret",
+      "text": "İnegöl'de mobilya, yalnızca fabrikalardan ibaret değildir: döşemeciler, boyahaneler, kumaşçılar, nakliyeciler ve showroom'lar aynı zincirin halkalarıdır. Alıcılar ise artık ilk incelemeyi internette yapıyor; bayi, ev sahibi ya da yabancı ithalatçı, modeli görmeden İnegöl'e gelmiyor. Bu da ürün kataloğunun, ölçü ve malzeme bilgilerinin, çok dilli sitenin ve görsel ağırlıklı sosyal medyanın satışın bir parçası olması anlamına geliyor. Köfteciler ve kaplıca işletmeleri ise daha çok ziyaretçi aramalarına, harita ve yorumlara bağlıdır."
+    },
+    "needs": [
+      {
+        "heading": "Yüzlerce modeli yönetilebilir bir katalogda toplamak",
+        "text": "Her koltuk, yatak odası ya da yemek odası takımı için ölçü, kumaş, renk ve parça bilgisinin düzenli girilmesi, bayilerin ve müşterilerin sizi aramadan karar vermesini sağlar."
+      },
+      {
+        "heading": "İhracat için çok dilli sunum",
+        "text": "Yurt dışı alıcıları İngilizce ve kimi zaman Arapça veya Almanca içerik bekler. Ürün sayfalarının ve katalogların bu dillerde hazırlanması, fuar sonrası iletişimi kolaylaştırır."
+      },
+      {
+        "heading": "Tüketiciye doğrudan satış ve nakliye bilgisi",
+        "text": "Üreticiden doğrudan satış yapan firmalar için teslimat bölgeleri, kurulum ve taksit seçeneklerinin sitede açıkça yazması, soru trafiğini azaltır ve güveni artırır."
+      }
+    ],
+    "services": [
+      {
+        "slug": "e-ticaret-web-siteleri",
+        "why": "İnegöl'den Türkiye geneline mobilya satan firmalar için varyantlı ürün yapısı, kargo ve nakliye bölgeleri ile taksit seçeneklerini yöneten bir e-ticaret sitesi kuruyoruz."
+      },
+      {
+        "slug": "brosur-katalog-tasarimi",
+        "why": "Fuar standında ve bayi ziyaretlerinde dağıtılan, ölçü ve malzeme bilgilerini içeren bir koleksiyon kataloğu, mobilya satışında hâlâ en çok işe yarayan araçlardan biridir."
+      },
+      {
+        "slug": "facebook-reklamciligi",
+        "why": "Mobilya görsel bir üründür; Instagram ve Facebook reklamlarıyla yeni koleksiyonları ev kurma veya yenileme aşamasındaki kitleye göstermek, satış hunisinin başını besler."
+      }
+    ],
+    "localSeo": {
+      "heading": "İnegöl'de showroom'a ve köfteciye yol gösteren aramalar",
+      "text": "Showroom'u olan mobilya firmaları Google İşletme Profili'nde mağaza ve üretici kategorilerini birlikte kullanmalı, ziyaret saatlerini ve ürün fotoğraflarını düzenli güncellemeli. “İnegöl koltuk takımı” veya “İnegöl yatak odası” gibi aramalar için her ürün grubuna ayrı bir sayfa açmak işe yarar. Köfteciler ve kaplıca tesisleri ise yorumlara cevap vermeli, menü ve fiyat bilgisini güncel tutmalıdır; Cerrah, Alanyurt veya Oylat gibi yer adlarını profil açıklamasında belirtmek yerel eşleşmeyi güçlendirir."
+    },
+    "neighborhoods": [
+      "Mahmudiye",
+      "Osmaniye",
+      "Cerrah",
+      "Alanyurt"
+    ],
+    "faqs": [
+      {
+        "q": "Yüzlerce mobilya modelimizi siteye tek tek mi girmemiz gerekiyor?",
+        "a": "Gerekmez. Ürün bilgilerini bir tabloya toplarsanız toplu aktarım yapabiliriz. Fotoğrafları model koduyla adlandırmanız eşleştirmeyi hızlandırır; eksik bilgileri listeleyip size geri bildiriyoruz."
+      },
+      {
+        "q": "Bayilerimizin fiyatları görmesini, tüketicinin görmemesini sağlayabilir miyiz?",
+        "a": "Evet. Bayi girişi olan bir yapı kurulabilir; giriş yapan bayi kendi fiyat listesini ve stok bilgisini görür, ziyaretçi ise yalnızca ürün tanıtımını görür."
+      },
+      {
+        "q": "Köfte salonumuz için web sitesi mi, sosyal medya mı öncelikli?",
+        "a": "Bir köfte salonu için öncelik çoğunlukla Google İşletme Profili, yorumlar ve güncel menüdür. Ardından Instagram'da düzenli paylaşım gelir. Paket servis veya şehir dışına vakumlu ürün gönderimi yapıyorsanız basit bir site de anlamlı olur."
+      }
+    ]
+  },
+  {
+    "slug": "iznik",
+    "name": "İznik",
+    "title": "İznik'te Çini Atölyesi, Turizm ve Zeytin İçin Web Sitesi",
+    "description": "İznik'teki çini atölyeleri, pansiyonlar, rehberler ve zeytin üreticileri için çok dilli web sitesi, online satış ve sosyal medya; tarihe yakışan anlatım.",
+    "h1": "Çininin ve tarihin kenti İznik'te el emeğini dünyaya anlatmak",
+    "lead": "İznik'te bir çini tabak, bir göl manzaralı pansiyon ya da bir şişe zeytinyağı, arkasında uzun bir hikâye taşır. O hikâyeyi doğru anlatan bir site, ziyaretçiyi ve alıcıyı size getirir.",
+    "intro": [
+      "İznik, Roma, Bizans, Selçuklu ve Osmanlı katmanlarını aynı surların içinde barındıran bir tarih kentidir. MS 325'te toplanan Birinci Ekümenik Konsil'e ev sahipliği yapması, Ayasofya ve Yeşil Cami gibi yapıları, kent surları ve kapıları, İznik'i yerli ve yabancı ziyaretçiler için önemli bir durak yapar. Osmanlı döneminde ünlenen İznik çinisi ise bugün atölyelerde yeniden üretilerek hem hediyelik hem de sanat eseri olarak satılır.",
+      "İznik Gölü kıyısındaki zeytinlikler ve tarım alanları da ilçenin ekonomisinin bir parçasıdır. Bu yapı içinde çini atölyelerinin, pansiyonların, rehberlerin ve üreticilerin müşterisi çoğunlukla dışarıdan gelir: İstanbul'dan, yurt dışından, inanç turizmi için gelen gruplardan. Ofisimiz İstanbul'da; İznik'teki işletmelerle tasarım sürecini ekran paylaşımlı görüşmelerle, onayları yazılı olarak yürütüyoruz."
+    ],
+    "economy": {
+      "heading": "Turizm, el sanatı ve göl kıyısı tarımı",
+      "text": "İznik'in ekonomisinde turizm, çini üretimi ve tarım iç içedir. Ziyaretçi kenti çoğu zaman günübirlik gezer; bu yüzden ziyaretten önce internette gördüğü atölye, restoran veya pansiyon, gün içindeki rotasını belirler. Çini atölyeleri için online satış ve yurt dışına gönderim önemli bir gelir kapısıdır. Zeytin ve zeytinyağı üreticileri de ürünlerini İznik adıyla birlikte pazarlamanın değerini bilir. Bu tabloda dil seçeneği, fotoğraf kalitesi ve haritada doğru konum belirleyicidir."
+    },
+    "needs": [
+      {
+        "heading": "Çini eserlerini hikâyesiyle satmak",
+        "text": "El yapımı bir çininin motifini, üretim aşamalarını ve ustasını anlatan ürün sayfaları, onu fabrika üretimi taklitlerden ayırır. Kırılabilir ürünün paketleme ve kargo bilgisi de açıkça yazılmalıdır."
+      },
+      {
+        "heading": "İnanç ve kültür turizmine yabancı dilde hitap",
+        "text": "Konsil geçmişi nedeniyle İznik'e gelen Hristiyan grupları ve yabancı turistler için İngilizce başta olmak üzere çok dilli içerik, rehberlik ve konaklama işletmeleri için neredeyse zorunludur."
+      },
+      {
+        "heading": "Atölye deneyimi ve rezervasyon",
+        "text": "Ziyaretçilerin çini boyama deneyimine katılabileceği atölyeler, saat ve kontenjan bilgisini sitede göstermeli; basit bir rezervasyon formu, telefonla yürüyen düzensiz kayıtların yerini alır."
+      }
+    ],
+    "services": [
+      {
+        "slug": "e-ticaret-web-siteleri",
+        "why": "İznik çinisini yurt içine ve yurt dışına satan atölyeler için tek parça ürünleri, özel siparişleri ve kırılabilir ürün kargosunu yöneten bir online mağaza kuruyoruz."
+      },
+      {
+        "slug": "web-tasarim",
+        "why": "Göl kıyısındaki pansiyonlar ve rehberlik hizmetleri için çok dilli, fotoğraf ağırlıklı ve rezervasyon talebi alan bir site, ziyaretçinin rotasına girmenin yoludur."
+      },
+      {
+        "slug": "sosyal-medya-yonetimi",
+        "why": "Çini motiflerinin oluşum aşamaları ve göl manzaraları Instagram'da güçlü içerik üretir; düzenli bir paylaşım takvimi, atölyenizi ziyaretten önce tanıtır."
+      }
+    ],
+    "localSeo": {
+      "heading": "İznik'i gezen ziyaretçinin haritasına girmek",
+      "text": "Ziyaretçiler kent içinde çoğunlukla Google Haritalar ile dolaşır. Atölye ve dükkânların profilinde İngilizce açıklama, gerçek fotoğraflar ve tarihi yapılara yakınlığı belirten bir not bulunmalı. “Iznik tiles workshop” ve “İznik çini atölyesi” gibi hem Türkçe hem İngilizce aramaları hedefleyin. Göl kıyısındaki işletmeler Boyalıca veya Elbeyli gibi yer adlarını açıklamaya eklemeli, yabancı ziyaretçilerden gelen yorumlara kendi dillerinde cevap vermelidir."
+    },
+    "neighborhoods": [
+      "Mahmut Çelebi",
+      "Eşrefzade",
+      "Boyalıca",
+      "Elbeyli"
+    ],
+    "faqs": [
+      {
+        "q": "Çini atölyemiz yurt dışına satış yapmak istiyor; site bunu destekler mi?",
+        "a": "Destekler. Döviz cinsinden fiyat gösterimi, uluslararası kargo seçenekleri ve İngilizce ürün sayfalarıyla bir mağaza kurulabilir. Gümrük ve kargo sigortası gibi konuları sizin anlaşmalı firmanıza göre sayfaya yansıtıyoruz."
+      },
+      {
+        "q": "Turist grupları için İngilizce dışında hangi dilleri eklemeliyiz?",
+        "a": "Bu, size gelen misafirlere bağlıdır. Rezervasyon ve sorgu kayıtlarınıza bakarak hangi dillerin talep gördüğünü birlikte belirliyoruz; gereksiz dil eklemek yerine birkaç dili iyi yapmayı öneriyoruz."
+      },
+      {
+        "q": "Zeytinyağımızı İznik adıyla markalaştırmak için nereden başlamalıyız?",
+        "a": "Önce bir isim ve logo belirleyip marka tescili için başvuru yapmanızı öneriyoruz. Ardından etiket ve ambalaj tasarımı, son olarak da online satış gelir. Bu adımların hepsinde destek veriyoruz."
+      }
+    ]
+  },
+  {
+    "slug": "karacabey",
+    "name": "Karacabey",
+    "title": "Karacabey Süt, Gıda ve Tarım Firmalarına Web Tasarım",
+    "description": "Karacabey'deki süt ürünleri, salça ve gıda işletmeleri, çiftlikler ve sahil tesisleri için kurumsal site, ambalaj uyumlu kimlik ve dijital reklam; uzaktan.",
+    "h1": "Ovanın bereketini markaya dönüştüren Karacabey işletmeleri için dijital çözümler",
+    "lead": "Karacabey'de süt, domates ve hayvancılık sadece geçim kaynağı değil, ilçenin kimliği. Bu ürünleri işleyen ve satan firmaların internette de aynı ciddiyetle görünmesine yardım ediyoruz.",
+    "intro": [
+      "Karacabey, Bursa'nın batısında, geniş bir ovaya ve Marmara kıyısına yayılan bir tarım ilçesidir. Süt ve süt ürünleri, domates ile salça başta olmak üzere tarıma dayalı gıda sanayisi ilçenin ekonomisinin belkemiğidir. Karacabey Harası ve adını ilçeden alan Karacabey merinosu, bölgenin hayvancılık geçmişinin bilinen simgeleridir. Kocasu deltasındaki longoz ormanı ve Bayramdere tarafındaki sahil ise ilçeye doğa ve yaz turizmi kimliği katar.",
+      "Bu ekonomik doku, Karacabey'deki firmaların dijital ihtiyacını da şekillendirir: gıda üreticisi tedarikçi ve zincir market alıcısına güven vermek, çiftlik ve üretici ürününü tanıtmak, sahil işletmesi de sezonu doldurmak ister. İstanbul'daki ofisimizden Karacabey'e gelmiyoruz; projeleri telefon, e-posta ve görüntülü toplantılarla, her aşamada yazılı onay alarak ilerletiyoruz."
+    ],
+    "economy": {
+      "heading": "Tarladan fabrikaya uzanan bir gıda ilçesi",
+      "text": "Karacabey'de ekonomi, ham ürünün işlenip pakete girdiği noktaya kadar uzanır. Süt toplayıcılarından mandıralara, domates üreticilerinden salça fabrikalarına kadar pek çok firma aynı zincirde yer alır. Bu firmaların müşterileri çoğu zaman kurumsal alıcılardır; satın alma birimleri tedarikçiyi önce internetten inceler, belgelere ve üretim bilgisine bakar. Küçük üretici ve çiftlikler ise doğrudan tüketiciye ulaşmanın yollarını arar. Sahil ve doğa turizmi tarafında ise yaz mevsimi, dijital tanıtımın takvimini belirler."
+    },
+    "needs": [
+      {
+        "heading": "Gıda firmaları için belgeleri öne çıkaran kurumsal site",
+        "text": "Gıda güvenliği sertifikaları, üretim süreci, ürün listesi ve ambalaj seçeneklerini net sunan bir site, zincir market ve ihracat alıcılarıyla yapılacak görüşmelerin ön koşuludur."
+      },
+      {
+        "heading": "Ambalajla uyumlu marka kimliği",
+        "text": "Peynir, yoğurt veya salça raftaki ambalajıyla tanınır. Logonun, renklerin ve etiket dilinin web sitesi ve sosyal medyayla birebir uyumlu olması, tüketicinin markayı her yerde tanımasını sağlar."
+      },
+      {
+        "heading": "Çiftlik ve üreticinin doğrudan satışı",
+        "text": "Köy yumurtası, süt veya mevsim sebzesi satan küçük üreticiler için sipariş günlerini ve teslimat bölgelerini gösteren sade bir sayfa, WhatsApp üzerinden yürüyen satışları düzene sokar."
+      }
+    ],
+    "services": [
+      {
+        "slug": "web-tasarim",
+        "why": "Karacabey'deki süt ve salça üreticileri için belge, ürün ve üretim tesisi bilgilerini düzenli sunan, kurumsal alıcının aradığını hızlıca bulduğu bir site hazırlıyoruz."
+      },
+      {
+        "slug": "kurumsal-kimlik",
+        "why": "Ambalajdan araç giydirmesine kadar aynı renk ve yazı düzenini kullanan bir kurumsal kimlik, gıda markasının rafta ve ekranda tutarlı görünmesini sağlar."
+      },
+      {
+        "slug": "marka-tescil",
+        "why": "Yöresel bir gıda ürününe isim veren firmalar için marka tescili, ürün tanındıktan sonra yaşanabilecek isim anlaşmazlıklarının önüne geçer; başvuru sürecinde yanınızdayız."
+      }
+    ],
+    "localSeo": {
+      "heading": "Karacabey'de doğru aramalarda yer almak",
+      "text": "Gıda firmaları Google İşletme Profili'nde üretim tesisi ile satış noktasını ayrı ayrı göstermeli; fabrika satış mağazası varsa açılış saatlerini belirtmelidir. Sahil işletmeleri Bayramdere gibi yer adlarını açıklamada kullanmalı, yaz sezonu öncesinde fotoğrafları yenilemelidir. Longoz ormanı veya kuş gözlemi için gelen doğa meraklılarına hizmet eden işletmeler, bu konuya özel bir sayfa açarak “Karacabey longoz” gibi aramalarda bulunabilir."
+    },
+    "neighborhoods": [
+      "Runguşpaşa",
+      "Bayramdere",
+      "Ekmekçi",
+      "Yeni",
+      "Gazi"
+    ],
+    "faqs": [
+      {
+        "q": "Süt ürünleri firmamızın sitesinde hangi belgeleri göstermeliyiz?",
+        "a": "Sahip olduğunuz gıda güvenliği ve kalite belgelerini, işletme kayıt bilgisini ve varsa ihracat izinlerini göstermeniz alıcıya güven verir. Belgenin geçerlilik tarihini güncel tutmak da önemli; süresi geçmiş bir belge ters etki yapar."
+      },
+      {
+        "q": "Salça ve konserve ürünlerimizi online satabilir miyiz?",
+        "a": "Satabilirsiniz. Cam kavanoz gibi kırılabilir ambalajlar için uygun kargo paketlemesi ve koli bazlı satış seçenekleri kurmak gerekir. Toptan ve perakende fiyatı ayrı gösteren bir yapı da hazırlanabilir."
+      },
+      {
+        "q": "Bayramdere'deki tesisimiz için reklam ne zaman başlamalı?",
+        "a": "Yaz tatili planları genellikle ilkbaharda yapılır. Reklamları nisan-mayıs civarında başlatıp sezon ortasında bütçeyi doluluk durumuna göre ayarlamayı öneriyoruz. Kesin zamanlamayı geçmiş rezervasyon verilerinize bakarak birlikte belirleriz."
+      }
+    ]
+  },
+  {
+    "slug": "keles",
+    "name": "Keles",
+    "title": "Keles'te Yayla Ürünleri ve Turizm İçin Dijital Tanıtım",
+    "description": "Keles'te hayvancılık, arıcılık ve yayla turizmiyle uğraşan aileler ile kooperatifler için basit web sitesi, logo, etiket ve sosyal medya; tamamen uzaktan.",
+    "h1": "Uludağ'ın güney yamacındaki Keles'te yayla emeğine dijital bir kapı",
+    "lead": "Keles, Uludağ'ın güneyinde yaylaları, hayvancılığı ve Türkmen kültürüyle bilinen bir dağ ilçesi. Bu yöreden çıkan ürünün ve deneyimin internette hak ettiği yeri bulması için çalışıyoruz.",
+    "intro": [
+      "Keles'te geçim büyük ölçüde hayvancılık, arıcılık ve dağ tarımına dayanır. Yaz aylarında Kocayayla'da düzenlenen Türkmen şenlikleri, yöre kültürünü yaşatan ve dışarıdan ziyaretçi çeken bir buluşmadır. Gelemiç, Kocakovacık ve Davutlar gibi dağ mahalleleri, Oğuz kökenli yerleşim geçmişleriyle bilinir. Bölge, son yıllarda büyükşehir belediyesinin dağ yöresine yönelik destekleriyle yeni üretim alanlarına da açılıyor.",
+      "Bu ilçede işletmelerin çoğu bir ailedir; ürün bazen bir kavanoz bal, bazen bir teneke peynir, bazen de yayla evinde birkaç gecelik konaklamadır. Böyle bir işte dijital tanıtım sade ve samimi olmalıdır. İntegral Bilişim, Keles'teki üreticilerle yüz yüze değil; WhatsApp, telefon ve gerektiğinde kısa görüntülü görüşmelerle çalışıyor."
+    ],
+    "economy": {
+      "heading": "Hayvancılık, arıcılık ve yayla kültürü",
+      "text": "Keles'in yüksek rakımı ve meraları, büyükbaş ve küçükbaş hayvancılığı ile arıcılığı öne çıkarır. Peynir, tereyağı, bal ve yayla ürünleri çoğunlukla yakın çevreye, Bursa merkezine ya da tanıdık çevresi üzerinden büyük şehirlere satılır. Yayla şenlikleri ve doğa turizmi ise sezonluk bir hareketlilik yaratır. Dijital açıdan öncelik, ürünün kaynağını ve üreticisini gösteren güvenilir bir tanıtım ile şenlik ve yayla dönemlerine göre zamanlanmış paylaşımlardır."
+    },
+    "needs": [
+      {
+        "heading": "Bal ve süt ürünlerini güvenle tanıtmak",
+        "text": "Şehirdeki alıcı, yöresel ürünün gerçekten yöreden geldiğini görmek ister. Kovan, ahır ve üretim ortamını gösteren fotoğraflar, üreticinin adı ve köyü, en ikna edici içeriktir."
+      },
+      {
+        "heading": "Etiket ve ambalajla tanınmak",
+        "text": "Aynı pazarda pek çok bal ve peynir satılır. Sade bir logo ve düzgün bir etiket, ürününüzün hatırlanmasını ve tekrar sipariş edilmesini kolaylaştırır."
+      },
+      {
+        "heading": "Yayla dönemine göre planlanan duyurular",
+        "text": "Şenlik tarihleri, yayla konaklaması ya da hasat zamanı gibi duyurular, doğru zamanda paylaşıldığında ziyaretçi ve sipariş getirir; geç kalınan duyuru ise kaybolur."
+      }
+    ],
+    "services": [
+      {
+        "slug": "logo-calismasi",
+        "why": "Keles'ten çıkan bal, peynir veya tereyağı için kavanoz ve teneke üzerinde kullanılacak sade bir logo, ürününüzü pazarda ve sosyal medyada aynı kimlikle tanıtır."
+      },
+      {
+        "slug": "grafik-tasarim",
+        "why": "Etiket, fiyat kartı, şenlik afişi gibi küçük ama sık ihtiyaç duyulan basılı işler için uzaktan, hızlı dönüşlü grafik tasarım desteği veriyoruz."
+      },
+      {
+        "slug": "sosyal-medya-yonetimi",
+        "why": "Yayla hayatını, sağımı ve bal hasadını gösteren kısa videolar, şehirdeki takipçiyi müşteriye dönüştürür; paylaşım takvimini sezonlara göre kuruyoruz."
+      }
+    ],
+    "localSeo": {
+      "heading": "Keles adıyla aranan ürün ve yerlerde görünmek",
+      "text": "Ürün satan üreticiler Google İşletme Profili'nde hizmet bölgesi olarak Keles ile birlikte ürün gönderdikleri Bursa ilçelerini seçebilir. Profilde mahalle adınızı (ör. Gelemiç, Kemaliye) ve ürün türünüzü yazmak, “Keles balı” veya “Keles peyniri” aramalarında eşleşmeyi artırır. Konaklama sunanlar yayla yolunun kış koşullarını ve açık olduğu ayları profilde belirtmeli; yanlış beklentiyle gelen ziyaretçi, olumsuz yorumun en yaygın sebebidir."
+    },
+    "neighborhoods": [
+      "Gelemiç",
+      "Davutlar",
+      "Kocakovacık",
+      "Kemaliye"
+    ],
+    "faqs": [
+      {
+        "q": "Sadece bal satıyorum; bunun için web sitesi şart mı?",
+        "a": "Şart değil. Başlangıç için bir Instagram hesabı, Google İşletme Profili ve WhatsApp sipariş hattı yeterli olabilir. Düzenli müşteri sayınız arttığında küçük bir ürün sayfası eklemek mantıklı hâle gelir."
+      },
+      {
+        "q": "Kocayayla şenliği döneminde tanıtım yapmak işe yarar mı?",
+        "a": "Yarar. Şenlik döneminde yöreye ilgi arttığı için bu dönemde yapılan paylaşımlar daha çok görülür. Ancak hazırlığı şenlikten birkaç hafta önce yapmak gerekir; afiş ve paylaşım görsellerini önceden hazırlıyoruz."
+      },
+      {
+        "q": "Kooperatifimiz ürünlerini ortak bir markayla satmak istiyor; nasıl ilerleriz?",
+        "a": "Önce ortak bir isim ve logo belirleyip tescil durumunu kontrol ediyoruz. Ardından etiket, ürün fotoğrafları ve basit bir tanıtım sitesi geliyor. Kararları kooperatif yönetimiyle görüntülü toplantılarda birlikte alıyoruz."
+      }
+    ]
+  },
+  {
+    "slug": "kestel",
+    "name": "Kestel",
+    "title": "Kestel Sanayi ve Üretim Firmalarına Kurumsal Web Sitesi",
+    "description": "Kestel'de Barakfakih OSB çevresindeki üreticiler, yan sanayi firmaları ve bahçe tarımı yapan işletmeler için kurumsal site, katalog ve Google Ads desteği.",
+    "h1": "Kestel'de üretimden teklife giden yolu kısaltan kurumsal web siteleri",
+    "lead": "Kestel, Bursa'nın doğusunda sanayisi büyüyen, bir yandan da bahçe tarımını sürdüren bir ilçe. Burada üretim yapan firmaların internetteki yüzü, çoğu zaman ilk teklif görüşmesinden önce müşteriyle tanışır.",
+    "intro": [
+      "Kestel'in ekonomisinde sanayi belirleyici bir yer tutar. Barakfakih Organize Sanayi Bölgesi ve çevresindeki üretim tesisleri, ilçede istihdamın önemli bir kısmını sağlar. Metal işleme, yüzey işlem, makine ve yan sanayi gibi alanlarda faaliyet gösteren firmalar, Bursa'nın otomotiv ve beyaz eşya zinciriyle iş yapar. Dudaklı ve çevresindeki bahçelerde ise meyve tarımı sürer; Saitabat şelalesi ve köyü de ilçenin doğa tarafını temsil eder.",
+      "Metro hattının Kestel'e uzanması, ilçeyi kent merkezine daha da yaklaştırdı; yine de bir sanayi firmasının müşterisi çoğu zaman başka bir şehirde ya da ülkede oturur. Bu yüzden web sitesi, Kestel'deki üreticinin vitrinidir. Biz bu vitrini İstanbul'dan, uzaktan hazırlıyoruz: teknik bilgileri yazılı olarak topluyor, görselleri ve taslakları paylaşımlı klasörler üzerinden sizinle değerlendiriyoruz."
+    ],
+    "economy": {
+      "heading": "OSB merkezli sanayi ve ona eşlik eden bahçe tarımı",
+      "text": "Kestel'deki sanayi firmaları büyük ölçüde başka firmalara üretim yapar. Bu işletmelerde satış, kişisel ilişki ve tekliflerle yürür; ancak yeni bir müşteriye ulaşmak ya da ihale listesine girmek için firmanın kapasitesini, makine parkını ve kalite belgelerini düzgün anlatması gerekir. Tarım tarafında meyve bahçeleri ve küçük üreticiler, ürünlerini toptancıya veya pazara verir. Dijital iş burada iki yönlüdür: sanayici için güven ve teknik açıklık, üretici için doğrudan ulaşılabilirlik."
+    },
+    "needs": [
+      {
+        "heading": "Teknik yeterliliği gösteren kurumsal sunum",
+        "text": "Hangi malzemelerle, hangi toleranslarda ve hangi sektörlere üretim yaptığınızı anlatan sayfalar, satın alma uzmanının firmanızı ön değerlendirmeden geçirmesini kolaylaştırır."
+      },
+      {
+        "heading": "Teklif talebi için düzenli bir form",
+        "text": "Teknik çizim ve adet bilgisinin dosya olarak yüklenebildiği bir teklif formu, e-posta ve telefonla dağınık gelen talepleri tek yerde toplar."
+      },
+      {
+        "heading": "Yeni pazarlara açılmak için hedefli reklam",
+        "text": "Belirli bir üretim hizmetini arayan firmalara Google'da görünmek, fuar beklemeden yeni müşteriyle tanışmanın yollarından biridir."
+      }
+    ],
+    "services": [
+      {
+        "slug": "web-tasarim",
+        "why": "Kestel'deki üretim firmaları için kapasite, makine listesi, sertifikalar ve teklif formunu içeren iki dilli bir kurumsal site hazırlıyoruz."
+      },
+      {
+        "slug": "google-ads-reklami",
+        "why": "“Yüzey işlem hizmeti” veya “CNC fason işleme” gibi teknik aramalarda görünmek için sektör ve bölge hedefli, dar kapsamlı reklam kampanyaları kuruyoruz."
+      },
+      {
+        "slug": "brosur-katalog-tasarimi",
+        "why": "Ana sanayi ziyaretlerinde ve fuarlarda kullanılan, ürün ve hizmet yelpazesini teknik detaylarla anlatan bir firma kataloğu tasarlıyoruz."
+      }
+    ],
+    "localSeo": {
+      "heading": "Kestel'de sanayi adresinizi doğru göstermek",
+      "text": "OSB içindeki firmaların sık yaşadığı sorun, haritada yanlış parselde görünmek ya da hiç görünmemektir. Google İşletme Profili'nde adresi OSB ada ve parsel bilgisiyle tutarlı yazın, iğneyi giriş kapısına koyun ve tır girişini anlatan bir not ekleyin. Hizmet açıklamasında Barakfakih, Kestel ve Bursa adlarını doğal biçimde kullanın. Bahçe tarımı yapan üreticiler ise Dudaklı, Narlıdere veya Saitabat gibi mahalle adlarını profillerine eklemelidir."
+    },
+    "neighborhoods": [
+      "Barakfakih",
+      "Dudaklı",
+      "Narlıdere",
+      "Saitabat"
+    ],
+    "faqs": [
+      {
+        "q": "Fason üretim yapıyoruz ve müşteri isimlerini paylaşamıyoruz; sitede ne gösterebiliriz?",
+        "a": "Müşteri adı vermeden çalıştığınız sektörleri, üretim süreçlerinizi, makine parkınızı ve kalite belgelerinizi gösterebilirsiniz. Gizlilik gerektiren parçaların fotoğrafı yerine süreç fotoğrafları kullanmak da iyi bir çözümdür."
+      },
+      {
+        "q": "Teklif formuna teknik çizim yüklenebilmesi güvenli mi?",
+        "a": "Form üzerinden gelen dosyalar yalnızca sizin belirlediğiniz e-posta adresine ve korumalı bir alana iletilir. Dosya türü ve boyutu sınırlandırılır; böylece hem güvenlik hem de düzen sağlanır."
+      },
+      {
+        "q": "Sanayi firması için sosyal medya gerçekten gerekli mi?",
+        "a": "Her sanayi firması için Instagram öncelik değildir. Bizim önerimiz genellikle önce iyi bir site ve LinkedIn sayfası, ardından ihtiyaç varsa diğer kanallardır. Hedef müşterinizin nerede olduğuna göre karar veriyoruz."
+      }
+    ]
+  },
+  {
+    "slug": "mudanya",
+    "name": "Mudanya",
+    "title": "Mudanya Sahil İşletmelerine Web Sitesi ve Rezervasyon",
+    "description": "Mudanya'daki otel, pansiyon, restoran, emlak ofisi ve sahil işletmeleri için rezervasyonlu web sitesi, Google Haritalar ve sezon reklamları; uzaktan hizmet.",
+    "h1": "Denizin, tarihin ve yeni yerleşimlerin ilçesi Mudanya için dijital tanıtım",
+    "lead": "Mudanya'da bir balık lokantası, bir Tirilye pansiyonu ya da Güzelyalı'daki bir emlak ofisi aynı şeyi ister: kendisini arayan kişiye ilk anda doğru izlenimi vermek.",
+    "intro": [
+      "Mudanya, Bursa'nın denize açılan sahil ilçesidir. Kurtuluş Savaşı'nın sonunda imzalanan Mudanya Mütarekesi'nin yapıldığı Mütareke Evi, tarihi çarşı ve sahil yolu, ilçeyi günübirlik ziyaretçiler için çekici kılar. Tirilye'nin taş evleri ve zeytinlikleri, Güzelyalı, Kumyaka ve Bademli gibi kıyı yerleşimleri ise hem turizme hem de yazlık ve sürekli konut talebine sahne olur. İstanbul'a deniz yoluyla bağlanması da Mudanya'yı hareketli tutar.",
+      "Bu yapı içinde Mudanya'daki işletmelerin büyük kısmı ziyaretçi ve yeni yerleşen sakinlerle çalışır: restoranlar, kafeler, butik oteller, emlak ofisleri, tekne turu işletmeleri. Ofisimiz İstanbul Şişli'de; Mudanya'daki işletmelerle telefon ve görüntülü toplantılar üzerinden çalışıyor, fotoğraf ve video çekimini sizin ya da sizin anlaşacağınız yerel bir fotoğrafçının yapmasını öneriyoruz."
+    ],
+    "economy": {
+      "heading": "Sahil turizmi, yeme-içme ve konut",
+      "text": "Mudanya'nın ekonomisinde turizm, yeme-içme ve konut sektörü öne çıkar. Hafta sonları Bursa'dan ve İstanbul'dan gelen ziyaretçiler restoran ve kafeleri doldurur; yaz aylarında konaklama talebi artar. Bursa'nın denize yakın konut arayışı, ilçeye çok sayıda emlak ofisi ve inşaat firması kazandırmıştır. Tirilye ve çevresindeki zeytincilik de yerel üretimin sürdüğünü gösterir. Dijital açıdan bu işletmeler için harita görünürlüğü, yorumlar ve mevsime göre ayarlanmış reklamlar belirleyicidir."
+    },
+    "needs": [
+      {
+        "heading": "Restoran ve kafeler için harita ve menü",
+        "text": "Sahil yolunda yürürken telefonundan arama yapan ziyaretçi, menüyü, fiyat aralığını ve fotoğrafları görmek ister. Güncel bir menü sayfası ve yorumlara düzenli cevap, masayı dolduran asıl etkenlerdir."
+      },
+      {
+        "heading": "Butik otel ve pansiyonlar için doğrudan rezervasyon",
+        "text": "Yalnızca aracı platformlara bağlı kalmak komisyon maliyetini artırır. Kendi sitenizde oda fotoğrafları ve basit bir rezervasyon talebi formu, doğrudan gelen misafir payını büyütür."
+      },
+      {
+        "heading": "Emlak ofisleri için düzenli ilan sunumu",
+        "text": "Deniz manzarası, okul ve ulaşım bilgisi içeren düzenli ilan sayfaları, Mudanya'ya taşınmayı düşünen alıcının bölgeyi tanımasına yardım eder ve ofisinizi uzman olarak konumlar."
+      }
+    ],
+    "services": [
+      {
+        "slug": "web-tasarim",
+        "why": "Mudanya'daki butik otel, pansiyon ve emlak ofisleri için fotoğraf ağırlıklı, mobilde hızlı açılan ve rezervasyon ya da randevu talebi alan bir site tasarlıyoruz."
+      },
+      {
+        "slug": "google-ads-reklami",
+        "why": "Hafta sonu ve yaz dönemine yoğunlaşan talep için reklamları belirli günlere ve Bursa ile İstanbul'dan yapılan aramalara göre zamanlamak bütçeyi verimli kullanır."
+      },
+      {
+        "slug": "sosyal-medya-yonetimi",
+        "why": "Gün batımı, deniz ürünleri ve Tirilye sokakları güçlü görsel içerik sunar; düzenli paylaşım planıyla işletmenizi ziyaret öncesi akılda kalıcı hâle getiriyoruz."
+      }
+    ],
+    "localSeo": {
+      "heading": "Mudanya'da semt adıyla yapılan aramaları kazanmak",
+      "text": "Ziyaretçiler çoğu zaman yalnızca “Mudanya” değil, “Tirilye kahvaltı”, “Güzelyalı balık restoranı” ya da “Kumyaka satılık daire” gibi daha dar aramalar yapar. Google İşletme Profili'nde bulunduğunuz semti açıkça yazın, gerçek iç ve dış mekân fotoğrafları ekleyin. Emlak ofisleri her semt için ayrı bir bölge sayfası hazırlayabilir. Sezon değişikliklerinde çalışma saatlerini güncellemek, kapalı bir işletmeye yönlendirilen misafirin olumsuz yorumunu önler."
+    },
+    "neighborhoods": [
+      "Güzelyalı",
+      "Tirilye",
+      "Kumyaka",
+      "Bademli",
+      "Ömerbey",
+      "Yalı"
+    ],
+    "faqs": [
+      {
+        "q": "Pansiyonumuz rezervasyon platformlarında var; ayrıca site neden gerekli?",
+        "a": "Platformlar görünürlük sağlar ama her rezervasyondan komisyon alır. Kendi siteniz, sizi daha önce ağırlanmış ya da adınızla arayan misafirin doğrudan size ulaşmasını sağlar. İkisini birlikte kullanmak en dengeli yoldur."
+      },
+      {
+        "q": "Emlak ilanlarımızı sitemize kendimiz ekleyebilir miyiz?",
+        "a": "Ekleyebilirsiniz. Fotoğraf, oda sayısı, metrekare ve konum bilgisini girebileceğiniz bir yönetim paneli kuruyoruz. İlan kaldırma ve satıldı işareti koyma da birkaç tıkla yapılır."
+      },
+      {
+        "q": "Kış aylarında Mudanya'daki restoranımız için reklam vermeli miyiz?",
+        "a": "Kışın hafta sonu talebi devam ettiği için reklamı tamamen kapatmak yerine bütçeyi cumartesi ve pazara yoğunlaştırmanızı öneririz. Yaz yaklaştıkça bütçeyi kademeli olarak artırmak daha verimlidir."
+      }
+    ]
+  },
+  {
+    "slug": "mustafakemalpasa",
+    "name": "Mustafakemalpaşa",
+    "title": "Mustafakemalpaşa'da Tarım ve Gıda Firmalarına Web Sitesi",
+    "description": "Mustafakemalpaşa'daki tarım, gıda işleme ve madencilik çevresindeki firmalar ile tatlıcılar ve esnaf için web sitesi, online satış ve yerel arama desteği.",
+    "h1": "Ovadan sofraya, ocaktan sanayiye: Mustafakemalpaşa işletmelerinin dijital yüzü",
+    "lead": "Mustafakemalpaşa'nın adı akla önce verimli ovası ve peynir tatlısıyla gelir. Bu ilçeden çıkan ürünlerin ve hizmetlerin internette de doğru tanıtılması için yanınızdayız.",
+    "intro": [
+      "Mustafakemalpaşa, Bursa'nın batısında geniş bir ovaya yayılan, tarımın güçlü olduğu bir ilçedir. Sebze ve meyve üretimi, bu ürünleri işleyen gıda firmaları ve hayvancılık ekonominin temelidir. Kestelek'teki bor madeni ilçenin madencilik tarafını temsil eder. Mustafakemalpaşa peynir tatlısı ise ilçenin adını Türkiye'nin dört bir yanına taşıyan lezzettir; Suuçtu Şelalesi de doğa meraklılarını çeker.",
+      "Bursa'yı İzmir'e bağlayan karayolu üzerinde bulunan Tatkavaklı ve Devecikonağı gibi yerleşimler, ilçenin ticari hareketliliğine katkı sağlar. Bu yapıda tatlıcıdan gıda fabrikasına, nakliyeciden tarım makineleri bayisine kadar pek çok işletme internetten bulunmak ister. Biz Mustafakemalpaşa'daki işletmelerle İstanbul'dan, telefon ve görüntülü görüşme üzerinden çalışıyoruz; yerinde ziyaret yapmıyoruz."
+    ],
+    "economy": {
+      "heading": "Tarım ovası, gıda işleme ve maden",
+      "text": "İlçenin ekonomisi tarımsal üretimle başlar, işlenmiş gıdaya ve ticarete uzanır. Sebze ve meyve üreticileri ürünlerini toptancılara ve işleme tesislerine verir; bu tesisler de kurumsal alıcılara ve bazen ihracata çalışır. Peynir tatlısı üreten işletmeler hem ilçeye gelen ziyaretçiye hem de şehir dışından sipariş verenlere satış yapar. Madencilik ve karayolu ticareti ise nakliye, yedek parça ve hizmet firmalarına iş yaratır. Bu çeşitlilik, farklı ihtiyaçlara göre şekillenen dijital çözümler gerektirir."
+    },
+    "needs": [
+      {
+        "heading": "Peynir tatlısını şehir dışına göndermek",
+        "text": "Peynir tatlısı satan işletmeler için kargo bölgeleri, raf ömrü ve paketleme bilgisini açıkça veren bir online sipariş sayfası, telefonla alınan siparişlerin karışıklığını ortadan kaldırır."
+      },
+      {
+        "heading": "Gıda işleme firmaları için tedarikçi güveni",
+        "text": "Ürün yelpazesi, üretim kapasitesi yerine üretim süreçleri ve belgeler, kurumsal alıcıların tedarikçi seçerken baktığı ilk bilgilerdir; bunların düzenli bir sitede durması görüşmeleri hızlandırır."
+      },
+      {
+        "heading": "Karayolu üzerindeki işletmelerin bulunabilirliği",
+        "text": "Bursa–İzmir güzergâhındaki tamirci, lokanta veya tarım makinesi bayisi için haritada doğru görünmek, yoldan geçen müşteriyi yakalamanın en doğrudan yoludur."
+      }
+    ],
+    "services": [
+      {
+        "slug": "e-ticaret-web-siteleri",
+        "why": "Mustafakemalpaşa peynir tatlısını Türkiye geneline göndermek isteyen işletmeler için soğuk zincir uyarısı ve kargo bölgesi seçimi içeren bir online mağaza kuruyoruz."
+      },
+      {
+        "slug": "web-tasarim",
+        "why": "Ovadaki gıda işleme ve tarım firmaları için ürün, belge ve iletişim bilgilerini derli toplu sunan, kurumsal alıcıya hitap eden bir site hazırlıyoruz."
+      },
+      {
+        "slug": "marka-tescil",
+        "why": "Yöresel bir lezzeti kendi adıyla satan işletmeler için marka tescili, başkalarının aynı ismi kullanmasının önüne geçer; başvuru sürecinde destek veriyoruz."
+      }
+    ],
+    "localSeo": {
+      "heading": "Mustafakemalpaşa adıyla yapılan aramalarda öne çıkmak",
+      "text": "“Mustafakemalpaşa peynir tatlısı” gibi aramalar ilçe dışından da yapılır; bu yüzden tatlıcıların Google İşletme Profili'nde kargo ile gönderim yaptığını belirtmesi ve sitede bu ifadeyi doğal biçimde kullanması önemlidir. Karayolu üzerindeki işletmeler Tatkavaklı veya Devecikonağı gibi mahalle adlarını profillerine eklemeli, çalışma saatlerini güncel tutmalıdır. Gıda firmaları ise fabrika adresi ile satış ofisini ayrı profillerle göstermeyi değerlendirebilir."
+    },
+    "neighborhoods": [
+      "Tatkavaklı",
+      "Devecikonağı",
+      "Kestelek",
+      "Çaltılıbük",
+      "Soğukpınar"
+    ],
+    "faqs": [
+      {
+        "q": "Peynir tatlısını kargoyla göndermek için sitede nelere dikkat etmeliyiz?",
+        "a": "Ürünün dayanma süresini, hangi bölgelere kaç günde ulaştığını ve paketleme biçimini net yazmanız gerekir. Sıcak aylarda gönderim günlerini sınırlamak gibi kuralları da sitede belirtmek, müşteri şikâyetlerini azaltır."
+      },
+      {
+        "q": "Tarım makineleri bayisiyiz; ürün listemizi sitede nasıl sunmalıyız?",
+        "a": "Marka ve model bazlı bir ürün listesi, teknik özellikler ve yedek parça talebi formu işinizi görür. Fiyatları göstermek istemiyorsanız “teklif isteyin” butonu ile ilerleyebiliriz."
+      },
+      {
+        "q": "Mustafakemalpaşa'daki işletmemiz için İstanbul'daki bir firmayla çalışmak zor olmaz mı?",
+        "a": "Sürecin büyük kısmı zaten yazışma, dosya paylaşımı ve onaylardan oluşur. Bunları WhatsApp, e-posta ve görüntülü görüşmeyle yürütüyoruz. Fotoğraf çekimi gibi yerinde yapılması gereken işler için size ayrıntılı bir çekim listesi veriyoruz."
+      }
+    ]
+  },
+  {
+    "slug": "nilufer",
+    "name": "Nilüfer",
+    "title": "Nilüfer'de Otomotiv Yan Sanayi ve Ofislere Web Tasarım",
+    "description": "Nilüfer'deki otomotiv yan sanayi firmaları, OSB üreticileri, klinikler, ofisler ve yeni nesil işletmeler için kurumsal site, e-ticaret ve dijital reklam.",
+    "h1": "Nilüfer'de sanayiden kliniğe, her ölçekte işletme için dijital altyapı",
+    "lead": "Nilüfer, Bursa'nın en hızlı büyüyen ilçelerinden biri: bir yanda OSB'lerdeki üreticiler, öte yanda yeni konut bölgelerindeki klinikler, ofisler ve mağazalar. Her biri için ayrı bir dijital strateji kuruyoruz.",
+    "intro": [
+      "Nilüfer, otomotiv yan sanayinin yoğunlaştığı organize sanayi bölgeleri, Bursa Uludağ Üniversitesi'nin Görükle yerleşkesi ve kentin batıya doğru büyüyen yeni konut alanlarıyla öne çıkar. Nilüfer Organize Sanayi Bölgesi ve çevresindeki üretim tesisleri, ana sanayiye parça, kalıp ve hizmet sağlayan pek çok firmaya ev sahipliği yapar. Fatih Sultan Mehmet Bulvarı çevresi ise ofisler, sağlık kuruluşları, mağazalar ve restoranlarla kentin ticari akslarından biridir.",
+      "Bu çeşitlilik, Nilüfer'deki dijital ihtiyaçları da çeşitlendirir. Bir kalıp firmasının yabancı ana sanayi alıcısına, bir diş kliniğinin Özlüce'deki hastaya, bir kafenin Görükle'deki öğrenciye ulaşması farklı yollar ister. İntegral Bilişim, Nilüfer'deki müşterileriyle İstanbul'dan, görüntülü toplantılar ve paylaşımlı proje dosyalarıyla çalışır; Bursa'da ofisimiz bulunmuyor."
+    ],
+    "economy": {
+      "heading": "Otomotiv yan sanayi, üniversite ve yeni yerleşim alanları",
+      "text": "Nilüfer'in ekonomisini üç ayrı dinamik belirler. İlki, otomotiv ve beyaz eşya ana sanayisine tedarik yapan yan sanayi firmalarıdır; bu firmalar için kalite belgeleri, üretim kabiliyeti ve çok dilli sunum satışın parçasıdır. İkincisi üniversite çevresidir: öğrenci nüfusu, yeme-içme, konaklama, kırtasiye ve kurs gibi işletmeleri besler. Üçüncüsü ise Özlüce, Ataevler ve İhsaniye gibi yerleşim bölgelerinde gelişen sağlık, eğitim, emlak ve perakende işletmeleridir. Hepsinin müşterisi, karar vermeden önce interneti kullanır."
+    },
+    "needs": [
+      {
+        "heading": "Yan sanayi için ihracata hazır kurumsal kimlik",
+        "text": "Avrupa'daki ana sanayi alıcısıyla çalışan firmalar, İngilizce ve gerekirse Almanca içerikli bir site, kalite sertifikaları ve düzenli bir firma sunumuyla tedarikçi değerlendirmelerine daha güçlü girer."
+      },
+      {
+        "heading": "Klinik ve ofisler için randevu odaklı site",
+        "text": "Diş, göz, fizik tedavi gibi kliniklerin ve danışmanlık ofislerinin sitesinde uzmanlık alanları, ekip ve online randevu talebi bulunması, arayan hastanın ya da danışanın karar sürecini kısaltır."
+      },
+      {
+        "heading": "Öğrenciye ulaşan genç markalar",
+        "text": "Görükle çevresindeki kafe, yurt ve kurs işletmeleri için Instagram ve Google Haritalar, web sitesinden bile önemli olabilir. Kampanyaların akademik takvime göre planlanması etkiyi artırır."
+      }
+    ],
+    "services": [
+      {
+        "slug": "kurumsal-kimlik",
+        "why": "Nilüfer'deki yan sanayi firmalarının fuarda, sunumda ve tedarikçi portallarında aynı profesyonel görünümle yer alması için logo, sunum şablonu ve antetli evrakı kapsayan bir kimlik hazırlıyoruz."
+      },
+      {
+        "slug": "web-tasarim",
+        "why": "Klinik, danışmanlık ve sanayi firmaları için randevu ya da teklif talebi alan, çok dilli ve arama motorlarına uygun kurumsal siteler tasarlıyoruz."
+      },
+      {
+        "slug": "google-ads-reklami",
+        "why": "Özlüce, Ataevler veya Görükle gibi belirli bölgelerdeki hizmet aramalarına göre konum hedefli reklamlar, klinik ve hizmet işletmelerinin bütçesini doğru kitleye harcar."
+      }
+    ],
+    "localSeo": {
+      "heading": "Nilüfer'de semt bazlı yerel arama stratejisi",
+      "text": "Nilüfer geniş bir ilçe olduğu için “Nilüfer diş kliniği” kadar “Özlüce diş kliniği” veya “Görükle kafe” gibi semt aramaları da yapılır. Google İşletme Profili'nde doğru semt ve sokak bilgisini kullanın, binanın girişini gösteren fotoğraf ekleyin. Hizmet işletmeleri için her semte özel kısa açılış sayfaları hazırlamak işe yarayabilir; ancak bu sayfaların içerikleri gerçekten farklı olmalıdır. Sanayi firmaları ise OSB adını ve tam adresini tutarlı biçimde kullanmalıdır."
+    },
+    "neighborhoods": [
+      "Görükle",
+      "Özlüce",
+      "Ataevler",
+      "İhsaniye",
+      "Beşevler",
+      "Odunluk",
+      "Gölyazı"
+    ],
+    "faqs": [
+      {
+        "q": "Yan sanayi firmamız için Almanca site gerekli mi?",
+        "a": "Alıcılarınız ağırlıklı olarak Almanca konuşulan ülkelerdeyse faydalıdır. Değilse İngilizce çoğu zaman yeterlidir. Hangi dillerin gerektiğini mevcut müşteri ve teklif listenize bakarak birlikte belirliyoruz."
+      },
+      {
+        "q": "Kliniğimiz için online randevu sistemi kurulabilir mi?",
+        "a": "Kurulabilir. Basit bir talep formundan takvimli randevu sistemine kadar farklı seçenekler var. Sağlık alanındaki reklam ve tanıtım kurallarına uygun içerik hazırlamaya da özen gösteriyoruz."
+      },
+      {
+        "q": "Görükle'deki işletmemiz yaz tatilinde öğrenci kaybediyor; ne yapabiliriz?",
+        "a": "Yaz aylarında hedef kitleyi yerleşik sakinlere ve yaz okullarına kaydırmak, reklam bütçesini azaltıp dönem başında artırmak mantıklıdır. Sosyal medya takvimini akademik takvime göre birlikte planlıyoruz."
+      }
+    ]
+  },
+  {
+    "slug": "orhaneli",
+    "name": "Orhaneli",
+    "title": "Orhaneli Üretici ve Esnafına Web Sitesi ve Tanıtım",
+    "description": "Orhaneli'de hayvancılık, ormancılık, maden ve enerji çevresindeki işletmeler ile ilçe esnafı için sade web sitesi, kartvizit ve harita kaydı; uzaktan destek.",
+    "h1": "Orhaneli'nin dağ köylerinden ilçe çarşısına uzanan işletmeler için internet varlığı",
+    "lead": "Orhaneli'de bir yanda meralar ve ormanlar, öbür yanda linyit ocakları ve mermer sahaları var. Bu farklı işlerin ortak ihtiyacı, internette doğru ve güncel bilgiyle bulunabilmek.",
+    "intro": [
+      "Orhaneli, Bursa'nın güneyinde, Uludağ'ın arka yamaçlarına yaslanan bir dağ ilçesidir. İlçe ekonomisi tarım, hayvancılık, ormancılık ve madenciliğe dayanır. Gümüşpınar, Dündar ve Altıntaş çevresinden çıkarılan linyit hem ısınmada hem de ilçedeki termik santralde kullanılır; Serçeler civarında mermer işletilir. Orhaneli Ovası'nda yapılan sulama yatırımları ise tarımsal üretimin geleceği açısından önem taşır.",
+      "Nüfusun yaşlandığı ve gençlerin büyük şehirlere yöneldiği bir ilçede, işletmeler genellikle ailelerin ve küçük esnafın elindedir. Bu işletmelerin dijital ihtiyacı yalın ama gerçektir: telefonun doğru yazılması, haritada yerin doğru görünmesi, ürünün birkaç güzel fotoğrafla tanıtılması. Biz Orhaneli'deki işletmelerle İstanbul'dan, telefon ve mesajlaşma uygulamaları üzerinden çalışıyoruz."
+    ],
+    "economy": {
+      "heading": "Maden, orman ve hayvancılık arasında bir ekonomi",
+      "text": "Orhaneli'de madencilik ve enerji, ilçeye dışarıdan çalışan, tedarikçi ve hizmet talebi getirir. Bu talep nakliye, iş makinesi, oto tamir, lokanta ve konaklama gibi işletmeleri besler. Hayvancılık ve orman ürünleri ise köylerin temel geçim kaynağıdır; süt, peynir ve bal gibi ürünler çoğunlukla yakın çevreye satılır. Dijital açıdan bu iki dünyanın ortak noktası güvenilir iletişim bilgisidir: dışarıdan gelen ekip de, şehirdeki müşteri de işletmeyi önce internette arar."
+    },
+    "needs": [
+      {
+        "heading": "Maden ve enerji sahalarına hizmet veren firmaların tanıtımı",
+        "text": "Nakliye, iş makinesi kiralama ve bakım firmaları için araç listesi, belgeler ve iletişim bilgisini gösteren kısa bir tanıtım sayfası ya da PDF dosyası, kurumsal muhataplara teklif verirken işe yarar."
+      },
+      {
+        "heading": "Köy ürünlerini şehre ulaştırmak",
+        "text": "Hayvancılıkla uğraşan aileler, ürünlerini ve sipariş yöntemini anlatan sade bir sayfayla Bursa merkezindeki ve büyük şehirlerdeki müşterilere doğrudan ulaşabilir."
+      },
+      {
+        "heading": "Esnaf için harita ve kartvizit",
+        "text": "İlçe çarşısındaki lokanta, fırın, hırdavatçı ve tamirci için Google Haritalar kaydı ve QR kodlu bir kartvizit, küçük bütçeyle büyük fark yaratır."
+      }
+    ],
+    "services": [
+      {
+        "slug": "hazir-web-site",
+        "why": "Orhaneli'deki küçük işletmeler için bakım derdi olmayan, telefon ve konumu öne çıkaran hazır bir site, ilk dijital adım olarak hem hızlı hem ekonomiktir."
+      },
+      {
+        "slug": "kartvizit-tasarimi",
+        "why": "Maden sahasında, pazarda ya da çarşıda elden verilen bir kartvizit, QR kod aracılığıyla müşteriyi doğrudan WhatsApp hattınıza veya haritadaki konumunuza yönlendirir."
+      },
+      {
+        "slug": "grafik-tasarim",
+        "why": "Ürün etiketi, tabela, el ilanı veya kooperatif duyurusu gibi küçük tasarım işlerini uzaktan, hızlı dönüşle hazırlıyoruz."
+      }
+    ],
+    "localSeo": {
+      "heading": "Orhaneli'de rakipsiz bir alanda doğru görünmek",
+      "text": "Orhaneli gibi ilçelerde Google İşletme Profili'ni eksiksiz dolduran işletme sayısı azdır; bu da düzenli bir profilin hızla öne çıkması demektir. Kategori, çalışma saatleri, gerçek fotoğraflar ve telefon bilgisi doğru olmalı. Köy ya da mahalle adınızı açıklamaya ekleyin; dışarıdan gelen ekiplerin aradığı “Orhaneli oto tamir” veya “Orhaneli lokanta” gibi ifadeler, profilinizde doğal biçimde yer alsın. Müşterilerden gelen yorumlara kısa ve nazik cevaplar verin."
+    },
+    "neighborhoods": [
+      "Gümüşpınar",
+      "Dündar",
+      "Altıntaş",
+      "Serçeler"
+    ],
+    "faqs": [
+      {
+        "q": "Orhaneli'de işletmem için en az maliyetle nereden başlamalıyım?",
+        "a": "Ücretsiz bir Google İşletme Profili ve QR kodlu kartvizit iyi bir başlangıçtır. Ürün satıyor ya da kurumsal müşteriye teklif veriyorsanız, ardından tek sayfalık hazır bir site eklemenizi öneriyoruz."
+      },
+      {
+        "q": "Madencilik firmalarına hizmet veren bir işletme olarak sitede ne anlatmalıyım?",
+        "a": "Araç ve ekipman listesi, iş güvenliği ve sigorta belgeleri, daha önce çalıştığınız iş türleri ve ulaşılabilir olduğunuz saatler kurumsal muhatap için en önemli bilgilerdir. Müşteri adı vermek zorunda değilsiniz."
+      },
+      {
+        "q": "Yaşlı bir üreticiyim; sitemi kim güncelleyecek?",
+        "a": "Bu konuda iki seçenek var: ya ailenizden genç birine paneli kısaca anlatıyoruz ya da güncellemeleri siz WhatsApp'tan bize iletiyorsunuz, biz yapıyoruz. Hangisi kolaysa onu seçiyoruz."
+      }
+    ]
+  },
+  {
+    "slug": "orhangazi",
+    "name": "Orhangazi",
+    "title": "Orhangazi'de Zeytin, Turşu ve Sanayi Firmalarına Web",
+    "description": "Orhangazi'deki zeytin üreticileri, Gedelek turşucuları, gıda ve sanayi firmaları için kurumsal site, e-ticaret, marka tescili ve ihracat odaklı tanıtım.",
+    "h1": "İznik Gölü kıyısında zeytinden turşuya, Orhangazi ürünlerini dijitalde markalaştırmak",
+    "lead": "Orhangazi'de zeytin bir gelenek, Gedelek'te turşu bir sanayi. Bu ürünlerin raf ve ekranda da tanınan markalara dönüşmesi için web, tasarım ve tescil işini tek elden yürütüyoruz.",
+    "intro": [
+      "Orhangazi, İznik Gölü'nün batı ucunda, Bursa ile Yalova ve İstanbul arasındaki güzergâh üzerinde yer alır. İlçenin tarımsal kimliği zeytincilikle şekillenir; zeytin kooperatifleri ve işleme tesisleri uzun yıllardır bu ekonominin merkezindedir. Keramet mahallesinde yetişen zeytin ayrıca aranan bir üründür. Gedelek ise coğrafi işaretli turşusuyla bilinir; küçük bir yerleşimde çok sayıda imalathane, yurt içine ve yurt dışına turşu gönderir.",
+      "Otoyol bağlantısı ve konumu, Orhangazi'ye sanayi tesisleri de kazandırmıştır. Bu ekonomide dijital iş, ürünü raftan önce internette tanıtmak, ihracat alıcısına güven vermek ve markayı korumak anlamına gelir. İntegral Bilişim, Orhangazi'deki üreticilerle İstanbul'daki ofisinden, görüntülü toplantılar ve dosya paylaşımıyla çalışır; ürün fotoğrafları için size yol gösteren bir çekim listesi hazırlar."
+    ],
+    "economy": {
+      "heading": "Zeytin, turşu ve gıda işleme etrafında bir ekonomi",
+      "text": "Orhangazi'de ekonomi tarımla başlar ama işlenmiş gıdayla büyür. Zeytin hasadı, salamura ve paketleme süreçleri; turşu imalathanelerinin yıl boyu süren üretimi; bunlara eşlik eden ambalaj, nakliye ve depolama hizmetleri, ilçenin iş hacminin önemli kısmını oluşturur. Bu firmaların alıcıları zincir marketler, toptancılar ve yurt dışındaki ithalatçılardır. Hepsi tedarikçiyi önce internette inceler. Göl kıyısındaki tarım ve doğa ise ilçeye küçük ölçekli turizm ve yeme-içme işletmeleri de kazandırır."
+    },
+    "needs": [
+      {
+        "heading": "Coğrafi işaretli ürünü doğru anlatmak",
+        "text": "Gedelek turşusu veya bölge zeytini gibi ürünlerde coğrafi işaretin anlamını, üretim yöntemini ve belgeleri açıklayan sayfalar, ürünü benzerlerinden ayırır ve fiyat farkını gerekçelendirir."
+      },
+      {
+        "heading": "İhracat alıcısı için çok dilli ürün kataloğu",
+        "text": "Ambalaj boyutları, koli içi adetleri ve raf ömrü gibi bilgileri İngilizce ve gerektiğinde başka dillerde sunan bir katalog, ithalatçıyla yazışmaları kısaltır."
+      },
+      {
+        "heading": "Marka adının korunması",
+        "text": "Aynı köyden çıkan pek çok firma benzer isimler kullanabilir. Kendi marka adınızı tescil ettirmek, yıllar içinde kazandığınız bilinirliği güvence altına alır."
+      }
+    ],
+    "services": [
+      {
+        "slug": "e-ticaret-web-siteleri",
+        "why": "Orhangazi zeytini ya da Gedelek turşusunu doğrudan tüketiciye satmak isteyen üreticiler için kavanoz ve koli seçenekli, kırılabilir ürün kargosuna uygun bir mağaza kuruyoruz."
+      },
+      {
+        "slug": "marka-tescil",
+        "why": "Yöresel ürüne kendi adını veren firmalar için marka araştırması ve tescil başvurusu, ürün tanındıkça değeri artan isminizi korur."
+      },
+      {
+        "slug": "brosur-katalog-tasarimi",
+        "why": "Zincir market ve ihracat görüşmelerinde kullanılan, ürün gamını ambalaj ve lojistik bilgileriyle anlatan bir katalog tasarlıyoruz."
+      }
+    ],
+    "localSeo": {
+      "heading": "Orhangazi ürünlerini aramada görünür kılmak",
+      "text": "“Gedelek turşusu satın al” veya “Orhangazi zeytini” gibi aramalar ilçe dışından yapılır; bu ifadeler ürün sayfalarında doğal biçimde geçmeli. Fabrika satış noktası olan firmalar Google İşletme Profili'nde mahalle adını (Gedelek, Keramet, Gölyaka, Sölöz) belirtmeli ve ziyaret saatlerini yazmalıdır. Göl kıyısındaki yeme-içme işletmeleri ise hafta sonu ve yaz saatlerini güncel tutmalı, fotoğraflarında göl manzarasını göstermelidir."
+    },
+    "neighborhoods": [
+      "Gedelek",
+      "Keramet",
+      "Gölyaka",
+      "Sölöz"
+    ],
+    "faqs": [
+      {
+        "q": "Turşu imalathanemiz yurt dışına satış yapıyor; siteye ne eklemeliyiz?",
+        "a": "İngilizce ürün sayfaları, ambalaj ve palet bilgileri, gıda güvenliği belgeleri ve bir toptan teklif formu temel ihtiyaçlardır. Hedef pazarınıza göre ek dil de düşünülebilir; bunu sipariş geçmişinize bakarak belirliyoruz."
+      },
+      {
+        "q": "Zeytin hasadı döneminde sosyal medyada ne paylaşmalıyız?",
+        "a": "Hasat, seçme, salamuraya yatırma gibi aşamaları gösteren kısa videolar hem güven verir hem de ilgi çeker. Bu içerikleri ön sipariş duyurusuyla birleştirmek, hasat sonrası satışları hızlandırır."
+      },
+      {
+        "q": "Marka tescili için firmamızın büyük olması gerekir mi?",
+        "a": "Gerekmez. Tek kişilik bir işletme de marka tescil başvurusu yapabilir. Önce benzer marka araştırması yapıyor, ardından uygun sınıflarda başvuruyu hazırlıyoruz."
+      }
+    ]
+  },
+  {
+    "slug": "osmangazi",
+    "name": "Osmangazi",
+    "title": "Osmangazi Esnafı ve Çarşı İşletmelerine Web Tasarım",
+    "description": "Osmangazi'de Kapalıçarşı ve Hanlar Bölgesi esnafı, ipek ve tekstil satıcıları, Çekirge'deki otel ve kaplıcalar ile ofisler için web sitesi ve dijital reklam.",
+    "h1": "Hanlar Bölgesi'nden Çekirge'ye, Osmangazi işletmeleri için dijital vitrin",
+    "lead": "Osmangazi, Bursa'nın tarihi kalbi ve ticaret merkezi. Koza Han'daki ipekçiden Çekirge'deki termal otele, Heykel çevresindeki avukatlık bürosundan Demirtaş'taki üreticiye kadar her işletmenin internette güçlü durması için çalışıyoruz.",
+    "intro": [
+      "Osmangazi, Bursa'nın kent merkezini oluşturan ve Osmanlı'nın ilk başkentinin izlerini en yoğun taşıyan ilçedir. Ulu Cami, Kapalıçarşı ve çevresindeki hanlar, yüzyıllardır kentin ticaretinin döndüğü yerdir. Koza Han, ipek kozası ticaretinin tarihi merkezi olarak bilinir; bugün de ipek eşarp, havlu ve tekstil ürünleri satan dükkânlarla doludur. Tophane'deki Osman ve Orhan Gazi türbeleri, Muradiye Külliyesi ve Çekirge'nin kaplıcaları ise ilçeyi Bursa'nın en çok ziyaret edilen bölgesi yapar.",
+      "Tarihi çarşının yanında Osmangazi, kamu kurumlarının, büroların, sağlık kuruluşlarının ve Demirtaş çevresindeki sanayi tesislerinin de bulunduğu çok katmanlı bir ilçedir. Böyle bir yerde turist, yerli müşteri ve kurumsal alıcı aynı anda internette arama yapar. Biz bu farklı kitlelere ulaşacak siteleri İstanbul'dan hazırlıyor, Osmangazi'deki müşterilerimizle görüntülü toplantı ve telefonla çalışıyoruz."
+    ],
+    "economy": {
+      "heading": "Tarihi çarşı ticareti, termal turizm ve kent merkezi hizmetleri",
+      "text": "Osmangazi'nin ekonomisi, Kapalıçarşı ve Hanlar Bölgesi'ndeki perakende ve toptan ticaretle başlar. İpek, havlu, bıçak ve hediyelik eşya satan esnaf, hem yerli hem yabancı ziyaretçiye hitap eder. Çekirge'deki termal oteller ve kaplıcalar, sağlık ve dinlenme turizminin merkezidir. Kent merkezinde ise hukuk büroları, muhasebeciler, klinikler ve eğitim kurumları yoğunlaşır. Demirtaş Organize Sanayi Bölgesi ve Yalova yolu ekseni de üretim tarafını temsil eder. Bu çeşitlilik, her işletme türü için ayrı bir dijital yaklaşım gerektirir."
+    },
+    "needs": [
+      {
+        "heading": "Çarşı esnafı için online satış ve yabancı ziyaretçiye hitap",
+        "text": "Koza Han veya Kapalıçarşı'da dükkânı olan ipek ve tekstil satıcıları, ürünlerini online mağazada sergileyerek ziyaretten sonra da satış yapabilir. İngilizce ve Arapça ürün açıklamaları, turist müşteriyi geri getirir."
+      },
+      {
+        "heading": "Termal oteller için doğrudan rezervasyon",
+        "text": "Çekirge'deki otel ve kaplıcalar, termal havuz, oda tipleri ve paket fiyatları anlatan bir siteyle aracı platformlara olan bağımlılıklarını azaltabilir."
+      },
+      {
+        "heading": "Büro ve klinikler için güven veren profesyonel site",
+        "text": "Kent merkezindeki avukat, mali müşavir ve klinikler için uzmanlık alanlarını, ekibi ve iletişim kanallarını sade bir dille anlatan bir site, telefonla gelen ilk soruların sayısını azaltır."
+      }
+    ],
+    "services": [
+      {
+        "slug": "e-ticaret-web-siteleri",
+        "why": "Osmangazi'deki ipek ve havlu satıcıları için çok dilli ürün açıklamalı, yurt içi ve yurt dışı kargoya uygun bir online mağaza kuruyoruz."
+      },
+      {
+        "slug": "web-tasarim",
+        "why": "Çekirge'deki termal oteller ve kent merkezindeki bürolar için rezervasyon ya da randevu talebi alan, mobilde hızlı açılan kurumsal siteler tasarlıyoruz."
+      },
+      {
+        "slug": "google-ads-reklami",
+        "why": "“Bursa termal otel” veya “Bursa ipek eşarp” gibi aramalarda, özellikle İstanbul ve yurt dışından gelen talebe göre hedeflenmiş reklamlar kuruyoruz."
+      }
+    ],
+    "localSeo": {
+      "heading": "Tarihi merkezde haritada doğru noktada olmak",
+      "text": "Hanlar Bölgesi'nde onlarca dükkân birbirine çok yakındır; Google İşletme Profili'nde hangi hanın içinde, hangi katta olduğunuzu açıklamaya yazmak ziyaretçinin sizi bulmasını kolaylaştırır. Ürün fotoğraflarını ve dükkân vitrinini düzenli güncelleyin, yabancı dilde gelen yorumlara cevap verin. Çekirge'deki oteller “Çekirge kaplıca” gibi semt aramalarını hedeflemeli; kent merkezindeki bürolar ise Heykel, Altıparmak veya Tophane gibi bilinen semt adlarını profillerinde kullanmalıdır."
+    },
+    "neighborhoods": [
+      "Çekirge",
+      "Muradiye",
+      "Tophane",
+      "Altıparmak",
+      "Demirtaşpaşa",
+      "Hamitler",
+      "Soğanlı"
+    ],
+    "faqs": [
+      {
+        "q": "Koza Han'daki ipek dükkânımız için online satış mantıklı mı?",
+        "a": "Mantıklı. Dükkânınızı ziyaret eden pek çok müşteri sonradan aynı ürünü yeniden almak ister. Online mağaza ve dükkânda verilen bir kart, bu tekrar siparişleri size getirir. Başlangıçta en çok satan ürünlerle küçük bir katalogla başlamanızı öneriyoruz."
+      },
+      {
+        "q": "Çekirge'deki termal otelimiz için hangi diller önemli?",
+        "a": "Misafir profilinize göre değişir; Körfez ülkelerinden gelen misafirleriniz varsa Arapça, Avrupa'dan geliyorsa İngilizce ve Almanca öne çıkabilir. Rezervasyon verilerinize bakarak öncelik sırasını birlikte belirliyoruz."
+      },
+      {
+        "q": "Hukuk büromuzun sitesinde reklam kurallarına nasıl uyarız?",
+        "a": "Avukatlık mesleğinin reklam yasağına uygun olarak tanıtım dili yerine bilgilendirici bir dil kullanıyoruz: çalışma alanları, iletişim bilgileri ve genel bilgilendirme içerikleri. Kampanya, vaat veya karşılaştırma içeren ifadeler kullanmıyoruz."
+      }
+    ]
+  },
+  {
+    "slug": "yenisehir",
+    "name": "Yenişehir",
+    "title": "Yenişehir Biber Üreticisi ve Gıda Firmalarına Web Sitesi",
+    "description": "Yenişehir'deki biber ve sebze üreticileri, ihracatçılar, gıda firmaları ve OSB işletmeleri için ihracata uygun web sitesi, katalog ve kurumsal kimlik.",
+    "h1": "Yenişehir Ovası'nın ürününü ihracat masasına taşıyan dijital sunum",
+    "lead": "Yenişehir, biberi, bezelyesi ve taze fasulyesiyle Bursa'nın en önemli tarım ilçelerinden biri. Bu ürünleri toplayan, işleyen ve ihraç eden firmaların internette güven veren bir yüzü olmalı.",
+    "intro": [
+      "Yenişehir, Bursa'nın doğusunda, Bilecik sınırına yakın verimli bir ovaya kurulmuştur. Osmanlı'nın kuruluş döneminde önemli bir merkez olan ilçe, bugün daha çok tarımla, özellikle yeşil biber üretimiyle tanınır. Biber, bezelye ve taze fasulye gibi ürünler iç piyasanın yanında yurt dışına da gönderilir; ilçede bu ürünleri toplayan ve ihraç eden pek çok firma faaliyet gösterir. Bursa Yenişehir Havalimanı da ilçe sınırları içindedir.",
+      "Yenişehir Organize Sanayi Bölgesi ve ilçedeki gıda işletmeleri, tarımsal üretimi sanayiyle buluşturur. Bu yapıda dijital iş, ürünü ve üreticiyi alıcıya güvenle tanıtmak demektir. İntegral Bilişim olarak Yenişehir'deki firmalarla İstanbul'dan, telefon, e-posta ve görüntülü toplantılarla çalışıyor; hasat dönemi yoğunluğunu hesaba katarak iş takvimini sizinle birlikte planlıyoruz."
+    ],
+    "economy": {
+      "heading": "Biber ovası, ihracatçılar ve gıda sanayisi",
+      "text": "Yenişehir'in ekonomisi tarla ile ihracat arasındaki zincirin her halkasında iş üretir: tohum ve fide satıcıları, üreticiler, kooperatifler, toplayıcı firmalar, paketleme ve soğuk depo işletmeleri, nakliyeciler. İlçedeki işyerlerinin önemli kısmı gıda alanında faaliyet gösterir. Bu firmaların müşterisi çoğu zaman yurt dışındaki bir ithalatçı ya da büyük bir market zinciridir. Alıcı, tedarikçiyi önce web sitesinden ve kataloğundan tanır; ürün çeşitleri, sezon takvimi, paketleme seçenekleri ve belgeler bu ilk izlenimi belirler."
+    },
+    "needs": [
+      {
+        "heading": "Ürün takvimi ve çeşitlerini gösteren ihracat sitesi",
+        "text": "Hangi biber çeşitlerini, hangi aylarda ve hangi ambalajlarda gönderdiğinizi gösteren İngilizce ve Almanca sayfalar, ithalatçının ilk sorularını yanıtlar ve teklif sürecini hızlandırır."
+      },
+      {
+        "heading": "Kooperatif ve üretici birlikleri için ortak kimlik",
+        "text": "Çeltikçi gibi mahallelerde örgütlenen üretici kooperatifleri, ortak bir logo ve tanıtım materyaliyle hem alıcı görüşmelerinde hem de destek başvurularında daha güçlü görünür."
+      },
+      {
+        "heading": "OSB'deki firmalar için kurumsal görünüm",
+        "text": "Organize sanayideki gıda ve ambalaj firmaları için üretim süreçlerini, hijyen standartlarını ve iletişim bilgilerini sunan bir site, kurumsal müşteri edinmenin temelidir."
+      }
+    ],
+    "services": [
+      {
+        "slug": "web-tasarim",
+        "why": "Yenişehir'deki ihracatçı ve toplayıcı firmalar için ürün çeşitlerini, sezon takvimini ve belgeleri çok dilli sunan bir kurumsal site hazırlıyoruz."
+      },
+      {
+        "slug": "brosur-katalog-tasarimi",
+        "why": "Fuar ve alıcı görüşmelerinde kullanılan, ürün fotoğrafları, ambalaj tipleri ve lojistik bilgilerini içeren bir ürün kataloğu tasarlıyoruz."
+      },
+      {
+        "slug": "kurumsal-kimlik",
+        "why": "Koliden kamyon brandasına, faturadan sunum dosyasına kadar tutarlı bir kimlik, tarımsal ürün ihracatçısının yabancı alıcı gözünde ciddiyetini artırır."
+      }
+    ],
+    "localSeo": {
+      "heading": "Yenişehir'de üretici ve alıcı aramalarında bulunmak",
+      "text": "Yurt içindeki toptancılar “Yenişehir biber toptan” gibi aramalarla tedarikçi arar; bu ifadeler sitenizin ürün sayfalarında doğal biçimde yer almalı. Google İşletme Profili'nde paketleme tesisi veya depo adresinizin haritada doğru noktada olduğundan, tır girişinin tarif edildiğinden emin olun. Mahalle adını (ör. Çeltikçi, Karasıl, Koyunhisar) açıklamaya ekleyin. Havalimanı yakınındaki konaklama ve araç kiralama işletmeleri ise “Bursa havalimanı” aramalarını hedeflemelidir."
+    },
+    "neighborhoods": [
+      "Çeltikçi",
+      "Karasıl",
+      "Koyunhisar",
+      "Ulucami",
+      "Yenigün",
+      "Tabakhane"
+    ],
+    "faqs": [
+      {
+        "q": "Hasat döneminde çok yoğunuz; site projesini ne zaman başlatmalıyız?",
+        "a": "En uygun zaman, hasatın ve sevkiyatın yavaşladığı dönemdir. Süreç uzaktan ilerlediği için sizden istenen zaman sınırlıdır; yine de bilgi toplama ve onay aşamalarını yoğun olmadığınız aylara denk getirmek işi rahatlatır."
+      },
+      {
+        "q": "İhracat yaptığımız ülkenin dilinde site gerekli mi?",
+        "a": "Ana alıcılarınız Almanya'daysa Almanca bir sayfa, alıcıyla kurulan ilk ilişkide olumlu bir izlenim bırakır. Ancak tüm siteyi çevirmek yerine ürün ve iletişim sayfalarıyla başlamak çoğu zaman yeterlidir."
+      },
+      {
+        "q": "Kooperatifimizin sitesinde üye üreticileri tanıtabilir miyiz?",
+        "a": "Tanıtabilirsiniz. Her üretici için izin alınarak hazırlanan kısa tanıtımlar ve tarla fotoğrafları, alıcıya ürünün kaynağını gösterir ve kooperatifin şeffaflığını artırır."
+      }
+    ]
+  },
+  {
+    "slug": "yildirim",
+    "name": "Yıldırım",
+    "title": "Yıldırım Tekstil Atölyeleri ve Esnafına Web Sitesi",
+    "description": "Yıldırım'daki tekstil ve konfeksiyon atölyeleri, dokuma firmaları, mahalle esnafı ve Cumalıkızık'taki turizm işletmeleri için web sitesi, katalog ve tanıtım.",
+    "h1": "Dokuma tezgâhından vitrine: Yıldırım işletmeleri için dijital tanıtım",
+    "lead": "Yıldırım, Bursa'nın köklü tekstil geleneğini sürdüren, kalabalık mahalleleri ve tarihi yapılarıyla yaşayan bir ilçe. Atölyeden mahalle dükkânına kadar her işletmenin internette kendine yer bulması için çalışıyoruz.",
+    "intro": [
+      "Yıldırım, Bursa'nın doğu yakasında, Uludağ eteklerine doğru uzanan, nüfus yoğunluğu yüksek bir merkez ilçedir. Bursa'nın ipek ve dokuma geleneği bu ilçede atölyeler, konfeksiyon firmaları ve fason üretim yapan küçük tesislerle sürer. Yeşil Cami ve Yeşil Türbe, Emir Sultan Camii ve Yıldırım Bayezid Külliyesi gibi erken Osmanlı yapıları ilçenin tarihi kimliğini oluşturur. UNESCO Dünya Mirası Listesi'ndeki Cumalıkızık köyü de Yıldırım sınırları içindedir.",
+      "İlçe, Bursa Teknik Üniversitesi'nin yerleşkesine ve geniş bir mahalle esnafına da ev sahipliği yapar. Bu yapıda tekstil firması yurt içi ve yurt dışı alıcıya, mahalle esnafı çevresindeki sakinlere, Cumalıkızık'taki kahvaltıcı ise ziyaretçiye ulaşmak ister. Biz Yıldırım'daki işletmelerle İstanbul'dan, uzaktan çalışıyoruz: ihtiyacı telefonda konuşuyor, tasarımı ekran paylaşımlı görüşmede birlikte gözden geçiriyoruz."
+    ],
+    "economy": {
+      "heading": "Tekstil atölyeleri, mahalle ticareti ve tarihi turizm",
+      "text": "Yıldırım'ın ekonomisinde tekstil ve konfeksiyon önemli bir yer tutar. Dokuma, örme, dikim ve baskı yapan pek çok küçük ve orta ölçekli firma, markalara fason üretim yapar ya da kendi ürünlerini toptan satar. Bu firmaların büyümesi, yeni alıcı bulmalarına bağlıdır; alıcı da önce internete bakar. Kalabalık mahallelerde ise market, fırın, kuaför, eczane ve tamirci gibi esnaf yoğundur ve onlar için harita görünürlüğü belirleyicidir. Cumalıkızık ve tarihi yapılar çevresinde ise kahvaltı, hediyelik eşya ve rehberlik işletmeleri turizmden beslenir."
+    },
+    "needs": [
+      {
+        "heading": "Fason üretici için kabiliyet odaklı sunum",
+        "text": "Hangi kumaş türleriyle çalıştığınızı, hangi ürün gruplarını ürettiğinizi ve minimum sipariş adetlerini gösteren bir site, markaların ve toptancıların sizi ön değerlendirmeden geçirmesini sağlar."
+      },
+      {
+        "heading": "Toptan alıcıya sezon kataloğu",
+        "text": "Kendi koleksiyonunu üreten tekstil firmaları için her sezon güncellenen dijital ve basılı katalog, showroom'a gelmeyen alıcıya da ürün gösterme imkânı verir."
+      },
+      {
+        "heading": "Cumalıkızık ve tarihi bölgede ziyaretçiye ulaşmak",
+        "text": "Hafta sonu kahvaltı ve gezi için gelen ziyaretçiler, işletmeyi telefonundan seçer. Güncel menü, fotoğraflar, park bilgisi ve yorumlar bu seçimi belirler."
+      }
+    ],
+    "services": [
+      {
+        "slug": "web-tasarim",
+        "why": "Yıldırım'daki tekstil ve konfeksiyon firmaları için üretim kabiliyetini, makine parkını ve ürün gruplarını iki dilde anlatan bir kurumsal site tasarlıyoruz."
+      },
+      {
+        "slug": "brosur-katalog-tasarimi",
+        "why": "Toptan satış yapan tekstil firmaları için sezon koleksiyonunu model kodları, beden ve renk bilgileriyle sunan bir katalog hazırlıyoruz."
+      },
+      {
+        "slug": "sosyal-medya-yonetimi",
+        "why": "Cumalıkızık'taki kahvaltı ve hediyelik eşya işletmeleri ile mahalle esnafı için düzenli, yerel kitleye hitap eden sosyal medya paylaşımları planlıyoruz."
+      }
+    ],
+    "localSeo": {
+      "heading": "Yıldırım'da mahalle ölçeğinde arama görünürlüğü",
+      "text": "Yıldırım'da arama yapan kişi genellikle kendi mahallesine yakın bir işletme arar; bu yüzden Google İşletme Profili'nde Emirsultan, Yeşil veya Mimar Sinan gibi mahalle adını açıklamada belirtmek önemlidir. Tekstil atölyeleri, ziyaret kabul ediyorlarsa profilde randevulu çalıştıklarını yazmalıdır. Cumalıkızık'taki işletmeler “Cumalıkızık kahvaltı” gibi aramaları hedeflemeli, hafta sonu yoğunluğuna göre çalışma saatlerini güncel tutmalı ve ziyaretçi yorumlarına cevap vermelidir."
+    },
+    "neighborhoods": [
+      "Emirsultan",
+      "Yeşil",
+      "Mimar Sinan",
+      "Davutkadı",
+      "Teferrüç",
+      "Cumalıkızık"
+    ],
+    "faqs": [
+      {
+        "q": "Fason üretim yapan atölyemiz için site gerçekten müşteri getirir mi?",
+        "a": "Tek başına değil, ama yeni bir marka veya toptancı sizi önerildiğinde mutlaka internetten araştırır. Düzgün bir site bu aşamada güven verir. Ayrıca “fason triko üretimi” gibi aramalarda görünmek, yeni alıcılarla tanışmanın yollarından biridir."
+      },
+      {
+        "q": "Kataloğumuzu her sezon yeniden mi tasarlatmalıyız?",
+        "a": "Gerekmez. İlk katalogda bir şablon kuruyoruz; sonraki sezonlarda yalnızca ürün fotoğrafları ve bilgileri değişiyor. Bu hem maliyeti hem de hazırlık süresini düşürür."
+      },
+      {
+        "q": "Cumalıkızık'taki kahvaltı evimiz için web sitesi mi, Instagram mı?",
+        "a": "Öncelik genellikle Google İşletme Profili ve Instagram'dır; ziyaretçiler sizi bu iki kanaldan bulur. Rezervasyon alıyorsanız ya da grup ve organizasyon talepleri geliyorsa, bunları toplayan sade bir site eklemek mantıklıdır."
+      }
+    ]
+  }
+]
