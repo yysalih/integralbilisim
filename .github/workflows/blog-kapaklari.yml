@@ -1,10 +1,20 @@
-# Blog kapaklarını otomatik üretir.
+# Blog kapaklarını otomatik üretir ve Bunny CDN'e yükler.
 #
 # Otomasyon content/blog-yazilari/ altına yeni yazı (JSON) commit ettiğinde
-# ya da src/lib/blog.ts değiştiğinde çalışır; kapağı olmayan yazılar için
-# kapak + WebP + paylaşım kartı üretir ve aynı dala commit eder.
+# ya da src/lib/blog.ts değiştiğinde çalışır:
+#   1. Kapağı olmayan yazılar için kapak + WebP + paylaşım kartı üretir,
+#      aynı dala commit eder (scripts/gen-blog-covers.ts).
+#   2. Kapakları Bunny CDN'e yükler ve veritabanındaki yazının görselini CDN
+#      kapağına çevirir (scripts/publish-blog-covers.ts). Böylece site yeniden
+#      yayına alınmadan kapak görünür.
+# Her gün bir kez de çalışır: yazı veritabanına commit'ten sonra girerse yakalanır.
 # Elle çalıştırmak için: Actions > Blog kapakları > Run workflow
 # ("hepsi" işaretlenirse bütün kapaklar yeniden çizilir).
+#
+# Gerekli repo secret'ları (Settings > Secrets and variables > Actions):
+#   BUNNY_STORAGE_ZONE, BUNNY_STORAGE_KEY, SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY
+#   BUNNY_STORAGE_HOST (isteğe bağlı; Falkenstein dışındaki bölgeler için)
+# Tanımlı değilse 2. adım atlanır, iş akışı yine başarılı biter.
 name: Blog kapakları
 
 on:
@@ -14,6 +24,9 @@ on:
       - "content/blog-yazilari/**"
       - "src/lib/blog.ts"
       - "scripts/gen-blog-covers.ts"
+  schedule:
+    # Her gün 07:23 UTC (10:23 TR); blog otomasyonu sabah 06:00 UTC civarı çalışıyor.
+    - cron: "23 7 * * *"
   workflow_dispatch:
     inputs:
       hepsi:
@@ -60,3 +73,12 @@ jobs:
           git commit -m "blog: kapak görselleri (otomatik)"
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push
+
+      - name: Bunny CDN'e yükle, veritabanını güncelle
+        env:
+          BUNNY_STORAGE_ZONE: ${{ secrets.BUNNY_STORAGE_ZONE }}
+          BUNNY_STORAGE_KEY: ${{ secrets.BUNNY_STORAGE_KEY }}
+          BUNNY_STORAGE_HOST: ${{ secrets.BUNNY_STORAGE_HOST }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: npm run covers:publish

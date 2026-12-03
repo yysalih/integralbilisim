@@ -1,11 +1,22 @@
+import { BLOG_COVERS } from "@/lib/blog-covers";
 import { COMPANY, yearsInBusiness } from "@/lib/company";
+import { mediaUrl } from "@/lib/media";
 import { SERVICES } from "@/lib/services";
 
 /** Kanonik site adresi. Farklı bir adreste yayınlanacaksa VITE_SITE_URL ile geçilir. */
 export const SITE_URL = (import.meta.env.VITE_SITE_URL ?? "https://integralbilisim.com")
   .replace(/\/$/, "");
 
-export const absoluteUrl = (path = "/") => `${SITE_URL}${path.startsWith("/") ? path : `/${path}`}`;
+export const absoluteUrl = (path = "/") =>
+  /^https?:\/\//.test(path) ? path : `${SITE_URL}${path.startsWith("/") ? path : `/${path}`}`;
+
+/**
+ * Yazının paylaşım kartı. Kod paketiyle gelen yazılarınki sitenin kendi
+ * sunucusunda; paket yayına alındıktan sonra eklenen (otomasyon) yazılarınki
+ * CDN'de (scripts/publish-blog-covers.ts yükler).
+ */
+export const blogOgImage = (slug: string) =>
+  BLOG_COVERS[slug] ? `/og/blog-${slug}.png` : mediaUrl(`/og/blog-${slug}.png`);
 
 export const DEFAULT_OG_IMAGE = "/og/default.png";
 
@@ -173,7 +184,7 @@ export const blogPostingSchema = (post: {
   wordCount: post.body.reduce((n, b) => n + b.text.split(/\s+/).length, 0),
   inLanguage: "tr-TR",
   mainEntityOfPage: { "@type": "WebPage", "@id": absoluteUrl(`/blog/${post.slug}`) },
-  image: absoluteUrl(`/og/blog-${post.slug}.png`),
+  image: absoluteUrl(blogOgImage(post.slug)),
   ...(post.category ? { articleSection: post.category } : {}),
   isPartOf: { "@id": `${SITE_URL}/#website` },
   author: { "@type": "Organization", name: COMPANY.name, url: SITE_URL },

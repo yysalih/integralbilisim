@@ -6,7 +6,14 @@ import { formatPostDate } from "@/lib/blog";
 import { listPosts, readPost } from "@/lib/blog.data";
 import { mediaUrl } from "@/lib/media";
 import { cn, accentInk } from "@/lib/utils";
-import { blogPostingSchema, breadcrumbSchema, jsonLd, pageHead, titleWithBrand } from "@/lib/seo";
+import {
+  blogOgImage,
+  blogPostingSchema,
+  breadcrumbSchema,
+  jsonLd,
+  pageHead,
+  titleWithBrand,
+} from "@/lib/seo";
 
 export const Route = createFileRoute("/blog/$slug")({
   loader: async ({ params }) => {
@@ -24,7 +31,7 @@ export const Route = createFileRoute("/blog/$slug")({
         title: titleWithBrand(post.title),
         description: post.excerpt,
         path: `/blog/${post.slug}`,
-        image: `/og/blog-${post.slug}.png`,
+        image: blogOgImage(post.slug),
         type: "article",
         publishedTime: post.date,
       }),

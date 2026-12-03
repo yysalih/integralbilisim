@@ -91,9 +91,21 @@ yoksa yazının başlık, özet ve ara başlıklarındaki kavramlardan seçilir
 
 **Otomatik:** `.github/workflows/blog-kapaklari.yml`, `main`'e
 `content/blog-yazilari/` altında yeni yazı geldiğinde kapağı üretip aynı dala
-commit eder (`npm run covers`). Kapak dosyaları ve `blog-covers.ts` sitenin
-kodunun parçası olduğu için **kapağın canlıda görünmesi için site yeniden
-yayına alınmalıdır** (`npm run pack:directadmin`).
+commit eder (`npm run covers`), ardından kapağı Bunny CDN'e yükleyip
+veritabanındaki yazının `image` alanını CDN kapağına çevirir
+(`npm run covers:publish`, `scripts/publish-blog-covers.ts`). Böylece yeni
+yazının kapağı **site yeniden yayına alınmadan** görünür. Panelden yüklenmiş
+görsel (`/uploads/...`) hiçbir zaman değiştirilmez. İş akışı her gün bir kez de
+çalışır; yazı veritabanına commit'ten sonra girerse ertesi çalışmada yakalanır.
+
+CDN adımı için GitHub repo secret'ları gerekir (Settings → Secrets and
+variables → Actions): `BUNNY_STORAGE_ZONE`, `BUNNY_STORAGE_KEY`,
+`SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, isteğe bağlı `BUNNY_STORAGE_HOST`.
+Tanımlı değilse adım atlanır.
+
+CDN yolları: `kapak/<slug>-<özet>.webp` (dosya adında içerik özeti olduğu için
+önbellek temizlemek gerekmez) ve `og/blog-<slug>.png` (paylaşım kartı; kod
+paketinde kapağı olmayan yazılar için site bunu CDN'den gösterir).
 
 Site, veritabanındaki `image` alanı yerine bu kapağı gösterir; yalnızca
 panelden yüklenmiş görsel (`/uploads/...`) kapağın önüne geçer.
