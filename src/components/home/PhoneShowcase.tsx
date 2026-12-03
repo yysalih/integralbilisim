@@ -7,7 +7,16 @@ import { cn } from "@/lib/utils";
  * ve yatık durur. Her telefon uygulamanın ayrı bir ekranını gösterir.
  * Hareket yalnızca transform/opacity ile; azaltma tercihinde durur.
  */
-export function PhoneShowcase({ screens, accent }: { screens: string[]; accent: string }) {
+export function PhoneShowcase({
+  screens,
+  accent,
+  name,
+}: {
+  screens: string[];
+  accent: string;
+  /** Uygulamanın adı; ekran görüntülerinin alt metninde kullanılır. */
+  name: string;
+}) {
   const reducedMotion = usePrefersReducedMotion();
   // Ortadaki öne gelsin diye sıralama: sol, orta, sağ
   const layout = [
@@ -44,7 +53,13 @@ export function PhoneShowcase({ screens, accent }: { screens: string[]; accent: 
                   : `phone-float 7s ease-in-out ${delay} infinite`,
               }}
             >
-              <Phone src={screens[i]} accent={accent} lead={z === 3} reducedMotion={reducedMotion} />
+              <Phone
+                src={screens[i]}
+                alt={`${name} mobil uygulamasının ${i + 1}. ekranı`}
+                accent={accent}
+                lead={z === 3}
+                reducedMotion={reducedMotion}
+              />
             </div>
           </div>
         ))}
@@ -55,11 +70,13 @@ export function PhoneShowcase({ screens, accent }: { screens: string[]; accent: 
 
 function Phone({
   src,
+  alt,
   accent,
   lead,
   reducedMotion,
 }: {
   src: string;
+  alt: string;
   accent: string;
   lead: boolean;
   reducedMotion: boolean;
@@ -81,8 +98,7 @@ function Phone({
       >
         <img
           src={mediaUrl(src)}
-          alt=""
-          aria-hidden="true"
+          alt={alt}
           loading="lazy"
           className="absolute inset-0 h-full w-full object-cover object-top"
         />

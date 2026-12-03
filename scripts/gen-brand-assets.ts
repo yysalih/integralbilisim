@@ -2,13 +2,13 @@
  * Favicon seti ve sayfa bazlı OG kartlarını üretir.
  * Çalıştırma: npx tsx scripts/gen-brand-assets.ts
  * Çıktı: public/favicon.ico, public/icon-*.png, public/apple-touch-icon.png, public/og/*.png
+ * (blog-*.png hariç; onları scripts/gen-blog-covers.ts üretir)
  */
 import { chromium, type Browser } from "playwright";
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { resolve } from "node:path";
 
 import { SERVICES } from "../src/lib/services";
-import { BLOG_POSTS } from "../src/lib/blog";
 
 const ROOT = resolve(import.meta.dirname, "..");
 const PUB = resolve(ROOT, "public");
@@ -216,15 +216,7 @@ for (const s of SERVICES) {
   );
 }
 
-for (const post of BLOG_POSTS) {
-  await shoot(
-    b,
-    ogMarkup({ eyebrow: post.category, title: post.title, note: post.excerpt, accent: post.accent }),
-    1200,
-    630,
-    resolve(OG, `blog-${post.slug}.png`),
-  );
-}
+// Blog yazılarının OG kartları kapakla birlikte üretilir: scripts/gen-blog-covers.ts
 
 await b.close();
-console.log(`Bitti: ${10 + SERVICES.length + BLOG_POSTS.length} OG kartı + favicon seti`);
+console.log(`Bitti: ${cards.length + SERVICES.length} OG kartı + favicon seti`);

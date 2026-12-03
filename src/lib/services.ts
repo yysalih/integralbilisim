@@ -22,12 +22,15 @@ export interface ServiceMeta {
   long: string[]; // detay sayfası paragrafları
   includes: { label: string; detail: string }[]; // "neler dahil" listesi
   image?: string; // CDN yolu, görseller geldikçe doldurulacak
+  /** Görselde ne olduğunu anlatan alt metin (ekran okuyucu + görsel arama). */
+  imageAlt?: string;
 }
 
 export const SERVICES: ServiceMeta[] = [
   {
     slug: "web-tasarim",
     image: "/images/a.jpeg",
+    imageAlt: "Gece ofiste geniş monitörde web sitesi arayüzü tasarlayan, grafik tablette çizim yapan web tasarımcı",
     title: "Web Tasarım",
     category: "web",
     accent: "#E11D48",
@@ -49,6 +52,7 @@ export const SERVICES: ServiceMeta[] = [
   {
     slug: "hazir-web-site",
     image: "/images/b.jpeg",
+    imageAlt: "Ahşap masada hazır web sitesi şablonu açık dizüstü bilgisayar",
     title: "Hazır Web Site",
     category: "web",
     accent: "#F59E0B",
@@ -71,6 +75,7 @@ export const SERVICES: ServiceMeta[] = [
   {
     slug: "e-ticaret-web-siteleri",
     image: "/images/c.jpeg",
+    imageAlt: "Dizüstü bilgisayarda e-ticaret siparişine bakarak kargo kutusu hazırlayan girişimci",
     title: "E-Ticaret Web Siteleri",
     category: "web",
     accent: "#10B981",
@@ -92,6 +97,7 @@ export const SERVICES: ServiceMeta[] = [
   {
     slug: "mobil-uygulama",
     image: "/images/n.jpg",
+    imageAlt: "Masada farklı telefonlar ve ekranda tasarım taslaklarıyla mobil uygulama arayüzünü test eden geliştirici",
     title: "Mobil Uygulama",
     category: "web",
     accent: "#6366F1",
@@ -113,6 +119,7 @@ export const SERVICES: ServiceMeta[] = [
   {
     slug: "domain-hosting",
     image: "/images/d.jpeg",
+    imageAlt: "Veri merkezinde düzenli kablolanmış hosting sunucu kabinleri",
     title: "Domain & Hosting",
     category: "web",
     accent: "#06B6D4",
@@ -134,6 +141,7 @@ export const SERVICES: ServiceMeta[] = [
   {
     slug: "marka-tescil",
     image: "/images/e.jpeg",
+    imageAlt: "Ahşap masada mühürlü tescil belgesi ve dolma kalem",
     title: "Marka Tescili",
     category: "marka",
     accent: "#8B5CF6",
@@ -154,6 +162,7 @@ export const SERVICES: ServiceMeta[] = [
   {
     slug: "google-ads-reklami",
     image: "/images/f.jpeg",
+    imageAlt: "Gözlüklerine reklam performans grafikleri yansıyan dijital pazarlama uzmanı",
     title: "Google Ads Reklamı",
     category: "pazarlama",
     accent: "#3B82F6",
@@ -175,6 +184,7 @@ export const SERVICES: ServiceMeta[] = [
   {
     slug: "facebook-reklamciligi",
     image: "/images/g.jpeg",
+    imageAlt: "Kafede elindeki telefonda sosyal medya akışındaki reklamlara bakan kullanıcı",
     title: "Facebook Reklamcılığı",
     category: "pazarlama",
     accent: "#6366F1",
@@ -195,6 +205,7 @@ export const SERVICES: ServiceMeta[] = [
   {
     slug: "sosyal-medya-yonetimi",
     image: "/images/h.jpeg",
+    imageAlt: "Duvardaki aylık içerik takvimine yapışkan notlar ekleyen sosyal medya yöneticisi",
     title: "Sosyal Medya Yönetimi",
     category: "pazarlama",
     accent: "#EC4899",
@@ -215,6 +226,7 @@ export const SERVICES: ServiceMeta[] = [
   {
     slug: "grafik-tasarim",
     image: "/images/i.jpeg",
+    imageAlt: "Masaya yayılmış renk kartelaları ve festival afişi grafik tasarım çıktıları",
     title: "Grafik Tasarım",
     category: "marka",
     accent: "#F97316",
@@ -235,6 +247,7 @@ export const SERVICES: ServiceMeta[] = [
   {
     slug: "kurumsal-kimlik",
     image: "/images/j.jpeg",
+    imageAlt: "Logo ızgarası ve ana renk paletini gösteren açık kurumsal kimlik kılavuzu",
     title: "Kurumsal Kimlik",
     category: "marka",
     accent: "#14B8A6",
@@ -255,6 +268,7 @@ export const SERVICES: ServiceMeta[] = [
   {
     slug: "logo-calismasi",
     image: "/images/k.jpeg",
+    imageAlt: "Kâğıt üzerinde farklı logo eskizleri, kalemler ve çizim araçları",
     title: "Logo Çalışması",
     category: "marka",
     accent: "#A855F7",
@@ -275,6 +289,7 @@ export const SERVICES: ServiceMeta[] = [
   {
     slug: "kartvizit-tasarimi",
     image: "/images/l.jpeg",
+    imageAlt: "Altın yaldız baskılı kurumsal kartvizit destesi",
     title: "Kartvizit Tasarımı",
     category: "marka",
     accent: "#EAB308",
@@ -294,6 +309,7 @@ export const SERVICES: ServiceMeta[] = [
   {
     slug: "brosur-katalog-tasarimi",
     image: "/images/m.jpeg",
+    imageAlt: "Yelpaze gibi açılmış, ürün fotoğraflı baskılı katalog sayfaları",
     title: "Broşür & Katalog",
     category: "marka",
     accent: "#EF4444",

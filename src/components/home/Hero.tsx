@@ -508,7 +508,7 @@ function WorkCard({
       }}
     >
       {item.screens ? (
-        <PhoneShowcase screens={item.screens} accent={item.accent} />
+        <PhoneShowcase screens={item.screens} accent={item.accent} name={item.name} />
       ) : item.video && armed ? (
         <video
           ref={videoRef}

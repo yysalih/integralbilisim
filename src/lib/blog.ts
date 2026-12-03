@@ -15,6 +15,8 @@ export interface BlogPost {
   readingMinutes: number;
   excerpt: string;
   image: string;
+  /** Kapak görselinin alt metni; blog.data.ts doldurur (src/lib/blog-covers.ts). */
+  imageAlt?: string;
   body: { heading?: string; text: string }[];
 }
 
@@ -27,7 +29,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2026-11-16",
     readingMinutes: 4,
     excerpt: "Google İşletme Profili nasıl açılır, doğrulanır ve doldurulur? Ücretsiz kurulum adımları, doğrulama yöntemleri, profil ipuçları ve sık yapılan hatalar.",
-    image: "/images/g.jpeg",
+    image: "/blog/google-isletme-profili-nasil-olusturulur-kapak.jpg",
     body: [
       { text: "Google İşletme Profili, işletmenizin Google Haritalar ve arama sonuçlarında yer alan ücretsiz profilidir. Adres, telefon, çalışma saatleri, hizmetler ve müşteri yorumları bu profilde görünür. Oluşturmak için business.google.com adresinden işletme bilgilerinizi girer, ardından Google'ın seçtiği yöntemle profilinizi doğrulamanız gerekir." },
       { heading: "Google İşletme Profili neden önemli?", text: "Kullanıcılar 'kadıköy web tasarım' gibi yerel aramalar yaptığında Google sonuçların bir bölümünde harita kutusu gösterir. Google, yerel sıralamada alaka, mesafe ve öne çıkma sinyallerini kullanır. Profilinizi eksiksiz doldurmak, alaka ve öne çıkma tarafında işletmenizi güçlendiren en doğrudan adımdır. Yerel SEO'nun temel mantığı için SEO Nedir? yazımıza da bakabilirsiniz." },
@@ -58,7 +60,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2025-07-30",
     readingMinutes: 5,
     excerpt: "Günümüz dijital dünyasında, çevrimiçi görünürlük işletmeler ve bireyler için kritik bir öneme sahiptir.",
-    image: "/blog/seo-nedir.jpg",
+    image: "/blog/seo-nedir-kapak.jpg",
     body: [
       { text: "SEO Nedir? Arama Motoru Optimizasyonunun Kapsamlı Rehberi" },
       { text: "Günümüz dijital dünyasında, çevrimiçi görünürlük işletmeler ve bireyler için kritik bir öneme sahiptir. Peki, bu görünürlüğü sağlamanın en etkili yollarından biri olan SEO nedir? Arama Motoru Optimizasyonu (SEO), web sitenizin arama motoru sonuç sayfalarında (SERP’ler) daha üst sıralarda yer almasını sağlamak için yapılan bir dizi teknik ve stratejik çalışmayı ifade eder. Temel amacı, organik (ücretli olmayan) trafik çekmek ve potansiyel müşterilere ulaşmaktır." },
@@ -115,7 +117,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2025-07-30",
     readingMinutes: 3,
     excerpt: "Sosyal medya yönetimi, bir marka, kişi veya kuruluşun sosyal medya platformlarındaki varlığını planlama, oluşturma, yayınlama, analiz etme ve optimize etme…",
-    image: "/blog/sosyal-medya-yonetimi-nedir.jpg",
+    image: "/blog/sosyal-medya-yonetimi-nedir-kapak.jpg",
     body: [
       { text: "Sosyal medya yönetimi, bir marka, kişi veya kuruluşun sosyal medya platformlarındaki varlığını planlama, oluşturma, yayınlama, analiz etme ve optimize etme sürecidir. Bu süreç, sadece paylaşım yapmaktan çok daha fazlasını içerir; aynı zamanda hedef kitleyle etkileşim kurmayı, marka bilinirliği oluşturmayı, müşteri sadakati geliştirmeyi ve nihayetinde iş hedeflerine ulaşmayı amaçlar." },
       { heading: "Neden Sosyal Medya Yönetimi Bu Kadar Önemli?", text: "Günümüzde milyarlarca insan sosyal medya kullanıyor. Bu durum, işletmeler için devasa bir potansiyel müşteri havuzu anlamına geliyor. Etkili bir sosyal medya yönetimi stratejisi, markanızın bu kalabalık içinde öne çıkmasına yardımcı olur ve birçok fayda sağlar:" },
@@ -159,7 +161,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2025-07-07",
     readingMinutes: 2,
     excerpt: "Daha önce “Google’da üst sıralarda çıkmak istiyoruz” cümlesini duydunuz mu? Büyük ihtimalle evet.",
-    image: "/blog/seo-uyumlu-web-sitesi-nedir.jpg",
+    image: "/blog/seo-uyumlu-web-sitesi-nedir-kapak.jpg",
     body: [
       { heading: "Seo Uyumlu Web Sitesi Nedir?", text: "Daha önce “Google’da üst sıralarda çıkmak istiyoruz” cümlesini duydunuz mu? Büyük ihtimalle evet. İşte bu isteğin arkasında yatan en önemli şeylerden biri: SEO uyumlu web sitesi. Ama bu tam olarak ne demek? Gelin birlikte adım adım bakalım." },
       { text: "Düşünün ki küçük bir kafe açtınız. Harika kahveler yapıyorsunuz, ortamınız da çok güzel. Ama insanlar sizi nereden bulacak? İşte tam burada devreye SEO giriyor. SEO uyumlu bir web sitesi, Google gibi arama motorlarının sizi daha kolay bulmasını sağlar. Yani internetteki görünürlüğünüz artar, sizi hiç tanımayan biri bile sadece “Kadıköy’de en iyi filtre kahve” diye aratarak sitenize ulaşabilir." },
@@ -179,7 +181,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2025-07-02",
     readingMinutes: 3,
     excerpt: "Günümüz dijital çağında, ister bireysel bir hobi için ister kurumsal bir iş için olsun, bir web sitesi kurmak artık lüks değil, bir gereklilik haline geldi.",
-    image: "/blog/web-sitesi-kurmak.jpg",
+    image: "/blog/web-sitesi-kurmak-kapak.jpg",
     body: [
       { heading: "Web Sitesi Kurmak", text: "Günümüz dijital çağında, ister bireysel bir hobi için ister kurumsal bir iş için olsun, bir web sitesi kurmak artık lüks değil, bir gereklilik haline geldi. İnternet, bilgiye erişimin ve iletişim kurmanın ana yolu olduğundan, çevrimiçi bir varlığa sahip olmak, hedef kitlenize ulaşmanın ve dijital dünyada etkin olmanın en temel adımıdır. Peki, web sitesi kurmak gözünüzde büyüyen bir süreç mi? Aslında, doğru adımları takip ettiğinizde bu süreç oldukça kolay ve erişilebilir." },
       { heading: "Web Sitesi Kurmanın Temel Adımları", text: "Bir web sitesi oluşturma süreci birkaç temel adımdan oluşur. Bu adımları sırasıyla takip ederek, etkili ve işlevsel bir web sitesine sahip olabilirsiniz:" },
@@ -206,7 +208,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2025-06-24",
     readingMinutes: 2,
     excerpt: "Hazır web tasarım sistemleri kullanıcı dostu arayüzleri, sürükle-bırak özellikleri ve özelleştirilebilir temalarıyla ilgi çekici ve konforlu bir kullanım deneyimi…",
-    image: "/blog/hazir-web-tasarim-ile-marka-kimligi-olusturma.jpg",
+    image: "/blog/hazir-web-tasarim-ile-marka-kimligi-olusturma-kapak.jpg",
     body: [
       { heading: "Kullanıcı Dostu Arayüzlerle Kolay Yönetim", text: "Hazır web tasarım sistemleri kullanıcı dostu arayüzleri, sürükle-bırak özellikleri ve özelleştirilebilir temalarıyla ilgi çekici ve konforlu bir kullanım deneyimi sunmaktadır. Teknik bilgisi olmayan kullanıcılar dahi dakikalar içinde sayfalarını oluşturabilir, içerik ekleyebilir ve web sitelerini aktif hâle getirebilir. Bu sistemler aynı zamanda kullanıcıya zaman kazandırır. Geliştirme süreci haftalar değil, bazen sadece saatler sürebilir. Böylece işletmeler ürün ve hizmetlerini daha hızlı bir şekilde dijital dünyaya taşıyabilir." },
       { heading: "Esnek Şablonlar ile Kurumsal Kimliğe Uygun Tasarımlar", text: "Hazır web tasarım sistemlerindeki şablonlar sektörlere özel olarak hazırlanabilir. Örneğin bir avukatlık bürosu, güzellik merkezi ya da e-ticaret mağazası farklı tasarım ihtiyaçlarına sahip olabilir. Bu şablonlar üzerinden yapılan özelleştirmeler sayesinde her marka kendi kimliğini dijitale yansıtarak hedef kitlesiyle güven temelli bir bağ kurabilir." },
@@ -225,7 +227,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2025-06-19",
     readingMinutes: 1,
     excerpt: "Web sitesi hazırlarken alt yapısının düzgün sağlanması ve tasarımın kullanılabilirliğe uygun olması önemlidir.",
-    image: "/blog/web-tasarimin-temel-ilkeleri.jpg",
+    image: "/blog/web-tasarimin-temel-ilkeleri-kapak.jpg",
     body: [
       { text: "Web sitesi hazırlarken alt yapısının düzgün sağlanması ve tasarımın kullanılabilirliğe uygun olması önemlidir." },
       { text: "Web Tasarımın Temel İlkeleri" },
@@ -244,7 +246,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2025-06-19",
     readingMinutes: 1,
     excerpt: "Web sitesi yaptırmak mı daha avantajlı yoksa, diğer reklam araçlarını (gazete, televizyon, radyo vb.) kullanmak mı daha avantajlı?",
-    image: "/blog/web-sitesinin-reklam-avantajlari.jpg",
+    image: "/blog/web-sitesinin-reklam-avantajlari-kapak.jpg",
     body: [
       { text: "Web sitesi yaptırmak mı daha avantajlı yoksa, diğer reklam araçlarını (gazete, televizyon, radyo vb.) kullanmak mı daha avantajlı?" },
       { text: "+ Kişisel yahut kurumsal bir web sitesi, var olan minimum ekonomik maliyetli tanıtım aracıdır." },
@@ -266,7 +268,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2025-06-19",
     readingMinutes: 1,
     excerpt: "Web sayfanızın içeriği güncel olmalı ve sürekli olarak sayfayla alakalı bilgiler girilmelidir.",
-    image: "/blog/web-sitenizin-ziyaretci-sayisini-arttirmak-icin-yapilmasi-gerekenler.jpg",
+    image: "/blog/web-sitenizin-ziyaretci-sayisini-arttirmak-icin-yapilmasi-gerekenler-kapak.jpg",
     body: [
       { text: "Birkaç küçük adımla web sitenizin trafiğini arttırabilirsiniz." },
       { text: "Web sayfanızın içeriği güncel olmalı ve sürekli olarak sayfayla alakalı bilgiler girilmelidir." },
@@ -290,7 +292,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2025-06-19",
     readingMinutes: 1,
     excerpt: "+ İşletmenizin iyi bir imaj çizmesinde önemli bir rol oynar, rakip işletmeler üzerinde kaliteli bir marka olduğunuzun izini bırakır.",
-    image: "/blog/neden-bir-web-sitem-olsun.jpg",
+    image: "/blog/neden-bir-web-sitem-olsun-kapak.jpg",
     body: [
       { text: "Bir web sitenizin olması size ne gibi faydalar sağlar?" },
       { text: "+ İşletmenizin iyi bir imaj çizmesinde önemli bir rol oynar, rakip işletmeler üzerinde kaliteli bir marka olduğunuzun izini bırakır." },
@@ -312,7 +314,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2025-06-19",
     readingMinutes: 2,
     excerpt: "İnternet sitesi açmak isteyen kişilerin ilk karşılaştığı sorulardan biri alan adı (domain) uzantısı seçimidir.",
-    image: "/blog/com-ve-com-tr-arasindaki-fark-nedir.jpg",
+    image: "/blog/com-ve-com-tr-arasindaki-fark-nedir-kapak.jpg",
     body: [
       { text: "İnternet sitesi açmak isteyen kişilerin ilk karşılaştığı sorulardan biri alan adı (domain) uzantısı seçimidir. Bu noktada en sık tercih edilen iki seçenek .com ve .com.tr uzantılarıdır. Peki bu iki uzantı arasındaki farklar nelerdir? Hangi uzantı ne zaman tercih edilmelidir? Bu yazımızda .com ve .com.tr arasındaki farkları detaylı şekilde inceleyeceğiz." },
       { text: "Uzantıların Anlamı .com (Commercial): “Commercial” kelimesinden türetilmiş olan bu uzantı, uluslararası düzeyde en yaygın kullanılan domain uzantısıdır. Ticari amaçlı siteler için tasarlanmış olsa da zamanla her türden web sitesinde kullanılabilir hâle gelmiştir." },
@@ -337,7 +339,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2025-06-19",
     readingMinutes: 1,
     excerpt: "Web Sitelerinin Kurumsal Firmalara FaydalarıKurumsal kimliğinize ve müşterilerinize uygun tasarlanmış web sitesi, markanıza ve dolayısı ile size büyük faydalar…",
-    image: "/blog/web-sitelerinin-kurumsal-firmalara-faydalari.jpg",
+    image: "/blog/web-sitelerinin-kurumsal-firmalara-faydalari-kapak.jpg",
     body: [
       { text: "Web Sitelerinin Kurumsal Firmalara FaydalarıKurumsal kimliğinize ve müşterilerinize uygun tasarlanmış web sitesi, markanıza ve dolayısı ile size büyük faydalar sağlar." },
       { text: "Web Sitelerinin Kurumsal Firmalara Faydaları Kurumsal kimliğinize ve müşterilerinize uygun tasarlanmış web sitesi, markanıza ve dolayısı ile size büyük faydalar sağlar. Profesyonelce hazırlanan web siteleri firmanızın en iyi reklam aracıdır. Bununla birlikte web siteniz aracılığıyla birçok kişiye ulaşma olanağı da sağlayarak sizi potansiyel müşterilerinize taşır. Web siteniz sayesinde firmanıza hedef kitlenize kolaylıkla ulaşabilir, müşterilerinize sizin çalışmalarınız ve kurumunuz hakkında bilgi sahibi olanağı elde eder. Web sitesi sahibi olan bir firma coğrafi olarak hangi bölgede olursa olsun, müşterilerine çalışmaları ve ürünleri hakkında 7/24 hizmet verebilen bir şube haline gelir. İyi bir SEO çalışmasıyla altyapısı oluşturulan web sitesi sizi arama motorlarında üst sıralara çıkarır. Bu sayede internet üzerinden ürünlerinizin ve firmanızın tanıtımını yaparak e-ticaret sistemi sayesinde web üzerinden ürünlerinizi pazarlayabilirsiniz. Bu şekilde hem satışlarınızı arttırabilir hemde tanıtım masraflarınızı düşürebilirsiniz. İntegral Bilişim tarafından tasarlanmış profesyonel web tasarımları sizi ve firmanızı markalaştırarak markanıza saygınlık sağlar ve sizi hedef kitlenize ulaştırır." },
@@ -351,7 +353,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2025-06-19",
     readingMinutes: 1,
     excerpt: "Firmaların web sitesinin olması pek çok alanda müşterilerine daha hızlı ve kolay erişimi sağlar.",
-    image: "/blog/firmalarda-web-sitesinin-onemi.jpg",
+    image: "/blog/firmalarda-web-sitesinin-onemi-kapak.jpg",
     body: [
       { text: "Firmaların web sitesinin olması pek çok alanda müşterilerine daha hızlı ve kolay erişimi sağlar." },
       { text: "Web sitesi firmaların internetteki kartvizitleridir." },
@@ -370,7 +372,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2025-06-19",
     readingMinutes: 2,
     excerpt: "Günümüz dijital çağında e-ticaret sitesi terimiyle sıklıkla karşılaşıyoruz. Peki, bu kavram tam olarak ne anlama geliyor ve iş dünyası için neden bu kadar kritik…",
-    image: "/blog/e-ticaret-sitesi-nedir-2.jpg",
+    image: "/blog/e-ticaret-sitesi-nedir-2-kapak.jpg",
     body: [
       { heading: "E-Ticaret Sitesi Nedir?", text: "Günümüz dijital çağında e-ticaret sitesi terimiyle sıklıkla karşılaşıyoruz. Peki, bu kavram tam olarak ne anlama geliyor ve iş dünyası için neden bu kadar kritik bir öneme sahip? Basitçe ifade etmek gerekirse, bir e-ticaret sitesi, ürün ve hizmetlerin internet üzerinden alınıp satıldığı çevrimiçi bir platformdur. Geleneksel fiziksel mağazaların dijitaldeki karşılığı olarak düşünebiliriz; ancak çok daha geniş erişim ve esneklik sunar." },
       { heading: "Dijital Ticaretin Temel Taşı", text: "Bu platformlar, işletmelerin coğrafi sınırları ortadan kaldırarak dünyanın herhangi bir yerindeki bir müşteriye ulaşmasını sağlar. Bu da işletmeler için pazar potansiyelini katlayarak artırır. Bir e-ticaret sitesi üzerinden yapılan alışverişlerde, ürün seçimi, ödeme işlemleri ve hatta teslimat süreçleri tamamen dijital ortamda yönetilir. Bu sayede hem satıcılar hem de alıcılar için zaman ve mekandan bağımsız bir ticaret deneyimi sunulur." },
@@ -388,7 +390,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2025-05-29",
     readingMinutes: 1,
     excerpt: "Müşterilere çevrimiçi varlıklarını oluşturmanın kolay ve etkili bir yolunu sunmak için hazır web sitesi hizmetleri sağlamaktayız.",
-    image: "/blog/hazir-web-sitesi-olusturmak.jpg",
+    image: "/blog/hazir-web-sitesi-olusturmak-kapak.jpg",
     body: [
       { text: "Müşterilere çevrimiçi varlıklarını oluşturmanın kolay ve etkili bir yolunu sunmak için hazır web sitesi hizmetleri sağlamaktayız. Hazır web sitelerin kullanılması, bireysel ihtiyaçlara uyacak şekilde kolayca özelleştirilebilen önceden tasarlanmış düzenler ve yapılar sağlayarak web sitesi oluşturma sürecini basitleştirir. Hazır web sitesi, bir web sitesinin tasarlanması ve geliştirilmesi için gereken süreyi önemli ölçüde azaltır çünkü temel çalışmaların çoğu zaten önceden tasarlanmıştır. Bu da müşterilerin web sitelerini daha hızlı oluşturmalarına ve hedef kitleleriyle daha erken etkileşim kurmalarına olanak tanır. Sıfırdan bir web sitesi oluşturmak, özellikle küçük işletmeler veya sınırlı bütçeye sahip kişiler için pahalı olabilmektedir. hazır web sitesi hizmetleri, müşterilerin tüm geliştirme süreci yerine yalnızca özelleştirme için ödeme yapması nedeniyle daha uygun fiyatlı bir seçenek sunmaktadır. Hazır web sitesi genellikle kullanıcı dostu olma özelliği göz önünde bulundurularak tasarlanır ve teknik uzmanlığı çok az olan veya hiç olmayan kişilerin erişebilmesini sağlar. Bu da müşterilere web sitelerini profesyonel yardıma ihtiyaç duymadan yönetme ve güncelleme olanağı sağlar." },
       { text: "Çoğu hazır web sitesi, görsel olarak çekici ve mevcut tasarım trendleriyle uyumlu, profesyonelce tasarlanmış şablonlar sunar. Bu ise müşterilerin kapsamlı tasarım bilgisine ihtiyaç duymadan gösterişli ve profesyonel görünümlü bir web sitesi oluşturmasına yardımcı olmaktadır." },
@@ -403,7 +405,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2025-05-14",
     readingMinutes: 1,
     excerpt: "Web sitenizin tasarımı ve alt yapısı kadar yönetilebilir olması da gerekmektedir.",
-    image: "/images/a.jpeg",
+    image: "/blog/hazir-web-sitesi-nasil-olmalidir-3-kapak.jpg",
     body: [
       { text: "Web sitenizin tasarımı ve alt yapısı kadar yönetilebilir olması da gerekmektedir." },
       { text: "Hazır Web Siteleri herşeyden önce iyi bir tasarım ve güçlü bir alt yapıya sahip olmalıdır." },
@@ -424,7 +426,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2025-05-14",
     readingMinutes: 1,
     excerpt: "Yapılan araştırmalara göre firmaların kalitesi web sitelerine bakılarak ölçülüyor ve buna göre o firmanın hizmeti ve ürünü kullanılıyor.",
-    image: "/images/b.jpeg",
+    image: "/blog/kimler-web-sitesi-yaptirmali-kapak.jpg",
     body: [
       { text: "Yapılan araştırmalara göre firmaların kalitesi web sitelerine bakılarak ölçülüyor ve buna göre o firmanın hizmeti ve ürünü kullanılıyor." },
       { text: "Kurumsal kimliğini web sayfasına dönüştürmek isteyenler, ürün ve hizmetlerini müşteri potansiyelleriyle buluşturmak isteyenler kısaca internet dünyasında var olmak isteyen herkes web sitesine sahip olmalıdır." },
@@ -448,7 +450,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2025-05-14",
     readingMinutes: 1,
     excerpt: "Bu hizmeti alırken paket içeriği fiyatı belirlemektedir. Web sitenizin yayına açılması için gereken tüm hizmetler paket fiyatına dahil olmalıdır.",
-    image: "/images/c.jpeg",
+    image: "/blog/web-tasarim-fiyatlari-neleri-kapsar-kapak.jpg",
     body: [
       { text: "Bu hizmeti alırken paket içeriği fiyatı belirlemektedir. Web sitenizin yayına açılması için gereken tüm hizmetler paket fiyatına dahil olmalıdır. Almış olduğunuz paketiniz tasarım, yazılım, domain, hosting, teknik destek, admin paneli gibi hizmetleri barındırmalıdır. Web sitenizi yaptırdıktan sonra sitenizin güncellenmesi ve oluşabilecek teknik hataların giderilmesi için firmaya ulaşabilmeniz çok önemlidir. Bütün bu hizmetler web tasarım fiyatı kapsamında olmalıdır." },
       { text: "Öncelikle verilecek olan fiyatın isteklerinize göre farklılaşacağının farkında olmalısınız. Bunun nedeni ise forum tarzındaki bir site ile bir e-ticaret sitesinin gereksinimlerinde ve tasarımında değişiklik görülmesidir. Dolayısıyla fiyat da buna bağlı olarak değişecektir." },
@@ -465,7 +467,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2025-05-14",
     readingMinutes: 1,
     excerpt: "Alan adlarının uzantıları web sitesinin nasıl bir kuruluşa ait olduğuna göre değişir.",
-    image: "/images/d.jpeg",
+    image: "/blog/domain-nedir-kapak.jpg",
     body: [
       { text: "Domain’in Türkçe karşılığı Alan adı demektir." },
       { text: "Alan adlarının uzantıları web sitesinin nasıl bir kuruluşa ait olduğuna göre değişir." },
@@ -489,7 +491,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2025-05-14",
     readingMinutes: 1,
     excerpt: "Hosting web sitelerinin sürekli ve yüksek hızda internet erişimi olan bilgisayarlarda depolanmasına denir.Daha sade bir terimle web alanı da denilebilir.",
-    image: "/images/e.jpeg",
+    image: "/blog/hosting-nedir-kapak.jpg",
     body: [
       { text: "Hosting web sitelerinin sürekli ve yüksek hızda internet erişimi olan bilgisayarlarda depolanmasına denir.Daha sade bir terimle web alanı da denilebilir." },
       { text: "Web siteleri bu bilgisayarlarda depolanarak internet kullanıcılarının istedikleri web sitelerine erişimi sağlamaktadır." },
@@ -516,7 +518,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2025-05-09",
     readingMinutes: 2,
     excerpt: "Güvenlik, bir çok uygulama geliştiricinin özellikle zaman baskısı nedeniyle önceliklendirmediği bir konudur. Proje planlarında hak ettiği yeri almaz.",
-    image: "/blog/mobil-uygulamalarda-en-cok-yapilan-10-guvenlik-hatasi.jpg",
+    image: "/blog/mobil-uygulamalarda-en-cok-yapilan-10-guvenlik-hatasi-kapak.jpg",
     body: [
       { text: "Güvenlik, bir çok uygulama geliştiricinin özellikle zaman baskısı nedeniyle önceliklendirmediği bir konudur. Proje planlarında hak ettiği yeri almaz. Diğer yandan proje ekiplerinde güvenlikten sorumlu bir birim olmadığı müddetce de sahipsizdir, geliştiricinin insiyatifine kalmış durumdadır." },
       { text: "üvenlik ve Kullanışlılık (Usability) genelde ters orantılıdır. Güvenliği çok arttırılmış uygulamalarda kullanışlılık (süreçler, performans, akışlar) düştüğü için özellikle müşteri birimleri tarafından önceliklendirilmeyebilir. Esasında birşeyler patlayana kadar kimse güvenlik ile ilgili kaygılarını dile getirmez. Bir çok kurumda uygulamalar güvenlik testlerine (Application Security Test) girmediği için de bu sorunlar ancak bir “hacking” durumunda masaya yatırılır. Hiç bir uygulama yüzde 100 güvenli değildir prensibinden yola çıkarak amacımız uygulamamızı basit dokunuşlar ile diğer uygulamalara oranla daha güvenli hale getirerek hacker’ın, bizim uygulamamız yerine diğerlerini tercih etmesini sağlamak. 🙂 İşte mobil uygulama geliştirirken en sık yapılan 10 hata;" },
@@ -531,7 +533,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2025-05-09",
     readingMinutes: 2,
     excerpt: "Türkiye de ilk geniş alan ağı bazı üniversiteler ve akademik kuruluşlar tarafından kullanılmıştır.",
-    image: "/images/f.jpeg",
+    image: "/blog/turkiyede-internet-sitelerinin-tarihi-kapak.jpg",
     body: [
       { text: "Türkiye de ilk geniş alan ağı bazı üniversiteler ve akademik kuruluşlar tarafından kullanılmıştır. Kullanılan bu ağın hat kapasitesi bir müddet sonra yetersiz hale geldiğinden dolayı 1991 yılında ODTÜ ve TÜBİTAK yeni bir proje başlatarak ilk deneme bağlantısını HOLLANDA’ ya yapmıştır." },
       { text: "Türkiye nin ilk internet bağlantısı tam 22 yıl önce 12.04.1993 tarihinde 64 Kbps kapasiteli kiralık hat ile ORTA DOĞU TEKNİK ÜNİVERSİTESİ Bilgi İşlem Daire Başkanlığı sistemlerinde ki yönlendiriciler ile Amerika’da National Science Foundation Network ‘ e TCP/IP protokolü üzerinden gerçekleştirildi." },
@@ -556,7 +558,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2025-05-09",
     readingMinutes: 1,
     excerpt: "Reklam vermeye başlamadan önce yapmanız gereken reklam stratejinizi belirlemek olmalıdır.",
-    image: "/images/g.jpeg",
+    image: "/blog/internette-nasil-reklam-verilir-kapak.jpg",
     body: [
       { text: "İnternet reklamcılığı dijital pazarlamanın en önemli adımlarındandır." },
       { text: "İnternette pek çok yol ile reklam verebilirsiniz." },
@@ -587,7 +589,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2025-05-09",
     readingMinutes: 2,
     excerpt: "Responsive tasarım, web sitelerinin farklı cihaz ve ekran boyutlarına otomatik uyum sağlayabilmesi anlamına gelir.",
-    image: "/images/h.jpeg",
+    image: "/blog/responsive-tasarim-nedir-kapak.jpg",
     body: [
       { text: "Responsive tasarım, web sitelerinin farklı cihaz ve ekran boyutlarına otomatik uyum sağlayabilmesi anlamına gelir. Günümüzde internet kullanımının büyük kısmı mobil cihazlardan gerçekleştiği için, responsive tasarım olmazsa olmaz hale gelmiştir. Kullanıcı deneyimini artırmak, sitenizin ziyaretçi sayısını yükseltmek ve SEO açısından avantaj sağlamak için responsive web tasarımı tercih edilmelidir." },
       { text: "Bu tasarım yaklaşımı sayesinde, masaüstü, tablet veya akıllı telefon fark etmeksizin web siteniz sorunsuz çalışır ve görüntülenir. Esnek grid yapıları, resimlerin otomatik ölçeklenmesi ve medya sorguları bu tasarımın temelini oluşturur. Böylece ziyaretçileriniz sitenizi her cihazda rahatlıkla kullanabilir, içeriklere kolay erişebilir." },
@@ -612,7 +614,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2025-05-09",
     readingMinutes: 3,
     excerpt: "1 Temmuz 2013’ten itibaren kurulan şirketlerin, kuruluşlarının ticaret siciline tescil edildiği tarihten itibaren 3 ay içinde internet sitesi açmaları gerekecek.",
-    image: "/images/i.jpeg",
+    image: "/blog/yeni-turk-ticaret-kanunu-kapak.jpg",
     body: [
       { text: "1 Temmuz 2013’ten itibaren kurulan şirketlerin, kuruluşlarının ticaret siciline tescil edildiği tarihten itibaren 3 ay içinde internet sitesi açmaları gerekecek." },
       { text: "Sermaye Şirketlerinin Açacakları İnternet Sitelerine Dair Yönetmelik, 1 Temmuz 2013’te yürürlüğe girmek üzere Resmi Gazete’nin bugünkü sayısında yayımlandı. Yönetmelikle Bakanlar Kurulu tarafından belirlenen denetime tabi sermaye şirketleri tarafından açılacak internet sitelerinde ilan edilecek ve erişime açık tutulacak asgari içeriğe, denetime tabi sermaye şirketleri ile Merkezi Veri Tabanı Hizmet Sağlayıcıların (MTHS) yapacakları işlemlere ve bu işlemlerden kaynaklanan yükümlülüklere ilişkin usul ve esaslar belirlendi. Buna göre 1 Temmuz 2013’ten itibaren kurulan şirketlerin kuruluşlarının ticaret siciline tescil edildiği tarihten itibaren 3 ay içinde internet sitesi açmaları ve bu sitenin belirli bir bölümünü şirketçe kanunen yapılması gereken ilanların yayımlanması için ayırmaları gerekecek. Söz konusu tarihten sonra kapsama dahil olan sermaye şirketlerinin de kapsama girdikleri tarihten itibaren 3 ay içinde internet sitesi açmaları gerekecek. Şirketler, internet sitesine ilişkin yükümlülüklerini doğrudan kendileri yerine getirebilecekleri gibi MTHS’lerden destek hizmeti almak suretiyle de yerine getirebilecek. 6102 sayılı Türk Ticaret Kanununu uyarınca oluşturulan internet sitesi, şirketlerin Merkezi Sicil Kayıt Sistemi (MERSİS) numarası altında tescil edilecek. İNTERNET SİTESİNDE YAYIMLANAN İÇERİK İnternet sitesinde sürekli yayımlanacak bilgiler de belirlendi. Buna göre, şirketin MERSİS numarası, ticaret unvanı, merkezi, taahhüt edilen ve ödenen sermaye miktarı ile anonim şirketlerde yönetim kurulu başkan ve üyelerinin, limited şirketlerde müdürlerin, sermayesi paylara bölünmüş komandit şirketlerde yöneticilerin ad ve soyadları internet sitesinde sürekli yayımlanacak. Bir tüzel kişinin; anonim şirketlerde yönetim kuruluna üye olarak limited şirketlerde müdür olarak seçilmesi durumunda; tüzel kişiyle birlikte, tüzel kişi tarafından belirlenen gerçek kişinin de tescil ve ilan olunduğuna ilişkin açıklama, seçilen tüzel kişinin MERSİS numarası, ticaret unvanı, merkezi ve tüzel kişi ile birlikte tescil edilen gerçek kişinin adı ve soyadı internet sitesinde sürekli yer alacak. Yayımlanan içeriklerde değişiklik olması halinde bu içeriklerin yeni hali, değişikliğin meydana geldiği tarihte internet sitesinde yayımlanacak. Türk Ticaret Kanunu’na göre, birleşme sözleşmesi, birleşme raporu, son üç yılın finansal tabloları ile yıllık faaliyet raporları, gereğinde ara bilançoları ortakların incelemesine sunulmak üzere genel kurul kararından önceki 30 gün içinde internet sitesine konulması gerekecek. ŞİRKETLERİN YÜKÜMLÜLÜKLERİ Şirketler, internet sitesinde bulunması öngörülen içeriği Gümrük ve Ticaret Bakanlığı tarafından bir format belirlenmiş ise o formatta, belirlenmemişse elektronik ortamda MTHS’ye bildirecek. Şirketler tarafından internet sitesinin bilgi toplumu hizmetlerine ayrılmış bölümünün şirkete ait internet sitesi üzerinden veya MTHS’ler üzerinden arama motorları tarafından kolay bulunabilmesi için, ana sayfada “bilgi toplumu hizmetleri şirket unvanı” şeklinde bir ibareye yer verilecek. Sahip oldukları internet sitesi üzerinde bu bilgileri sağlayan şirketler, internet sitesinde yer alan içeriğin sitede yayımlanması, değiştirilmesi ve yenilenmesi gibi işlemlerde güvenli elektronik imza ve zaman damgası kullanacak. Sahip oldukları internet sitesi üzerinde bu bilgileri sağlayan şirketler, ilgili bilgilere erişim için internet sitesi içinde “http://firmaalanadi/bilgitoplumuhizmetleri” adresinden yönlenmeyi sağlayacak. Şirketler, internet sitelerinde erişime açık bulundurdukları bilgi ve belgeleri elektronik ortamda arşivleyecekler. Bu Yönetmeliğin yürürlüğe girdiği tarihten önce kurulmuş şirketlerin, 1 Temmuz 2013 tarihinden itibaren 3 ay içinde internet sitesi açmaları ve bu sitenin belirli bir bölümünü, ilanların yayımlanması için tahsis etmeleri gerekecek. Tüm bu ayrıntılar için endişelenmenize hiç gerek yok. Biz sizin yerinize bütün yapılması gerekeni yapıyoruz. Siz sadece bizimle irtibata geçin gerisini düşünmeyin. Hemen şimdi arayın : 0533 590 35 32 0554 959 50 55" },
@@ -626,7 +628,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2025-05-09",
     readingMinutes: 1,
     excerpt: "Web sitesinizi yaptırmadan önce alan adı, hosting, fiyatlandırma, tasarım, teknik destek gibi konulara hakim olmanız sizin için avantaj sağlayacaktır.",
-    image: "/images/j.jpeg",
+    image: "/blog/web-sitesi-yaptirmadan-once-bilmeniz-gerekenler-kapak.jpg",
     body: [
       { text: "Web sitesinizi yaptırmadan önce alan adı, hosting, fiyatlandırma, tasarım, teknik destek gibi konulara hakim olmanız sizin için avantaj sağlayacaktır." },
       { text: "Sitenin internetteki adını belirlemek gerekir. Örn: www.integralbilisim.com" },
@@ -649,7 +651,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2025-05-09",
     readingMinutes: 1,
     excerpt: "Hazır Web Sitesi paketlerimiz ; grafik tasarım ve web yazılım uzmanları tarafından firmanızı, İnternet üzerinden en iyi şekilde temsil edebilmesi, bilgisayar,…",
-    image: "/images/k.jpeg",
+    image: "/blog/hazir-web-sitesi-nasil-olmalidir-kapak.jpg",
     body: [
       { text: "Hazır Web Sitesi paketlerimiz ; grafik tasarım ve web yazılım uzmanları tarafından firmanızı, İnternet üzerinden en iyi şekilde temsil edebilmesi, bilgisayar, tablet, akıllı telefon üzerinden rahatça ulaşılabilmesi ve müşterinin veya ziyaretçinin herhangi bir yazılımsal sorunla karşılaşmaması için uzun çalışmalar sonucu ve üstün teknik alt yapımız ile oluşturulmuş Hazır Web Siteleridir." },
       { text: "Hazır web siteleri tasarlanırken, sadece ziyaretçi odaklı tasarlanmaması gerekir,bu siteyi yöneten kişi içinde avantajlıdır. Türkçe yönetim paneli ile herhangi bir kod bilmeden bile hizmet açabilir , referans ekleyebilir , iletişim bilgilerini anlık olarak değiştirebilirsiniz." },

@@ -161,8 +161,9 @@ function PostCard({ post, index }: { post: PostSummary; index: number }) {
       <div className="overflow-hidden rounded-2xl ring-1 ring-black/[0.06]">
         <img
           src={mediaUrl(post.image)}
-          alt=""
-          aria-hidden="true"
+          alt={post.imageAlt ?? `${post.title} yazısının kapak görseli`}
+          width={800}
+          height={600}
           loading="lazy"
           className="aspect-[4/3] w-full object-cover transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.04]"
         />

@@ -2,6 +2,7 @@ import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 
 import { BLOG_POSTS, type BlogPost } from "@/lib/blog";
+import { BLOG_COVERS } from "@/lib/blog-covers";
 
 interface PostRow {
   slug: string;
@@ -15,6 +16,20 @@ interface PostRow {
   published_at: string;
 }
 
+/**
+ * Kapak ve alt metin. Yazıya özel üretilmiş kapak (scripts/gen-blog-covers.ts)
+ * veritabanındaki görselin önüne geçer; otomasyonla eklenen yazılar da böylece
+ * kendi kapağını alır. Panelden bilerek yüklenmiş görsel (/uploads/...) korunur.
+ */
+const withCover = <T extends { slug: string; title: string; image: string }>(
+  p: T,
+): T & { imageAlt: string } => {
+  const cover = BLOG_COVERS[p.slug];
+  const uploaded = p.image.startsWith("/uploads/");
+  if (cover && !uploaded) return { ...p, image: cover.image, imageAlt: cover.alt };
+  return { ...p, image: p.image || "/covers/3.jpeg", imageAlt: `${p.title} yazısının kapak görseli` };
+};
+
 const toPost = (r: PostRow): BlogPost => ({
   slug: r.slug,
   title: r.title,
@@ -26,6 +41,7 @@ const toPost = (r: PostRow): BlogPost => ({
   image: r.image,
   body: r.body ?? [],
 });
+const toPostWithCover = (r: PostRow) => withCover(toPost(r));
 
 const COLUMNS = "slug,title,category,accent,excerpt,image,body,reading_minutes,published_at";
 /** Liste ve ilgili yazılar için gövde gereksiz; sayfaya gömülen veri küçülür. */
@@ -44,6 +60,7 @@ const toSummary = (r: Omit<PostRow, "body">): PostSummary => ({
   excerpt: r.excerpt,
   image: r.image,
 });
+const toSummaryWithCover = (r: Omit<PostRow, "body">) => withCover(toSummary(r));
 
 /**
  * Supabase istemcisi yalnızca sunucuda yüklenir. Statik içe aktarım, bu modül
@@ -60,7 +77,7 @@ const readClient = async () => (await import("@/lib/supabase.server")).supabaseR
 export const listPosts = createServerFn({ method: "GET" }).handler(
   async (): Promise<PostSummary[]> => {
     const db = await readClient();
-    const fallback = () => BLOG_POSTS.map(({ body: _body, ...rest }) => rest);
+    const fallback = () => BLOG_POSTS.map(({ body: _body, ...rest }) => withCover(rest));
     if (!db) return fallback();
 
     const { data, error } = await db
@@ -75,16 +92,21 @@ export const listPosts = createServerFn({ method: "GET" }).handler(
       console.error("[blog] Supabase listesi okunamadı:", error.message);
       return fallback();
     }
-    return (data as Omit<PostRow, "body">[]).map(toSummary);
+    return (data as Omit<PostRow, "body">[]).map(toSummaryWithCover);
   },
 );
+
+const staticPost = (slug: string) => {
+  const p = BLOG_POSTS.find((x) => x.slug === slug);
+  return p ? withCover(p) : null;
+};
 
 /** Tek yazı; bulunamazsa null döner (rota 404 gösterir). */
 export const readPost = createServerFn({ method: "GET" })
   .validator((data: { slug: string }) => z.object({ slug: z.string().max(200) }).parse(data))
   .handler(async ({ data }): Promise<BlogPost | null> => {
     const db = await readClient();
-    if (!db) return BLOG_POSTS.find((p) => p.slug === data.slug) ?? null;
+    if (!db) return staticPost(data.slug);
 
     const { data: row, error } = await db
       .from("posts")
@@ -95,7 +117,7 @@ export const readPost = createServerFn({ method: "GET" })
 
     if (error) {
       console.error("[blog] Supabase yazısı okunamadı:", error.message);
-      return BLOG_POSTS.find((p) => p.slug === data.slug) ?? null;
+      return staticPost(data.slug);
     }
-    return row ? toPost(row as PostRow) : null;
+    return row ? toPostWithCover(row as PostRow) : null;
   });
