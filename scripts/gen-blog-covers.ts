@@ -17,8 +17,10 @@
  * listede 4:3 (yanlardan 80 px), yazı sayfasında 16:9 (alt/üstten 90 px)
  * kırpıldığında logo, başlık ve çizim kesilmez.
  *
- * Yeni yazı için SPECS'e kayıt eklemek yeterli; eklenmezse kategori
- * varsayılanı kullanılır (CATEGORY_DEFAULTS).
+ * Yeni yazı için SPECS'e kayıt eklemek en iyisi; eklenmezse çizim ve etiketler
+ * yazının başlık, özet ve ara başlıklarından seçilir (TOPIC_RULES), renk
+ * kategorinin paletinden slug'a göre gelir. GitHub Actions bunu otomatik
+ * çalıştırır: .github/workflows/blog-kapaklari.yml
  */
 import { chromium, type Page } from "playwright";
 import { createElement } from "react";
@@ -240,6 +242,8 @@ interface PostLite {
   slug: string;
   title: string;
   category: string;
+  excerpt?: string;
+  body?: { heading?: string; text: string }[];
 }
 
 const jsonPosts = (): PostLite[] => {
@@ -254,12 +258,86 @@ const posts: PostLite[] = [...BLOG_POSTS, ...jsonPosts()].filter(
   (p, i, all) => all.findIndex((q) => q.slug === p.slug) === i,
 );
 
+/**
+ * SPECS'te kaydı olmayan (ör. otomasyonla gelen) yazılar için konu kuralları:
+ * başlık, özet ve ara başlıklarda geçen kavramlara göre etiket ve çizim seçilir.
+ * Sıra önemlidir; önce başlıkta, sonra metinde eşleşen kurallar kullanılır.
+ */
+const TOPIC_RULES: { re: RegExp; chip: Chip; kind?: Kind }[] = [
+  { re: /search console/i, chip: ["LineChart", "Search Console"], kind: "chart" },
+  { re: /analytics|analiz aracı|ga4/i, chip: ["BarChart3", "Analiz"], kind: "chart" },
+  { re: /anahtar kelime/i, chip: ["Tags", "Anahtar kelimeler"], kind: "search" },
+  { re: /arama niyeti/i, chip: ["Target", "Arama niyeti"] },
+  { re: /301|yönlendirme/i, chip: ["CornerDownRight", "301 yönlendirme"] },
+  { re: /site haritası|sitemap/i, chip: ["ListTree", "Site haritası"] },
+  { re: /indeks|dizin/i, chip: ["FileSearch", "İndeksleme"] },
+  { re: /yapılandırılmış veri|schema|şema/i, chip: ["Code2", "Yapılandırılmış veri"] },
+  { re: /ürün sayfası|ürün açıklama/i, chip: ["Tag", "Ürün sayfası"], kind: "shop" },
+  { re: /e-?ticaret|online mağaza|sanal pos/i, chip: ["ShoppingCart", "E-ticaret"], kind: "shop" },
+  { re: /ödeme|sanal pos|iyzico|kredi kartı/i, chip: ["CreditCard", "Ödeme"] },
+  { re: /kargo|teslimat/i, chip: ["Truck", "Kargo"] },
+  { re: /müşteri yorum|ürün yorum|yorumlar/i, chip: ["Star", "Yorumlar"] },
+  { re: /google (işletme|haritalar)|yerel seo|yerel arama/i, chip: ["MapPin", "Yerel arama"], kind: "phone" },
+  { re: /hız|core web vitals|lcp|performans/i, chip: ["Gauge", "Sayfa hızı"] },
+  { re: /mobil|responsive/i, chip: ["Smartphone", "Mobil uyum"] },
+  { re: /güvenlik|ssl|https/i, chip: ["Lock", "Güvenlik"] },
+  { re: /hosting|sunucu/i, chip: ["Server", "Hosting"], kind: "server" },
+  { re: /alan adı|domain/i, chip: ["Globe", "Alan adı"] },
+  { re: /sosyal medya|instagram|facebook/i, chip: ["Share2", "Sosyal medya"] },
+  { re: /reklam|google ads/i, chip: ["Megaphone", "Reklam"], kind: "chart" },
+  { re: /içerik|blog/i, chip: ["FileText", "İçerik"] },
+  { re: /bağlantı|backlink|link/i, chip: ["Link", "Bağlantılar"] },
+  { re: /başlık etiketi|meta|title/i, chip: ["Type", "Başlık ve açıklama"] },
+  { re: /görsel|fotoğraf|alt metin/i, chip: ["Image", "Görseller"] },
+  { re: /trafik|ziyaretçi/i, chip: ["TrendingUp", "Trafik"] },
+  { re: /maliyet|fiyat|bütçe/i, chip: ["Wallet", "Bütçe"] },
+  { re: /kontrol listesi/i, chip: ["ListChecks", "Kontrol listesi"] },
+  { re: /tasarım|arayüz/i, chip: ["LayoutTemplate", "Tasarım"] },
+];
+
+/** Aynı kategorideki yazılar aynı renge düşmesin diye slug'dan sabit seçim. */
+const CATEGORY_COLORS: Record<string, string[]> = {
+  SEO: [C.teal, C.blue, C.navy, C.magenta],
+  "E-Ticaret": [C.green, C.petrol, C.orange],
+  "Dijital Pazarlama": [C.orange, C.magenta, C.navy],
+  Altyapı: [C.blue, C.teal, C.navy],
+  Mobil: [C.purple, C.navy],
+  Marka: [C.coral, C.magenta],
+  "Hazır Web Site": [C.petrol, C.green, C.teal],
+  "Web Tasarım": [C.blue, C.red, C.magenta, C.petrol],
+};
+const hash = (s: string) => [...s].reduce((h, ch) => (h * 31 + ch.charCodeAt(0)) >>> 0, 7);
+
+const autoSpec = (p: PostLite): Spec => {
+  const base = CATEGORY_DEFAULTS[p.category] ?? CATEGORY_DEFAULTS["Web Tasarım"];
+  const head = p.title;
+  const rest = [p.excerpt ?? "", ...(p.body ?? []).map((b) => b.heading ?? "")].join(" ");
+  const hits = [
+    ...TOPIC_RULES.filter((r) => r.re.test(head)),
+    ...TOPIC_RULES.filter((r) => !r.re.test(head) && r.re.test(rest)),
+  ];
+  const chips: Chip[] = [];
+  for (const h of hits) if (!chips.some(([, l]) => l === h.chip[1])) chips.push(h.chip);
+  for (const c of base.chips) if (chips.length < 3 && !chips.some(([, l]) => l === c[1])) chips.push(c);
+  const lead = hits[0];
+  const colors = CATEGORY_COLORS[p.category] ?? [base.bg];
+  const bg = colors[hash(p.slug) % colors.length];
+  return {
+    ...base,
+    bg,
+    ink: bg === C.coral ? "#1B2A6B" : undefined,
+    kind: hits.find((h) => h.kind)?.kind ?? base.kind,
+    icon: lead?.chip[0] ?? base.icon,
+    chips: chips.slice(0, 3) as Spec["chips"],
+  };
+};
+
 const specFor = (p: PostLite): Spec => {
   const s = SPECS[p.slug];
   if (s) return s;
-  const d = CATEGORY_DEFAULTS[p.category] ?? CATEGORY_DEFAULTS["Web Tasarım"];
-  console.warn(`  ! ${p.slug}: SPECS'te kayıt yok, "${p.category}" varsayılanı kullanıldı`);
-  return d;
+  const auto = autoSpec(p);
+  console.warn(`  ~ ${p.slug}: SPECS'te kayıt yok, konudan seçildi → ${auto.chips.map(([, l]) => l).join(", ")}`);
+  return auto;
 };
 
 /** "X Nedir? Adım Adım Rehber" → ["X Nedir?", "Adım Adım Rehber"] */

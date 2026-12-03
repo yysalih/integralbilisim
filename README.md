@@ -86,8 +86,14 @@ Betik `src/lib/blog.ts` ve `content/blog-yazilari/*.json` içindeki yazıları o
 `public/blog/<slug>-kapak.jpg/.webp` (1600x1080), `public/og/blog-<slug>.png`
 (paylaşım kartı) ve `src/lib/blog-covers.ts` (kapak yolu + alt metin) üretir.
 Yeni yazının çizimi ve etiketleri betikteki `SPECS` kaydından gelir; kayıt
-yoksa kategori varsayılanı kullanılır. **Otomasyonla yeni yazı eklendiğinde bu
-betik çalıştırılıp çıktı commit edilmelidir.**
+yoksa yazının başlık, özet ve ara başlıklarındaki kavramlardan seçilir
+(`TOPIC_RULES`), renk kategorinin paletinden gelir.
+
+**Otomatik:** `.github/workflows/blog-kapaklari.yml`, `main`'e
+`content/blog-yazilari/` altında yeni yazı geldiğinde kapağı üretip aynı dala
+commit eder (`npm run covers`). Kapak dosyaları ve `blog-covers.ts` sitenin
+kodunun parçası olduğu için **kapağın canlıda görünmesi için site yeniden
+yayına alınmalıdır** (`npm run pack:directadmin`).
 
 Site, veritabanındaki `image` alanı yerine bu kapağı gösterir; yalnızca
 panelden yüklenmiş görsel (`/uploads/...`) kapağın önüne geçer.
