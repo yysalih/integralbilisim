@@ -16,7 +16,7 @@
   "needs": [
     {
       "heading": "Toptancı ve bayiler için ürün listesi ve sipariş kanalı",
-      "text": "Çevre illerdeki perakendeci müşterileriniz için ürün kataloğu, marka listesi ve teslimat bölgelerinizi gösteren bir site, telefon trafiğini düzenler. İsterseniz bayilere özel giriş alanında fiyat listesi ve toplu sipariş formu da sunabiliriz; perakende müşteri ise yalnızca tanıtım sayfalarını görür."
+      "text": "Çevre illerdeki perakendeci müşterileriniz için ürün kataloğu, marka listesi ve teslimat bölgelerinizi gösteren bir site, telefon trafiğini düzenler. İsterseniz bayilere özel giriş alanında fiyat listesi ve toplu sipariş formu da sunabiliriz; perakende müşteri ise yalnızca tanıtım sayfalarını görür. Yeni ürün ya da kampanya duyurularını sitede tek bir sayfada toplamak, bayilerinizin sizi telefonla aramadan güncel bilgiye ulaşmasını sağlar."
     },
     {
       "heading": "Tıbbi cihaz ve makine üreticileri için teknik içerik",
@@ -47,7 +47,7 @@
   ],
   "localSeo": {
     "heading": "Samsun merkezde ve çevre illerde aynı anda görünmek",
-    "text": "Samsun'da yerel aramalar merkezde İlkadım, Atakum, Canik ve Tekkeköy adlarıyla, ilçelerde ise Bafra, Çarşamba, Terme ve Vezirköprü gibi adlarla yapılıyor. Google İşletme Profili'nizde mağaza ya da depo adresinizi doğru işaretleyin; çevre illere teslimat yapıyorsanız hizmet alanına Ordu, Amasya, Sinop ve Çorum'u ekleyin. Sitenizde her il için ayrı ve gerçekten bilgi veren bir teslimat sayfası açmak, “Ordu toptan gıda” gibi aramalarda karşılık bulmanızı sağlar; bu sayfalarda teslimat günlerinizi ve sipariş yöntemlerinizi açıkça yazmak gerekir. Sahil şeridindeki işletmeler için Atakum'un mahalle adlarını ve sahile yakınlığı içerikte belirtmek de yakın çevre aramalarında yarar sağlar."
+    "text": "Samsun'da yerel aramalar merkezde İlkadım, Atakum, Canik ve Tekkeköy adlarıyla, ilçelerde ise Bafra, Çarşamba, Terme ve Vezirköprü gibi adlarla yapılıyor. Google İşletme Profili'nizde mağaza ya da depo adresinizi doğru işaretleyin; çevre illere teslimat yapıyorsanız hizmet alanına Ordu, Amasya, Sinop ve Çorum'u ekleyin. Sitenizde her il için ayrı ve gerçekten bilgi veren bir teslimat sayfası açmak, “Ordu toptan gıda” gibi aramalarda karşılık bulmanızı sağlar; bu sayfalarda teslimat günlerinizi ve sipariş yöntemlerinizi açıkça yazmak gerekir. Sahil şeridindeki işletmeler için Atakum'un mahalle adlarını ve sahile yakınlığı içerikte belirtmek de yakın çevre aramalarında yarar sağlar. Pide salonları ve restoranlar için Bafra pidesi gibi yöresel ürün adlarını menüde ve profilde açıkça yazmak, şehre gelen ziyaretçinin aramalarında işe yarar."
   },
   "workingTogether": {
     "heading": "Samsun'daki işletmenizle telefondan, ekrandan, yazışmadan",
@@ -60,7 +60,7 @@
     },
     {
       "q": "Bafra'da sebze üreticisiyiz, sitemiz hangi alıcıya hitap etmeli?",
-      "a": "Çoğu üretici için hedef, hal komisyoncuları, market zincirleri ve toplu yemek firmalarıdır. Ürettiğiniz ürünler, hasat dönemleri, ambalaj seçenekleri ve sevkiyat imkânlarınızı anlatan sade bir site bu alıcıların aradığı bilgiyi verir."
+      "a": "Çoğu üretici için hedef, hal komisyoncuları, market zincirleri ve toplu yemek firmalarıdır. Ürettiğiniz ürünler, hasat dönemleri, ambalaj seçenekleri ve sevkiyat imkânlarınızı anlatan sade bir site bu alıcıların aradığı bilgiyi verir. Kendi markanızla paketli ürün satmaya başlarsanız, sitenin ikinci aşamada tüketiciye yönelik bir bölümle genişletilmesi de mümkündür."
     },
     {
       "q": "Medikal ürünlerimiz için Google reklamı verebilir miyiz?",
