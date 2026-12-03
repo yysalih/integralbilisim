@@ -5,6 +5,7 @@ import { COMPANY } from "@/lib/company";
 import { mediaUrl } from "@/lib/media";
 import { OPEN_COOKIE_SETTINGS } from "@/components/CookieNotice";
 import { SERVICES } from "@/lib/services";
+import { CITIES } from "@/lib/locations";
 
 const SOCIALS: { label: string; href: string }[] = [
   { label: "Facebook", href: COMPANY.social.facebook },
@@ -90,6 +91,11 @@ export function Footer({ ga4Id }: { ga4Id: string | null }) {
                 </Link>
               </li>
               <li>
+                <Link to="/hizmet-bolgeleri" className="text-white/60 hover:text-white">
+                  Hizmet Bölgeleri
+                </Link>
+              </li>
+              <li>
                 <Link to="/blog" className="text-white/60 hover:text-white">
                   Blog
                 </Link>
@@ -139,7 +145,27 @@ export function Footer({ ga4Id }: { ga4Id: string | null }) {
           </div>
         </div>
 
-        <div className="mt-14 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-7 text-xs text-white/55 md:flex-row">
+        {/* Hizmet bölgeleri: her sayfadan il sayfalarına taranabilir bağlantı */}
+        <nav aria-label="Hizmet bölgeleri" className="mt-14 border-t border-white/10 pt-7">
+          <h2 className="text-[11px] font-semibold uppercase tracking-[0.25em] text-white/60">
+            Hizmet verdiğimiz iller
+          </h2>
+          <ul className="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-xs">
+            {CITIES.map((c) => (
+              <li key={c.slug}>
+                <Link
+                  to="/hizmet-bolgeleri/$il"
+                  params={{ il: c.slug }}
+                  className="text-white/55 transition-colors hover:text-white"
+                >
+                  {c.name} web tasarım
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+
+        <div className="mt-10 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-7 text-xs text-white/55 md:flex-row">
           <p>
             © {new Date().getFullYear()} {COMPANY.fullName}. Tüm hakları saklıdır.
           </p>

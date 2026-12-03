@@ -1,0 +1,79 @@
+{
+  "slug": "istanbul",
+  "name": "İstanbul",
+  "title": "İstanbul Web Tasarım, E-Ticaret ve Dijital Reklam",
+  "description": "Şişli'deki ofisimizden İstanbul'un plazalarına, toptancı çarşılarına ve sanayi bölgelerine web sitesi, e-ticaret, reklam ve kurumsal kimlik hizmeti.",
+  "h1": "İstanbul'da işinizi büyütecek web sitesi ve dijital pazarlama, Şişli'den",
+  "lead": "Ofisimiz Esentepe'de; isterseniz çayınızı birlikte içip projeyi masada konuşuruz, isterseniz her şeyi görüntülü görüşmeyle yürütürüz.",
+  "intro": [
+    "İstanbul'da bir işletmenin internetteki rakibi çoğu zaman aynı sokaktaki dükkân değil, şehrin öbür yakasında aynı hizmeti veren onlarca firmadır. Arama sonuçları kalabalık, reklam tıklamaları pahalı, müşteri sabırsız. Bu şehirde fark yaratan şey gösterişli bir açılış animasyonu değil; hızlı açılan, ne sattığınızı ilk ekranda söyleyen ve telefonla aramayı ya da WhatsApp'tan yazmayı tek dokunuşa indiren bir sitedir.",
+    "İntegral Bilişim 2007'den beri Şişli'de çalışıyor. Web tasarımdan e-ticarete, alan adı ve barındırmadan Google Ads kampanyalarına, logo ve katalogdan marka tescil başvurusuna kadar bütün işi aynı ekip yürütüyor. Böylece reklamı yöneten kişi sitenin hangi sayfasının satış getirdiğini bilir, grafik tasarımcı da broşürde kullandığı renkleri web sitesinde aynen uygular."
+  ],
+  "economy": {
+    "heading": "Plaza, çarşı ve tersane: tek şehirde birkaç ayrı ekonomi",
+    "text": "Maslak, Levent ve Mecidiyeköy hattındaki plazalarda danışmanlık, hukuk, finans ve yazılım şirketleri yoğunlaşır; Ataşehir'de finans merkezi büyür. Laleli, Merter ve Osmanbey toptan hazır giyimin kalbidir, Kapalıçarşı ve Mahmutpaşa ise kuyumculuk ve perakende ticaretin. İkitelli ve Tuzla'daki organize sanayi bölgeleri ile Tuzla tersaneleri üretim tarafını taşır. Bu çeşitlilik dijitalde tek tip çözümün işe yaramadığı anlamına gelir: plaza şirketi güven veren sade bir kurumsal site ister, toptancı yabancı alıcıya ürün gösterecek çok dilli bir katalog, sanayici ise teknik şartnamesi indirilebilen ürün sayfaları."
+  },
+  "needs": [
+    {
+      "heading": "Kalabalık aramalarda semt düzeyinde görünmek",
+      "text": "\"İstanbul\" kelimesiyle yapılan genel aramalarda öne çıkmak hem zor hem pahalıdır. Kuaför, diş kliniği, tesisatçı ya da mimarlık ofisi gibi işletmeler için asıl müşteri, semt adıyla arama yapan kişidir. Hizmet verdiğiniz semtlere ayrı ayrı açıklama yazılmış sayfalar ve doğru kurulmuş bir harita kaydı, şehir geneline dağılan reklam bütçesinden daha verimli sonuç verir. Özellikle randevuyla çalışan işletmelerde çalışma saatleri, otopark ya da en yakın metro durağı gibi pratik bilgiler de ziyaretçinin karar vermesini kolaylaştırır."
+    },
+    {
+      "heading": "Toptancılar için yurt dışına açılan ürün kataloğu",
+      "text": "Laleli ve Merter'deki pek çok firmanın müşterisi Orta Doğu, Kafkasya ve Afrika'dan gelir. Bu alıcılar ürünü önce telefonda, Instagram'da ya da web sitesinde görür. Rusça, Arapça veya İngilizce ürün sayfaları, beden ve renk tablosu, seri satış bilgisi ve doğrudan WhatsApp bağlantısı olan bir katalog sitesi, fuar dönemleri dışında da sipariş almanızı sağlar."
+    },
+    {
+      "heading": "Plaza şirketlerinde kurumsal tutarlılık",
+      "text": "Danışmanlık ve hizmet firmalarında ilk izlenim çoğu zaman bir LinkedIn mesajı, bir teklif dosyası ya da bir kartvizitle oluşur. Logo, yazı karakteri, sunum şablonu ve web sitesi aynı dili konuşmuyorsa, kurumsal müşteri bunu fark eder. Kurumsal kimliği baştan bir bütün olarak kurmak, sonradan parça parça düzeltmekten hem ucuz hem hızlıdır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "İstanbul'daki ziyaretçi sayfanızı çoğunlukla metroda, trafikte ya da toplantı arasında telefondan açar; mobilde hızlı yüklenen, net bir yapı bu şehirde özellikle önemlidir."
+    },
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Şehir içi aynı gün kurye seçeneği, kapıda ödeme ve toptan-perakende fiyat ayrımı gibi İstanbul'daki satıcıların sık istediği işlevleri baştan kurarız."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Tıklama maliyetinin yüksek olduğu bu pazarda kampanyaları semt, saat ve cihaz bazında daraltarak bütçeyi gerçekten müşteri getiren aramalara yönlendiririz."
+    },
+    {
+      "slug": "kurumsal-kimlik",
+      "why": "Plaza ve ofis ortamında rekabet eden firmalar için logo, kartvizit, antetli kâğıt, sunum ve web sitesini tek bir görsel sistemde topluyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Haritada sizi bulan müşteri, semt adıyla arıyor",
+    "text": "Google İşletme Profili'nde adresinizi göstermeyen hizmet işletmesiyseniz, hizmet alanı olarak bütün İstanbul'u değil, gerçekten gidebildiğiniz ilçeleri seçin; Beşiktaş, Kadıköy veya Bakırköy gibi tek tek ilçe adları geniş bir şehir tanımından daha isabetlidir. Sitenizde bu ilçeler için kısa ama gerçek bilgi içeren sayfalar açın, adres ve telefon bilgisini profilinizle birebir aynı yazın. Müşterilerinizden yorum isterken hangi semtten geldiklerini doğal biçimde belirtmeleri de aramalarda size destek olur. Avrupa ve Anadolu yakası arasında hizmet veriyorsanız bunu açıkça yazmak, uzak yakadaki müşterinin boşuna aramasını önler."
+  },
+  "workingTogether": {
+    "heading": "Esentepe'de yüz yüze ya da tamamen çevrim içi",
+    "text": "İstanbul'daki müşterilerimizle ilk görüşmeyi çoğunlukla Şişli Esentepe'deki ofisimizde yapıyoruz; yeni bir kurumsal kimlik ya da kapsamlı bir e-ticaret projesinde ekranı birlikte görmek işleri hızlandırıyor. Trafiğe girmek istemeyenler için görüntülü görüşme, telefon ve WhatsApp aynı şekilde işler. Taslakları paylaşılan bağlantılar üzerinden gösteriyor, düzeltmeleri yazılı olarak topluyor ve yayına alma öncesi son kontrolü birlikte yapıyoruz. Alan adı, barındırma ve e-posta hesaplarınızı da biz yönetiyorsak, bir sorun çıktığında muhatabınız tektir; farklı firmalar arasında sorumluluğun kimde olduğunu aramak zorunda kalmazsınız. Yayından sonra içerik güncellemesi, yeni ürün ekleme ya da kampanya dönemine özel sayfa açma gibi işler için de aynı kişilerle çalışmaya devam edersiniz."
+  },
+  "districtsIntro": "İstanbul'un her ilçesinin müşteri profili farklıdır: bir yakada esnaf ve mahalle işletmeleri ağır basarken diğerinde plaza ofisleri, sanayi siteleri ya da toptan ticaret öne çıkar. Aşağıdaki ilçe sayfalarında her bölgenin iş dokusunu, oradaki işletmelerin internette nasıl arandığını ve hangi dijital hizmetin önce ele alınması gerektiğini ayrı ayrı anlattık.",
+  "faqs": [
+    {
+      "q": "Şişli'deki ofisinize gelip projeyi yüz yüze konuşabilir miyiz?",
+      "a": "Evet. Hafta içi çalışma saatlerinde önceden randevu alarak Esentepe'deki ofisimize gelebilirsiniz. Gelmeniz şart değil; dilerseniz bütün süreci görüntülü görüşme ve yazışmayla da tamamlıyoruz."
+    },
+    {
+      "q": "Anadolu yakasındaki işletmemize de hizmet veriyor musunuz?",
+      "a": "Elbette. Kadıköy, Ümraniye, Ataşehir, Pendik ya da Tuzla fark etmez; işin büyük kısmı zaten çevrim içi yürüdüğü için yaka ayrımı çalışma biçimini değiştirmiyor."
+    },
+    {
+      "q": "Toptan satış yapıyoruz, yabancı dilde site yaptırabilir miyiz?",
+      "a": "Evet. İngilizce, Rusça veya Arapça gibi dillerde ayrı sayfalar kurup her dil için ayrı adres yapısı oluşturuyoruz. Çevirileri sizin onayınızla yayına alıyor, ürün bilgilerini panelden kendiniz güncelleyebileceğiniz şekilde hazırlıyoruz."
+    },
+    {
+      "q": "İstanbul'da Google Ads bütçemizi nasıl verimli kullanabiliriz?",
+      "a": "Önce gerçekten hizmet verdiğiniz ilçeleri ve saatleri belirliyoruz, ardından bilgi amaçlı aramaları dışarıda bırakıp satın alma niyeti taşıyan kelimelere odaklanıyoruz. Dönüşüm takibi kurulmadan bütçe artırmayı önermiyoruz; önce hangi tıklamanın telefon ya da form getirdiğini görüyoruz."
+    },
+    {
+      "q": "Kapalıçarşı veya Mahmutpaşa'daki dükkânımız için sosyal medya mı, web sitesi mi önce gelmeli?",
+      "a": "Çoğu çarşı esnafı müşteriyi zaten Instagram'dan buluyor; bu durumda sosyal medya hesabını düzenli ve profesyonel hâle getirmek ilk adım olabilir. Ancak hesabınız kapanır ya da erişiminiz kısıtlanırsa ürünleriniz ortadan kalkar. Bu yüzden kısa sürede kurulan basit bir katalog sitesini ikinci adım olarak öneriyoruz."
+    }
+  ]
+}

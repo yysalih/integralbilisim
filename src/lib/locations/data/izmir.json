@@ -1,0 +1,75 @@
+{
+  "slug": "izmir",
+  "name": "İzmir",
+  "title": "İzmir'de İhracatçıya ve Turizme Web Sitesi",
+  "description": "Limanı, organize sanayisi, Kemeraltı esnafı ve Çeşme-Alaçatı turizmiyle İzmir işletmelerine çok dilli web sitesi, e-ticaret ve reklam desteği.",
+  "h1": "İzmir'in ihracatçısı, esnafı ve otelcisi için dijital işler",
+  "lead": "Konteynerle Avrupa'ya mal gönderen fabrikadan Alaçatı'daki butik otele kadar İzmir'de her işletmenin internetteki müşterisi başka bir dilden konuşur.",
+  "intro": [
+    "İzmir, Türkiye'nin dışa en açık şehirlerinden biridir. Liman, fuar alanı ve organize sanayi bölgeleri yüzünden şehrin pek çok firması müşterisini yurt dışında arar; kıyı ilçelerindeki otel, pansiyon ve restoranlar ise yaz aylarında yabancı ve büyükşehirli misafire hizmet verir. Bu nedenle İzmirli bir işletmenin web sitesi yalnızca Türkçe olduğunda potansiyelinin bir kısmını baştan kaybeder.",
+    "Biz İstanbul Şişli'deki ofisimizden İzmir'deki müşterilerimizle görüntülü görüşme, telefon ve WhatsApp üzerinden çalışıyoruz. Site tasarımı, yabancı dil sayfaları, alan adı ve e-posta altyapısı, Google ve Meta reklamları, katalog ve logo gibi işleri tek ekipte topladığımız için ihracat departmanınızın gönderdiği bir katalog ile web sitenizdeki ürün sayfası aynı bilgiyi, aynı görünümle verir. İzmir'in sakin ama talepkâr müşterisi, açık fiyat ve şeffaf iletişim bekler; sitenizin dili de bunu yansıtmalıdır."
+  ],
+  "economy": {
+    "heading": "Liman, fuar ve Ege toprağı",
+    "text": "Alsancak Limanı ve Aliağa'daki liman ile rafineri, şehrin ağır sanayi ve lojistik tarafını oluşturur. Çiğli'deki Atatürk Organize Sanayi Bölgesi, Kemalpaşa ve Torbalı'daki üretim alanları gıda, makine, ambalaj ve tekstil gibi pek çok ihracat kalemine ev sahipliği yapar. Ege'nin tarım ürünleri, yani kuru incir, üzüm ve zeytinyağı, işlenip paketlenerek buradan dünyaya çıkar. Kemeraltı Çarşısı yüzyıllardır şehrin perakende ticaretini taşır; Gaziemir'deki fuar alanı ise sektör buluşmalarının adresidir. Çeşme, Alaçatı, Urla ve Foça gibi kıyı ilçeleri de güçlü bir turizm ve gastronomi ekonomisi barındırır."
+  },
+  "needs": [
+    {
+      "heading": "İhracat için birden fazla dilde ürün sayfası",
+      "text": "Yabancı alıcı ürününüzü önce internette inceler, numune istemeden önce teknik özellikleri, ambalaj seçeneklerini ve sertifikaları görmek ister. İngilizce ve Almanca gibi hedef pazarın dilinde, her dil için ayrı adreste yayınlanan ürün sayfaları hem arama motorlarında hem de alıcının gözünde daha güvenilirdir. Otomatik çeviri eklentileri yerine kontrol edilmiş metinler kullanmanızı öneriyoruz. Alıcının sorularını önceden yanıtlayan bir sıkça sorulan sorular bölümü, minimum sipariş miktarı ve teslim şekilleri hakkında bilgi vermek için de iyi bir yerdir."
+    },
+    {
+      "heading": "Sezonluk işletmede doğrudan rezervasyon",
+      "text": "Çeşme ve Alaçatı'daki küçük otellerin ve butik pansiyonların büyük kısmı rezervasyon platformlarına komisyon öder. Kendi sitenizde oda fotoğrafları, net konum bilgisi ve doğrudan iletişim ya da rezervasyon talebi seçeneği olması, tekrar gelen misafiri doğrudan size yönlendirir. Sitenin kış aylarında hazırlanması, sezon başında reklamın hemen açılabilmesini sağlar."
+    },
+    {
+      "heading": "Kemeraltı esnafı için internetten sipariş",
+      "text": "Kumaş, aktar ürünleri, el yapımı ayakkabı ya da gelinlik gibi Kemeraltı'nda bilinen ürünlerin internette de alıcısı vardır. Küçük bir ürün yelpazesiyle başlayan, kargo ve kapıda ödeme seçenekleri tanımlı bir e-ticaret sitesi, dükkânın kapalı olduğu saatlerde de sipariş almanın en kısa yoludur. Dükkânın Instagram hesabını siteyle bağlamak, ürün paylaşımlarından doğrudan sipariş sayfasına geçişi de kolaylaştırır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "İzmir'deki ihracatçı firmalar için çok dilli yapıyı, dil seçicisini ve her dilin ayrı arama motoru ayarlarını baştan kuruyoruz."
+    },
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Zeytinyağı, kuru gıda ya da Kemeraltı'ndan tekstil gibi kargoya uygun Ege ürünlerini satan işletmeler için ödeme ve kargo entegrasyonlu mağaza kuruyoruz."
+    },
+    {
+      "slug": "facebook-reklamciligi",
+      "why": "Kıyı ilçelerindeki otel, beach club ve restoranlar için sezon öncesinde İstanbul, Ankara ve yurt dışındaki hedef kitleye görsel ağırlıklı kampanyalar hazırlıyoruz."
+    },
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Fuar İzmir'de ya da yurt dışı fuarlarda dağıtılacak ürün kataloglarını, web sitesindeki ürün bilgileriyle uyumlu olacak şekilde tasarlıyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Körfezin iki yakasını ayrı düşünün",
+    "text": "İzmirliler arama yaparken şehir adından çok semt adı kullanır: Karşıyaka, Bornova, Buca, Alsancak ya da Göztepe gibi. Körfezin bir yakasındaki müşteri öbür yakaya gitmeye pek istekli olmadığı için Google İşletme Profili'nizde hizmet bölgesini gerçekçi seçin ve sitenizde ulaşım bilgisini, örneğin en yakın metro, İZBAN ya da vapur iskelesini açıkça yazın. Turizm işletmelerinde ise profilinizi yabancı dilde de doldurmanız, fotoğrafları sezon başında yenilemeniz ve misafir yorumlarına dönem dönem yanıt vermeniz, harita aramalarında görünürlüğü artırır. Kemalpaşa ya da Torbalı'daki bir üreticiyseniz, bölge adını üretim tesisi sayfanızda anmanız lojistik firmaları ve tedarikçiler için de bulunabilirliğinizi artırır."
+  },
+  "workingTogether": {
+    "heading": "Uzaktan, ama sezonunuzu bilerek",
+    "text": "İzmir'de ofisimiz yok; işi İstanbul'dan, çevrim içi yürütüyoruz. Turizm işletmeleriyle sezon dışında yoğun, yazın ise kısa ve hızlı iletişim kuruyoruz; fabrikalarla çalışırken dış ticaret ekibinizi sürece dahil edip yabancı dil metinlerini onlarla birlikte kontrol ediyoruz. Tasarım taslakları paylaşılan bağlantılarla gelir, geri bildirimlerinizi tek bir listede toplarız. Yayından sonra da sitenin güncellenmesi, yeni sezon fiyatları ya da yeni ürün sayfaları için aynı kanallardan bize ulaşırsınız."
+  },
+  "districtsIntro": "İzmir'in ilçeleri kabaca üç gruba ayrılır: körfez çevresindeki yoğun konut ve ticaret ilçeleri, sanayinin toplandığı kuzey ve doğu aksı, bir de turizm ve tarımla yaşayan kıyı ve iç ilçeler. Her ilçe sayfasında o bölgenin işletmelerinin kimlere satış yaptığını ve dijitalde hangi adımın önce atılması gerektiğini anlattık.",
+  "faqs": [
+    {
+      "q": "Alaçatı'daki butik otelimiz için site ne zaman hazır olmalı?",
+      "a": "Erken rezervasyonlar kışın başladığı için sitenin sonbahar ya da kış başında yayında olması idealdir. Böylece reklamları sezon öncesinde açabilir, fotoğrafları ve fiyat bilgisini zamanında güncelleyebilirsiniz."
+    },
+    {
+      "q": "Ürünlerimizi yurt dışına satıyoruz; sitemiz kaç dilde olmalı?",
+      "a": "Kaç dil olacağı, gerçekten satış yaptığınız veya hedeflediğiniz pazarlara bağlıdır. Genellikle İngilizce ile başlamak, ardından en çok talep gelen pazarın dilini eklemek mantıklıdır. Her dili özenle hazırlamak, çok sayıda zayıf çeviriden daha iyi sonuç verir."
+    },
+    {
+      "q": "Kemeraltı'ndaki dükkânımız için e-ticaret karmaşık olur mu?",
+      "a": "Olmak zorunda değil. Birkaç düzine ürünle, net fotoğraflarla ve basit bir kargo ayarıyla başlayabilirsiniz. Yönetim paneli ürün eklemeyi ve stok güncellemeyi telefondan bile yapılabilir hâle getirir."
+    },
+    {
+      "q": "İzmir'e gelip çekim ya da toplantı yapıyor musunuz?",
+      "a": "Hayır, İzmir'de ofisimiz yok ve yerinde hizmet vaat etmiyoruz. Toplantıları görüntülü yapıyoruz; ürün ya da mekân fotoğraflarını sizin çektirdiğiniz görsellerle ya da yerel bir fotoğrafçıyla çalışarak tamamlıyoruz."
+    }
+  ]
+}

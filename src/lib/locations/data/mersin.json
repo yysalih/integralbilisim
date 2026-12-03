@@ -1,0 +1,74 @@
+{
+  "slug": "mersin",
+  "name": "Mersin",
+  "title": "Mersin'de Lojistik, İhracat ve Esnafa Web Sitesi",
+  "description": "Mersin'de liman ve serbest bölge firmaları, narenciye ihracatçıları ve şehir esnafı için çok dilli web sitesi, e-ticaret ve Google reklam yönetimi.",
+  "h1": "Limanla büyüyen Mersin işletmelerine dijital vitrin",
+  "lead": "Konteyner, narenciye ve tantuni aynı şehrin ekonomisini taşıyor. Mersin'deki firmanıza, alıcısının dilini konuşan bir web sitesi ve doğru aramalarda görünen bir reklam düzeni kuruyoruz.",
+  "intro": [
+    "Mersin, Türkiye'nin dış ticaretinde kapı işlevi gören bir şehir. Limana bağlı nakliye, gümrük müşavirliği, depolama ve forwarder firmaları bir yanda; Erdemli'den Silifke'ye uzanan narenciye bahçeleri, Anamur'un muzu ve sebze seraları öbür yanda duruyor. Bu firmaların çoğunun müşterisi şehrin dışında, hatta ülkenin dışında. Yurt dışındaki bir alıcı sizi ilk kez araştırdığında elinde yalnızca web siteniz ve Google'da çıkan sonuçlar oluyor.",
+    "İntegral Bilişim 2007'den bu yana İstanbul Şişli'deki ofisinden çalışıyor; Mersin'de ofisimiz yok. Mersinli müşterilerimizle görüntülü görüşme, telefon ve WhatsApp üzerinden ilerliyoruz. Bu düzen liman şehrinin temposuna da uyuyor: gemi yükleme gününde toplantıya gelemeyen bir operasyon müdürü, akşam bir taslağa telefondan bakıp notunu yazabiliyor."
+  ],
+  "economy": {
+    "heading": "Liman, serbest bölge ve bahçe: Mersin ekonomisinin üç ayağı",
+    "text": "Mersin Limanı ve Mersin Serbest Bölgesi, şehirdeki iş hayatının önemli bir bölümünü belirliyor. Taşımacılık, antrepo, gümrük ve dış ticaret şirketleri genellikle kurumsal güven arayan, teklif isteyen ve sözleşmeyi uzun düşünen müşterilere hizmet veriyor. Tarsus'taki organize sanayi bölgesi ve çevresindeki üreticiler de ihracata dönük çalışıyor. Tarım cephesinde limon, portakal ve mandalina başta olmak üzere narenciye, Anamur ve Bozyazı'da muz, seralarda sebze yetiştiriliyor; bunların paketlenmesi ve sevkiyatı başlı başına bir sektör. Kızkalesi, Silifke ve Anamur kıyıları ise yazın yerli turistle doluyor. Dijital açıdan bu tablo şunu söylüyor: Mersin'de tek tip bir site yetmez; ihracatçının İngilizce ve Arapça içeriğe, otel ve pansiyonun rezervasyon odaklı sayfaya, şehir merkezindeki esnafın da haritada görünmeye ihtiyacı var."
+  },
+  "needs": [
+    {
+      "heading": "Yabancı alıcıya güven veren çok dilli kurumsal site",
+      "text": "Bir Avrupa ya da Körfez firması, narenciye tedarikçisini veya nakliye ortağını seçmeden önce sitesine bakar. Sertifikalarınız, paketleme tesisinizin fotoğrafları, sezon takviminiz ve ürün özellikleriniz düzenli sayfalarda durmalı. İngilizce, Arapça veya Rusça sürüm gerekiyorsa her dil için ayrı adres yapısı kuruyor, çevirinin makine çevirisi gibi okunmamasına dikkat ediyoruz."
+    },
+    {
+      "heading": "Lojistik firmaları için teklif toplayan formlar",
+      "text": "Konteyner taşımacılığı, parsiyel yük veya gümrük hizmeti satan bir firma için asıl değer, telefonu çaldıran ya da teklif formunu dolduran ziyaretçidir. Yük tipi, çıkış ve varış noktası, hacim gibi alanları içeren bir form, satış ekibinizin geri dönüşünü hızlandırır. Formu Google Ads dönüşüm takibine bağladığımızda hangi aramanın gerçekten iş getirdiğini görürsünüz."
+    },
+    {
+      "heading": "Yöresel ürünleri şehir dışına satmak",
+      "text": "Cezerye, kerebiç, narenciye kolisi ya da muz gibi ürünleri Türkiye'nin dört bir yanına göndermek isteyen üreticiler için e-ticaret sitesi mantıklı bir adım. Kargo bölgelerine göre fiyatlandırma, sezonluk stok ve bozulabilir ürün için gönderim günleri sınırlaması gibi ayarları baştan planlıyoruz."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Mersin'deki dış ticaret ve lojistik firmaları için çok dilli, sertifika ve referans sayfaları net olan, yavaş internet bağlantısında da hızlı açılan kurumsal siteler hazırlıyoruz."
+    },
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Narenciye, cezerye ya da yöresel gıda satan üreticilerin şehir dışındaki müşteriye doğrudan ulaşabileceği, kargo kurallarıyla uyumlu bir mağaza kuruyoruz."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Nakliye, gümrük ve depolama hizmetlerinde teklif isteyen kişiyi aradığı anda yakalamak için arama reklamlarını şehir ve hizmet bazında ayrı kampanyalarla yönetiyoruz."
+    },
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Fuarlarda ve yurt dışı alıcı görüşmelerinde kullanılan ürün kataloglarını, web sitenizle aynı görsel dilde ve istenen dillerde tasarlıyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Mersin'in ilçe ve semt adlarıyla aranırken görünmek",
+    "text": "Mersin'de insanlar çoğunlukla ilçe adıyla arama yapar: “Mezitli diş kliniği”, “Yenişehir emlak ofisi”, “Tarsus nakliye” gibi. Google İşletme Profili'nizde adresinizi doğru işaretlemeniz, hizmet verdiğiniz bölgeleri Akdeniz, Yenişehir, Mezitli, Toroslar ve Tarsus gibi gerçekten gittiğiniz ilçelerle sınırlamanız gerekir. Sitenizde her önemli hizmet için ayrı sayfa açmak ve bu sayfalarda hizmet verdiğiniz bölgeyi doğal bir dille anlatmak, harita sonuçlarıyla organik sonuçların birbirini desteklemesini sağlar. Turizm işletmelerinde ise Kızkalesi, Silifke veya Anamur gibi yer adlarını sayfa başlıklarına ve fotoğraf açıklamalarına yerleştirmek fark yaratır. Müşterilerinizden yorum isterken hangi hizmeti aldıklarını yazmalarını rica etmek de yorumların aramalarla eşleşmesine yardım eder."
+  },
+  "workingTogether": {
+    "heading": "Mersin'deki firmanızla uzaktan nasıl çalışıyoruz?",
+    "text": "İlk adım, işinizi ve hedef müşterinizi konuştuğumuz bir görüntülü görüşme. Ardından site haritasını ve içerik listesini yazılı olarak paylaşıyoruz; ürün fotoğraflarını, sertifikaları ve metinleri WhatsApp ya da e-posta ile gönderebiliyorsunuz. Tasarım taslağını bir bağlantı üzerinden inceliyor, düzeltmeleri aynı belge üzerinde topluyoruz. Ofisimiz İstanbul Şişli'de; Mersin'e ekip göndermiyoruz, ama İstanbul'a yolunuz düşerse ofiste de buluşabiliriz. Site yayına girdikten sonra güncelleme, hosting ve reklam yönetimi de aynı ekip üzerinden devam ediyor."
+  },
+  "faqs": [
+    {
+      "q": "İhracat yapan bir Mersin firması için kaç dilli site gerekir?",
+      "a": "Bu, alıcılarınızın kim olduğuna bağlı. Avrupa'ya narenciye satan bir firma için İngilizce çoğu zaman yeterli olurken Orta Doğu pazarına çalışanlar Arapça sürümden fayda görür. Önce mevcut alıcılarınızın ve hedef pazarlarınızın listesine bakıyor, gereksiz dil eklemek yerine düzgün çevrilmiş birkaç dil öneriyoruz."
+    },
+    {
+      "q": "Serbest bölgede faaliyet gösteren şirketimizin sitesinde neler olmalı?",
+      "a": "Hizmet verdiğiniz ülkeler, depo ve antrepo imkânları, çalıştığınız taşıma türleri, iletişim kuracak kişilerin bilgileri ve teklif formu temel unsurlardır. Ziyaretçi bir yabancı firma ise belgelerinizi ve şirket bilgilerinizi kolayca bulabilmeli."
+    },
+    {
+      "q": "Yaz sezonunda dolan bir Kızkalesi pansiyonu reklama ne zaman başlamalı?",
+      "a": "Tatil planları sezon başlamadan çok önce yapılır. Bu yüzden reklamları ilkbaharda açmak, haziranın ortasında ise bütçeyi doluluğa göre ayarlamak daha verimli olur. Sezon dışında da sitenizin güncel fotoğraflar ve fiyat bilgisiyle yayında kalması önemli."
+    },
+    {
+      "q": "Mersin'e gelmeden logo ve kurumsal kimlik çalışması yapılabilir mi?",
+      "a": "Evet. Logo seçeneklerini görüntülü görüşmede ekran paylaşarak birlikte değerlendiriyoruz. Kartvizit, antetli kâğıt ve araç giydirme gibi basılı uygulamaların dosyalarını hazırlayıp Mersin'de çalıştığınız matbaaya doğrudan iletebiliyorsunuz."
+    }
+  ]
+}

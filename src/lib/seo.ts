@@ -210,3 +210,29 @@ export const breadcrumbSchema = (trail: { name: string; path: string }[]) => ({
     item: absoluteUrl(item.path),
   })),
 });
+
+/**
+ * Hizmet bölgesi sayfası: şirket bu yerde ofis iddia etmez, yalnızca hizmet
+ * verdiği alanı (areaServed) bildirir. Adres her zaman gerçek Şişli adresidir.
+ */
+export const areaServiceSchema = (page: {
+  path: string;
+  name: string;
+  description: string;
+  area: { name: string; type: "City" | "AdministrativeArea"; containedIn?: string };
+}) => ({
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: page.name,
+  description: page.description,
+  url: absoluteUrl(page.path),
+  serviceType: "Web tasarım ve dijital pazarlama",
+  provider: { "@id": ORG_ID },
+  areaServed: {
+    "@type": page.area.type,
+    name: page.area.name,
+    ...(page.area.containedIn
+      ? { containedInPlace: { "@type": "AdministrativeArea", name: page.area.containedIn } }
+      : { containedInPlace: { "@type": "Country", name: "Türkiye" } }),
+  },
+});

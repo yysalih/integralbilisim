@@ -1,4 +1,5 @@
 import { COMPANY } from "@/lib/company";
+import { CITIES, locationPaths } from "@/lib/locations";
 import { FAQ_ITEMS } from "@/lib/faq";
 import { SERVICES } from "@/lib/services";
 import { SERVICE_CONTENT } from "@/lib/service-content";
@@ -41,6 +42,12 @@ const STATIC_ENTRIES: Entry[] = [
     priority: "0.9",
     changefreq: "monthly",
   })),
+  // Hizmet bölgeleri: dizin ve il sayfaları 0.7, ilçe sayfaları 0.6.
+  ...locationPaths().map((path) => ({
+    path,
+    priority: path.split("/").length > 3 ? "0.6" : "0.7",
+    changefreq: "monthly",
+  })),
 ];
 
 const xml = (s: string) =>
@@ -80,7 +87,7 @@ export const renderLlms = (posts: FeedPost[]): string => {
 - Telefon: ${COMPANY.phoneMobile}
 - E-posta: ${COMPANY.email}
 - Çalışma saatleri: ${COMPANY.workingHours}
-- Hizmet bölgesi: Türkiye geneli
+- Hizmet bölgesi: Türkiye geneli (ofis yalnızca İstanbul Şişli'de; diğer illerde uzaktan çalışılır)
 
 ## Hizmetler
 ${SERVICES.map((s) => `- [${s.title}](${SITE_URL}/hizmetler/${s.slug}): ${s.short}`).join("\n")}
@@ -94,6 +101,7 @@ ${SERVICES.map((s) => `- [${s.title}](${SITE_URL}/hizmetler/${s.slug}): ${s.shor
 - [Referanslar](${SITE_URL}/referanslar): 153 markanın listesi
 - [Blog](${SITE_URL}/blog)
 - [İletişim](${SITE_URL}/iletisim)
+- [Hizmet Bölgeleri](${SITE_URL}/hizmet-bolgeleri): ${CITIES.map((c) => c.name).join(", ")}; ilk beş ilin ilçe sayfalarıyla birlikte
 
 ## Blog yazıları
 ${posts.map((p) => `- [${p.title}](${SITE_URL}/blog/${p.slug}) — ${p.date}`).join("\n")}

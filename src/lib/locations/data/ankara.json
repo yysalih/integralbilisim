@@ -1,0 +1,75 @@
+{
+  "slug": "ankara",
+  "name": "Ankara",
+  "title": "Ankara'da Kurumsal Web Sitesi ve Dijital Kimlik",
+  "description": "Savunma sanayi tedarikçileri, teknokent girişimleri ve kamuyla iş yapan Ankara firmaları için güven veren kurumsal web sitesi, kimlik ve reklam hizmeti.",
+  "h1": "Başkentte ciddiye alınan bir dijital vitrin",
+  "lead": "Ankara'da iş çoğu zaman bir teklif dosyası, bir referans kontrolü ve bir web sitesi incelemesiyle başlar; o incelemede eksik görünmemeniz için çalışıyoruz.",
+  "intro": [
+    "Başkentin iş dünyası kamu kurumları, bakanlıklar ve büyük ana yüklenicilerle kurulan ilişkiler üzerine şekillenir. Bir satın alma birimi ya da proje müdürü sizi ilk kez duyduğunda yaptığı şey bellidir: firma adını aratır, web sitesine bakar, kalite belgelerini ve faaliyet alanlarını kontrol eder. Güncellenmemiş haber sayfası, kırık bağlantılar ya da yalnızca bir iletişim formundan ibaret bir site bu aşamada sessizce eleme sebebi olabilir.",
+    "Biz İstanbul Şişli'de bulunan bir ajansız ve Ankara'daki müşterilerimizle bütün süreci uzaktan yürütüyoruz. Tasarım, yazılım, alan adı ve barındırma, Google Ads, sosyal medya, marka tescili ve basılı işler aynı çatı altında olduğu için teklif dosyanızdaki logo ile web sitenizdeki logo, fuar broşürünüzdeki renklerle LinkedIn sayfanızdaki renkler birbirini tutar."
+  ],
+  "economy": {
+    "heading": "Kamu, savunma ve teknokent üçgeni",
+    "text": "Ankara'nın özel sektörü büyük ölçüde kamu talebinin etrafında büyümüştür. OSTİM ve İvedik organize sanayi bölgelerinde savunma, havacılık, iş makinesi ve medikal alanlarda çalışan çok sayıda küçük ve orta ölçekli üretici vardır; Sincan'daki sanayi bölgesi bu yapıyı batıya doğru genişletir. ODTÜ Teknokent, Bilkent Cyberpark ve Hacettepe Teknokent ise yazılım ve Ar-Ge girişimlerinin merkezidir. Bunlara Siteler'deki mobilya üreticileri, Kızılay ve Çankaya'daki hukuk, mühendislik ve danışmanlık büroları eklenir. Bu firmaların müşterisi genellikle bireysel tüketici değil, başka bir kurumdur; dolayısıyla dijitaldeki ihtiyaç da hızlı satış değil, güven ve kanıttır. Üniversite sayısının yüksekliği de şehre nitelikli bir genç nüfus ve öğrenci odaklı bir hizmet sektörü kazandırır; dershaneler, kurslar, kafeler ve kiralık konut işletmeleri bu kitleye sosyal medya üzerinden ulaşır."
+  },
+  "needs": [
+    {
+      "heading": "Yetkinlik ve belgeleri düzenli sunmak",
+      "text": "Savunma ya da medikal tedarik zincirine girmek isteyen bir üretici için web sitesi bir tür ön yeterlilik dosyasıdır. Makine parkı, üretim kabiliyetleri, kalite yönetim sistemi belgeleri ve çalışılan sektörler ayrı başlıklar hâlinde, indirilebilir dokümanlarla sunulmalıdır. Kurumsal alıcı aradığını üç tıklamada bulamazsa telefonu açıp sormaz, bir sonraki firmaya geçer."
+    },
+    {
+      "heading": "Teknokent girişimlerinde yatırımcıya hitap eden sayfa",
+      "text": "Teknokentlerdeki genç şirketler çoğu zaman ürünü anlatmakta zorlanır: teknik ekip neyi çözdüğünü bilir ama ziyaretçinin dilinden konuşmaz. Ürün sayfasını problem, çözüm ve kullanım senaryosu sırasıyla kurmak; ekip, destek programları ve iletişim bilgisini görünür kılmak hem müşteri hem yatırımcı görüşmelerinde işe yarar. Bir mobil uygulama planlıyorsanız tanıtım sayfasını uygulamayla aynı anda hazırlamak da zaman kazandırır. Hibe ya da hızlandırıcı başvurularında jüri üyelerinin de sitenize baktığını unutmayın."
+    },
+    {
+      "heading": "Bürolar ve serbest meslek için sade ama eksiksiz site",
+      "text": "Avukatlık, mali müşavirlik, mühendislik ve mimarlık büroları reklam kısıtlamaları ya da meslek kuralları nedeniyle agresif pazarlama yapamaz. Bu durumda çalışma alanlarını açık anlatan, iletişim ve konum bilgisini net veren, ölçülü bir kurumsal site en doğru yatırımdır. Ankara'da bu büroların büyük bölümü Kızılay, Çankaya ve Söğütözü çevresinde olduğu için harita kaydının doğru olması da ayrıca önem taşır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Kurumsal alıcının incelemesinden geçecek, ürün ve kabiliyet sayfaları belirgin, Türkçe ve İngilizce sürümü olan siteleri bu ihtiyaca göre kurguluyoruz."
+    },
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Savunma ve sanayi fuarlarında dağıtılan ürün kataloğu ile web sitesindeki indirilebilir PDF'in aynı içerikten, aynı tasarım diliyle üretilmesini sağlıyoruz."
+    },
+    {
+      "slug": "marka-tescil",
+      "why": "Teknokentte geliştirilen yazılım ya da ürün adının yatırım görüşmesinden önce tescil edilmesi, ileride doğabilecek isim anlaşmazlıklarının önüne geçer."
+    },
+    {
+      "slug": "kurumsal-kimlik",
+      "why": "Teklif dosyası, sunum şablonu, antetli kâğıt ve e-posta imzası gibi kamuya giden her belgede tutarlı bir görünüm kurmak için kimlik sistemini baştan tasarlıyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Ankara aramalarında sanayi bölgesi adını kullanın",
+    "text": "Bu şehirde B2B aramaları sık sık bölge adıyla yapılır: \"OSTİM CNC işleme\", \"İvedik kalıp\" ya da \"Siteler yatak odası takımı\" gibi. Bulunduğunuz sanayi bölgesinin adını sayfa başlıklarında ve hakkımızda metninde doğal biçimde geçirin, Google İşletme Profili'nde kategoriyi olabildiğince dar seçin. Çankaya'daki bir büroysanız mahalle adınızı ve çevredeki bilinen bir noktayı adres tarifine eklemek, haritada sizi arayan müşterinin kapınızı daha kolay bulmasını sağlar. Kurumsal müşterilerinizden kısa bir değerlendirme istemek de profildeki boş yorum alanını anlamlı biçimde doldurur."
+  },
+  "workingTogether": {
+    "heading": "İstanbul'dan, Ankara saatleriyle",
+    "text": "Ankara'da ofisimiz ya da temsilcimiz yok; bütün projeleri Şişli'den uzaktan yönetiyoruz. İlk görüşmeyi görüntülü yapıyor, firmanızın ürünlerini ve hedef müşterisini dinliyoruz. Ardından site haritasını ve içerik listesini yazılı olarak gönderiyor, tasarım taslaklarını çevrim içi paylaşıyoruz. Teknik dokümanlar ve görseller e-posta ya da paylaşılan klasör üzerinden geliyor. Kamu ihalesi takvimi ya da fuar tarihi gibi sabit bir son tarihiniz varsa planı ona göre geriye doğru kuruyoruz. Kamu kurumlarına yapılan sunumlarda kullanılacak dosyaları ise baskıya ve PDF'e uygun ayrı formatlarda teslim ediyoruz."
+  },
+  "districtsIntro": "Ankara'nın ilçeleri iş yapısı bakımından birbirinden belirgin biçimde ayrılır: bir yanda bakanlıkların, büroların ve teknokentlerin bulunduğu merkez ilçeler, öte yanda organize sanayi bölgeleri ve hızla büyüyen konut alanları vardır. İlçe sayfalarında her bölgedeki işletmelerin müşteriye nasıl ulaştığını ve dijitalde nereden başlamaları gerektiğini ayrı ayrı ele aldık.",
+  "faqs": [
+    {
+      "q": "OSTİM'de üretim yapıyoruz; sitemizde hangi bilgiler mutlaka olmalı?",
+      "a": "Üretim kabiliyetleri, makine listesi, çalıştığınız malzemeler, kalite belgeleri ve hizmet verdiğiniz sektörler mutlaka yer almalı. Gizlilik gerektiren projeleri isim vermeden, yalnızca iş türüyle anlatabilirsiniz. İngilizce sürüm, yabancı ana yüklenicilerle temas için de faydalı olur."
+    },
+    {
+      "q": "Ankara'ya gelip toplantı yapabiliyor musunuz?",
+      "a": "Ankara'da ofisimiz bulunmuyor ve yerinde ziyaret vaat etmiyoruz. Bütün görüşmeleri görüntülü olarak, ekran paylaşarak yapıyoruz; bu yöntem ihtiyaçları netleştirmek ve taslakları birlikte incelemek için yeterli oluyor."
+    },
+    {
+      "q": "Teknokent şirketimiz için web sitesi ve mobil uygulamayı birlikte yaptırabilir miyiz?",
+      "a": "Evet. Uygulamanın tanıtım sayfası, mağaza bağlantıları, gizlilik metni ve destek sayfası aynı projede ele alındığında hem tasarım dili hem yayın takvimi birbiriyle uyumlu ilerler."
+    },
+    {
+      "q": "Hukuk büromuz için reklam vermek mümkün mü?",
+      "a": "Avukatlık mesleğinde reklam yasağı bulunduğundan ücretli reklam ve iddialı tanıtım metinleri önermiyoruz. Bunun yerine çalışma alanlarını bilgilendirici bir dille anlatan, iletişim bilgisi doğru ve haritada bulunabilir bir site hazırlıyoruz."
+    }
+  ]
+}

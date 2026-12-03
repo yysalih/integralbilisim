@@ -1,0 +1,74 @@
+{
+  "slug": "hatay",
+  "name": "Hatay",
+  "title": "Hatay İşletmeleri İçin Web Sitesi ve Online Satış",
+  "description": "Hatay'da yeniden açılan dükkânlar, künefe ve gıda üreticileri, İskenderun'un sanayi firmaları için web sitesi, online mağaza ve Google görünürlüğü.",
+  "h1": "Hatay'da yeniden ayağa kalkan işletmelere internetten destek",
+  "lead": "Adres değişti, dükkân taşındı, müşteri dağıldı; ama Hatay'ın lezzeti ve emeği yerinde duruyor. İşletmenizin yeni hâlini müşterilerinize doğru anlatan bir dijital varlık kuruyoruz.",
+  "intro": [
+    "6 Şubat 2023 depremleri Hatay'da pek çok işletmeyi derinden etkiledi. Bazı dükkânlar konteyner çarşılarda, bazıları başka mahallelerde, bazıları da bir süre başka şehirlerde yeniden açıldı. Bu dönemde müşterilerin en sık karşılaştığı sorun, eski bilgilerin internette hâlâ dolaşması: kapanmış bir adres, ulaşılamayan bir telefon numarası, artık geçerli olmayan çalışma saatleri. Güncel ve doğru bir web sitesi ile düzgün bir Google kaydı, sadık müşterinizin sizi yeniden bulmasının en kısa yolu.",
+    "İntegral Bilişim 2007'den beri İstanbul Şişli'deki ofisinden hizmet veriyor ve Hatay'da ofisimiz yok. Hataylı işletmelerle görüntülü görüşme, telefon ve WhatsApp üzerinden çalışıyoruz. Elinizde profesyonel fotoğraf ya da hazır metin olmayabilir; sürecin bu kısmını birlikte, sizin anlatımınızdan yola çıkarak tamamlıyoruz."
+  ],
+  "economy": {
+    "heading": "Sofra kültürü, narenciye bahçeleri ve İskenderun Körfezi'nin sanayisi",
+    "text": "Hatay, UNESCO Yaratıcı Şehirler Ağı'na gastronomi alanında katılmış bir şehir. Künefe, humus, oruk, kömbe, zahter ve nar ekşisi bu mutfağın bilinen ürünleri; defne sabunu ve zeytinyağı da Hatay'ın uzun süredir satılan değerleri arasında. Dörtyol ve Erzin çevresinde portakal ve mandalina bahçeleri, Amik Ovası'nda geniş tarım alanları bulunuyor. İskenderun Körfezi kıyısında ise liman faaliyetleri ve demir çelik başta olmak üzere ağır sanayi öne çıkıyor; Payas, Dörtyol ve İskenderun hattında bu sanayiye hizmet eden çok sayıda tedarikçi, nakliye ve bakım firması çalışıyor. Reyhanlı'daki Cilvegözü sınır kapısı da ticaret ve lojistik açısından ilin önemli noktalarından biri. Yeniden yapılanma süreci, inşaat, mimarlık, iç mimarlık ve yapı malzemesi firmalarının da dijital görünürlük ihtiyacını artırdı."
+  },
+  "needs": [
+    {
+      "heading": "Taşınan işletmenin bilgilerini her yerde güncellemek",
+      "text": "Yeni adres, yeni telefon ve yeni çalışma saatleri yalnızca sitede değil, Google İşletme Profili'nde, sosyal medya hesaplarında ve yol tarifi uygulamalarında da güncellenmeli. Eski ve yinelenen kayıtları temizlemek, müşterinin yanlış yere gitmesini önler. Bu temizliği sitenin kurulumuyla birlikte ele alıyoruz."
+    },
+    {
+      "heading": "Hatay lezzetlerini Türkiye'nin her yerine göndermek",
+      "text": "Hatay'dan taşınan pek çok kişi künefesini, zahterini, nar ekşisini aynı ustadan almak istiyor. Kargoyla dayanıklı ürün gönderen üreticiler için ürün sayfaları, soğuk zincir gerektiren ürünlerde gönderim günlerinin sınırlanması ve paketleme bilgisi içeren bir online mağaza kurguluyoruz."
+    },
+    {
+      "heading": "Yeniden yapılanmada güven veren referans sayfaları",
+      "text": "Müteahhitlik, mimarlık ve yapı denetimi gibi alanlarda çalışan firmalar için tamamlanmış işlerin fotoğrafları, belgeler ve ekip bilgisi, müşterinin karar vermesinde belirleyici. Bu bilgileri abartısız, düzenli ve kolay bulunur biçimde sunan kurumsal siteler hazırlıyoruz."
+    }
+  ],
+  "services": [
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Defne sabunu, zeytinyağı, nar ekşisi ve kurutulmuş baharat gibi kargoya uygun Hatay ürünlerini satmak için ödeme ve kargo entegrasyonu hazır bir mağaza kuruyoruz."
+    },
+    {
+      "slug": "web-tasarim",
+      "why": "İskenderun ve Payas çevresindeki sanayi tedarikçileri ile yeniden yapılanmada görev alan inşaat firmaları için kurumsal, belge ve referans odaklı siteler tasarlıyoruz."
+    },
+    {
+      "slug": "kurumsal-kimlik",
+      "why": "Yeni yerinde açılan bir işletme için tabela, menü, ambalaj ve sosyal medya görsellerinin aynı kimliği taşıması, müşterinin sizi tanımasını kolaylaştırıyor."
+    },
+    {
+      "slug": "domain-hosting",
+      "why": "Eski sitesi erişilemez hâle gelmiş ya da alan adının süresi dolmuş işletmelerin alan adını kurtarma, taşıma ve güvenli barındırma işlerini üstleniyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Değişen adreslerle Hatay'da haritada doğru görünmek",
+    "text": "Hatay'da yerel aramanın ilk kuralı güncelliktir. Google İşletme Profili'nizde eski adres duruyorsa önce adresi düzeltin, ardından birden fazla kaydınız varsa kopyaları kapatın. Konteyner çarşıda ya da geçici bir yerde çalışıyorsanız bunu açıklamada ve fotoğraflarda belirtmek, müşterinin sizi tanımasını kolaylaştırır. Antakya, Defne, İskenderun, Dörtyol ve Samandağ gibi ilçe adları aramalarda sıkça kullanılır; hizmet alanınızı yalnızca gerçekten hizmet verdiğiniz ilçelerle sınırlamak daha isabetli sonuç verir. Gıda işletmelerinde ürün adlarını, örneğin künefe, humus ya da oruk, menü ve site metinlerinde açıkça yazmak, bu ürünleri arayanla sizi buluşturur. Eski müşterilerinizden yeni adresinize dair yorum istemek de profilin güvenilirliğini artırır."
+  },
+  "workingTogether": {
+    "heading": "Hatay'dan, ya da Hatay dışından, birlikte çalışmak",
+    "text": "Hataylı işletme sahiplerinin bir kısmı şu anda başka şehirlerde yaşıyor ya da işini iki şehir arasında yürütüyor. Uzaktan çalışma düzenimiz bu duruma uyuyor: nerede olursanız olun görüntülü görüşmeyle başlıyor, taslakları bağlantı üzerinden paylaşıyor, onayları WhatsApp'tan alıyoruz. Elinizdeki fotoğrafların kalitesi düşükse hangi karelerin yeniden çekilmesi gerektiğini birlikte belirliyoruz. Ofisimiz İstanbul Şişli'de; Hatay'a ekip göndermiyoruz, ama İstanbul'daysanız ofisimizde görüşmek mümkün."
+  },
+  "faqs": [
+    {
+      "q": "Depremden önceki web sitemiz kayboldu, yeniden kurulabilir mi?",
+      "a": "Alan adınız hâlâ sizin adınıza kayıtlıysa onu yeni bir altyapıya bağlayabiliriz. Süresi dolmuşsa yeniden alınabilir durumda olup olmadığını kontrol ediyoruz. Eski içerikler kayıtlı değilse sitenizi sizin anlatımınız ve yeni fotoğraflarla baştan oluşturuyoruz."
+    },
+    {
+      "q": "Konteyner çarşıda çalışan bir esnaf için web sitesi anlamlı mı?",
+      "a": "Çoğu durumda önce düzgün bir Google İşletme Profili ve basit bir tanıtım sayfası yeterli olur. Müşteriniz sizi aradığında güncel adresinizi, telefonunuzu ve ne sattığınızı görmeli. Kalıcı yerinize geçtiğinizde siteyi aynı alan adı üzerinde genişletebiliriz."
+    },
+    {
+      "q": "Künefe gibi taze ürünler kargoyla satılabilir mi?",
+      "a": "Taze ve soğuk zincir gerektiren ürünlerde kargo firmasının koşulları belirleyicidir. Bazı üreticiler bunun yerine dondurulmuş ya da pişirmeye hazır paketlere yöneliyor. Hangi ürünü nasıl gönderebileceğinize siz karar veriyorsunuz; biz siteyi gönderim günlerini ve bölgelerini sınırlayacak şekilde ayarlıyoruz."
+    },
+    {
+      "q": "İskenderun'daki sanayi tedarikçimiz için hangi diller gerekir?",
+      "a": "Limanla ve yabancı şirketlerle çalışan firmalar için İngilizce sürüm genelde ilk tercihtir. Orta Doğu ile ticaret yapıyorsanız Arapça da düşünülebilir. Hedef müşterilerinizi konuştuktan sonra gereken dilleri birlikte belirliyoruz."
+    }
+  ]
+}

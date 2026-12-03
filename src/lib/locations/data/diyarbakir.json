@@ -1,0 +1,74 @@
+{
+  "slug": "diyarbakir",
+  "name": "Diyarbakır",
+  "title": "Diyarbakır Web Sitesi, E-Ticaret ve Sosyal Medya",
+  "description": "Diyarbakır'da Sur içindeki esnaftan Kayapınar'daki şirketlere ve tarım üreticilerine; web sitesi, online satış ve yerel aramada görünürlük.",
+  "h1": "Surların gölgesinden internete: Diyarbakır için web çözümleri",
+  "lead": "Diyarbakır yalnızca kendi nüfusuna değil, çevre illerden gelen alıcıya da hizmet veren bir ticaret şehri. Bu geniş çekim alanını internette de karşılayan siteler ve kampanyalar hazırlıyoruz.",
+  "intro": [
+    "Bir şehrin sınırlarının ötesinden müşteri çekmesi her yerde görülmez. Diyarbakır'da ise Batman'dan, Mardin'den, Siirt'ten gelen insanlar alışveriş, tedavi, eğitim ya da resmi işler için şehre uğrar. Bu ziyaretçi daha yola çıkmadan telefonundan arama yapıyor: hangi mağaza açık, hangi klinik randevu veriyor, hangi toptancı hangi ürünü tutuyor. Böyle bir aramada çıkmayan işletme, şehre gelen müşteriyle hiç tanışmamış oluyor.",
+    "İntegral Bilişim olarak 2007'den beri İstanbul Şişli'deki ofisimizden çalışıyoruz ve Diyarbakır'da bir şubemiz ya da temsilcimiz bulunmuyor. Diyarbakırlı işletmelerle tüm süreci görüntülü görüşme, telefon ve WhatsApp üzerinden yürütüyoruz. Size düşen, işinizi bize anlatmak ve elinizdeki fotoğrafları paylaşmak; tasarım, yazılım, alan adı ve reklam kurulumunu biz üstleniyoruz."
+  ],
+  "economy": {
+    "heading": "Tarihî çarşılar, geniş tarım arazileri ve bölgesel ticaret",
+    "text": "Diyarbakır ekonomisi birkaç katmandan oluşuyor. Sur ilçesindeki tarihî çarşılar, hanlar ve dar sokaklardaki dükkânlar şehrin ticaret geleneğini yaşatıyor; Hasan Paşa Hanı'ndaki kahvaltı salonları ve Ulu Cami çevresi hem yerli hem yabancı gezginlerin uğrak yeri. Diyarbakır Kalesi ve Hevsel Bahçeleri Kültürel Peyzajı'nın UNESCO Dünya Mirası Listesi'nde yer alması, turizmle ilgili işletmeler için güçlü bir hikâye sunuyor. Kayapınar ve Bağlar tarafında ise yeni konut alanları, alışveriş merkezleri, özel hastaneler ve ofisler yoğunlaşmış durumda. Kırsalda buğday, mercimek, pamuk ve ünlü Diyarbakır karpuzu yetiştiriliyor; Bismil, Çınar ve Ergani gibi ilçelerde tarım ve hayvancılık hâlâ ekonominin merkezinde. Dicle Üniversitesi'nin varlığı da şehre genç bir nüfus ve sürekli yenilenen bir öğrenci kitlesi katıyor."
+  },
+  "needs": [
+    {
+      "heading": "Çevre illerden gelen müşteriye yol gösteren site",
+      "text": "Bölgeden gelen ziyaretçi adresinizi, çalışma saatlerinizi, otopark durumunu ve telefonunuzu arar. Özellikle sağlık kuruluşları, eğitim kurumları ve büyük mağazalar için bu bilgilerin hem sitede hem Google haritasında tutarlı olması gerekir. Randevu veya ön kayıt formu eklemek, uzaktan gelen kişinin yolculuğunu boşa çıkmaktan kurtarır."
+    },
+    {
+      "heading": "Kahvaltı salonları ve turizm işletmeleri için görsel anlatım",
+      "text": "Diyarbakır'a gelen gezginler nerede kahvaltı edeceklerini, hangi konakta kalacaklarını çoğunlukla Instagram ve harita yorumlarına bakarak seçer. Mekânınızın atmosferini yansıtan fotoğraflar, menü sayfası ve yol tarifi içeren sade bir site, sosyal medya hesabınızla birlikte çalıştığında ziyaretçiyi kapınıza getirir."
+    },
+    {
+      "heading": "Tarım ve gıda üreticileri için tanıtım ve satış",
+      "text": "Karpuz, mercimek, bulgur, isot ya da peynir gibi ürünleri toptan satan bir üretici için önce güven veren bir kurumsal tanıtım, ardından perakende satış için küçük bir online mağaza iyi bir yol haritası olabilir. Hangi ürünün kargoyla gönderilebileceğini ve hangisinin yalnızca toptan satılacağını birlikte belirliyoruz."
+    }
+  ],
+  "services": [
+    {
+      "slug": "hazir-web-site",
+      "why": "Sur'daki küçük bir dükkân ya da Bağlar'daki bir kuaför için hızlıca yayına giren, düzenlemesi kolay bir hazır site çoğu zaman ilk adım olarak yeterli oluyor."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Kahvaltı salonu, kafe ve konak otel gibi işletmelerde paylaşım planı, fotoğraf düzeni ve yorumlara yanıt vermek, ziyaretçinin seçimini doğrudan etkiliyor."
+    },
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Yöresel gıda ve tarım ürünlerini İstanbul'a, Ankara'ya ya da yurt dışındaki gurbetçiye ulaştırmak isteyen üreticilere kargo ve ödeme altyapısı hazır bir mağaza kuruyoruz."
+    },
+    {
+      "slug": "logo-calismasi",
+      "why": "Kuşaklardır süren bir aile işletmesinin adını korurken modern ve okunaklı bir logoya dönüştürmek, tabeladan ambalaja kadar her yerde tutarlılık sağlıyor."
+    }
+  ],
+  "localSeo": {
+    "heading": "Sur, Kayapınar, Bağlar ve Yenişehir aramalarında öne çıkmak",
+    "text": "Diyarbakır merkezde aramalar çoğunlukla dört merkez ilçenin adıyla yapılır. İşletmeniz Kayapınar'daysa Google İşletme Profili'nde adres pinini doğru yere koymak ve kategori seçimini dikkatli yapmak ilk iş. Yenişehir'deki Ofis semti gibi herkesin bildiği bir ticaret bölgesinde bulunuyorsanız bunu adres tarifinde belirtmek ziyaretçinin işini kolaylaştırır. Bölgeye hizmet veriyorsanız, örneğin Batman veya Mardin'e servis götüren bir firmaysanız, hizmet alanına bu illeri eklemek ve sitede bunu anlatan bir sayfa açmak gerekir. Turizm tarafında Hasan Paşa Hanı, Ulu Cami ya da On Gözlü Köprü gibi bilinen noktalara olan yakınlığınızı içerikte belirtmek, “yakınımdaki kahvaltı” gibi aramalarda işe yarar. Yorumlara Türkçe ve gerekiyorsa Kürtçe ya da İngilizce yanıt vermek de müşteriyle bağınızı güçlendirir."
+  },
+  "workingTogether": {
+    "heading": "Diyarbakır'dan İstanbul'a ofis yolculuğu gerekmeden",
+    "text": "Projeye bir telefon görüşmesiyle başlıyoruz; işinizi, müşterinizin nereden geldiğini ve bütçenizi konuşuyoruz. Sonrasında ekran paylaşımlı görüntülü görüşmeyle sayfa yapısını birlikte çiziyoruz. Fotoğraf çekimi gerekiyorsa Diyarbakır'da çalıştığınız bir fotoğrafçıya hangi karelerin gerektiğini anlatan bir liste hazırlıyoruz. Tasarım onayı, metin düzeltmesi ve yayın sonrası değişiklikler WhatsApp üzerinden hızlıca ilerliyor. Şehirde ofisimiz yok; sizinle uzaktan ama düzenli iletişimle çalışıyoruz. İstanbul'a gelirseniz Şişli'deki ofisimizde de görüşebiliriz."
+  },
+  "faqs": [
+    {
+      "q": "Diyarbakır dışından gelen hastalara hitap eden kliniğimiz için ne önerirsiniz?",
+      "a": "Doktor ve branş sayfaları, online randevu formu, ulaşım bilgisi ve sık sorulan sorular bölümü önceliklidir. Sağlık alanındaki reklamlarda Google'ın politikalarına ve ilgili mevzuata uygun ifadeler kullanmak gerekiyor; kampanya metinlerini buna göre hazırlıyoruz."
+    },
+    {
+      "q": "Sur içindeki tarihî bir binada bulunan otelimizin sitesi nasıl olmalı?",
+      "a": "Binanın hikâyesi, oda fotoğrafları, konum ve rezervasyon yolu net olmalı. Rezervasyon platformlarına ek olarak kendi sitenizden doğrudan rezervasyon almanız, komisyon yükünüzü hafifletebilir. İngilizce sürüm yabancı gezginler için faydalı olur."
+    },
+    {
+      "q": "Karpuz gibi mevsimlik bir ürün için web sitesi gerekli mi?",
+      "a": "Perakende satış zor olsa da toptancı ve market zinciri alıcıları için tanıtım sitesi işe yarar. Hasat takvimi, üretim alanınız, ambalaj seçenekleri ve iletişim bilgileriyle düzenli bir sayfa, sezon öncesinde alıcıyla görüşmenizi kolaylaştırır."
+    },
+    {
+      "q": "Gurbetteki Diyarbakırlılara ürün satmak mümkün mü?",
+      "a": "Yurt içinde kargo ile satış oldukça kolay kurulabilir. Yurt dışına gönderimde ise gıda ürünlerinin gümrük kuralları ülkeye göre değiştiği için önce hangi ürünlerin gönderilebileceğini kontrol etmenizi öneriyoruz; site altyapısını buna göre hazırlıyoruz."
+    }
+  ]
+}
