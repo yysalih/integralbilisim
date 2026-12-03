@@ -1,0 +1,71 @@
+{
+  "slug": "cekmekoy",
+  "name": "Çekmeköy",
+  "title": "Çekmeköy Esnafı ve Yeni Yerleşim İşletmeleri İçin Web",
+  "description": "Taşdelen, Alemdağ ve Ömerli çevresinde büyüyen mahallelerdeki esnaf, klinik ve hizmet işletmeleri için hazır web sitesi, logo ve yerel arama reklamı.",
+  "h1": "Çekmeköy'ün yeni mahallelerinde ilk bulunan işletme olun",
+  "lead": "Çekmeköy'e taşınan aileler ihtiyaç duydukları her şeyi ilk önce telefonda arıyor. Mahalle adıyla yapılan bu aramalarda sizin görünmenizi sağlıyoruz.",
+  "intro": [
+    "Çekmeköy, Anadolu yakasında konut alanı hızla genişleyen ilçelerden biri. Yeni site projeleri, villa bölgeleri ve Üsküdar'dan gelen metro hattı ilçeye sürekli yeni sakin getiriyor. Yeni gelen bir aile çevredeki kuaförü, veterineri, diş hekimini, anaokulunu ya da tesisatçıyı tanımıyor; ilk iş olarak haritaya ve arama sonuçlarına bakıyor.",
+    "Bu durum yerel işletmeler için fırsat, ama bir o kadar da rekabet demek: aynı sokakta açılan ikinci kafe ya da üçüncü güzellik salonu da aynı aramada görünmek istiyor. Biz sade ve hızlı bir web sitesi, düzgün bir Google profili ve küçük bütçeli yerel reklamla başlamayı öneriyoruz. Görüşmeleri telefon veya görüntülü yapabiliriz; yüz yüze konuşmak isterseniz Şişli'deki ofisimize bekleriz."
+  ],
+  "economy": {
+    "heading": "Konut ağırlıklı, hizmet odaklı bir ilçe",
+    "text": "Çekmeköy'ün ekonomisi büyük sanayiden çok mahalle hizmetlerine dayanıyor: market ve fırınlar, emlak ofisleri, sağlık ve güzellik işletmeleri, özel eğitim kurumları, oto servisleri, tadilat ve dekorasyon ustaları. Ömerli Barajı havzası ve Alemdağ çevresindeki orman alanları ise hafta sonu ziyaretçisine yönelik restoran ve kahvaltı mekânlarına alan açıyor. İlçede yeni konut yapımı sürdüğü için emlak, mobilya, perde ve tadilat gibi ev kurmaya bağlı işler de canlı. Bu işletmelerin müşterisi genellikle birkaç kilometrelik çevreden geliyor; dolayısıyla yerel aramada görünürlük, il çapında reklamdan daha değerli."
+  },
+  "needs": [
+    {
+      "heading": "Az bütçeyle hızlı yayına çıkmak",
+      "text": "Yeni açılan bir işletme aylarca süren bir projeyi beklemek istemez. Hizmetlerin, fiyat aralığının ve iletişimin yer aldığı derli toplu bir site birkaç haftada yayına alınabilir."
+    },
+    {
+      "heading": "Akılda kalan bir işletme adı ve logosu",
+      "text": "Aynı caddede benzer isimli işletmeler çoğaldığında ayırt edici bir logo ve tabela, hem haritada hem sokakta tanınmanızı kolaylaştırır."
+    },
+    {
+      "heading": "Yeni taşınanlara ulaşmak",
+      "text": "Site yönetimlerinin duyuru grupları ve mahalle sayfaları önemli ama yetmiyor. Yalnızca çevrenizdeki birkaç mahalleyi hedefleyen arama reklamı, yeni gelenlerin sizi ilk gün bulmasını sağlar."
+    }
+  ],
+  "services": [
+    {
+      "slug": "hazir-web-site",
+      "why": "Kuaför, klinik, kurs merkezi veya servis işletmesi gibi mahalle ölçeğindeki işler için kısa sürede yayına alınabilen, sonradan büyütülebilen bir başlangıç."
+    },
+    {
+      "slug": "logo-calismasi",
+      "why": "Yeni açılan işletmeler için tabelada, araç giydirmede ve sosyal medya profil görselinde aynı netlikte okunan bir logo hazırlıyoruz."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Reklamı işletmenizin çevresindeki dar bir yarıçapla sınırlayarak, uzaktan gelen ve dönüşmeyecek tıklamalara bütçe harcamayı önlüyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Mahalle adı, site adı ve hizmet bölgesi",
+    "text": "Çekmeköy'de pek çok kişi adres verirken mahalle yerine yaşadığı sitenin ya da semtin adını kullanır. Google İşletme Profili'nde adresinizi resmî mahalle adıyla girin, ama site metninde Taşdelen, Alemdağ veya Ömerli gibi bilinen semt adlarına da doğal biçimde yer verin. Evlere hizmet veren işletmeler (tesisat, temizlik, nakliye) için profilde fiziksel adres yerine hizmet bölgesi seçip Çekmeköy, Ümraniye ve Sancaktepe'yi eklemek daha doğru olur. Her tamamlanan işten sonra kısa bir yorum istemek, yeni ilçede güven oluşturmanın en hızlı yoludur."
+  },
+  "neighborhoods": [
+    "Taşdelen",
+    "Alemdağ",
+    "Ömerli",
+    "Mimar Sinan",
+    "Nişantepe",
+    "Merkez",
+    "Ekşioğlu"
+  ],
+  "faqs": [
+    {
+      "q": "Henüz dükkânımızı açmadık; site için açılışı beklemeli miyiz?",
+      "a": "Beklemenize gerek yok. Açılıştan birkaç hafta önce yayına çıkan basit bir tanıtım sayfası ve Google profili, ilk gün müşterinin sizi bulmasına yardım eder. Açılışla birlikte sayfayı genişletiriz."
+    },
+    {
+      "q": "Evlere hizmet veriyoruz, adresimizi göstermek istemiyoruz. Haritada görünebilir miyiz?",
+      "a": "Görünebilirsiniz. Google İşletme Profili'nde adresi gizleyip hizmet verdiğiniz bölgeleri tanımlayabilirsiniz; arama sonuçlarında yine çıkarsınız, ama ev adresiniz paylaşılmaz."
+    },
+    {
+      "q": "Ömerli tarafında bir kahvaltı mekânımız var; yalnızca Çekmeköy'ü mü hedeflemeliyiz?",
+      "a": "Hayır. Kır mekânlarına gelen ziyaretçi genellikle şehrin başka bölgelerinden yola çıkar. Bu durumda reklamı ilçeyle sınırlamak yerine İstanbul geneline, hafta sonu öncesi günlere yoğunlaştırmak daha mantıklı."
+    }
+  ]
+}

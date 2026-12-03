@@ -1,0 +1,69 @@
+{
+  "slug": "sincan",
+  "name": "Sincan",
+  "title": "Sincan OSB Firmalarına Kurumsal Web ve Katalog",
+  "description": "ASO 1. OSB'deki üreticiler ve Sincan merkezdeki esnaf için teknik ürün sayfaları, fuar kataloğu, çok dilli site ve marka tescili desteği.",
+  "h1": "Sincan'daki sanayi firmaları için alıcıya hitap eden web siteleri",
+  "lead": "Sincan, Ankara Sanayi Odası 1. Organize Sanayi Bölgesi ile başkentin üretim gücünün önemli bir kısmını barındırıyor. Bu firmaların web sitesi satın alma uzmanına ve yabancı alıcıya hitap etmek zorunda.",
+  "intro": [
+    "Bir sanayi firmasının sitesi vitrinden çok bir teknik dosyadır. Satın alma birimi, mühendis ya da ihracat bağlantısı arayan bir alıcı; üretim kabiliyetini, makine parkını, kalite belgelerini ve ürün ölçülerini görmek ister. Sincan'daki üreticilerin çoğu bu bilgilere sahiptir, ama bunları sade ve güncel biçimde sunan bir siteleri her zaman yoktur.",
+    "İntegral Bilişim, İstanbul Şişli'den çalışan bir ajans; Ankara'da ofisimiz bulunmuyor. Sincan'daki firmalarla toplantıları görüntülü yapıyor, teknik içerikleri e-posta üzerinden topluyoruz. Ürün föylerinizi, teknik çizimlerinizi ve sertifikalarınızı paylaştığınızda bunları okunaklı ve aranabilir sayfalara dönüştürüyoruz."
+  ],
+  "economy": {
+    "heading": "Organize sanayi ve ilçe merkezinin ticareti",
+    "text": "ASO 1. OSB, Ankara'nın en büyük organize sanayi bölgesi olarak Sincan'ın kimliğini belirler. Makine ve metal işleme başta olmak üzere farklı sanayi kollarında faaliyet gösteren firmalar burada yan yana üretim yapar; bölgeye metro hattıyla ulaşılabilir. OSB'nin çevresinde lojistik, yedek parça, endüstriyel malzeme ve iş güvenliği tedarikçileri de kümelenmiştir. İlçe merkezinde ve Yenikent ile Törekent gibi semtlerde ise yoğun bir mahalle ticareti sürer. Sanayi tarafında dijital iş ihracata ve bayi ağına yöneliktir; merkezde ise esnafın yerel görünürlüğü öne çıkar."
+  },
+  "needs": [
+    {
+      "heading": "Ürün ve kabiliyet odaklı teknik sayfalar",
+      "text": "Her ürün grubu için ölçü tabloları, malzeme bilgisi, uyulan standartlar ve indirilebilir teknik föy sunan sayfalar, satın alma uzmanına teklif istemeden önce ihtiyaç duyduğu bilgiyi verir. Bu yapı, belirli bir parça ya da işlem adıyla yapılan çok somut aramalarda bulunma şansını da artırır."
+    },
+    {
+      "heading": "İhracat için yabancı dil ve katalog",
+      "text": "Yurt dışı fuarlarına katılan ya da ihracat yapan firmalar için İngilizce başta olmak üzere hedef pazarın dilinde site ve katalog gerekir. Basılı katalog ile web sitesindeki ürün kodlarının ve görsellerin birebir aynı olması, alıcının iki kaynak arasında kaybolmasını önler."
+    },
+    {
+      "heading": "Nitelikli personel için kariyer sayfası",
+      "text": "OSB'deki firmalar usta, tekniker ve mühendis bulmakta zorlanabiliyor. Sitede çalışma ortamını, vardiya düzenini ve açık pozisyonları gösteren güncel bir kariyer bölümü, başvuru kalitesini artırmanın düşük maliyetli bir yoludur."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Ürün kataloğu, teknik föy indirme ve çok dilli yapı içeren, sanayi alıcısının arayacağı bilgiyi düzenli sunan kurumsal bir site."
+    },
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Fuar ve bayi görüşmelerinde kullanılacak, ürün kodları ve teknik tablolarla düzenlenmiş basılı ve dijital katalog."
+    },
+    {
+      "slug": "marka-tescil",
+      "why": "Ürünlerini kendi markasıyla satan ya da ihracata açılan üreticiler için marka başvurusunun hazırlığı ve süreç takibi; yurt dışında marka korumasını planlamanın da ilk adımı."
+    }
+  ],
+  "localSeo": {
+    "heading": "OSB adresi ve sektör aramaları birlikte",
+    "text": "Sanayi firmalarında yerel arama, mahalle aramasından farklı işler. Alıcılar çoğu zaman bölge ile sektörü birleştirir: “Sincan döküm firması” ya da “Ankara OSB sac işleme” gibi. Google İşletme Profili'nde adresinizi OSB içindeki cadde ve parsel bilgisiyle eksiksiz girin; ana kategori olarak genel “fabrika” yerine üretim alanınızı tanımlayan kategoriyi seçin. Sevkiyat girişiniz idari binadan farklıysa bunu açıklamada belirtin. Merkezdeki esnaf içinse Yenikent, Törekent, Fatih ve Plevne gibi semt adlarını hizmet bölgesine eklemek ve çalışma saatlerini güncel tutmak daha belirleyicidir."
+  },
+  "neighborhoods": [
+    "Yenikent",
+    "Törekent",
+    "Fatih",
+    "Plevne",
+    "Andiçen"
+  ],
+  "faqs": [
+    {
+      "q": "Teknik ürünlerimizi web sitesinde ne kadar ayrıntılı göstermeliyiz?",
+      "a": "Alıcının teklif istemeden önce bilmesi gerekenleri gösterin: ölçü aralıkları, malzeme seçenekleri, uyduğunuz standartlar ve asgari sipariş bilgisi. Fiyatı ve özel çözümleri teklif aşamasına bırakabilirsiniz. Rakiplerin kopyalamasından endişe ettiğiniz bilgileri paylaşmak zorunda değilsiniz."
+    },
+    {
+      "q": "Fuar kataloğu ile web sitesini aynı anda hazırlamak mantıklı mı?",
+      "a": "Evet, çünkü ürün fotoğrafları, kodlar ve teknik tablolar her ikisinde de kullanılır. İçeriği bir kez düzenleyip iki farklı biçime uyarlamak hem zaman kazandırır hem tutarlılık sağlar. Fuar tarihini baştan bilmek, baskı için yeterli pay bırakmamıza yardımcı olur."
+    },
+    {
+      "q": "Fabrikamızı görmeden kurumsal tanıtımı nasıl hazırlıyorsunuz?",
+      "a": "Üretim alanı, makine parkı ve ekip fotoğraflarını ya da tanıtım videolarını sizden alıyoruz; gerekirse çekim için kısa bir liste hazırlıyoruz. Teknik bilgileri yetkili kişiyle yapacağımız görüntülü görüşmelerde netleştiriyoruz. Yerinde ziyaret yapmıyoruz, ama doğru soru listesiyle bu eksiklik büyük ölçüde kapanıyor."
+    }
+  ]
+}

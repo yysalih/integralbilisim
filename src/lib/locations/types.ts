@@ -41,7 +41,7 @@ interface PageContent {
 }
 
 export interface DistrictContent extends PageContent {
-  /** Yerel aramalarda geçen gerçek mahalle ve semt adları. */
+  /** Yerel aramalarda geçen gerçek mahalle, semt ve yer adları. */
   neighborhoods: string[];
 }
 

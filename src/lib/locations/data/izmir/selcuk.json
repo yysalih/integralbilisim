@@ -1,0 +1,69 @@
+{
+  "slug": "selcuk",
+  "name": "Selçuk",
+  "title": "Selçuk ve Şirince'de Turizm İşletmelerine Web Sitesi",
+  "description": "Selçuk, Efes ve Şirince çevresindeki otel, pansiyon ve tur işletmeleri için çok dilli site, yabancı dilde Google reklamı ve ürün satış mağazası.",
+  "h1": "Efes'e gelen ziyaretçiyi kapınıza getirmek",
+  "lead": "Efes antik kentine, Meryem Ana Evi'ne ve Şirince'ye gelen ziyaretçilere hizmet veren Selçuk işletmeleri için çok dilli, rezervasyona odaklı dijital çözümler sunuyoruz.",
+  "intro": [
+    "Selçuk, Efes antik kentinin kapısıdır. Artemis Tapınağı'nın kalıntıları, St. Jean Bazilikası, Efes Müzesi ve yakındaki Meryem Ana Evi, ilçeyi Türkiye'nin önde gelen kültür rotalarından birine yerleştirir. Hemen yukarıdaki Şirince ise taş evleri, meyve şarapları ve köy dokusuyla ayrı bir çekim merkezidir.",
+    "Selçuk'ta ofisimiz yok; 2007'den beri İstanbul'dan, müşterilerimizle uzaktan çalışıyoruz. Turizm işletmelerinin yoğun sezonda vakit ayıramayacağını bildiğimiz için planlama ve kurulumu sakin aylarda yapmayı, sezonda ise küçük güncellemelerle ilerlemeyi öneriyoruz. İletişim görüntülü görüşme, telefon ve WhatsApp üzerinden yürür."
+  ],
+  "economy": {
+    "heading": "Kültür turizmi ve uluslararası misafir",
+    "text": "Efes 2015'te UNESCO Dünya Mirası Listesi'ne alındı ve ilçenin ekonomisi büyük ölçüde bu mirasın etrafında şekillenir. Oteller, pansiyonlar, restoranlar, halı ve hediyelik eşya dükkânları, tur şirketleri ve rehberler bu ekonominin parçalarıdır. Kuşadası'na yanaşan kruvaziyer gemilerinin yolcuları da Efes'i ziyaret eder. Ziyaretçilerin önemli bir kısmı yabancıdır ve kararını çoğu zaman yola çıkmadan önce, kendi dilinde yaptığı aramalarla verir."
+  },
+  "needs": [
+    {
+      "heading": "Birden çok dilde rezervasyon talebi",
+      "text": "Selçuk'taki bir pansiyon ya da otel için İngilizce sayfa neredeyse zorunludur; misafir profilinize göre başka diller de eklenebilir. Talep formunun her dilde aynı düzende çalışması ve onay e-postasının misafirin dilinde gitmesi, yabancı misafirin güvenini kazanır."
+    },
+    {
+      "heading": "Şirince'deki dükkânın dönüşteki müşterisi",
+      "text": "Şirince'de zeytinyağı, sabun ya da el emeği ürün satan dükkânlar, köyü gezen misafirin evine döndükten sonra yeniden sipariş vermek istediğini bilir. Satışına izin verilen ürünler için bir online mağaza bu siparişleri yakalamanın yoludur. Alkollü ürünlerde internetten satış ve reklamın yasal olarak yasak olduğunu baştan hesaba katarız."
+    },
+    {
+      "heading": "Tur ve transfer hizmetinin net anlatımı",
+      "text": "Efes, Meryem Ana Evi ve Şirince'yi kapsayan günlük turlar ya da havalimanı transferi sunan işletmeler için programı, süresini ve fiyata nelerin dahil olduğunu açıkça gösteren bir sayfa şarttır. Belirsiz bilgi, yabancı misafirde güvensizlik yaratır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Çok dilli, rezervasyon talebi alan ve mobilde hızlı açılan bir site; Selçuk'taki konaklama ve tur işletmesinin uluslararası misafirle buluştuğu yerdir."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Yabancı dilde yapılan “Ephesus hotel” gibi aramalarda hedef ülkelere göre ayarlanan reklamlar, sezon öncesinde rezervasyon toplamaya yardım eder."
+    },
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Şirince'de zeytinyağı, sabun ya da el emeği ürün satan dükkân için ziyaretçinin dönüşte de sipariş verebileceği bir mağaza kurarız."
+    }
+  ],
+  "localSeo": {
+    "heading": "İngilizce yer adlarını unutmayın",
+    "text": "Yabancı ziyaretçi Selçuk'u çoğu zaman “Ephesus” ya da Türkçe karakter kullanmadan “Selcuk” diye arar. Google İşletme Profili'nizde ve sitenizde bu yazımları doğal biçimde geçirin. Açıklamada antik kente, Efes Müzesi'ne ya da tren istasyonuna uzaklığınızı belirtin. İsabey gibi merkezi bir mahalledeyseniz yürüme mesafelerini vurgulayın; Şirince, Belevi ya da Çamlık'taysanız ulaşım seçeneklerini anlatın. Efes'i gezdikten sonra yorum bırakan yabancı misafire kendi dilinde kısa bir cevap yazmak, sonraki okuyucuya da güven verir."
+  },
+  "neighborhoods": [
+    "İsabey",
+    "Şirince",
+    "Belevi",
+    "Çamlık",
+    "Pamucak"
+  ],
+  "faqs": [
+    {
+      "q": "Rezervasyon platformlarında zaten varız; ayrıca site gerekir mi?",
+      "a": "Platformlar görünürlük sağlar ama her rezervasyondan komisyon alır. Kendi siteniz, sizi bir kez tercih etmiş ve tekrar gelmek isteyen misafirin doğrudan ulaşabileceği yerdir. İkisi birbirini tamamlar."
+    },
+    {
+      "q": "Şirince'deki dükkânımız için online şarap satışı yapabilir miyiz?",
+      "a": "Türkiye'de alkollü içkilerin internet üzerinden satışı yasaktır; bu nedenle şarap için online mağaza kurmayı önermeyiz. Alkollü olmayan ürünleriniz için satış yapan bir mağaza kurabilir, dükkânınızın kendisini ise ayrı bir sayfada tanıtabiliriz."
+    },
+    {
+      "q": "Efes'e gelen yabancılar için hangi ülkelere reklam vermeliyiz?",
+      "a": "Bunu tahmin etmek yerine verilerinize bakarak karar vermek doğru olur. Geçmiş misafirlerinizin geldiği ülkeleri ve site ziyaretçilerini inceleyip reklamı önce en çok talep gelen pazarlarda başlatırız."
+    }
+  ]
+}

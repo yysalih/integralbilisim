@@ -1,0 +1,70 @@
+{
+  "slug": "guzelbahce",
+  "name": "Güzelbahçe",
+  "title": "Güzelbahçe Restoran ve Butik İşletmeler İçin Web Sitesi",
+  "description": "Güzelbahçe'nin sahil restoranları, kahvaltı mekânları ve butik üreticileri için menü odaklı site, Instagram ve harita kaydı; uzaktan çalışıyoruz.",
+  "h1": "Güzelbahçe'de bir hafta sonu rotasının durağı olmak",
+  "lead": "İzmirliler hafta sonu Güzelbahçe'ye yemek, kahvaltı ya da deniz kenarında bir mola için gelir. Bu rotayı planlayan kişinin sizi bulmasını sağlıyoruz.",
+  "intro": [
+    "Güzelbahçe, İzmir merkezinin batısında, Urla yoluna açılan kıyı ilçesi. Sahil boyunca balık restoranları, kahvaltı bahçeleri ve kafeler, iç kesimlerde ise Yelki ve Kahramandere gibi bağ-bahçe içinde müstakil yerleşimler bulunuyor. İlçe, şehir hayatından biraz uzaklaşmak isteyen ailelerin tercih ettiği bir yaşam alanı olduğu kadar, hafta sonu dışarıdan gelen ziyaretçinin de durağı.",
+    "Buradaki işletmelerin çoğu bir mekâna ve bir atmosfere dayanıyor; bu atmosferi ekranda gösterebilmek satışın yarısı demek. İntegral Bilişim, Güzelbahçe'deki restoran, kafe ve küçük üreticilerle İstanbul'daki ofisinden uzaktan çalışıyor; görüşmeleri telefonla ve görüntülü yapıyoruz, İzmir'de şubemiz yok."
+  ],
+  "economy": {
+    "heading": "Yeme-içme, yaşam alanı ve küçük üretim",
+    "text": "Güzelbahçe'nin ekonomisinde yeme-içme sektörü belirgin bir yer tutar; balık, meze ve serpme kahvaltı konusunda tanınmış mekânlar şehrin dört bir yanından müşteri çeker. Bunun yanında ilçede bahçecilik, zeytin ve zeytinyağı gibi küçük ölçekli tarımsal üretim, el yapımı ürünler satan butik işletmeler ve müstakil evlere hizmet veren bahçe, havuz ve tadilat ustaları bulunur. Bu işletmelerin müşterisi çoğunlukla planlı gelir: hafta sonu programı yaparken, bir kutlama için mekân ararken ya da yeni taşındığı eve usta bulmaya çalışırken telefonuna başvurur."
+  },
+  "needs": [
+    {
+      "heading": "Menünün ve mekânın internette görünmesi",
+      "text": "Restoran ya da kahvaltı mekânı arayan biri önce menüye, fiyat aralığına ve fotoğraflara bakar. Güncel menünün sitede okunur metin olarak (yalnızca görsel değil) bulunması, hem müşteri hem de arama motoru için faydalıdır."
+    },
+    {
+      "heading": "Rezervasyonu kolaylaştırmak",
+      "text": "Hafta sonu dolu olan bir mekân için telefonla rezervasyon yükü ağır olabilir. WhatsApp üzerinden rezervasyon talebi ya da basit bir form, hem işletmeyi hem de müşteriyi rahatlatır."
+    },
+    {
+      "heading": "Üreticinin ürününü satabilmesi",
+      "text": "Zeytinyağı, reçel, sabun gibi ürünler satan küçük üreticiler, mekânını ziyaret eden müşterinin tekrar sipariş verebileceği küçük bir online mağazadan fayda görür."
+    }
+  ],
+  "services": [
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Güzelbahçe'deki restoran ve kahvaltı mekânları için tabak, manzara ve mekân fotoğraflarıyla hafta sonu planı yapanlara hitap eden düzenli bir Instagram akışı kuruyoruz."
+    },
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "İlçedeki küçük üreticiler için zeytinyağı ve ev yapımı ürünlerin kargoyla satılabileceği, yönetimi kolay bir mağaza hazırlıyoruz."
+    },
+    {
+      "slug": "logo-calismasi",
+      "why": "Mekânın havasını yansıtan, tabelada, menüde ve paket etiketlerinde aynı şekilde kullanılabilen bir logo, işletmenin akılda kalmasını sağlar."
+    }
+  ],
+  "localSeo": {
+    "heading": "Güzelbahçe'de haritada ve aramada öne çıkmak",
+    "text": "Hafta sonu ziyaretçileri “Güzelbahçe balık restoranı”, “Güzelbahçe kahvaltı” ya da “Yelki serpme kahvaltı” gibi aramalar yapar. İşletme Profili'nde menü bağlantısını, rezervasyon seçeneğini ve fiyat aralığını doldurun; manzara, masa düzeni ve tabaklardan güncel fotoğraflar ekleyin. Sitenizde ilçe ve semt adını başlıkta ve iletişim bölümünde kullanın, otopark bilgisini mutlaka belirtin. Yorumlara cevap verirken teşekkür etmenin yanında, varsa eleştiriye somut bir yanıt vermek mekânınızın özenli olduğunu gösterir."
+  },
+  "neighborhoods": [
+    "Yelki",
+    "Kahramandere",
+    "Çelebi",
+    "Maltepe",
+    "Siteler",
+    "Yalı"
+  ],
+  "faqs": [
+    {
+      "q": "Restoranımızın menüsü sık değişiyor; sitede güncel tutmak zor olmaz mı?",
+      "a": "Menü bölümünü sizin kolayca düzenleyebileceğiniz bir yapıda kuruyoruz. İsterseniz yalnızca fiyat değişikliklerini WhatsApp'tan iletin, güncellemeyi biz yapalım."
+    },
+    {
+      "q": "Kışın müşteri azalıyor; reklamı nasıl planlamalıyız?",
+      "a": "Yaz ve bahar hafta sonları zaten yoğunsa reklam bütçesini sakin aylara kaydırmak daha anlamlı olabilir. Kışın şömine, kapalı alan ya da özel gün menüsü gibi farkları öne çıkaran kampanyalar, sezon dışı günleri doldurmaya yardımcı olur."
+    },
+    {
+      "q": "Mekânımızın fotoğraflarını kim çekmeli?",
+      "a": "Biz İzmir'de çekim yapmıyoruz. Yerel bir yemek fotoğrafçısıyla çalışabilir ya da gün ışığında, telefonla düzenli çekimler yapabilirsiniz; hangi kareleri, hangi saatte çekmeniz gerektiğini birlikte planlayabiliriz."
+    }
+  ]
+}

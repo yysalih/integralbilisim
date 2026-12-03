@@ -1,0 +1,71 @@
+{
+  "slug": "kemalpasa",
+  "name": "Kemalpaşa",
+  "title": "Kemalpaşa OSB Firmaları ve Kiraz Üreticileri İçin Web",
+  "description": "Kemalpaşa OSB'deki üreticiler ve kiraz bahçesi sahipleri için kurumsal site, ihracat kataloğu ve marka işleri; İstanbul'dan uzaktan çalışıyoruz.",
+  "h1": "Kemalpaşa'da hem fabrikanın hem de kiraz bahçesinin dijital ihtiyacı",
+  "lead": "Kemalpaşa, organize sanayisiyle İzmir'in üretim merkezlerinden biri; kirazıyla da tanınır. İki farklı alıcıya iki farklı dijital yol çiziyoruz.",
+  "intro": [
+    "Kemalpaşa, İzmir'in doğusunda, Nif Dağı'nın eteklerinde uzanan bir ilçe. Kemalpaşa Organize Sanayi Bölgesi ve Ulucak, Ansızca çevresindeki sanayi tesisleri, ilçeyi İzmir'in önemli üretim alanlarından biri hâline getirdi. Gıda, ambalaj, makine, metal ve mobilya gibi sektörlerde faaliyet gösteren firmaların bir kısmı ihracat yapıyor.",
+    "Aynı ilçe, kirazıyla da tanınıyor; her yıl kiraz hasadı döneminde düzenlenen festival bunun en görünür işareti. Armutlu, Bağyurdu ve Kızılca köylerinde bahçe sahipleri, üretimlerini tüccara, ihracatçıya ya da doğrudan tüketiciye satıyor. İntegral Bilişim, Kemalpaşa'daki hem sanayi firmalarıyla hem de üreticilerle İstanbul'dan uzaktan çalışıyor; görüşmeler görüntülü ve telefonla yapılıyor."
+  ],
+  "economy": {
+    "heading": "Organize sanayi ve kiraz ihracatı",
+    "text": "Kemalpaşa OSB'deki firmalar genellikle şirketlere satış yapar ve alıcıları çoğu zaman yurt dışındadır. Bu firmalar için web sitesi, kalite belgelerini, üretim süreçlerini ve ürün yelpazesini gösteren bir güven aracıdır. Kiraz üretiminde ise yılın kısa bir döneminde yoğun bir ticaret yaşanır; hasat haftalarında alıcı bulmak, paketleme ve soğuk zincir planlaması belirleyicidir. Dijital çalışmanın zamanlaması da buna göre ayarlanmalıdır: sanayi firması için süreklilik, kiraz üreticisi için ise hasattan önceki haftalarda yoğun bir görünürlük."
+  },
+  "needs": [
+    {
+      "heading": "Belgeleri ve kapasiteyi gösteren kurumsal site",
+      "text": "Gıda ya da ambalaj üreten bir OSB firması için ISO, gıda güvenliği ve benzeri belgelerin sitede listelenmesi, alıcının ilk sorularını cevaplar. Üretim alanının ve makine parkurunun fotoğrafları da güveni artırır."
+    },
+    {
+      "heading": "Hasat öncesi alıcıya ulaşmak",
+      "text": "Kiraz bahçesi sahibi ya da paketleyici için hasat başlamadan önce alıcılarla iletişime geçmek önemlidir. Bahçenin, çeşitlerin ve paketleme olanaklarının anlatıldığı bir sayfa ve İngilizce kısa bir tanıtım dosyası bu görüşmeleri kolaylaştırır."
+    },
+    {
+      "heading": "Yerel ürünün markalaşması",
+      "text": "Kemalpaşa kirazını kendi adıyla kutulayan üretici için etiket, kutu tasarımı ve marka tescili, ürünü sıradan bir hal ürününden ayıran unsurlardır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Kemalpaşa OSB'deki üreticiler için belgeler, ürün grupları ve teklif formu içeren, Türkçe ve İngilizce kurumsal siteler kuruyoruz."
+    },
+    {
+      "slug": "kurumsal-kimlik",
+      "why": "Kendi markasıyla kiraz ya da işlenmiş gıda satan üreticiler için logo, kutu ve etiket tasarımını tutarlı bir kimlik altında topluyoruz."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "İhracat odaklı sanayi firmaları için hedef ülkelerde ürün adıyla yapılan aramalara yönelik arama reklamları planlıyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Kemalpaşa'da hem sanayi hem tarım aramalarında görünmek",
+    "text": "Kiraz sezonunda “Kemalpaşa kiraz satış”, “Kemalpaşa kiraz bahçesi” gibi aramalar artar; bu dönemden önce İşletme Profili'nizi güncelleyin, bahçe ve ürün fotoğraflarını ekleyin, sezonluk çalışma saatlerini girin. OSB'deki firmalar içinse profil, tır ve ziyaretçi yönlendirmesi açısından önemlidir; adresinizi OSB içindeki cadde ve parsel bilgisiyle eksiksiz girin. Sitenizde Ulucak, Ansızca ya da OSB adını iletişim sayfasında belirtmek, yakın çevreden gelen tedarikçi ve personel aramalarında da görünmenizi sağlar."
+  },
+  "neighborhoods": [
+    "Ulucak",
+    "Ansızca",
+    "Armutlu",
+    "Bağyurdu",
+    "Yukarıkızılca",
+    "Aşağıkızılca",
+    "Sinancılar"
+  ],
+  "faqs": [
+    {
+      "q": "Kiraz sezonu kısa; yıl boyu bir site tutmak mantıklı mı?",
+      "a": "Evet, çünkü alıcılarla ilişkiler sezon dışında kurulur. Yıl boyunca bahçe bakımını, çiçeklenme dönemini ve hasat hazırlığını paylaşmak, sezon geldiğinde sizi hatırlanır kılar."
+    },
+    {
+      "q": "OSB'deki fabrikamız için sitede fiyat göstermeli miyiz?",
+      "a": "Şirketlere satış yapan çoğu üretici fiyatı sitede göstermez; bunun yerine teklif formu ve hızlı dönüş sözü verir. Fiyat, sipariş miktarı ve teslim koşullarına göre değiştiği için bu yaklaşım daha gerçekçidir."
+    },
+    {
+      "q": "Kemalpaşa'ya gelip bahçede ya da fabrikada toplantı yapabilir misiniz?",
+      "a": "Hayır, İzmir'de ofisimiz yok ve yerinde ziyaret yapmıyoruz. Toplantıları görüntülü yapıyoruz; gerekirse fabrikanızı ya da bahçenizi telefon kamerasıyla canlı olarak gösterebilirsiniz."
+    }
+  ]
+}

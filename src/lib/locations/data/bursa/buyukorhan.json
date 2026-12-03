@@ -1,0 +1,70 @@
+{
+  "slug": "buyukorhan",
+  "name": "Büyükorhan",
+  "title": "Büyükorhan'da Üreticiye Web Sitesi ve Sosyal Medya",
+  "description": "Büyükorhan'da hayvancılık, ormancılık ve meyve üretimiyle geçinen aileler ile kooperatifler için sade web sitesi, logo ve sosyal medya; uzaktan, adım adım.",
+  "h1": "Dağ yöresinin ürününü ekrana taşımak: Büyükorhan için dijital başlangıç",
+  "lead": "Büyükorhan'da iş çoğu zaman bir ahırda, bir meyve bahçesinde ya da orman kenarındaki küçük bir tarlada döner. Biz bu emeğin internette de bulunabilmesi için yalın, bakımı kolay çözümler hazırlıyoruz.",
+  "intro": [
+    "Büyükorhan, Bursa'nın güneybatısında, ormanlarla çevrili, yüksek rakımlı bir dağ ilçesidir. Burada ekonomi büyük ölçüde büyükbaş ve küçükbaş hayvancılığa, orman ürünlerine ve son yıllarda desteklenen yaban mersini gibi yeni meyve denemelerine dayanır. Üreticinin çoğu aile işletmesidir; ürün ya tüccara verilir ya da şehirdeki akrabalar ve tanıdıklar üzerinden satılır.",
+    "Bu tabloda dijital iş, büyük bir kurumsal site kurmaktan çok, “beni bulan güvensin” ihtiyacına cevap vermektir. İstanbul Şişli'deki ofisimizden Büyükorhan'a gelmiyoruz; bütün süreci telefonla, WhatsApp yazışmalarıyla ve gerektiğinde görüntülü görüşmeyle yürütüyoruz. Fotoğrafları siz çekip gönderiyorsunuz, metni birlikte konuşarak yazıyoruz."
+  ],
+  "economy": {
+    "heading": "Ahırdan pazara: Büyükorhan'ın üretim yapısı",
+    "text": "İlçenin geniş orman örtüsü ve engebeli arazisi, ovadaki gibi büyük ölçekli tarımı sınırlar; bu yüzden hayvancılık, süt ve süt ürünleri, arıcılık ve ormancılık ön plana çıkar. Büyükşehir ve ilçe belediyesinin fidan, tohum ve yem bitkisi destekleri de yeni ürün denemelerini teşvik ediyor. Dijital açıdan bunun anlamı şu: alıcı, ürünü görmeden önce üreticiyi tanımak ister. Kim olduğunuzu, nerede ürettiğinizi ve nasıl ulaşılacağınızı gösteren tek bir sayfa bile, kulaktan kulağa satışın güvenini artırır."
+  },
+  "needs": [
+    {
+      "heading": "Köy ürününü şehirdeki alıcıya anlatmak",
+      "text": "Peynir, bal, tereyağı ya da meyve satan bir aile için en önemli şey, Bursa merkezindeki veya İstanbul'daki alıcının ürünün kaynağını görebilmesidir. Birkaç fotoğraf, kısa bir hikâye ve WhatsApp sipariş butonu bu işi görür."
+    },
+    {
+      "heading": "Kooperatif ve birlikler için ortak görünüm",
+      "text": "Üretici birlikleri ve kooperatifler, ortak bir logo ve basit bir tanıtım sitesiyle hem destek başvurularında hem de toptan alıcı görüşmelerinde daha derli toplu görünür."
+    },
+    {
+      "heading": "Düşük bütçe, kolay güncelleme",
+      "text": "Dağ yöresindeki işletmelerin ayrı bir bilgi işlem çalışanı yoktur. Bu yüzden kendi telefonunuzdan fiyat ve stok bilgisini değiştirebileceğiniz hazır altyapılar, sıfırdan yazılım yerine daha mantıklıdır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "hazir-web-site",
+      "why": "Büyükorhan'daki bir aile işletmesi için kısa sürede yayına alınan, ürün fotoğraflarını ve iletişim bilgilerini toplayan hazır bir site, ilk adım olarak yeterlidir."
+    },
+    {
+      "slug": "logo-calismasi",
+      "why": "Kavanoz etiketi, kasa üstü baskı ya da kooperatif tabelası için kullanılacak sade bir logo, ürünü pazar tezgâhında ve internette aynı kimlikle tanıtır."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Hasat, sağım ya da yayla mevsimini gösteren kısa paylaşımlar, şehirdeki müşterinin üreticiyi takip etmesini sağlar; içerik planını sizinle birlikte kuruyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Haritada ve aramada köyünüzün adıyla görünün",
+    "text": "Google İşletme Profili açarken hizmet bölgesi olarak yalnızca Büyükorhan'ı değil, ürün gönderdiğiniz Bursa merkez ilçelerini de ekleyin. Profil açıklamasında köy veya mahalle adınızı (ör. Orhan, Mazlumlar, Geynik) ve ürettiğiniz ürünü açıkça yazın; “Büyükorhan köy peyniri” gibi aramalar bu kelimelerle eşleşir. Gerçek müşterilerinizden kısa yorum istemek, küçük bir işletmenin güvenilirliğini en hızlı artıran adımdır."
+  },
+  "neighborhoods": [
+    "Orhan",
+    "Mazlumlar",
+    "Karalar",
+    "Geynik",
+    "Piribeyler",
+    "Çökene"
+  ],
+  "faqs": [
+    {
+      "q": "Köyde internet bağlantım zayıf; siteyi yine de yönetebilir miyim?",
+      "a": "Evet. Yönetim panelini cep telefonundan, az veriyle kullanılacak şekilde sade tutuyoruz. Fotoğrafları bağlantınızın iyi olduğu bir anda WhatsApp'tan göndermeniz de yeterli; yüklemeyi biz yapabiliriz."
+    },
+    {
+      "q": "Ürünlerimi internetten satmak için mutlaka e-ticaret sitesi mi gerekir?",
+      "a": "Gerekmez. Az çeşit ürün satan bir üretici için ürün sayfası ve WhatsApp sipariş bağlantısı çoğu zaman yeterlidir. Sipariş hacmi büyüdüğünde ödeme altyapılı bir mağazaya geçmek mümkündür."
+    },
+    {
+      "q": "Kooperatifimiz için logo ve broşürü birlikte hazırlatabilir miyiz?",
+      "a": "Hazırlatabilirsiniz. Önce logoyu netleştiriyoruz, ardından aynı renk ve yazı karakterleriyle fuar ya da destek başvurularında kullanılacak broşürü tasarlıyoruz. Toplantıları görüntülü yapıyoruz."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "mamak",
+  "name": "Mamak",
+  "title": "Mamak'ta Dönüşen Mahallelerin Esnafına Dijital Destek",
+  "description": "Kentsel dönüşümle taşınan dükkânlar, tadilat ustaları ve Abidinpaşa esnafı için adres güncellemesi, proje galerili site ve semt odaklı reklam.",
+  "h1": "Kentsel dönüşümle değişen Mamak'ta işletmenizi yeniden tanıtın",
+  "lead": "Mamak'ta pek çok mahalle yeniden yapılanıyor; eski dükkânlar taşınıyor, yeni çarşılar açılıyor. Adresiniz değiştiyse müşterinizin sizi yeni yerinizde bulması için dijital kayıtlarınızın da güncellenmesi gerekir.",
+  "intro": [
+    "Mamak, Ankara'nın doğusunda, gecekondu alanlarının yerini yeni konut projelerine bıraktığı bir ilçe. Bu dönüşüm esnaf için hem fırsat hem karmaşa demek: yeni sakinler yeni müşteri getirirken, yıllardır aynı köşede duran bir bakkal, terzi ya da berber yeni yerine taşınınca eski müşterilerini kaybetme riskiyle karşılaşabiliyor. Dijital tarafta ilk iş, harita ve internetteki eski adres kayıtlarını temizlemek.",
+    "İntegral Bilişim'in Ankara'da ofisi yok; Şişli'deki merkezimizden çalışıyoruz. Mamak'taki işletmelerle telefon, WhatsApp ve görüntülü görüşmeyle ilerliyoruz. Bütçesi sınırlı esnaf için işe yarar olanla başlıyoruz: doğru harita profili, sade bir tanıtım sayfası ve gerekirse yeni adresi duyuran basılı materyaller."
+  ],
+  "economy": {
+    "heading": "Esnaf yoğun, dönüşen bir ilçe",
+    "text": "Mamak'ın ekonomisi ağırlıklı olarak mahalle ticaretine, küçük imalat atölyelerine, inşaat ve tadilat hizmetlerine dayanır. Kentsel dönüşüm projeleri; yapı malzemesi satıcıları, tesisatçılar, mobilya ve beyaz eşya mağazaları, nakliyeciler ve emlak ofisleri için süreklilik gösteren bir talep yaratıyor. Abidinpaşa ve Tuzluçayır gibi köklü semtlerde cadde ticareti canlıyken, Başkentray hattının ucundaki Kayaş yönünde ulaşım kolaylığı yeni işletmeleri çekiyor. Müşteri çoğunlukla yakın çevreden geliyor ve fiyat-performans odaklı karar veriyor; bu da dijitalde şeffaf bilgiyi, hızlı iletişimi ve güven veren yorumları öne çıkarıyor."
+  },
+  "needs": [
+    {
+      "heading": "Taşınan işletmeler için adres güncellemesi",
+      "text": "Dönüşüm nedeniyle yer değiştiren bir işletmenin eski adresi haritada, rehber sitelerinde ve sosyal medya profillerinde kalabilir. Bu kayıtları tek tek bulup güncellemek, varsa mükerrer profilleri birleştirmek ve müşteriye taşınmayı duyurmak, kaybedilen trafiği geri kazanmanın ilk adımıdır."
+    },
+    {
+      "heading": "Tadilat ve yapı hizmetlerinde önce-sonra galerisi",
+      "text": "Dönüşüm sürecindeki ev sahipleri mutfak, banyo, boya ve iç dekorasyon işleri için ustayı çoğunlukla yapılmış işlerin fotoğraflarına bakarak seçer. Düzenli güncellenen bir proje galerisi ve hizmet bölgesi bilgisi, telefonla gelen teklif taleplerini artırır."
+    },
+    {
+      "heading": "Uygun fiyatlı ama derli toplu bir görünüm",
+      "text": "Mahalle müşterisi gösterişten çok netlik ister: fiyat aralığı, işçilik koşulları, çalışma saatleri ve ulaşılabilir bir telefon. Logo, tabela ve kartvizitte tutarlı bir görünüm, küçük bir işletmeyi de güvenilir gösterir."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Tadilat, dekorasyon ve yapı hizmeti veren firmalar için proje galerisi ve teklif formu olan, kolay güncellenen bir site."
+    },
+    {
+      "slug": "kurumsal-kimlik",
+      "why": "Yeni adrese taşınan bir işletmenin tabelası, kartviziti ve sosyal medya görselleri için baştan tutarlı bir kimlik; yeniden açılış, görünümü toparlamak için uygun bir fırsattır."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "“Mamak tadilat” ya da “Abidinpaşa tesisatçı” gibi acil ve yerel aramalarda reklamları yalnızca hizmet verdiğiniz semtlere göstererek bütçeyi dar tutabilirsiniz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Eski kayıtları temizleyin, semtleri doğru tanımlayın",
+    "text": "Mamak'ta adres değiştiren işletmelerin en sık yaşadığı sorun haritada iki ayrı profilin bulunmasıdır. Eski profili kapatıp yenisini açmak yerine taşınma bilgisini mevcut profilde güncelleyerek yorumlarınızı korumaya çalışın. Hizmet bölgesine Abidinpaşa, Tuzluçayır, Kayaş ve Kutludüğün gibi gerçekten gittiğiniz semtleri ekleyin; usta ve tadilat işlerinde adres göstermeden yalnızca hizmet bölgesi tanımlamak da mümkündür. Web sitenizde ve sosyal medya hesaplarınızda adres, telefon ve işletme adı birebir aynı yazılmalı; tutarsızlıklar arama motorunun güvenini azaltır."
+  },
+  "neighborhoods": [
+    "Abidinpaşa",
+    "Tuzluçayır",
+    "Kayaş",
+    "Kutludüğün",
+    "Ege"
+  ],
+  "faqs": [
+    {
+      "q": "Dükkânımız dönüşüm nedeniyle taşındı; eski Google yorumlarımızı kaybeder miyiz?",
+      "a": "Profilinizi silmeden adresi güncellerseniz yorumlar genellikle korunur. Google adres değişikliğinde yeniden doğrulama isteyebilir; bu adımı birlikte, ekran paylaşımlı bir görüşmeyle yürütebiliriz. Yanlışlıkla açılmış ikinci bir profil varsa birleştirme talebi oluşturulabilir."
+    },
+    {
+      "q": "Tadilat işimiz için web sitesi mi, Instagram sayfası mı daha etkili?",
+      "a": "İkisi farklı işler görür. Instagram yaptığınız işleri düzenli göstermek için güçlüdür; web sitesi ise aramalarda bulunmanızı ve teklif formuyla ciddi talepleri toplamanızı sağlar. Bütçe sınırlıysa önce Instagram ve harita profili, sonra sade bir site sırası izlenebilir."
+    },
+    {
+      "q": "Küçük bir esnafız; hangi hizmetle başlamamız mantıklı?",
+      "a": "Genellikle Google İşletme Profili düzenlemesi ve basit bir logo ya da kartvizitle başlamayı öneriyoruz. Bunlar düşük maliyetle görünürlük sağlar. İşiniz büyüdükçe web sitesi ve reklam adım adım eklenebilir; hepsini bir anda yapmanız gerekmez."
+    }
+  ]
+}

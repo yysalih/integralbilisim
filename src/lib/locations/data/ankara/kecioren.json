@@ -1,0 +1,72 @@
+{
+  "slug": "kecioren",
+  "name": "Keçiören",
+  "title": "Keçiören'de Mahalle Esnafına Harita Profili ve Web Sitesi",
+  "description": "Etlik, Kalaba ve Bağlum'daki fırın, kuaför, klinik ve dükkânlar için yorum yönetimi, sipariş kanalı ve hızlı açılan site. Uzaktan, sade süreç.",
+  "h1": "Keçiören'in kalabalık caddelerinde müşterinin sizi bulmasını kolaylaştırın",
+  "lead": "Keçiören, Ankara'nın en kalabalık yerleşim ilçelerinden biri; caddeleri fırın, kasap, eczane, giyim mağazası ve kafeyle dolu. Bu yoğunlukta fark yaratan, müşterinin telefonunda doğru bilgiye ilk bakışta ulaşmasıdır.",
+  "intro": [
+    "Keçiören'deki işletmelerin çoğu mahalleye hizmet veren aile işletmeleridir. Müşteri sadakati güçlüdür, ama yeni taşınanlar ve gençler ilk tercihlerini telefonla yapar. Etlik'te bir pastane, Kalaba'da bir optik ya da Bağlum'da bir oto servis için en değerli dijital varlık eksiksiz bir harita profili ve birkaç sayfalık, hızlı açılan bir sitedir.",
+    "İstanbul Şişli'deki ofisimizden çalışıyoruz; Keçiören'e gelip yerinde ziyaret yapmıyoruz. Bunun yerine kısa bir telefon görüşmesiyle işinizi dinliyor, fotoğraf ve bilgileri WhatsApp üzerinden topluyor, hazırlanan taslakları telefonunuzdan inceleyebileceğiniz bir bağlantıyla gönderiyoruz. Esnaf için en kıymetli şey zaman olduğundan süreci kısa tutuyoruz."
+  ],
+  "economy": {
+    "heading": "Yoğun yerleşim ve cadde ticareti",
+    "text": "Keçiören, kuzey Ankara'nın büyük yerleşim ilçelerinden biridir ve ekonomisi ağırlıklı olarak perakende, yeme-içme, kişisel bakım, sağlık ve eğitim hizmetlerine dayanır. Metro hattının açılmasıyla ilçe merkezinin Kızılay ve Ulus ile bağlantısı güçlendi; bu da cadde üzerindeki işletmelerin müşteri profilini genişletti. Etlik, Kalaba ve Subayevleri gibi semtlerde ana arterler boyunca dükkânlar yan yana sıralanır. Bu kadar yoğun bir ticaret ortamında müşteri, aynı hizmeti veren onlarca işletme arasından seçim yapar; yorum puanı, fotoğraflar ve çalışma saatleri bu seçimi doğrudan etkiler. Estergon Kalesi gibi ziyaret noktaları da çevredeki kafe ve restoranlara hafta sonu hareketi getirir."
+  },
+  "needs": [
+    {
+      "heading": "Yorum yönetimi ve mahalledeki itibar",
+      "text": "Mahalle işletmesinde tek bir olumsuz yorum, düzinelerce memnun müşterinin sessizliğinden daha çok göze çarpar. Yorumlara sakin, kısa ve çözüm odaklı yanıt vermek; memnun kalan müşteriye kasada küçük bir kartla yorum hatırlatmak bu dengeyi kurar."
+    },
+    {
+      "heading": "Paket servis ve kendi sipariş kanalınız",
+      "text": "Fırın, pastane, dönerci ve ev yemeği işletmeleri için WhatsApp sipariş hattı, güncel menü ve servis bölgesi bilgisi web sitesinde açıkça bulunmalı. Aracı platformların yanında kendi kanalınızın olması, düzenli müşterinizle doğrudan bağ kurmanızı sağlar."
+    },
+    {
+      "heading": "Sağlık ve kişisel bakımda randevu kolaylığı",
+      "text": "Diş klinikleri, fizyoterapi merkezleri, kuaför ve güzellik salonları için çevrimiçi randevu ya da en azından randevu talep formu, telefonun yoğun olduğu saatlerde kaçan müşteriyi azaltır. Sağlık alanında tanıtım kurallarına uygun, abartısız bir dil kullanmak da gerekir."
+    }
+  ],
+  "services": [
+    {
+      "slug": "hazir-web-site",
+      "why": "Menü, hizmet listesi, çalışma saatleri ve WhatsApp düğmesinden oluşan; mahalle işletmesine yetecek kadar sade ve mobilde hızlı açılan bir site."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Yeni ürünü, günün menüsünü ya da kampanyayı düzenli paylaşmak, Keçiören'deki müşterinizin sizi takipte tutmasını sağlar."
+    },
+    {
+      "slug": "kartvizit-tasarimi",
+      "why": "Kasada verilen, QR kodla Google yorum sayfanıza ya da WhatsApp hattınıza yönlendiren kartvizit ve küçük basılı materyaller."
+    }
+  ],
+  "localSeo": {
+    "heading": "Etlik, Kalaba, Bağlum: semt adını doğru kullanın",
+    "text": "Keçiören'de aramalar çoğunlukla semt adıyla yapılır: “Etlik eczane”, “Bağlum kuaför”, “Kalaba pastane” gibi. Google İşletme Profili'ndeki adresinizin mahalle adını doğru içerdiğini kontrol edin, harita iğnesini dükkânın girişine taşıyın. Ana kategoriyi en dar ve doğru biçimde seçin, ek kategorilerle diğer hizmetlerinizi belirtin. Fotoğraflarda tabelanızın ve cephenizin net görünmesi, müşterinin kalabalık caddede sizi tanımasını kolaylaştırır. Web sitenizde bulunduğunuz caddeyi ve yakındaki metro istasyonunu yazmak, konuma dayalı aramalarda eşleşmeye katkı verir."
+  },
+  "neighborhoods": [
+    "Etlik",
+    "Kalaba",
+    "Subayevleri",
+    "Bağlum",
+    "Ovacık",
+    "Aktepe",
+    "Esertepe",
+    "Ayvalı"
+  ],
+  "faqs": [
+    {
+      "q": "Keçiören'de onlarca kuaför var; haritada nasıl öne çıkarız?",
+      "a": "Haritadaki sıralamayı uzaklık, profilin eksiksizliği ve işletmenin bilinirliği belirler. Uzaklığı değiştiremezsiniz ama profili eksiksiz tutabilir, düzenli fotoğraf ekleyebilir, yorumlara yanıt verebilir ve hizmetlerinizi açıklamalarıyla listeleyebilirsiniz. Sıralama sözü veren hiçbir hizmete güvenmeyin."
+    },
+    {
+      "q": "Sipariş almak için ayrı bir uygulama mı gerekir?",
+      "a": "Çoğu mahalle işletmesi için gerekmez. Menünün bulunduğu mobil uyumlu bir sayfa ve WhatsApp sipariş düğmesi yeterlidir. Sipariş hacmi büyüdükçe çevrimiçi ödeme alan bir sipariş sistemi ya da mobil uygulama ayrıca değerlendirilebilir."
+    },
+    {
+      "q": "Hiç yerinize gelmeden fotoğraf çekimini nasıl yapacağız?",
+      "a": "Günümüz telefonlarıyla doğru ışıkta çekilmiş fotoğraflar çoğu ihtiyacı karşılar. Size dükkân içi, cephe ve ürün için kısa bir çekim rehberi gönderiyoruz; gelen fotoğrafları seçip düzenliyoruz. Profesyonel çekim isterseniz bunu Ankara'daki bir fotoğrafçıyla sizin ayarlamanız gerekir."
+    }
+  ]
+}

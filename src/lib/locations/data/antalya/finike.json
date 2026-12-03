@@ -1,0 +1,70 @@
+{
+  "slug": "finike",
+  "name": "Finike",
+  "title": "Finike Portakalı ve Marina İşletmelerine Web Sitesi",
+  "description": "Finike'deki portakal ve narenciye üreticileri, sera işletmeleri, marina ve yat hizmetleri ile Limyra çevresindeki işletmeler için web sitesi ve e-ticaret.",
+  "h1": "Portakalıyla tanınan Finike'de üreticiden doğrudan alıcıya",
+  "lead": "Finike adı birçok kişi için önce portakalı çağrıştırıyor. Bu tanınırlık, ürününü doğrudan satmak isteyen üretici için internette güçlü bir başlangıç noktası.",
+  "intro": [
+    "Finike portakalını arayan bir tüketici, ürünün gerçekten Finike'den geldiğinden emin olmak istiyor. Bahçenin fotoğrafları, hasat zamanı, kasa seçenekleri ve kargo bilgisini açıkça veren bir üretici sitesi bu güveni sağlar. Narenciyenin yanında Turunçova ve Sahilkent çevresindeki sera üretimi, ilçe merkezindeki marina ve tarihî Limyra ile Arykanda da Finike'nin ekonomik dokusunun parçaları.",
+    "Finike'deki işletmelerle uzaktan çalışıyoruz; Şişli'deki ofisimizden görüntülü toplantı, telefon ve WhatsApp üzerinden ilerliyoruz. Ürün fotoğraflarını ve bahçe görüntülerini telefonla göndermeniz başlangıç için çoğu zaman yeterli oluyor."
+  ],
+  "economy": {
+    "heading": "Narenciye bahçeleri, seralar ve yatçılık",
+    "text": "Finike'nin ovasında portakal başta olmak üzere narenciye bahçeleri ve seralar yan yana. Hasat dönemlerinde ürün hem toptancılar hem de doğrudan satış yoluyla alıcıya ulaşıyor. İlçe merkezindeki marina, Akdeniz'i dolaşan yatçılar için bir duraklama noktası; bu da teknik servis, kumanya, restoran ve konaklama işletmelerine iş yaratıyor. Limyra ve Arykanda antik kentleri ise kültür turizmine ilgi duyanların rotasında. Dijitalde bu çeşitlilik, her işletmenin kendi alıcısını hedefleyen ayrı bir dil kurmasını gerektiriyor."
+  },
+  "needs": [
+    {
+      "heading": "Portakal ve narenciye için online sipariş",
+      "text": "Kasa ağırlıkları, hasat takvimi, kargo bölgeleri ve teslim süresi beklentisi net yazılmış bir sipariş sayfası. Bahçeden kısa videolar ve üreticinin kendini tanıtması, alıcıyla kişisel bağ kurar."
+    },
+    {
+      "heading": "Marina çevresindeki hizmetler için İngilizce site",
+      "text": "Yat bakım, tamir, yelken ve kumanya hizmeti veren işletmeler için İngilizce, iletişimi kolay ve hizmetleri madde madde anlatan bir site; yatçılar limana yaklaşırken bu bilgileri arıyor."
+    },
+    {
+      "heading": "Seracı ve bayi için güvenilir tanıtım",
+      "text": "Turunçova ve Hasyurt çevresindeki sera üreticileri ve tarım bayileri için ürün yelpazesini, hizmet bölgesini ve iletişim bilgisini veren sade bir kurumsal sayfa."
+    }
+  ],
+  "services": [
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Portakal ve mevsim ürünlerini sezon boyunca doğrudan tüketiciye satmak isteyen üreticiler için ödeme ve kargo altyapılı mağaza."
+    },
+    {
+      "slug": "marka-tescil",
+      "why": "Kendi kasasıyla, kendi adıyla satış yapan bir üretici için marka tescili, ürününün taklit edilmesine karşı ilk koruma adımı."
+    },
+    {
+      "slug": "facebook-reklamciligi",
+      "why": "Hasat döneminde büyükşehirlerdeki ailelere yönelik, kısa süreli ve hedefli reklamlar doğrudan satışa hız kazandırır."
+    }
+  ],
+  "localSeo": {
+    "heading": "“Finike portakalı” aramasında üretici olarak öne çıkın",
+    "text": "Ürün sayfalarında bahçenizin bulunduğu mahalleyi (Turunçova, Hasyurt, Sahilkent gibi) ve hasat zamanını açıkça yazmak, aramada sizi aracı satıcılardan ayırır. Google İşletme Profili'nde “narenciye üreticisi” gibi uygun kategoriyi seçip bahçe fotoğrafları eklemek de güveni artırır. Marina çevresindeki işletmeler ise İngilizce açıklama, VHF ya da telefonla iletişim bilgisi ve marinaya uzaklığı profilinde belirtmeli."
+  },
+  "neighborhoods": [
+    "Turunçova",
+    "Hasyurt",
+    "Sahilkent",
+    "Arif",
+    "İskele",
+    "Yeni"
+  ],
+  "faqs": [
+    {
+      "q": "Portakalı sadece sezon boyunca satıyoruz, yıl boyu site tutmak mantıklı mı?",
+      "a": "Evet. Sezon dışında siteyi bir sonraki hasada kayıt formuyla sürdürürseniz, hasat başladığında bekleyen bir müşteri listeniz olur. Barındırma maliyeti de küçük bir kalemdir."
+    },
+    {
+      "q": "Kargoda zarar gören ürünler için sitede ne yazmalıyız?",
+      "a": "Hasar durumunda ne yapılacağını açık ve kısa bir iade-değişim maddesiyle belirtmek gerekir. Bu madde hem müşteriye güven verir hem de mesafeli satış kurallarına uyum için gereklidir."
+    },
+    {
+      "q": "Marina müşterilerine ulaşmak için hangi kanal etkili?",
+      "a": "Yatçılar genellikle Google Haritalar ve yatçılık topluluklarındaki önerilerle hareket ediyor. İngilizce bir harita profili, güncel iletişim bilgisi ve düzgün bir hizmet sayfası temel adımlar."
+    }
+  ]
+}

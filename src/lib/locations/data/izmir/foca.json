@@ -1,0 +1,69 @@
+{
+  "slug": "foca",
+  "name": "Foça",
+  "title": "Foça'da Pansiyon, Balıkçı ve Tekne Turlarına Web Sitesi",
+  "description": "Foça'daki pansiyonlar, balık restoranları ve tekne turları için sade, fotoğraf ağırlıklı site, WhatsApp rezervasyonu ve düzenli sosyal medya.",
+  "h1": "Foça'nın sakin turizmine uygun bir dijital yüz",
+  "lead": "Foça'nın pansiyonları, balık restoranları ve tekne turu işletmeleri için abartısız, doğayı ve yöreyi öne çıkaran bir site ve sosyal medya düzeni kuruyoruz.",
+  "intro": [
+    "Foça, kalabalık tatil beldelerinden farklı bir kimliğe sahiptir. Akdeniz foklarının yaşadığı Siren Kayalıkları, Phokaia antik kentinin izleri ve taş evleriyle bilinen Kozbeyli, ilçeyi sakin ve doğa odaklı bir tatil arayanlar için çekici kılar. Bu ziyaretçi, gürültülü kampanyalardan çok samimi anlatıma ve gerçek fotoğraflara güvenir.",
+    "Foça'da bir şubemiz yok. Esentepe'deki ofisimizden, görüntülü görüşme, telefon ve WhatsApp aracılığıyla çalışıyoruz. Size uyan saatte kısa bir görüşmeyle işletmenizi tanır, ardından içerik ve onayları yazışarak ilerletiriz."
+  ],
+  "economy": {
+    "heading": "Balık, tekne ve koruma alanı",
+    "text": "Foça'da ekonomi turizm ve balıkçılık üzerine kuruludur. Limandaki balıkçı tekneleri, kıyıdaki restoranlar ve yazın düzenlenen tekne turları ilçenin gündelik hayatını belirler. Kıyıların önemli bir bölümü özel çevre koruma bölgesi kapsamında olduğundan yapılaşma sınırlıdır; bu da işletmelerin küçük ölçekli kalmasına yol açar. Küçük işletme için dijitalde başarı, büyük reklam bütçesinden çok tutarlı bir anlatım, iyi yönetilen yorumlar ve doğru haritalamayla gelir."
+  },
+  "needs": [
+    {
+      "heading": "Tekne turunun güzergâhını ve saatini netleştirmek",
+      "text": "Tekne turu satan işletmelerde misafir kalkış saatini, durulan koyları ve öğle yemeğinin dahil olup olmadığını bilmek ister. Bu bilgileri fotoğraflarla birlikte net bir sayfada sunmak ve rezervasyonu WhatsApp'a bağlamak, iskelede yapılan pazarlığı azaltır."
+    },
+    {
+      "heading": "Balık restoranında günün tezgâhı",
+      "text": "Balık restoranlarında menü güne göre değişir. Sabit bir liste yerine günlük tezgâhı Instagram hikâyesinde paylaşmak ve sitede genel menü yapısını göstermek, misafirin beklentisini doğru kurar."
+    },
+    {
+      "heading": "Taş evde konaklamanın farkını anlatmak",
+      "text": "Kozbeyli'de taş ev konaklaması ya da köy kahvaltısı sunan işletmeler, deniz kıyısındaki rakiplerinden farklı bir hikâye anlatır. Bu farkı yansıtan fotoğraflar ve sade metinler, sakinlik arayan misafiri doğrudan size yönlendirir."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Foça'nın sade karakterine uygun, hızlı açılan ve fotoğraf ağırlıklı bir site, misafirin ilk izlenimini telefon ekranında oluşturur."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Günün balığı, tekne turunun kalkışı ya da Siren Kayalıkları'nda gün batımı gibi anlık paylaşımlar işletmeyi yaşayan bir yer gibi gösterir."
+    },
+    {
+      "slug": "logo-calismasi",
+      "why": "Teknenin bordasından restoranın tabelasına kadar her yerde kullanılabilecek sade bir logo, küçük işletmenin akılda kalmasını sağlar."
+    }
+  ],
+  "localSeo": {
+    "heading": "Eski Foça mı, Yeni Foça mı?",
+    "text": "İlçede iki ayrı yerleşim olduğunu misafirler her zaman bilmez; Yeni Foça ile merkez arasında karışıklık yaşanabilir. Google İşletme Profili'nde adresinizi ve konum iğnesini tam olarak işaretleyin, açıklamada hangi Foça'da olduğunuzu açıkça yazın. Bağarası, Ilıpınar ya da Kozbeyli gibi yerleşimlerdeyseniz bu adı da kullanın. Tekne turları için iskele konumunu ayrı bir fotoğrafla göstermek, misafirin kalkış noktasını kolay bulmasını sağlar."
+  },
+  "neighborhoods": [
+    "Yeni Foça",
+    "Kozbeyli",
+    "Bağarası",
+    "Ilıpınar",
+    "Gerenköy"
+  ],
+  "faqs": [
+    {
+      "q": "Tekne turu rezervasyonlarını online ödemeyle mi almalıyız?",
+      "a": "Ön ödeme, son anda gelmeyen misafir sorununu azaltır; ancak hava koşulu nedeniyle iptal edilen turlarda iade sürecini de netleştirmeniz gerekir. Başlangıçta WhatsApp üzerinden rezervasyon ve kaporayla ilerleyip, talep arttıkça ödeme sistemi eklemenizi öneririz."
+    },
+    {
+      "q": "Foça'nın koruma alanı olması reklamlarda bir kısıt yaratır mı?",
+      "a": "Reklam platformları açısından bir kısıt yoktur. Yine de fokların görülebileceği gibi ifadeleri kesin bir vaat olarak değil, bir ihtimal olarak anlatmak hem dürüst hem de şikâyetleri önleyen bir yaklaşımdır."
+    },
+    {
+      "q": "Kışın da açık olan bir restoranız; yıl boyu sosyal medya gerekli mi?",
+      "a": "Evet, özellikle İzmir'den hafta sonu gelen misafirler için. Kış aylarında hafta sonuna odaklanan paylaşımlar ve konum hedefli kısa reklamlar, sezon dışı günleri de canlandırır."
+    }
+  ]
+}

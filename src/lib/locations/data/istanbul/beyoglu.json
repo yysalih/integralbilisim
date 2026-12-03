@@ -1,0 +1,72 @@
+{
+  "slug": "beyoglu",
+  "name": "Beyoğlu",
+  "title": "Beyoğlu'nda Otel, Restoran ve Galerilere Web Tasarım",
+  "description": "İstiklal, Galata, Karaköy ve Cihangir'deki oteller, restoranlar, galeriler ve mekânlar için çok dilli web sitesi, sosyal medya ve grafik tasarım.",
+  "h1": "Beyoğlu'nun ziyaretçisine birden fazla dilde seslenin",
+  "lead": "İstiklal'de yürüyen bir turist, Galata'da konser arayan bir öğrenci, Karaköy'de toplantı sonrası yemek yeri arayan bir çalışan: Beyoğlu'nda müşteri her an başka bir dilde ve başka bir niyetle arama yapıyor.",
+  "intro": [
+    "Beyoğlu, İstanbul'un turizm, kültür ve eğlence hayatının merkezlerinden biri. İstiklal Caddesi, Taksim, Galata Kulesi çevresi, Karaköy ve Cihangir; oteller, pansiyonlar, restoranlar, barlar, kafeler, sanat galerileri, sinemalar ve tiyatrolarla dolu. Atatürk Kültür Merkezi ve Galataport gibi yapılar da ilçeye sürekli yeni ziyaretçi getiriyor.",
+    "Bu kalabalıkta öne çıkmak için iyi bir mekân yeterli olmuyor; mekânın internette nasıl göründüğü de kararı belirliyor. Şişli Esentepe'deki ofisimizden 2007'den beri çalışıyoruz ve Beyoğlu'ndaki işletmelerle hem uzaktan hem de istenirse ofisimizde yüz yüze görüşüyoruz."
+  ],
+  "economy": {
+    "heading": "Turizm, kültür ve hırdavat bir arada",
+    "text": "Beyoğlu'nun ekonomisi büyük ölçüde konaklama, yeme-içme, eğlence ve kültür etkinliklerine dayanır. Butik oteller ve pansiyonlar yabancı ziyaretçiye, kafe ve barlar hem turiste hem şehirliye hizmet verir. Galeriler, tasarım dükkânları ve müzik mekânları kültür odaklı bir kitleye seslenir. Karaköy'deki Perşembe Pazarı ise hırdavat ve nalburiye ticaretiyle bambaşka bir kimlik taşır. Bu çeşitlilik nedeniyle Beyoğlu'nda tek bir dijital reçete yoktur; bir otel için rezervasyon akışı, bir galeri için etkinlik takvimi, bir hırdavatçı için doğru ürün listesi öne çıkar."
+  },
+  "needs": [
+    {
+      "heading": "Çok dilli ve hızlı açılan sayfalar",
+      "text": "Yabancı ziyaretçi sitenize çoğu zaman mobil veriyle, yolda bakarken ulaşır. İngilizce başta olmak üzere hedef kitlenizin dillerinde hazırlanmış, ağır görseller nedeniyle yavaşlamayan sayfalar sitenin terk edilmesini önler."
+    },
+    {
+      "heading": "Etkinlik ve program duyuruları",
+      "text": "Konser, sergi, söyleşi ya da tadım gecesi düzenleyen mekânlar için güncel bir etkinlik takvimi, afiş tasarımı ve sosyal medya duyurusu birlikte planlanmalıdır. Program sitede güncel değilse ziyaretçi başka mekâna yönelir."
+    },
+    {
+      "heading": "Rezervasyon platformlarına bağımlılığı azaltmak",
+      "text": "Oteller ve restoranlar rezervasyon platformlarından müşteri alır, ancak her rezervasyonda komisyon öder. Kendi sitesinde doğrudan rezervasyon veya talep formu bulunan bir işletme, tekrar gelen misafiri doğrudan ağırlama şansını artırır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Beyoğlu'ndaki bir otel ya da restoran için çok dilli, mobilde hızlı açılan, rezervasyon veya talep formu içeren bir site hazırlarız."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Galata, Karaköy veya Cihangir'deki mekânlar için menü, etkinlik ve atmosfer paylaşımlarını düzenli bir takvime bağlarız; turizm sezonunda İngilizce içerik de ekleriz."
+    },
+    {
+      "slug": "grafik-tasarim",
+      "why": "Menü, etkinlik afişi, sergi davetiyesi ve masa kartı gibi basılı ve dijital görselleri mekânınızın üslubuna uygun biçimde tasarlarız."
+    }
+  ],
+  "localSeo": {
+    "heading": "Turist haritası: yorumlar, fotoğraflar ve farklı diller",
+    "text": "Beyoğlu'nda arama yapan turistler Google Haritalar'da yorumlara ve fotoğraflara çok önem verir. Profilinizi İngilizce açıklama ve menü bilgisiyle zenginleştirin; yabancı dilde gelen yorumlara aynı dilde yanıt verin. Kategori seçiminde otel, meyhane ya da sanat galerisi gibi ne olduğunuzu tam anlatan birincil kategoriyi seçin. Adres tarifinde Galata Kulesi, Tünel ya da Taksim Meydanı gibi herkesin bildiği noktaları kullanmak, sokak adı bilmeyen ziyaretçinin işini kolaylaştırır."
+  },
+  "neighborhoods": [
+    "Cihangir",
+    "Galata",
+    "Karaköy",
+    "Tophane",
+    "Şişhane",
+    "Asmalımescit",
+    "Kasımpaşa",
+    "Tarlabaşı"
+  ],
+  "faqs": [
+    {
+      "q": "Sitemiz hangi dillerde olmalı?",
+      "a": "Misafirlerinizin nereden geldiğine bakarak karar vermek en doğrusudur. Rezervasyon kayıtlarınız veya yorumlarınız size hangi ülkelerden ziyaretçi aldığınızı gösterir. Çoğu işletme Türkçe ve İngilizceyle başlar, talebe göre yeni diller ekler."
+    },
+    {
+      "q": "Rezervasyon platformlarında zaten varız; ayrıca siteye gerek var mı?",
+      "a": "Platformlar görünürlük sağlar ama müşteri ilişkisi platformda kalır. Kendi siteniz, sizi adınızla arayan misafire doğrudan ulaşabileceği bir adres sunar ve markanızı platformun kalıbından bağımsız anlatmanıza izin verir."
+    },
+    {
+      "q": "Cihangir'de kafemiz var; turist azaldığında sosyal medyada ne paylaşmalıyız?",
+      "a": "Turist yoğunluğu azaldığında mahalle müdavimlerine ve şehirdeki çalışanlara dönük içerik öne çıkar: haftanın menüsü, kahve çeşitleri, sakin bir çalışma ortamı, küçük etkinlikler. Bu dönemde yerel kitleyle kurduğunuz bağ, yoğun sezonda da işe yarar."
+    }
+  ]
+}

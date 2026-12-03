@@ -1,0 +1,68 @@
+{
+  "slug": "akseki",
+  "name": "Akseki",
+  "title": "Akseki'de Yayla, Köy Ürünleri ve Konaklamaya Web",
+  "description": "Akseki'deki taş ev konaklamaları, yayla turizmi, yöresel ürün satıcıları ve Konya yolu üzerindeki işletmeler için sade web sitesi ve sosyal medya desteği.",
+  "h1": "Toroslar'daki Akseki'de küçük işletmeler internette nasıl bulunur?",
+  "lead": "Akseki, Manavgat'tan Konya'ya uzanan yol üzerinde, Toros Dağları'nın yüksek kesiminde bir ilçe. Sahilin yoğunluğundan uzak, serin yaylaları ve taş evleriyle farklı bir ziyaretçi çekiyor.",
+  "intro": [
+    "Akseki'de işletmelerin çoğu küçük ve aile işletmesi: yol üstündeki lokantalar, yöresel ürün satan dükkânlar, taş evleri konuk evine dönüştüren aileler. Bu işletmelerin büyük bütçeli kampanyalara değil, doğru yerde ve doğru zamanda görünmeye ihtiyacı var. Yazın serinlik arayan Antalyalılar ile Konya yönünden gelen yolcular, karar verirken telefonlarından harita ve yorumlara bakıyor.",
+    "Akseki'deki işletmelerle İstanbul'dan çalışıyoruz; yerel bir ekibimiz yok. Süreci telefon ve WhatsApp üzerinden, sizin uygun olduğunuz saatlerde ilerletiyor, teknik ayrıntıları sizin yerinize üstleniyoruz."
+  ],
+  "economy": {
+    "heading": "Yol üstü ticaret, yayla turizmi ve küçük tarım",
+    "text": "Akseki'nin ekonomisi tarım, hayvancılık ve küçük ölçekli ticaret üzerine kurulu. Manavgat–Konya karayolunun ilçeden geçmesi, yol üstündeki lokanta ve dinlenme tesislerine düzenli bir müşteri akışı sağlıyor. Cevizli ve Güzelsu gibi yüksek yerleşimler, yaz aylarında yaylacıların ve doğa yürüyüşü yapanların ilgisini çekiyor. Tarihî taş evler ve köy dokusu, özellikle kalabalık tatil yerlerinden kaçmak isteyenler için ilçeyi ayrı bir seçenek hâline getiriyor."
+  },
+  "needs": [
+    {
+      "heading": "Yol üstü lokantalar için harita görünürlüğü",
+      "text": "Yolcunun “yakınımdaki lokanta” aramasında görünmek için güncel çalışma saatleri, menü fotoğrafları ve yorumlara yanıt veren bir İşletme Profili, çoğu zaman bir web sitesinden daha acil."
+    },
+    {
+      "heading": "Taş ev konaklaması için doğrudan rezervasyon",
+      "text": "Konuk evleri için evin fotoğrafları, oda düzeni, kahvaltı ve ulaşım tarifini veren tek sayfalık bir site; rezervasyon talebini WhatsApp'a yönlendiren basit bir düğme."
+    },
+    {
+      "heading": "Yöresel ürünleri kentliye ulaştırmak",
+      "text": "Bal, ceviz, pekmez gibi ürünler için sosyal medya hesabı ve küçük bir sipariş sayfası; Akseki'de yaşayan ya da Akseki'yi seven kişilerin çevresine ulaşmanın pratik yolu."
+    }
+  ],
+  "services": [
+    {
+      "slug": "hazir-web-site",
+      "why": "Küçük konuk evleri ve yöresel ürün satıcıları için kısa sürede yayına giren, düşük maliyetli ve kolay güncellenen site."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Yayla manzaraları, taş evler ve mevsim ürünleri Akseki'nin doğal içeriği; düzenli paylaşım, ziyaretçiyi yaz sezonundan önce düşünmeye başlatır."
+    },
+    {
+      "slug": "kartvizit-tasarimi",
+      "why": "Konuk evinden ayrılan misafire verilen, QR kodla sitenize ve yorum sayfanıza giden bir kart, tavsiye zincirini dijitale bağlar."
+    }
+  ],
+  "localSeo": {
+    "heading": "Haritada doğru noktada, güncel saatlerle",
+    "text": "Kırsal bölgelerde haritadaki konum hataları sık görülür; işletmenizin pinini kendiniz kontrol edin ve yol tarifini açıklamaya ekleyin. Konaklama ve lokanta işletmeleri Akseki ile birlikte bulundukları mahallenin adını (Cevizli, Güzelsu gibi) ve yakındaki yaylaları açıklamalarında kullanmalı. Kış aylarında kapanıyorsanız bunu profilde belirtmek, yolcunun boşuna gelmesini ve olumsuz yorumu önler."
+  },
+  "neighborhoods": [
+    "Cevizli",
+    "Güzelsu",
+    "Bademli",
+    "Güçlüköy"
+  ],
+  "faqs": [
+    {
+      "q": "Mevsimlik açık olan konuk evimiz için site masrafına değer mi?",
+      "a": "Basit bir tanıtım sayfası ve alan adının yıllık maliyeti düşüktür. Sezon başında doğrudan gelen birkaç rezervasyon bile bu masrafı karşılayabilir; büyük bir site yerine sade bir çözümle başlamayı öneririz."
+    },
+    {
+      "q": "İnternet bağlantımız zayıf, siteyi nasıl yöneteceğiz?",
+      "a": "Güncellemeleri telefondan, düşük bağlantıyla da gönderebileceğiniz WhatsApp mesajlarıyla almaya hazırız. Sitenin teknik yönetimi bizde kalır, siz yalnızca değişikliği bildirirsiniz."
+    },
+    {
+      "q": "Yöresel ürünlerimizi satmak için büyük bir e-ticaret sitesi gerekir mi?",
+      "a": "Başlangıçta gerekmez. Birkaç ürün için sipariş formu ya da WhatsApp siparişi yeterli. Talep arttığında ödeme altyapılı bir mağazaya geçmek her zaman mümkün."
+    }
+  ]
+}

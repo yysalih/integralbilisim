@@ -1,0 +1,69 @@
+{
+  "slug": "serik",
+  "name": "Serik",
+  "title": "Serik ve Belek: Golf, Otel ve Tur İşletmelerine Web",
+  "description": "Belek'teki golf misafirine hizmet veren firmalar, Kadriye'deki işletmeler ve Aspendos çevresi için kurumsal web sitesi, kimlik ve reklam.",
+  "h1": "Belek'in golf sahalarından Aspendos'a, Serik'te dijital görünürlük",
+  "lead": "Serik denince çoğu kişinin aklına önce Belek geliyor: golf sahaları, üst segment oteller ve kongre turizmi. Bu kitleye hitap eden her işletmenin dijital yüzü de aynı özeni göstermeli.",
+  "intro": [
+    "Belek, golf turizmiyle uluslararası bir tanınırlık kazandı. Golf için gelen misafir, tatili boyunca transfer, ekipman, ders, restoran ve özel tur gibi hizmetleri genellikle önceden araştırıyor ve kalite beklentisi yüksek. Bu misafire hizmet veren yerel bir firmanın sitesi dağınık ya da eski görünüyorsa, telefonu açılmadan elenebiliyor.",
+    "Serik'teki işletmelerle uzaktan, İstanbul'daki ofisimizden çalışıyoruz. Görüntülü bir tanışma toplantısında hedef misafir profilinizi ve rakiplerinizi konuşuyor, ardından marka dilinizi, sitenizi ve reklam planınızı aşama aşama sizin onayınızla hayata geçiriyoruz."
+  ],
+  "economy": {
+    "heading": "Golf turizmi, büyük oteller ve tarihî miras",
+    "text": "Belek ve Kadriye, golf sahaları ve büyük konaklama tesisleriyle Serik'in turizm gelirinin merkezinde. Boğazkent tarafı daha sakin konaklama seçenekleri sunarken, Aspendos Antik Tiyatrosu düzenlenen etkinlikler ve günübirlik turlarla kültür ziyaretçisini çekiyor. İlçe merkezi ve Gebiz çevresinde ise tarım, hayvancılık ve otellere tedarik sağlayan küçük işletmeler önemli yer tutuyor. Üst segment misafire hizmet veren firmalar için marka algısı, en az fiyat kadar belirleyici."
+  },
+  "needs": [
+    {
+      "heading": "Üst segmente uygun kurumsal kimlik",
+      "text": "Golf misafirine transfer, VIP tur ya da etkinlik hizmeti veren firmaların logodan araç giydirmesine, kartvizitten web sitesine kadar tutarlı ve sade bir görsel kimliğe ihtiyacı var."
+    },
+    {
+      "heading": "Etkinlik ve kongre organizasyonu sayfaları",
+      "text": "Belek'teki otellerde düzenlenen kongre, düğün ve kurumsal etkinliklere hizmet veren organizasyon firmaları için referans yerine yapılabilecek işleri gösteren, ayrıntılı hizmet sayfaları."
+    },
+    {
+      "heading": "Tarihî çevreye yakın işletmeler için tanıtım",
+      "text": "Aspendos yakınındaki restoranlar ve hediyelik işletmeleri, tur rotalarında görünmek için harita profillerini ve basit, çok dilli tanıtım sayfalarını güncel tutmalı."
+    }
+  ],
+  "services": [
+    {
+      "slug": "kurumsal-kimlik",
+      "why": "Belek'te hizmet sunan firmalar, üst segment otellerle aynı vitrinde durur; tutarlı bir kimlik bu vitrine uyum sağlar."
+    },
+    {
+      "slug": "web-tasarim",
+      "why": "Golf ve etkinlik misafirine yönelik İngilizce ve Almanca başta olmak üzere çok dilli, sade ve hızlı kurumsal site."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "“Belek golf transfer” gibi niş aramalarda küçük bütçeyle bile anlamlı görünürlük elde etmek mümkün; geniş ve pahalı turizm kelimelerinden kaçınmak gerekir."
+    }
+  ],
+  "localSeo": {
+    "heading": "“Serik” değil “Belek” diye arayan misafire görünün",
+    "text": "Uluslararası misafir neredeyse her zaman Belek adını kullanıyor. Belek'te hizmet veren işletmeler sayfa başlıklarında, İşletme Profili'nde ve görsel açıklamalarında Belek ve Kadriye'yi öne çıkarmalı. Hizmet bölgesine yakın golf sahalarını ve otel bölgesini yazmak, misafirin “bana ulaşabilir mi” sorusunu baştan yanıtlar. Serik merkezdeki esnaf ise ilçe adını ve Gebiz, Boğazkent gibi mahalleleri kullanarak yerel aramalara odaklanmalı."
+  },
+  "neighborhoods": [
+    "Belek",
+    "Kadriye",
+    "Boğazkent",
+    "Gebiz",
+    "Belkıs"
+  ],
+  "faqs": [
+    {
+      "q": "Belek'teki otellere hizmet veren bir firmayız; sitemizde referans otel adlarını kullanabilir miyiz?",
+      "a": "Yalnızca o otellerin yazılı izni varsa. İzin yoksa otel adı yerine yaptığınız işin türünü, kapasitenizi ve süreçlerinizi anlatmak hem güvenli hem de yeterince ikna edicidir."
+    },
+    {
+      "q": "Golf misafirine yönelik reklamı hangi ülkelerde göstermeliyiz?",
+      "a": "Bunu kendi müşteri verilerinize göre belirleriz. Golf misafirinin seyahat planlaması genellikle erkenden yapıldığı için reklam takvimini sezondan aylar önce başlatmak gerekebilir."
+    },
+    {
+      "q": "Logo ve kurumsal kimliği web sitesinden önce mi yapmalıyız?",
+      "a": "Mümkünse evet. Renkler, yazı karakterleri ve logo belli olduğunda site tasarımı daha hızlı ve tutarlı ilerler; araç giydirme ve basılı işler de aynı temelden çıkar."
+    }
+  ]
+}

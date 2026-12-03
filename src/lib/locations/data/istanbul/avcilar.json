@@ -1,0 +1,70 @@
+{
+  "slug": "avcilar",
+  "name": "Avcılar",
+  "title": "Avcılar'da Web Sitesi, Sosyal Medya ve Reklam",
+  "description": "Üniversite öğrencileri, Ambarlı Limanı'na bağlı firmalar ve E-5 çevresi esnafı için Avcılar'da web sitesi, hazır site ve sosyal medya yönetimi.",
+  "h1": "Öğrenci kalabalığından liman lojistiğine Avcılar işletmeleri için dijital destek",
+  "lead": "Avcılar'da bir kafenin müşterisi ile bir gümrük firmasının müşterisi aynı caddeden geçer ama interneti çok farklı kullanır. Her birine uygun kanalı birlikte seçiyoruz.",
+  "intro": [
+    "Avcılar, İstanbul Üniversitesi-Cerrahpaşa'nın Avcılar Kampüsü sayesinde yıl boyunca genç bir nüfusu barındırır. Kampüs çevresindeki kafeler, kırtasiyeler, yurtlar ve kurs merkezleri dönem takvimine göre yoğunlaşan bir talep görür. İlçenin batısındaki Ambarlı ise liman ve ona bağlı nakliye, depolama ve gümrük işleriyle bambaşka bir ekonomiye ev sahipliği yapar.",
+    "Bu iki dünyaya hizmet eden işletmelerin dijital ihtiyacı da ikiye ayrılır: biri Instagram'da hızlı ve sık paylaşım isterken diğeri ciddi, bilgi dolu bir kurumsal site ister. 2007'den beri Şişli'den çalışan ekibimiz her iki tür işi de yürütüyor. Görüşmeyi uzaktan yapabileceğimiz gibi, dilerseniz Esentepe'deki ofisimizde de buluşabiliriz."
+  ],
+  "economy": {
+    "heading": "Kampüs, sahil ve liman arasında bir ilçe",
+    "text": "Avcılar'ın ticari hayatı E-5 karayolu boyunca uzanan mağazalar, oto bayileri ve yeme-içme işletmeleriyle şekillenir. Küçükçekmece Gölü ve Marmara kıyısı boyunca konut yoğunluğu artarken, Ambarlı Limanı'na yakın bölgede konteyner taşımacılığı, gümrük müşavirliği ve depolama hizmeti veren firmalar yer alır. Üniversitenin varlığı kiralık ev, yurt ve özel ders talebini canlı tutar. Sonuçta ilçede hem tüketiciye satan esnaf hem de başka şirketlere hizmet veren firmalar bir arada bulunur; dijital planlamaya başlarken hangisi olduğunuzu netleştirmek ilk iştir."
+  },
+  "needs": [
+    {
+      "heading": "Dönem takvimine göre çalışan işletmeler",
+      "text": "Kayıt dönemi, sınav haftaları ve yaz tatili, kampüs çevresindeki kurs, yurt ve kafelerin müşteri sayısını belirgin biçimde değiştirir. Paylaşım ve reklam planını bu takvime göre kurmak, bütçenin sessiz aylarda boşa gitmesini önler."
+    },
+    {
+      "heading": "Liman çevresi firmalarında hızlı bilgi talebi",
+      "text": "İthalat yapan bir şirket, konteyneri için taşıyıcı veya gümrük desteği ararken hangi belgeleri hazırlaması gerektiğini ve hangi işlemlerin sizin tarafınızdan yürütüldüğünü öğrenmek ister. Bu soruların yanıtını sitede açıkça veren firma, telefon trafiğini de azaltır."
+    },
+    {
+      "heading": "Kiralık ev ve emlak ilanlarında güven",
+      "text": "Öğrenci ve genç çalışan kitlesi nedeniyle ilçede emlak ofisleri yoğun çalışır. İlan portallarının yanında ofisin kendi sitesinde güncel portföy, gerçek fotoğraflar ve iletişim bilgileri bulunması, aracı sitelere bağımlılığı azaltır ve müşteriye ofisin kalıcı olduğunu gösterir."
+    }
+  ],
+  "services": [
+    {
+      "slug": "hazir-web-site",
+      "why": "Kampüs çevresindeki kafe, kırtasiye veya kurs merkezi gibi küçük işletmelerin makul bir bütçeyle internette yer almasını sağlar; menü, fiyat ve iletişim bilgisi kolayca güncellenir."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Avcılar'daki genç müşteri kitlesi işletmeleri çoğu zaman önce Instagram ya da TikTok'ta görür; içerik takvimini kayıt ve sınav dönemlerine göre hazırlarız."
+    },
+    {
+      "slug": "web-tasarim",
+      "why": "Ambarlı çevresinde nakliye, gümrük veya depolama hizmeti veren firmaların hizmet kapsamını, süreçlerini ve teklif yolunu düzenli anlatan kurumsal bir site hazırlarız."
+    }
+  ],
+  "localSeo": {
+    "heading": "Ambarlı, Denizköşkler, Firuzköy: semt bilgisini boş bırakmayın",
+    "text": "Avcılar'da yapılan aramaların bir kısmı “Firuzköy kuaför” ya da “Ambarlı gümrük” gibi semt adlarıyla yapılır. Google İşletme Profili'nde kategoriyi doğru seçin, adres pinini haritada kontrol edin ve açıklamada hizmet verdiğiniz semtleri doğal bir dille sayın. Kampüse yakın işletmelerde “üniversiteye yürüme mesafesinde” gibi tarifler aramayı yapan öğrenci için faydalıdır; ancak yalnızca doğruysa yazın. Yorumlara düzenli yanıt vermek, her yıl yeni gelen öğrencilerin karar vermesini kolaylaştırır."
+  },
+  "neighborhoods": [
+    "Ambarlı",
+    "Denizköşkler",
+    "Firuzköy",
+    "Gümüşpala",
+    "Cihangir",
+    "Yeşilkent"
+  ],
+  "faqs": [
+    {
+      "q": "Kampüs yakınında bir kafemiz var; web sitesi mi, Instagram mı öncelikli?",
+      "a": "Kitleniz genç olduğu için Instagram genellikle ilk temas noktasıdır. Yine de menüyü, adresi ve çalışma saatlerini gösteren basit bir sayfa ve Google İşletme Profili, haritadan arayan ve sizi henüz takip etmeyen kişileri de yakalar. İkisini birlikte kurmanızı öneririz."
+    },
+    {
+      "q": "Gümrük ve nakliye firmamız için hangi bilgiler sitede mutlaka olmalı?",
+      "a": "Verdiğiniz hizmetlerin tam listesi, çalıştığınız taşıma türleri, müşteriden istenen belgeler, iletişim kanalları ve teklif formu temel unsurlardır. Sahip olduğunuz yetki belgelerini göstermek de ilk kez çalışacak bir ithalatçıya güven verir."
+    },
+    {
+      "q": "Yaz aylarında öğrenciler gidince reklamı durdurmalı mıyız?",
+      "a": "Tamamen durdurmak yerine bütçeyi azaltmayı ve marka adınızla yapılan aramaları açık tutmayı öneririz. Kayıt dönemi yaklaşırken bütçeyi yeniden artırırız; böylece hesap geçmişi kesintiye uğramaz ve yeni dönemde hızlı başlarsınız."
+    }
+  ]
+}

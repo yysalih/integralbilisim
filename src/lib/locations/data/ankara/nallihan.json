@@ -1,0 +1,68 @@
+{
+  "slug": "nallihan",
+  "name": "Nallıhan",
+  "title": "Nallıhan İşletmeleri İçin Web Sitesi, Harita ve Tanıtım",
+  "description": "Nallıhan'da Kuş Cenneti ziyaretçisine hizmet veren pansiyon ve lokantalar, Çayırhan esnafı ve yöresel üreticiler için site, harita kaydı ve sosyal medya.",
+  "h1": "Kuş Cenneti'ne gelen gezgin Nallıhan'da sizi bulsun",
+  "lead": "Nallıhan'ın renkli tepeleri ve kuş gözlem alanı, doğa fotoğrafçılarını ve hafta sonu gezginlerini ilçeye getiriyor. Konaklama, yemek ve yöresel ürün işletmeleri için bu ziyareti kalıcı bir ilişkiye çevirecek adımlar öneriyoruz.",
+  "intro": [
+    "Adını Osmanlı döneminden kalan tarihi bir handan alan Nallıhan, Ankara'nın batı ucunda, Sakarya Nehri çevresinde yer alır. Sarıyar Barajı'nın oluşturduğu sulak alandaki Nallıhan Kuş Cenneti ve çevresindeki çok renkli tepeler, ilçeyi kuş gözlemcileri ve fotoğraf meraklıları için bilinen bir adres yaptı.",
+    "İlçenin ikinci yüzü ise Çayırhan: termik santral ve linyit madeni çevresinde gelişen bu yerleşim, kendi esnafı ve hizmet işletmeleriyle farklı bir müşteri kitlesine sahiptir. Turizm ile enerji sektörünün bu kadar yakın durduğu bir ilçede her işletmenin dijital önceliği de farklıdır. Bu öncelikleri uzaktan, telefon ve görüntülü görüşmelerle sizinle birlikte belirliyoruz."
+  ],
+  "economy": {
+    "heading": "Doğa gezisi, tarih ve enerji",
+    "text": "Nallıhan'da tarım ve hayvancılık önemli bir yer tutar; Çayırhan'daki enerji tesisleri ise istihdamın ve ticaretin bir başka kaynağıdır. Kuş Cenneti, renkli tepeler ve tarihi yapılar, kuş göçü mevsimlerinde doğa fotoğrafçılarını ilçeye çeker. Gün doğumunda çekim yapmak isteyen bu ziyaretçiler bölgede konaklamayı tercih edebilir; küçük pansiyonlar ve köy evleri bu talebin doğal adresidir. Ancak internette görünmeyen bir pansiyon, bu ziyaretçinin listesine kolay kolay girmez."
+  },
+  "needs": [
+    {
+      "heading": "Fotoğrafçıya özel bilgi",
+      "text": "Kuş gözlemi ve manzara fotoğrafı için gelen misafir; gözlem noktalarına uzaklığı, erken kahvaltı imkânını ve araç park yerini merak eder. Bu soruları sitede önceden cevaplamak, sizi diğer konaklama seçeneklerinden ayırır."
+    },
+    {
+      "heading": "Çayırhan esnafının harita kaydı",
+      "text": "Çayırhan'da hizmet veren lokanta, market, oto servis ya da yapı malzemesi işletmelerinin müşterisi çoğunlukla yerel halk ve iş için bölgeye gelen kişilerdir. Doğru kategori ve çalışma saatleriyle açılmış bir harita kaydı bu işletmelerin ilk ihtiyacıdır."
+    },
+    {
+      "heading": "Yöresel ürünün tanıtımı",
+      "text": "Nallıhan çevresinde üretilen gıdalar ya da el emeği ürünler, ziyaretçinin dönüşte de sipariş vermek isteyebileceği ürünlerdir. Basit bir ürün sayfası ve düzenli kullanılan bir sosyal medya hesabı bu ilişkiyi sürdürür."
+    }
+  ],
+  "services": [
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Kuş Cenneti'nde ve renkli tepelerde çekilen fotoğraflar sosyal medyada doğal ilgi görür; bu görüntüleri işletmenizin hesabında düzenli paylaşmak, ziyaret planlayanların dikkatini çeker."
+    },
+    {
+      "slug": "hazir-web-site",
+      "why": "Pansiyon ya da küçük lokanta için hazır altyapıyla kurulan, fotoğraf galerisi ve konum bilgisi içeren bir site düşük bütçeyle derli toplu bir görünüm sağlar."
+    },
+    {
+      "slug": "kartvizit-tasarimi",
+      "why": "Çayırhan'da ya da ilçe merkezinde iş yapan esnaf için QR kodlu bir kartvizit, müşterinin cüzdanında kalan ve haritadaki kaydınıza tek dokunuşla götüren bir hatırlatıcıdır."
+    }
+  ],
+  "localSeo": {
+    "heading": "Nallıhan ve Çayırhan için yerel arama önerileri",
+    "text": "Nallıhan'da yerel aramayı işletmenizin hangi kitleye hizmet verdiğine göre kurgulayın. Turizm tarafındaysanız açıklamada Kuş Cenneti'ne, Sarıyar Barajı'na ya da Davutoğlan çevresine yakınlığınızı belirtin; fotoğraflarınızda manzarayı öne çıkarın. Çayırhan'da hizmet veriyorsanız adresinizi Çayırhan olarak doğru yazın ve harita iğnesini kontrol edin, çünkü ilçe merkezi ile Çayırhan arasındaki karışıklık yanlış yönlendirmeye yol açabilir. Her iki durumda da yorum istemeyi alışkanlık hâline getirin."
+  },
+  "neighborhoods": [
+    "Nallıhan merkez",
+    "Çayırhan",
+    "Davutoğlan",
+    "Sarıyar"
+  ],
+  "faqs": [
+    {
+      "q": "Kuş gözlemcileri için sitemizde neler olmalı?",
+      "a": "Gözlem alanlarına yol tarifi, erken saatte kahvaltı ya da paket yemek imkânı, araç park yeri ve odaların manzara bilgisi bu kitlenin aradığı ayrıntılardır. Kuş türleri hakkında bilgi vermek isterseniz bunu güvenilir kaynaklara dayandırmanızı öneririz; yanlış bilgi bu meraklı kitlede güveni hızla zedeler."
+    },
+    {
+      "q": "Çayırhan'daki şubemiz için ayrı bir sayfa gerekir mi?",
+      "a": "Çayırhan'da ayrı bir şubeniz varsa her konum için ayrı bir harita kaydı açılmalı ve sitede iki adres açıkça gösterilmelidir. Tek konumdaysanız adresi doğru yazmanız yeterlidir; ayrı sayfa yerine iletişim bölümünde net bir yol tarifi daha işlevseldir."
+    },
+    {
+      "q": "Nallıhan'dan büyük şehirlere ürün satmak için nereden başlamalıyız?",
+      "a": "Önce ürün yelpazenizi ve kargo koşullarınızı netleştirin; ardından küçük bir ürün sayfası ve WhatsApp sipariş hattıyla talebi ölçün. Siparişler düzenli hâle geldiğinde ödeme altyapısı olan bir mağazaya geçmek daha az risklidir. Tüm bu adımları uzaktan birlikte planlayabiliriz."
+    }
+  ]
+}

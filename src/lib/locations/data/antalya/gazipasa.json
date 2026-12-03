@@ -1,0 +1,68 @@
+{
+  "slug": "gazipasa",
+  "name": "Gazipaşa",
+  "title": "Gazipaşa'da Muz Üreticisi ve Turizm İçin Web Sitesi",
+  "description": "Gazipaşa'daki muz ve sera üreticileri, havalimanı çevresindeki transfer ve kiralama firmaları, pansiyon ve kafeler için web sitesi, e-ticaret ve reklam.",
+  "h1": "Muz bahçelerinden havalimanına: Gazipaşa işletmeleri için dijital kanal",
+  "lead": "Gazipaşa, Alanya'nın kalabalığından uzak, tarımı hâlâ güçlü bir sahil ilçesi. Havalimanı ilçeye yeni bir trafik getirdi; bu trafiği karşılayacak işletmelerin internette hazır olması gerekiyor.",
+  "intro": [
+    "Gazipaşa'da muz, uzun süredir ilçenin kimliğinin parçası. Örtü altında ve açıkta yetiştirilen muz, sebze ve narenciye, ilçedeki ailelerin önemli geçim kaynağı. Bugün bu ürünleri kargoyla doğrudan tüketiciye göndermek mümkün; ama bunun için güven veren bir satış sayfası ve düzenli bir sipariş akışı gerekiyor.",
+    "Gazipaşa-Alanya Havalimanı'nın açılması, ilçede araç kiralama, transfer ve küçük konaklama işletmelerine yeni bir kapı açtı. Biz bu işletmelerle İstanbul'dan, telefon, WhatsApp ve görüntülü görüşme üzerinden çalışıyoruz; sahaya ekip göndermiyor, her şeyi sizinle birlikte ekran başında planlıyoruz."
+  ],
+  "economy": {
+    "heading": "Tarım, küçük ölçekli turizm ve havalimanı",
+    "text": "İlçenin kıyı şeridi muz bahçeleri ve seralarla kaplı; Pazarcı ve Koru tarafındaki sahiller ise yazın yerli turiste ve ev sahiplerine hitap ediyor. Selinus Antik Kenti ve Trajan'ın anıt mezarı, kültür turizmine ilgi duyanlar için ilçenin tanınmayan değerlerinden. Alanya'ya gelen yolcuların bir kısmı bu havalimanını kullandığı için ilçe, kiralama ve transfer firmaları açısından stratejik bir konumda. Bu yapıda dijital ihtiyaç ikili: üreticiler için doğrudan satış, hizmet işletmeleri için yolcu aramalarında görünürlük."
+  },
+  "needs": [
+    {
+      "heading": "Muzu kargoyla satmak",
+      "text": "Hasat dönemini, paket seçeneklerini ve kargo bölgelerini açıkça anlatan, ödeme altyapısı olan küçük bir mağaza. Meyvenin nasıl paketlendiğini gösteren fotoğraflar, ilk kez sipariş verecek kişinin tereddüdünü azaltır."
+    },
+    {
+      "heading": "Havalimanı yolcusuna hızlı rezervasyon",
+      "text": "Araç kiralama ve transfer firmaları için uçuş saatine göre teslim bilgisi alan, birkaç dilde çalışan, mobilde sorunsuz bir rezervasyon formu."
+    },
+    {
+      "heading": "Pansiyon ve kafeler için görünür profil",
+      "text": "Sahil kenarındaki küçük işletmeler için büyük bir site yerine iyi yönetilen bir harita profili, birkaç sayfalık tanıtım ve düzenli Instagram paylaşımı çoğu zaman yeterli."
+    }
+  ],
+  "services": [
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Muz ve mevsim ürünlerini doğrudan tüketiciye satmak isteyen üreticiler ve kooperatifler için ödeme ve kargo entegrasyonlu mağaza."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Havalimanı adıyla yapılan kiralama ve transfer aramalarında görünmek için ülke ve dil bazında ayrılmış kampanyalar."
+    },
+    {
+      "slug": "logo-calismasi",
+      "why": "Kargo kolisinin üzerindeki logo, alıcının ürünü bir dahaki sefere tanıyıp yeniden sipariş vermesini sağlar; küçük üreticinin de bir markası olmalı."
+    }
+  ],
+  "localSeo": {
+    "heading": "“Gazipaşa” ile “Alanya” aramalarını birlikte düşünün",
+    "text": "Turistler çoğu zaman havalimanını “Alanya Gazipaşa” diye arıyor. Kiralama ve transfer firmaları sayfa başlıklarında ve İşletme Profili'nde iki adı da kullanmalı, teslim noktasını açıkça yazmalı. Üreticiler için yerel arama, satış yapılan şehirlerdeki “muz siparişi” gibi sorgulara dönüşür; bunun için ürün sayfalarında Gazipaşa muzunun yetiştiği yeri, Muzkent, Beyrebucak gibi mahalle adlarıyla birlikte anlatmak inandırıcılığı artırır."
+  },
+  "neighborhoods": [
+    "Pazarcı",
+    "Koru",
+    "Beyrebucak",
+    "Muzkent"
+  ],
+  "faqs": [
+    {
+      "q": "Muz gibi hassas bir ürünü internetten satmak mantıklı mı?",
+      "a": "Doğru paketleme ve kargo süresi kontrol edilebiliyorsa evet. Başlangıçta yakın illere gönderim yapmak, sorunları küçük ölçekte görmenizi sağlar; mağaza altyapısını buna göre kademeli açarız."
+    },
+    {
+      "q": "Kiralama firmamız için hangi dillerde site öneriyorsunuz?",
+      "a": "Rezervasyon kayıtlarınızda hangi ülkelerin öne çıktığına bakarız. İngilizce neredeyse her zaman gerekir; diğer diller müşteri profilinize göre eklenir."
+    },
+    {
+      "q": "Küçük bir pansiyon için web sitesi şart mı?",
+      "a": "Şart değil ama faydalı. En azından kendi alan adınızla tek sayfalık bir tanıtım ve doğrudan iletişim bağlantısı, platform dışından gelen misafiri kaçırmamanızı sağlar."
+    }
+  ]
+}

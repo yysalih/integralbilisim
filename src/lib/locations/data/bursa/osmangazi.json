@@ -1,0 +1,71 @@
+{
+  "slug": "osmangazi",
+  "name": "Osmangazi",
+  "title": "Osmangazi Esnafı ve Çarşı İşletmelerine Web Tasarım",
+  "description": "Osmangazi'de Kapalıçarşı ve Hanlar Bölgesi esnafı, ipek ve tekstil satıcıları, Çekirge'deki otel ve kaplıcalar ile ofisler için web sitesi ve dijital reklam.",
+  "h1": "Hanlar Bölgesi'nden Çekirge'ye, Osmangazi işletmeleri için dijital vitrin",
+  "lead": "Osmangazi, Bursa'nın tarihi kalbi ve ticaret merkezi. Koza Han'daki ipekçiden Çekirge'deki termal otele, Heykel çevresindeki avukatlık bürosundan Demirtaş'taki üreticiye kadar her işletmenin internette güçlü durması için çalışıyoruz.",
+  "intro": [
+    "Osmangazi, Bursa'nın kent merkezini oluşturan ve Osmanlı'nın ilk başkentinin izlerini en yoğun taşıyan ilçedir. Ulu Cami, Kapalıçarşı ve çevresindeki hanlar, yüzyıllardır kentin ticaretinin döndüğü yerdir. Koza Han, ipek kozası ticaretinin tarihi merkezi olarak bilinir; bugün de ipek eşarp, havlu ve tekstil ürünleri satan dükkânlarla doludur. Tophane'deki Osman ve Orhan Gazi türbeleri, Muradiye Külliyesi ve Çekirge'nin kaplıcaları ise ilçeyi Bursa'nın en çok ziyaret edilen bölgesi yapar.",
+    "Tarihi çarşının yanında Osmangazi, kamu kurumlarının, büroların, sağlık kuruluşlarının ve Demirtaş çevresindeki sanayi tesislerinin de bulunduğu çok katmanlı bir ilçedir. Böyle bir yerde turist, yerli müşteri ve kurumsal alıcı aynı anda internette arama yapar. Biz bu farklı kitlelere ulaşacak siteleri İstanbul'dan hazırlıyor, Osmangazi'deki müşterilerimizle görüntülü toplantı ve telefonla çalışıyoruz."
+  ],
+  "economy": {
+    "heading": "Tarihi çarşı ticareti, termal turizm ve kent merkezi hizmetleri",
+    "text": "Osmangazi'nin ekonomisi, Kapalıçarşı ve Hanlar Bölgesi'ndeki perakende ve toptan ticaretle başlar. İpek, havlu, bıçak ve hediyelik eşya satan esnaf, hem yerli hem yabancı ziyaretçiye hitap eder. Çekirge'deki termal oteller ve kaplıcalar, sağlık ve dinlenme turizminin merkezidir. Kent merkezinde ise hukuk büroları, muhasebeciler, klinikler ve eğitim kurumları yoğunlaşır. Demirtaş Organize Sanayi Bölgesi ve Yalova yolu ekseni de üretim tarafını temsil eder. Bu çeşitlilik, her işletme türü için ayrı bir dijital yaklaşım gerektirir."
+  },
+  "needs": [
+    {
+      "heading": "Çarşı esnafı için online satış ve yabancı ziyaretçiye hitap",
+      "text": "Koza Han veya Kapalıçarşı'da dükkânı olan ipek ve tekstil satıcıları, ürünlerini online mağazada sergileyerek ziyaretten sonra da satış yapabilir. İngilizce ve Arapça ürün açıklamaları, turist müşteriyi geri getirir."
+    },
+    {
+      "heading": "Termal oteller için doğrudan rezervasyon",
+      "text": "Çekirge'deki otel ve kaplıcalar, termal havuz, oda tipleri ve paket fiyatları anlatan bir siteyle aracı platformlara olan bağımlılıklarını azaltabilir."
+    },
+    {
+      "heading": "Büro ve klinikler için güven veren profesyonel site",
+      "text": "Kent merkezindeki avukat, mali müşavir ve klinikler için uzmanlık alanlarını, ekibi ve iletişim kanallarını sade bir dille anlatan bir site, telefonla gelen ilk soruların sayısını azaltır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Osmangazi'deki ipek ve havlu satıcıları için çok dilli ürün açıklamalı, yurt içi ve yurt dışı kargoya uygun bir online mağaza kuruyoruz."
+    },
+    {
+      "slug": "web-tasarim",
+      "why": "Çekirge'deki termal oteller ve kent merkezindeki bürolar için rezervasyon ya da randevu talebi alan, mobilde hızlı açılan kurumsal siteler tasarlıyoruz."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "“Bursa termal otel” veya “Bursa ipek eşarp” gibi aramalarda, özellikle İstanbul ve yurt dışından gelen talebe göre hedeflenmiş reklamlar kuruyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Tarihi merkezde haritada doğru noktada olmak",
+    "text": "Hanlar Bölgesi'nde onlarca dükkân birbirine çok yakındır; Google İşletme Profili'nde hangi hanın içinde, hangi katta olduğunuzu açıklamaya yazmak ziyaretçinin sizi bulmasını kolaylaştırır. Ürün fotoğraflarını ve dükkân vitrinini düzenli güncelleyin, yabancı dilde gelen yorumlara cevap verin. Çekirge'deki oteller “Çekirge kaplıca” gibi semt aramalarını hedeflemeli; kent merkezindeki bürolar ise Heykel, Altıparmak veya Tophane gibi bilinen semt adlarını profillerinde kullanmalıdır."
+  },
+  "neighborhoods": [
+    "Çekirge",
+    "Muradiye",
+    "Tophane",
+    "Altıparmak",
+    "Demirtaşpaşa",
+    "Hamitler",
+    "Soğanlı"
+  ],
+  "faqs": [
+    {
+      "q": "Koza Han'daki ipek dükkânımız için online satış mantıklı mı?",
+      "a": "Mantıklı. Dükkânınızı ziyaret eden pek çok müşteri sonradan aynı ürünü yeniden almak ister. Online mağaza ve dükkânda verilen bir kart, bu tekrar siparişleri size getirir. Başlangıçta en çok satan ürünlerle küçük bir katalogla başlamanızı öneriyoruz."
+    },
+    {
+      "q": "Çekirge'deki termal otelimiz için hangi diller önemli?",
+      "a": "Misafir profilinize göre değişir; Körfez ülkelerinden gelen misafirleriniz varsa Arapça, Avrupa'dan geliyorsa İngilizce ve Almanca öne çıkabilir. Rezervasyon verilerinize bakarak öncelik sırasını birlikte belirliyoruz."
+    },
+    {
+      "q": "Hukuk büromuzun sitesinde reklam kurallarına nasıl uyarız?",
+      "a": "Avukatlık mesleğinin reklam yasağına uygun olarak tanıtım dili yerine bilgilendirici bir dil kullanıyoruz: çalışma alanları, iletişim bilgileri ve genel bilgilendirme içerikleri. Kampanya, vaat veya karşılaştırma içeren ifadeler kullanmıyoruz."
+    }
+  ]
+}

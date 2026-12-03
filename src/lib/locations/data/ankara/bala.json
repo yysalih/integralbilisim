@@ -1,0 +1,68 @@
+{
+  "slug": "bala",
+  "name": "Bala",
+  "title": "Bala'da Tarım ve Hayvancılık İşletmelerine Dijital Destek",
+  "description": "Bala'daki tahıl üreticisi, besici, kooperatif ve çarşı esnafı için Google İşletme Profili, sade web sitesi ve tanıtım baskıları; düşük bütçeyle, uzaktan.",
+  "h1": "Bala'nın bozkırından internete açılan kısa bir yol",
+  "lead": "Bala'da işletmelerin çoğu tarla, ahır ya da çarşı merkezlidir; dijital adımların da bu ölçeğe uygun, bakımı kolay ve masrafı düşük olması gerekir. İhtiyacı telefonda ve görüntülü görüşmede birlikte belirliyoruz.",
+  "intro": [
+    "Ankara'nın güneydoğusunda geniş bir alana yayılan Bala, buğday ve arpa tarlaları, küçükbaş ve büyükbaş hayvancılığıyla bilinen bir kırsal ilçedir. Burada bir işletmenin müşterisi çoğu zaman tüccar, besi alıcısı ya da yakındaki ilçelerden gelen bir usta olur; perakende vitrin değil, güvenilir bir iletişim kanalı arar.",
+    "Bu nedenle Bala için önerdiğimiz ilk adımlar gösterişli değil: haritada doğru konumda görünen bir işletme kaydı, telefonu ve WhatsApp'ı öne çıkaran tek sayfalık bir site, kooperatif ya da üretici birliği için tutarlı bir isim ve logo. İntegral Bilişim bu işleri İstanbul Şişli'deki ofisinden yürütür; Bala'da ya da Ankara'nın başka bir yerinde ofisimiz bulunmuyor."
+  ],
+  "economy": {
+    "heading": "Tarla, ahır ve Kızılırmak",
+    "text": "İlçenin ekonomisi büyük ölçüde kuru tarım ve hayvancılığa dayanır. Kızılırmak ve üzerindeki Kesikköprü Barajı ilçenin doğusuna ayrı bir manzara katar. Ürünlerin önemli kısmı aracılar üzerinden satıldığı için üreticinin kendi adını duyurma fırsatı azdır. Dijital tarafta asıl kazanç, alıcının doğrudan size ulaşabilmesidir: hayvan satışında güncel fotoğraf ve kısa bilgi paylaşmak, yem, tohum ya da tarım makinesi satan bir bayinin ürün listesini telefonla sorulmadan göstermek gibi."
+  },
+  "needs": [
+    {
+      "heading": "Kooperatif ve birlikler için ortak bir yüz",
+      "text": "Üretici birlikleri ve tarım kooperatifleri, üyelerine duyuru yapmak, toplu alım ya da satış ilan etmek için çoğu zaman yalnızca mesajlaşma gruplarını kullanır. Basit bir kurumsal sayfa; yönetim bilgisini, iletişim adresini ve duyuruları tek yerde toplar, resmi yazışmalarda da gösterilebilecek bir adres olur."
+    },
+    {
+      "heading": "Hayvan ve ürün satışında görünür olmak",
+      "text": "Besi ya da süt hayvanı satan bir işletme, alıcıların çoğuna kulaktan kulağa ulaşır. Kurban dönemi gibi talebin arttığı haftalarda işletme profiline eklenen güncel fotoğraflar ve kısa açıklamalar, şehirden arayan alıcıya güven verir."
+    },
+    {
+      "heading": "Çarşı esnafının haritadaki yeri",
+      "text": "İlçe merkezindeki market, hırdavatçı, tamirci ya da lokanta için en düşük maliyetli adım, haritada doğru iğneyle ve doğru çalışma saatleriyle görünmektir. Yanlış konum ya da kapalı görünen bir kayıt, müşteriyi kolayca başka bir yere yönlendirir."
+    }
+  ],
+  "services": [
+    {
+      "slug": "kurumsal-kimlik",
+      "why": "Bala'daki bir kooperatif ya da üretici birliği için antetli kâğıt, logo ve tabela aynı dili konuştuğunda kurumsal görünüm resmi başvurularda da işe yarar."
+    },
+    {
+      "slug": "web-tasarim",
+      "why": "Duyuruları, ürün listesini ve iletişim bilgisini tek bir yerde toplayan, yönetim panelinden kolayca güncellenen sade bir site kuruyoruz."
+    },
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Hayvan pazarında, tarım fuarında ya da bayi tezgâhında elden verilen bir broşür, internete az giren alıcıya ulaşmanın hâlâ etkili bir yoludur."
+    }
+  ],
+  "localSeo": {
+    "heading": "Bala'da yerel aramaya hazırlık",
+    "text": "Kırsal bir işletmede sık yapılan hata, haritadaki iğnenin köyde değil tarlanın ortasında durması ya da hiç olmamasıdır. Google İşletme Profili'nde adresinizi doğrulayın; tesisiniz köydeyse köy adını, örneğin Afşar ya da Karaali, açıklamada açıkça yazın. Hizmetinizi komşu ilçelere de veriyorsanız bunları hizmet alanı olarak ekleyin. Hayvan satışı, yem bayiliği ya da tarım makinesi gibi gerçek faaliyetinize uyan kategoriyi seçmek, alakasız aramalarda çıkmaktan daha değerlidir."
+  },
+  "neighborhoods": [
+    "Bala merkez",
+    "Afşar",
+    "Karaali",
+    "Kesikköprü"
+  ],
+  "faqs": [
+    {
+      "q": "Teknolojiyle aram yok; siteyi kim güncelleyecek?",
+      "a": "Teknik işlerle uğraşmak istemiyorsanız fotoğrafı ve metni WhatsApp'tan göndermeniz yeterli; güncellemeyi biz yaparız. Kendiniz yapmak isterseniz ekran paylaşımlı bir görüntülü görüşmede yönetim panelini birlikte kullanırız."
+    },
+    {
+      "q": "Kooperatifimiz için alan adı almak zorunlu mu?",
+      "a": "Zorunlu değil ama önerilir. Kooperatifin adını taşıyan bir alan adı ve o adla açılmış e-posta, resmi yazışmalarda ve alıcılarla iletişimde ciddiyet katar. Kayıt ve yenileme işlemlerini takip edebiliriz; alan adının sahibi her zaman kooperatifin kendisi olarak kalır."
+    },
+    {
+      "q": "Canlı hayvan satışını internetten yapmak mantıklı mı?",
+      "a": "Canlı hayvan satışında alıcı çoğu zaman hayvanı yerinde görmek ister; internet bu kararın yerini almaz ama ilk teması hızlandırır. Fotoğraflı bir ilan sayfası ve her zaman açılan bir telefon numarası, alıcının yola çıkmadan önce sizi seçmesini sağlar."
+    }
+  ]
+}

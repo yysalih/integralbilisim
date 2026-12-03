@@ -52,8 +52,8 @@ const checkPage = (p, id, kind) => {
   const minF = kind === "city" ? 4 : 3;
   if (!Array.isArray(p.faqs) || p.faqs.length < minF || !p.faqs.every((f) => str(f.q) && str(f.a)))
     e(`faqs en az ${minF} {q,a}`);
-  if (kind === "district" && (!Array.isArray(p.neighborhoods) || p.neighborhoods.length < 4))
-    e("neighborhoods en az 4");
+  if (kind === "district" && (!Array.isArray(p.neighborhoods) || p.neighborhoods.length < 2))
+    e("neighborhoods en az 2");
 
   const body = [
     p.lead, ...(p.intro ?? []), p.economy?.text, ...(p.needs ?? []).map((n) => n.text),

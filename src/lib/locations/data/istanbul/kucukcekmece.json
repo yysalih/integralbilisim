@@ -1,0 +1,72 @@
+{
+  "slug": "kucukcekmece",
+  "name": "Küçükçekmece",
+  "title": "Küçükçekmece İşletmelerine Site, Reklam ve Harita Kaydı",
+  "description": "Halkalı'nın yeni konut bölgelerinden Sefaköy'ün işlek caddelerine, Küçükçekmece'deki işletmeler için web sitesi, Google Ads ve semt odaklı yerel arama.",
+  "h1": "Küçükçekmece'nin farklı semtlerinde farklı müşteriye ulaşmak",
+  "lead": "Göl kıyısından Halkalı'nın yeni sitelerine, Sefaköy'ün kalabalık caddelerinden Atakent'e uzanan Küçükçekmece'de doğru semtte görünmek, ilçe adında görünmekten daha değerli.",
+  "intro": [
+    "Küçükçekmece geniş bir ilçe ve semtleri birbirinden epey farklı. Sefaköy ilçenin ticari kalbi gibi; mağazalar, bankalar, klinikler ve kafeler burada yoğunlaşıyor. Halkalı'da yükselen konut projeleri yeni bir nüfus getirdi, Marmaray'ın Halkalı'ya ulaşması da bölgenin ulaşımını değiştirdi. Atakent ve Cennet'te yerleşik mahalle ticareti, göl kıyısında ise sahil boyunca uzanan kafe ve restoranlar öne çıkıyor.",
+    "Bu yüzden Küçükçekmece'de çalışan bir işletme için ilçenin tamamında görünmeyi hedeflemek fazla geniş kalıyor. Müşterinizin gerçekten yaşadığı ve geldiği semtlere odaklanan bir dijital plan öneriyoruz; aşağıdaki başlıklar bunun nasıl yapılabileceğini somut olarak anlatıyor."
+  ],
+  "economy": {
+    "heading": "Ticaret aksı, yeni konutlar ve göl kıyısı",
+    "text": "İlçedeki işletmelerin büyük kısmı perakende, sağlık, eğitim ve yeme-içme alanında. E-5 ile TEM arasındaki konumu, Halkalı'daki demiryolu bağlantısı ve çevredeki sanayi bölgelerine yakınlığı ilçeye nakliye, depolama ve toptan ticaret firmalarını da çekiyor. Yeni konut bölgelerinde mobilya, dekorasyon, tadilat ve ev tekstili işletmeleri talep görüyor. Özel klinikler, diş hekimleri ve eğitim kurumları ise internet aramasının karar sürecinde belirleyici olduğu, rekabetin yoğun yaşandığı alanlar."
+  },
+  "needs": [
+    {
+      "heading": "Yeni taşınanlara ulaşan dekorasyon ve tadilat firmaları",
+      "text": "Halkalı'da anahtarını yeni alan aileler mutfak dolabından perdeye, boyadan aydınlatmaya kadar pek çok işi bir arada yaptırmak istiyor. Önce ve sonra fotoğraflarıyla zenginleştirilmiş bir proje galerisi ve kısa bir teklif formu, bu dönemde sizi arayan müşteriyi yakalamanıza yardım eder."
+    },
+    {
+      "heading": "Klinik ve kurslar için bilgilendirici içerik",
+      "text": "Sefaköy ve çevresindeki klinikler ile kurslar benzer hizmet veren pek çok kurumla rekabet ediyor. Hizmetlerinizi sade bir dille anlatan, sık sorulan sorulara yanıt veren sayfalar hem ziyaretçinin güvenini kazanır hem de arama motorlarında daha fazla sorguda görünmenizi sağlar. Sağlık alanındaki içeriklerin mevzuata uygun olmasına ayrıca dikkat ediyoruz."
+    },
+    {
+      "heading": "Nakliye ve depolamada hızlı teklif",
+      "text": "Nakliye ve depolama firmalarında müşteri çoğu zaman acele karar veriyor. Araç kapasitenizi, hizmet verdiğiniz güzergâhları ve tek tıkla arama düğmesini öne çıkaran bir sayfa, arama reklamlarıyla desteklendiğinde günün farklı saatlerinde gelen talebi karşılamanızı kolaylaştırır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "google-ads-reklami",
+      "why": "Reklamı Küçükçekmece'nin tamamı yerine Halkalı ya da Sefaköy gibi belirli bir çevreye daraltmak, bütçenin gerçekten dükkânınıza gelebilecek kişilere harcanmasını sağlar."
+    },
+    {
+      "slug": "web-tasarim",
+      "why": "Klinik, eğitim kurumu ya da tadilat firması fark etmeksizin hizmetlerinizi ayrıntılı anlatan ve teklif talebini kolaylaştıran özel bir site tasarlıyoruz."
+    },
+    {
+      "slug": "grafik-tasarim",
+      "why": "Yeni sitelere dağıtılacak tanıtım el ilanları, açılış afişleri ve sosyal medya görsellerini aynı tasarım diliyle hazırlıyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Semt bazında hizmet bölgesi",
+    "text": "Google İşletme Profili'nde hizmet bölgesi seçerken Küçükçekmece'nin yanına müşterinizin geldiği komşu ilçeleri, örneğin Bakırköy, Bahçelievler, Avcılar ya da Başakşehir'i ekleyebilirsiniz; sayıyı makul tutmak yeterli. Sitenizde Halkalı, Sefaköy ve Atakent'e ayrı ayrı değinen kısa bir hizmet bölgesi bölümü bu adlarla yapılan aramalarla eşleşmeyi güçlendirir. Fiziksel mağazanız varsa Marmaray ya da metrobüs durağına göre yol tarifi yazmak ziyaretçiye gerçekten yardımcı olur. Yorum yanıtlarında semt adını zorlamadan anmak da doğal bir sinyal oluşturur."
+  },
+  "neighborhoods": [
+    "Halkalı",
+    "Sefaköy",
+    "Atakent",
+    "Cennet",
+    "Kanarya",
+    "Yarımburgaz",
+    "Tevfikbey",
+    "Beşyol"
+  ],
+  "faqs": [
+    {
+      "q": "Halkalı'da yeni açtığımız mağaza nasıl çabuk tanınır?",
+      "a": "İlk iş Google İşletme Profili'ni açıp doğrulatmak ve fotoğraflarla doldurmak. Ardından kısa süreli ve dar bir bölgeye hedeflenmiş arama reklamları ilk müşterileri getirmeye yardımcı olur. Site, bu iki kanalın yönlendirdiği ziyaretçiyi karşılayacak kadar hazır olmalı; büyük olması şart değil."
+    },
+    {
+      "q": "Sefaköy'deki kliniğimiz için reklam verirken nelere dikkat etmeliyiz?",
+      "a": "Hem Google'ın sağlık reklamı politikaları hem de Türkiye'deki tanıtım kuralları bu alanda sınırlar koyuyor. Önce-sonra görselleri, kesin sonuç vaadi ve indirim duyuruları gibi konularda dikkatli olmak gerekiyor. Kampanyayı kurarken bu sınırları göz önünde bulundurarak ilerliyoruz."
+    },
+    {
+      "q": "Toplantıları nasıl yapıyoruz?",
+      "a": "Çoğu çalışmayı görüntülü görüşme ve WhatsApp üzerinden ilerletiyor, tasarım taslaklarını ekran paylaşımıyla birlikte inceliyoruz. Masaya oturup konuşmayı tercih ederseniz Şişli Esentepe'deki ofisimizde randevuyla ağırlarız."
+    }
+  ]
+}

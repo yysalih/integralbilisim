@@ -1,0 +1,71 @@
+{
+  "slug": "kemer",
+  "name": "Kemer",
+  "title": "Kemer'de Tatil Köyü, Marina ve Tur Firmalarına Web",
+  "description": "Kemer'deki tatil köyleri, marina ve yat işletmeleri, Tekirova'dan Beldibi'ne tur ve aktivite firmaları için çok dilli web sitesi, rezervasyon ve reklam.",
+  "h1": "Dağla denizin arasında: Kemer işletmeleri için web ve rezervasyon",
+  "lead": "Kemer, Beydağları'nın denize indiği dar bir kıyı şeridinde tatil köyleri, marina ve doğa aktiviteleriyle büyüdü. Burada işletmeler yalnızca konaklama değil, deneyim satıyor.",
+  "intro": [
+    "Kemer'e gelen misafir çoğunlukla her şey dahil bir tatil köyünde kalıyor; ama tesisten çıkıp tekne turuna, teleferikle Tahtalı Dağı'na, Göynük Kanyonu'na ya da Phaselis'e gitmek istiyor. Bu deneyimleri satan firmaların sitesi, misafirin otel odasındaki kısa araştırmasında güven vermek zorunda: net program, net fiyat, alınış saati ve iletişim.",
+    "Kemer'de ofisimiz ya da temsilcimiz yok; tüm çalışmayı İstanbul'dan uzaktan yürütüyoruz. Yat kiralama, tur ve otel işletmeleriyle görüntülü görüşmelerde içerik planını çıkarıyor, dil sürümlerini ve rezervasyon akışını birlikte test ediyoruz."
+  ],
+  "economy": {
+    "heading": "Tatil köyleri, marina ve doğa turizmi",
+    "text": "Kemer'in kıyısında Beldibi'nden Tekirova'ya kadar uzanan hatta tatil köyleri ve oteller yoğunlaşıyor. Kemer Marina yat bakım, kiralama ve tekne turu işletmeleri için bir merkez. Olimpos Beydağları Milli Parkı, Göynük Kanyonu ve Tahtalı Dağı'na çıkan teleferik doğa turizmini, Phaselis Antik Kenti ise kültür turizmini besliyor. Bu kadar farklı ürünün aynı küçük coğrafyada yan yana durması, işletmelerin internette kendi nişini net anlatmasını gerektiriyor."
+  },
+  "needs": [
+    {
+      "heading": "Yat kiralama ve tekne turları için galeri",
+      "text": "Teknenin kapasitesi, kabin düzeni, rota seçenekleri ve fiyat yapısı fotoğraflarla anlatılmalı. Özel kiralama taleplerinde tarih ve kişi sayısı soran bir form, yazışma trafiğini ciddi biçimde azaltır."
+    },
+    {
+      "heading": "Aktivite firmaları için çok dilli program",
+      "text": "Rafting, cip safari, dalış ya da kanyon turu düzenleyen firmalar programı saat saat anlatmalı; hangi otellerden alış yapıldığını ve neyin fiyata dahil olduğunu açıkça yazmalı."
+    },
+    {
+      "heading": "Tatil köylerine tedarik veren işletmeler",
+      "text": "Otellere hizmet sunan çamaşırhane, teknik servis veya gıda tedarikçileri için kurumsal site ve kısa bir hizmet kataloğu, satın alma birimleriyle görüşmeyi kolaylaştırır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Tekne, tur ve aktivite firmaları için rezervasyon talebi alan, birden çok dilde çalışan ve fotoğraf ağırlıklı site."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Deniz ve dağ görüntüleri Kemer'de sosyal medyanın doğal içeriği; düzenli paylaşım tekne ve turlar için ücretsiz vitrin işlevi görür."
+    },
+    {
+      "slug": "facebook-reklamciligi",
+      "why": "Kemer bölgesinde konaklayan turistlere konum hedefli reklamlarla tatil sırasında ulaşmak, tur satışında etkili bir yöntem."
+    }
+  ],
+  "localSeo": {
+    "heading": "Beldibi'nden Tekirova'ya, bölge adlarıyla eşleşin",
+    "text": "Kemer'de misafir çoğu zaman konakladığı yerin adıyla arıyor: Beldibi, Göynük, Kiriş, Çamyuva, Tekirova. Tur firmaları alış yaptıkları bölgeleri sitede liste hâlinde verirse bu aramalarla doğal biçimde eşleşir. Marina ve yat işletmeleri İşletme Profili'nde tam iskele ya da ponton bilgisini paylaşmalı. Sezon dışında kapanan işletmelerin profillerinde bunu belirtmesi, gereksiz olumsuz yorumların önüne geçer."
+  },
+  "neighborhoods": [
+    "Beldibi",
+    "Göynük",
+    "Kiriş",
+    "Çamyuva",
+    "Tekirova",
+    "Kuzdere",
+    "Arslanbucak"
+  ],
+  "faqs": [
+    {
+      "q": "Yat kiralama sitemizde fiyatları göstermeli miyiz?",
+      "a": "Fiyatlar sezona ve rotaya göre değişiyorsa “başlayan fiyat” ya da fiyat aralığı göstermek iyi bir orta yoldur. Hiç fiyat görmeyen ziyaretçinin bir kısmı form doldurmadan ayrılır."
+    },
+    {
+      "q": "Otellerde dağıttığımız broşürle site birbirine nasıl bağlanır?",
+      "a": "Broşüre her turun sayfasına giden QR kodlar ekleriz. Misafir broşürü odasına götürür, karar verdiğinde telefondan doğrudan ilgili sayfaya ulaşır."
+    },
+    {
+      "q": "Kemer dışındaki ilçelerden de müşteri alıyoruz, sitede nasıl belirtmeliyiz?",
+      "a": "Hizmet verdiğiniz bölgeleri ayrı bir başlık altında listeleyin ve alış noktalarını açıkça yazın. Bu bilgi hem misafiri bilgilendirir hem de o bölgelerden yapılan aramalarda görünmenize yardımcı olur."
+    }
+  ]
+}

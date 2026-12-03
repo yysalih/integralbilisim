@@ -1,0 +1,72 @@
+{
+  "slug": "maltepe",
+  "name": "Maltepe",
+  "title": "Maltepe'de Kurs, Klinik ve Sahil İşletmelerine Web",
+  "description": "Maltepe'deki eğitim kurumları, sağlık işletmeleri ve sahil kafeleri için web sitesi, Facebook ve Instagram reklamı ile afiş ve broşür tasarımı.",
+  "h1": "Maltepe'de mahalle müşterisine ulaşmanın dijital yolu",
+  "lead": "Maltepe'de işletmelerin çoğu çevresinde yaşayan ailelere hizmet veriyor. Kurs merkezinizi, kliniğinizi ya da sahildeki kafenizi bu ailelerin telefonunda görünür kılıyoruz.",
+  "intro": [
+    "Maltepe, Kadıköy ile Kartal arasında, sahilden E-5'in kuzeyine kadar uzanan kalabalık bir yerleşim ilçesi. İlçede üniversite, çok sayıda okul ve dershane, sağlık kuruluşları ve sahil dolgu alanındaki etkinlikler gündelik hayatı belirliyor. Bağdat Caddesi'nin Maltepe bölümünde ve ana caddelerde mağazalar, kafeler ve restoranlar sıralanıyor.",
+    "Burada müşteri, işletmeyi genellikle yakın çevresinde arıyor: çocuğu için bir kurs, ailesi için bir diş hekimi ya da hafta sonu için sahile yakın bir kahvaltı yeri. Biz de bu aramalarda öne çıkacak bir site ve yerel hedefli sosyal medya reklamıyla çalışıyoruz. Toplantıları görüntülü yapabilir, dilerseniz Şişli'deki ofisimizde yüz yüze görüşebiliriz."
+  ],
+  "economy": {
+    "heading": "Eğitim, sağlık ve gündelik hizmetler",
+    "text": "Maltepe'de büyük üretim tesislerinden çok, yoğun nüfusa hizmet eden orta ve küçük ölçekli işletmeler var. Özel okullar, kurs ve etüt merkezleri, dil ve müzik okulları eğitim tarafını oluşturuyor; diş klinikleri, fizik tedavi merkezleri ve veteriner klinikleri sağlık tarafını. Sahil boyunca uzanan yürüyüş yolu ve dolgu alanı, kafe, restoran ve spor işletmelerine sürekli ziyaretçi getiriyor. Bu işletmelerin ortak noktası, müşteriyle uzun süreli bir ilişki kurmaları: bir aile çocuğunu yıllarca aynı kursa gönderiyor, aynı kliniğe gidiyor. Dijital görünürlük bu ilişkinin başlangıç noktası oluyor."
+  },
+  "needs": [
+    {
+      "heading": "Kayıt döneminde görünür olmak",
+      "text": "Kurs ve eğitim kurumları için talep belirli dönemlerde yoğunlaşır: okulların açılışı, sınav dönemleri ve yaz tatili öncesi. Reklam ve içerik planını bu takvime göre kurmak bütçeyi verimli kullandırır."
+    },
+    {
+      "heading": "Velilere güven veren bilgi",
+      "text": "Veliler program içeriğini, öğretmen kadrosunu ve fiziksel ortamı görmek ister. Fotoğraflı tanıtım, ders programı ve sık sorulan sorular sayfası telefonla gelen soruların büyük bölümünü karşılar."
+    },
+    {
+      "heading": "Afiş, broşür ve dijitalin uyumu",
+      "text": "Mahalle ölçeğindeki işletmeler hâlâ afiş ve broşürden yararlanıyor. Basılı malzemedeki tasarımın site ve sosyal medya görselleriyle aynı dili taşıması tanınırlığı artırır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Eğitim kurumları ve klinikler için program, kadro, randevu veya ön kayıt bilgisini düzenli biçimde sunan, velilerin ve hastaların kolayca gezinebildiği siteler hazırlıyoruz."
+    },
+    {
+      "slug": "facebook-reklamciligi",
+      "why": "Facebook ve Instagram reklamlarında konum hedeflemesiyle Maltepe ve çevresinde yaşayan, belirli yaş grubundaki ebeveynlere ulaşmak mümkün."
+    },
+    {
+      "slug": "grafik-tasarim",
+      "why": "Kayıt dönemi afişleri, sınıf panoları, sosyal medya görselleri ve menü kartları gibi sürekli yenilenen malzemeleri tek bir görsel çizgide üretiyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "E-5'in iki yakasında doğru semti hedeflemek",
+    "text": "Maltepe'de E-5 karayolu ilçeyi kabaca sahil tarafı ve iç kesim olarak ikiye ayırır; insanlar çoğu zaman yollarının üstündeki semtte hizmet arar. Google İşletme Profili'nde adresinizi doğru mahalleyle girin ve sitede Bağlarbaşı, İdealtepe, Küçükyalı ya da Altıntepe gibi gerçekten yakın olduğunuz semtleri anın. Eğitim kurumları için profilde “Sorular ve cevaplar” bölümünü aktif kullanmak, velilerin sık sorduğu konuları arama sonucunda yanıtlar. Kayıt dönemlerinde profil gönderileriyle güncel duyuru paylaşmayı unutmayın."
+  },
+  "neighborhoods": [
+    "Bağlarbaşı",
+    "İdealtepe",
+    "Küçükyalı",
+    "Altıntepe",
+    "Cevizli",
+    "Fındıklı",
+    "Zümrütevler",
+    "Başıbüyük"
+  ],
+  "faqs": [
+    {
+      "q": "Kurs merkezimiz için online ön kayıt formu eklenebilir mi?",
+      "a": "Evet. Öğrencinin sınıfı, ilgilendiği program ve velinin iletişim bilgilerinin sorulduğu bir form hazırlıyoruz; başvurular size e-posta ile ulaşıyor. Kişisel verilerin işlenmesine ilişkin aydınlatma metnini de forma ekliyoruz."
+    },
+    {
+      "q": "Sahildeki kafemiz için en çok hangi kanal işe yarar?",
+      "a": "Sahil işletmelerinde Instagram ve Google haritası öne çıkar. Güncel fotoğraflar, çalışma saatleri ve menüyle düzenlenmiş bir profil, çoğu zaman tam bir web sitesinden önce sonuç verir; site sonradan eklenebilir."
+    },
+    {
+      "q": "Reklam bütçemiz küçük; sosyal medya reklamı mı, arama reklamı mı?",
+      "a": "Talep zaten varsa (insanlar hizmetinizi arıyorsa) arama reklamı, talep oluşturmanız gerekiyorsa sosyal medya reklamı daha uygun. Kurs ve etkinlikler için genellikle sosyal medyayla başlıyor, sonuçlara göre dengeyi değiştiriyoruz."
+    }
+  ]
+}

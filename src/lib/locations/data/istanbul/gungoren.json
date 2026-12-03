@@ -1,0 +1,72 @@
+{
+  "slug": "gungoren",
+  "name": "Güngören",
+  "title": "Güngören ve Merter'de Tekstil Firmalarına Web ve Katalog",
+  "description": "Merter'deki hazır giyim firmaları ve Güngören esnafı için toptan satış sitesi, sezon kataloğu, showroom tanıtımı ve marka tescil başvurusu desteği.",
+  "h1": "Merter showroomlarından Güngören'in mahalle esnafına dijital çözümler",
+  "lead": "Güngören'de bir yanda yeni sezonu hazırlayan tekstil firmaları, öbür yanda sık dokulu mahallelerde çalışan esnaf var. İkisinin ihtiyaç duyduğu araçlar birbirinden farklı.",
+  "intro": [
+    "Güngören denince akla ilk gelen Merter. Hazır giyim firmalarının merkez ofisleri, showroomları ve toptan satış mağazaları burada yoğunlaşıyor; yurt içinden ve yurt dışından gelen alıcılar sezon başlarında bölgeyi dolaşıyor. İlçenin geri kalanı ise Tozkoparan, Gençosman, Haznedar gibi yoğun konut mahallelerinden ve onların içindeki esnaftan oluşuyor.",
+    "Bir tekstil firması için web sitesi alıcıya koleksiyonu gösteren bir araçken, bir mahalle eczanesi ya da kafe için haritada görünmenin yolu. Bu sayfada Güngören'in bu iki yüzü için ayrı ayrı neler önerdiğimizi bulacaksınız."
+  ],
+  "economy": {
+    "heading": "Merter'in toptan giyim ekonomisi",
+    "text": "Merter, kadın ve erkek giyiminden çocuk giyimine kadar pek çok ürün grubunda üretici ve toptancıların buluştuğu bir merkez. Firmaların çoğu üretimi şehrin farklı bölgelerindeki atölyelerde yaptırıyor, satışı ise Merter'deki showroomdan yönetiyor. Alıcılar artık koleksiyonu fiziksel ziyaretten önce internetten görmek istiyor; bu da güncel bir ürün kataloğunu, düzgün ürün fotoğraflarını ve markanın tescilli olmasını önemli kılıyor. Konut mahallelerinde ise gıda, sağlık, eğitim ve kişisel bakım işletmeleri yakın çevreye hizmet veriyor."
+  },
+  "needs": [
+    {
+      "heading": "Koleksiyonu sezon başında yayına almak",
+      "text": "Sezon geçişlerinde yeni ürünlerin hızla yüklenebildiği, model kodu ve renk seçenekleriyle düzenlenen bir katalog sitesi alıcıların sorularını azaltır. Yalnızca onaylı bayilere fiyat gösteren bir yapı, perakende fiyat politikanızı korumanıza da yardım eder."
+    },
+    {
+      "heading": "Marka adını taklide karşı korumak",
+      "text": "Tekstilde marka adı ve logo, taklit riskine en açık varlıklardan. Yeni bir koleksiyon markası çıkarmadan önce benzer marka araştırması yapmak ve başvuruyu doğru sınıflarda yapmak, ileride emeğinizin başkasının adıyla satılmasının önüne geçer."
+    },
+    {
+      "heading": "Dar sokaklardaki dükkânlar için görünürlük",
+      "text": "Güngören'in sık dokulu mahallelerinde çalışan bir kafe, kırtasiye ya da fizyoterapi merkezinin müşterisi büyük ölçüde yürüme mesafesinde. Doğru girilmiş bir harita kaydı, birkaç güncel fotoğraf ve düzenli yanıtlanan yorumlar bu işletmelerde web sitesinden bile önce gelir."
+    }
+  ],
+  "services": [
+    {
+      "slug": "marka-tescil",
+      "why": "Merter'de yeni bir giyim markası çıkaracaksanız ad araştırmasından başvuruya kadar süreci takip edip doğru sınıflarda koruma almanıza yardımcı oluyoruz."
+    },
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Toptan alıcıya seri ve koli bazında, perakende müşteriye adet bazında satış yapabilen bir mağaza altyapısı kurulabiliyor."
+    },
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Fuarlarda dağıtılacak ya da alıcıya PDF olarak gönderilecek sezon kataloglarını ürün çekimlerinize uyan bir sayfa düzeniyle hazırlıyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "“Merter” ile “Güngören” arasında doğru denge",
+    "text": "Toptan alıcılar genellikle “Merter toptan elbise”, “Merter tesettür toptan” gibi semt adıyla arıyor, ilçe adını pek kullanmıyor. Bu yüzden tekstil firmalarının sitelerinde Merter adının sayfa başlıklarında ve adres bilgisinde doğal biçimde geçmesi önemli; yurt dışı alıcılar için İngilizce ve Rusça sayfalar da değerlendirilebilir. Mahalle işletmelerinde ise Google İşletme Profili'nde mahalle adıyla birlikte tam adres ve doğru kategori iyi bir başlangıç. Komşu Bahçelievler, Bağcılar ve Zeytinburnu'ndan müşteri bekliyorsanız bunları hizmet bölgesine ekleyin."
+  },
+  "neighborhoods": [
+    "Merter",
+    "Tozkoparan",
+    "Gençosman",
+    "Haznedar",
+    "Güneştepe",
+    "Sanayi",
+    "Akıncılar",
+    "Mareşal Çakmak"
+  ],
+  "faqs": [
+    {
+      "q": "Merter'deki showroom'umuz için site mi, Instagram mı daha önemli?",
+      "a": "İkisi farklı işler görüyor. Instagram yeni ürünü hızla duyurmak için; site ise alıcının koleksiyonun tamamını düzenli biçimde incelediği ve size ulaştığı yer. Yurt dışı alıcıların çoğu ciddi bir siparişten önce firmanın sitesine ve kurumsal e-postasına bakıyor."
+    },
+    {
+      "q": "Koleksiyon her sezon değişiyor; siteyi kim güncelleyecek?",
+      "a": "Ürün ekleme, çıkarma ve stok bilgisini yönetim panelinden ekibiniz yapabilir. Sezon geçişlerinde yoğunluk olursa ürün yükleme konusunda destek verebiliriz; süreci baştan birlikte planlamak işleri kolaylaştırır."
+    },
+    {
+      "q": "Marka başvurusunu kendimiz yapmak yerine neden destek alalım?",
+      "a": "Başvurunun kendisi çevrimiçi yapılabiliyor; ancak benzer markaların önceden araştırılması ve doğru sınıfların seçilmesi itiraz riskini doğrudan etkiliyor. Bu ön çalışmayı birlikte yapıp başvuruyu takip ediyoruz. Sonuç ve süre, Türk Patent ve Marka Kurumu'nun incelemesine bağlıdır."
+    }
+  ]
+}

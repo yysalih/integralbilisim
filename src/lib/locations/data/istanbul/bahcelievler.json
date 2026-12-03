@@ -1,0 +1,70 @@
+{
+  "slug": "bahcelievler",
+  "name": "Bahçelievler",
+  "title": "Bahçelievler Esnafı İçin Web Sitesi ve Google Reklamı",
+  "description": "Şirinevler çarşısından Yenibosna'daki iş merkezlerine, Bahçelievler'de mahalle müşterisine ulaşmak için hazır web sitesi ve yerel reklam yönetimi.",
+  "h1": "Bahçelievler'in kalabalığında doğru müşteriye ulaşmak",
+  "lead": "Yoğun konut dokusuyla Bahçelievler'de rakibiniz çoğu zaman iki sokak ötede. Fark yaratan, aranınca ilk göze çarpan ve güven veren işletme olmak.",
+  "intro": [
+    "Bahçelievler, E-5 karayolunun iki yanına yayılan, sık yapılaşmış ve kalabalık bir ilçe. Şirinevler'in hareketli çarşısı, Bahçelievler merkezdeki caddeler ve Yenibosna'daki iş merkezleri farklı tipte işletmeleri bir araya getiriyor: giyim mağazaları, klinikler, kurslar, oto servisler, küçük ofisler.",
+    "Bu kadar yoğun bir pazarda müşteri seçim yaparken genellikle telefonunu açar, harita sonuçlarına ve yorumlara bakar. Şişli'deki ofisimizden 2007'den beri bu tür yerel işletmelerin sitelerini ve reklamlarını yönetiyoruz. Bahçelievler'den bizimle çalışacaksanız görüşmeleri uzaktan yapabilir ya da Esentepe'de yüz yüze buluşabiliriz."
+  ],
+  "economy": {
+    "heading": "Mahalle ekonomisi, ofis katları ve E-5 vitrini",
+    "text": "Bahçelievler'in ekonomisi büyük ölçüde hizmet ve perakendeye dayanır. Yoğun nüfus; sağlık, eğitim, bakım ve yeme-içme işletmelerine sürekli bir talep yaratır. Yenibosna tarafındaki iş merkezlerinde küçük ve orta ölçekli şirketler, ticaret firmalarının ofisleri yer alır. E-5 üzerindeki mağazalar ve bayiler ise ilçenin dışından da müşteri çeker. Bu kadar sık işletmenin bulunduğu bir yerde Google'da görünmek için sitenizin ve profilinizin hangi semte, hangi hizmete odaklandığını açıkça söylemesi gerekir; genel ifadeler kalabalıkta kaybolur."
+  },
+  "needs": [
+    {
+      "heading": "Randevuyla çalışan klinik ve salonlar",
+      "text": "Diş hekimi, fizyoterapist, güzellik salonu ya da kuaför için yeni müşterilerin bir kısmı çevrim içi randevuyla gelir. Hizmetleri, ekip bilgisini ve randevu bağlantısını net gösteren bir sayfa, telefon açmaya çekinen müşteriyi de kazanmanızı sağlar."
+    },
+    {
+      "heading": "Kurs ve eğitim merkezlerinin kayıt dönemi",
+      "text": "Etüt merkezleri ve dil kursları kayıt dönemlerinde yoğun arama alır. Program, sınıf yapısı ve konum bilgisini açıkça veren bir site ile doğru haftalarda yayına giren yerel reklamlar, velilerin karşılaştırma yaparken sizi listede tutmasını sağlar."
+    },
+    {
+      "heading": "Yenibosna'daki ofisler için sade kurumsal varlık",
+      "text": "İş merkezinde küçük bir ofiste çalışan danışmanlık, muhasebe ya da ticaret firmaları için gösterişli bir siteye gerek olmayabilir. Ancak kurumsal e-posta, güncel iletişim bilgisi ve hizmetleri anlatan birkaç sayfa, yeni müşterinin firmayı ciddiye alması için gereklidir."
+    }
+  ],
+  "services": [
+    {
+      "slug": "hazir-web-site",
+      "why": "Bahçelievler'de tek şubeli bir klinik, kurs ya da mağaza için hazır altyapı, hızla yayına çıkan ve sonradan büyütülebilen bir başlangıç sunar."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Kalabalık bir ilçede reklamı yalnızca dükkânınıza gelebilecek yakınlıktaki kişilere göstermek için konum hedeflemesini daraltır, bütçeyi Şirinevler ya da Yenibosna gibi belirli bölgelere odaklarız."
+    },
+    {
+      "slug": "facebook-reklamciligi",
+      "why": "Açılış, kampanya veya kayıt dönemi duyurularını Bahçelievler ve çevresinde yaşayan, ilgi alanı uygun kişilere Instagram ve Facebook üzerinden ulaştırırız."
+    }
+  ],
+  "localSeo": {
+    "heading": "Yorum ve fotoğraf, yoğun haritada öne çıkmanın yolu",
+    "text": "Bahçelievler'de bir harita aramasında aynı kategoride çok sayıda işletme listelenir. Öne çıkmak için profilinizi eksiksiz doldurun: kategori, ek kategoriler, hizmet listesi, çalışma saatleri ve tatil günleri. Memnun müşterilerden yorum istemeyi alışkanlık hâline getirin ve her yoruma, olumsuz olanlar dâhil, kibarca yanıt verin. Siteniz varsa her hizmete ayrı bir sayfa açın; “Şirinevler diş beyazlatma” ya da “Kocasinan çocuk etüt” gibi aramalar, genel bir ana sayfadan çok o hizmetin sayfasıyla eşleşir."
+  },
+  "neighborhoods": [
+    "Şirinevler",
+    "Yenibosna",
+    "Kocasinan",
+    "Siyavuşpaşa",
+    "Soğanlı",
+    "Çobançeşme"
+  ],
+  "faqs": [
+    {
+      "q": "Aynı caddede benzer işletme çok; reklam bütçemiz boşa gider mi?",
+      "a": "Hedefleme dar tutulursa boşa gitmez. Reklamı belirli bir yarıçap içinde, çalışma saatlerinizde ve gerçek müşteri getiren anahtar kelimelerde göstererek başlarız. İlk haftalardaki sonuçlara göre kelimeleri ve teklifleri düzenleriz."
+    },
+    {
+      "q": "Yenibosna'daki küçük ofisimiz için yalnızca kurumsal e-posta alabilir miyiz?",
+      "a": "Alabilirsiniz. Alan adı ve e-posta hizmetini ayrı olarak kurabiliriz; ileride site yapmak isterseniz aynı alan adı üzerine ekleriz. Ücretsiz e-posta adresleri yerine firma adınızla biten bir adres kullanmak, yazışmalara ciddiyet katar."
+    },
+    {
+      "q": "Bahçelievler'de iki şubemiz var; tek site yeterli mi?",
+      "a": "Tek site yeterlidir, ama her şube için ayrı bir sayfa ve ayrı bir Google İşletme Profili açmanızı öneririz. Her sayfada o şubenin adresi, haritası ve telefonu yer alır; böylece arayan kişi kendisine yakın olanı kolayca seçer."
+    }
+  ]
+}

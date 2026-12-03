@@ -1,0 +1,71 @@
+{
+  "slug": "kartal",
+  "name": "Kartal",
+  "title": "Kartal'da Hukuk Bürosu, Klinik ve Esnaf İçin Web Sitesi",
+  "description": "Adliye çevresindeki hukuk büroları, sağlık işletmeleri ve sahil esnafı için Kartal'a özel web sitesi, Google Ads yönetimi ve kartvizit tasarımı.",
+  "h1": "Kartal'da hizmet veren profesyoneller için sade ve güvenilir siteler",
+  "lead": "Bir avukat, bir diş hekimi ya da bir mali müşavir aranırken insanlar önce güven arar. Kartal'daki büronuzun veya muayenehanenizin bu güveni ilk ekranda vermesine yardımcı oluyoruz.",
+  "intro": [
+    "Kartal, Anadolu yakasının adli ve sağlık merkezlerinden biri. İstanbul Anadolu Adliyesi'nin ilçede bulunması çevresinde çok sayıda hukuk bürosu, arabulucu, bilirkişi ve tercüme bürosu toplanmasına yol açmış; büyük hastanelerin varlığı da özel klinikleri, eczaneleri ve medikal tedarikçileri ilçeye çekmiş. Bunların yanında sahil boyunca uzanan kafe ve restoranlar, eski çarşının esnafı ve metro duraklarının çevresindeki mağazalar var.",
+    "Profesyonel hizmet sunan bir büro için web sitesi, müşteri telefon açmadan önce yaptığı küçük bir ön görüşme gibidir. Bu sitede hangi alanlarda çalıştığınız, nasıl ulaşılacağınız ve ilk görüşmenin nasıl yürüdüğü açıkça yazmalı. Şişli'deki ofisimizde görüşebiliriz; yoğun duruşma programınız varsa telefon ve görüntülü görüşmeyle de bütün süreci yönetebiliyoruz."
+  ],
+  "economy": {
+    "heading": "Adliye, hastaneler ve sahil esnafı",
+    "text": "Kartal'ın ekonomisi birkaç farklı kümeden oluşuyor. Adliye çevresindeki büro ve ofis yoğunluğu ilçeye her gün çok sayıda avukat, müvekkil ve vatandaş getiriyor. Sağlık kuruluşları çevresinde muayenehaneler, fizik tedavi merkezleri, optik ve medikal mağazalar faaliyet gösteriyor. Sahil ve merkez çarşı tarafında ise yeme içme, giyim ve gündelik ihtiyaç esnafı var. Geçmişte sanayi tesisleriyle anılan ilçe, kentsel dönüşümle birlikte konut ve ofis ağırlıklı bir yapıya geçiyor. Bu dönüşüm, eski müşteri ağıyla yetinen işletmelerin yeni gelenlere dijitalden ulaşmasını gerekli kılıyor."
+  },
+  "needs": [
+    {
+      "heading": "Meslek kurallarına uygun bir hukuk sitesi",
+      "text": "Avukatlık meslek kuralları reklam niteliğindeki tanıtımı sınırlar. Çalışma alanlarını bilgilendirici bir dille anlatan, abartılı vaat içermeyen ve iletişimi kolaylaştıran bir site bu çerçeveye uygundur."
+    },
+    {
+      "heading": "Randevu ve ulaşım bilgisinin öne çıkması",
+      "text": "Klinik ve muayenehanelerde hasta önce randevu almanın yolunu ve binaya nasıl ulaşacağını arar. Metro durağına yakınlık, otopark ve kat bilgisi küçük ama değerli ayrıntılardır."
+    },
+    {
+      "heading": "Basılı malzemenin hâlâ işe yaraması",
+      "text": "Adliye koridorunda, hastane çevresinde ya da toplantıda verilen bir kartvizit hâlâ en hızlı tanışma aracı. Siteyle uyumlu, karekodlu bir kart iki kanalı birbirine bağlar."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Hukuk büroları, mali müşavirler ve klinikler için çalışma alanlarını ayrı sayfalarda anlatan, sade ve hızlı açılan kurumsal siteler hazırlıyoruz."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Sağlık ve hizmet sektöründe reklam politikalarına uygun kampanyalar kuruyor, hedeflemeyi Kartal ve komşu ilçelerle sınırlıyoruz."
+    },
+    {
+      "slug": "kartvizit-tasarimi",
+      "why": "Yüz yüze tanışmanın sık yaşandığı bir çevrede, sitenize ve WhatsApp'ınıza yönlendiren karekodlu, okunaklı kartvizitler tasarlıyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Adliyeye ve hastaneye yakınlığı doğru anlatmak",
+    "text": "Kartal'da müvekkil ve hastalar sıklıkla “adliye yakınında avukat” ya da “Kartal diş kliniği” gibi aramalar yapar. Google İşletme Profili'nde adresi bina ve kat bilgisiyle eksiksiz yazın, uzmanlık alanınıza en uygun kategoriyi seçin ve sitede ulaşım bölümüne yakındaki metro durağını ekleyin. Hukuk büroları için yorum toplarken meslek kurallarına dikkat edin. Kordonboyu, Yakacık ya da Soğanlık gibi semt adlarını yalnızca gerçekten hizmet verdiğiniz bölgeler için kullanın."
+  },
+  "neighborhoods": [
+    "Kordonboyu",
+    "Atalar",
+    "Yakacık",
+    "Soğanlık",
+    "Topselvi",
+    "Orhantepe",
+    "Hürriyet"
+  ],
+  "faqs": [
+    {
+      "q": "Avukatlar için web sitesinde nelere dikkat etmek gerekir?",
+      "a": "Başarı vaadi, ücret karşılaştırması ve müvekkil yorumu gibi reklam niteliği taşıyabilecek içeriklerden kaçınmak gerekir. Çalışma alanlarını bilgi veren bir dille anlatan, iletişim bilgisi net bir site hazırlıyor, son kontrolü sizin yapmanızı öneriyoruz."
+    },
+    {
+      "q": "Kliniğimiz için Google reklamı verilebilir mi?",
+      "a": "Verilebilir, ancak sağlık alanındaki reklamlar hem Google'ın politikalarına hem de yerel mevzuata tabidir. Tedavi garantisi gibi ifadeler kullanmadan, hizmeti ve randevu yolunu anlatan kampanyalar kuruyoruz."
+    },
+    {
+      "q": "Büromuz küçük; çok sayfalı bir siteye gerçekten ihtiyacımız var mı?",
+      "a": "Her çalışma alanı için kısa ama ayrı bir sayfa, aramada bulunmanızı kolaylaştırır. Yine de içeriği sizin yazabileceğiniz kadar tutuyoruz; az ama doğru sayfa, boş kalan çok sayfadan iyidir."
+    }
+  ]
+}

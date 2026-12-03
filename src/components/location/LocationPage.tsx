@@ -194,7 +194,7 @@ export function LocationPage({ city, content, district, crumbs }: Props) {
               <TextBlock section={content.localSeo} />
               {neighborhoods && neighborhoods.length > 0 && (
                 <div className="mt-6">
-                  <h3 className="text-sm font-semibold text-foreground">Hizmet verdiğimiz başlıca mahalleler</h3>
+                  <h3 className="text-sm font-semibold text-foreground">Bölgede öne çıkan semt ve yerler</h3>
                   <ul className="mt-3 flex flex-wrap gap-2">
                     {neighborhoods.map((n) => (
                       <li

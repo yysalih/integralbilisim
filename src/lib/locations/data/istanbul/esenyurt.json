@@ -1,0 +1,72 @@
+{
+  "slug": "esenyurt",
+  "name": "Esenyurt",
+  "title": "Esenyurt'ta Esnaf ve Site İşletmelerine Web Sitesi",
+  "description": "Esenyurt'ta mahalle esnafı, emlak ofisi ve hizmet işletmeleri için telefonda hızlı açılan site, Google Haritalar kaydı ve konuma göre sosyal reklam.",
+  "h1": "Esenyurt'un hızla büyüyen mahallelerinde dükkânınızı bulunur kılın",
+  "lead": "Yeni sitelerin, yeni caddelerin ve yeni dükkânların sürekli çoğaldığı Esenyurt'ta müşteri sizi çoğu zaman telefonundaki haritadan buluyor. Biz de işe oradan başlıyoruz.",
+  "intro": [
+    "Esenyurt, son yıllarda yoğun konut üretimiyle öne çıkan İstanbul ilçelerinden biri. Büyük site projeleri ve bunların zemin katlarında açılan marketler, kuaförler, eczaneler, emlak ofisleri, kreşler ve kurslar ilçenin ticari hayatını oluşturuyor. Yeni taşınan bir aile çevresindeki tesisatçıyı, çocuğu için etüt merkezini ya da yakındaki veteriner kliniğini ilk kez arıyor ve bu aramayı genellikle cebindeki telefondan yapıyor.",
+    "Bu sayfada Esenyurt'taki küçük ve orta ölçekli işletmelerin internette neye ihtiyaç duyduğunu, hangi hizmetle başlamanın mantıklı olduğunu ve yakın çevredeki aramalarda nasıl öne çıkılabileceğini anlatıyoruz. İntegral Bilişim 2007'den beri faaliyette; görüşmeyi telefonla, görüntülü aramayla ya da dilerseniz Şişli'deki ofisimizde yüz yüze yapabiliriz."
+  ],
+  "economy": {
+    "heading": "Konut büyümesiyle gelen mahalle ekonomisi",
+    "text": "Esenyurt'un ekonomisi büyük ölçüde nüfusla birlikte genişleyen hizmet sektörüne dayanıyor. Emlak danışmanları, inşaat ve tadilat firmaları, mobilya ve beyaz eşya mağazaları, özel eğitim kurumları, poliklinikler ve gıda işletmeleri yan yana çalışıyor. Akçaburgaz çevresindeki fabrika ve depolar ile TEM ve E-5 arasındaki konum, lojistik ve toptan işlerini de ilçeye taşıyor. Aynı sokakta birden fazla kuaför ya da emlakçı bulunabiliyor; bu kalabalıkta müşteriyi kazanan çoğu zaman güncel fotoğrafları ve doğru çalışma saatleri olan, kolayca aranabilen işletme oluyor."
+  },
+  "needs": [
+    {
+      "heading": "Telefonda düzgün açılan sade bir tanıtım sitesi",
+      "text": "Esenyurt'taki müşterinizin büyük kısmı sizi otobüste, site bahçesinde ya da iş çıkışında arıyor. Ağır animasyonlar yerine hızlı açılan, tek dokunuşla arama ve WhatsApp düğmesi olan, adres tarifini haritaya bağlayan bir site daha çok işe yarıyor. Hizmet listesi, bilgi alma çağrısı ve gerçek dükkân fotoğrafları ziyaretçinin güvenini artırıyor."
+    },
+    {
+      "heading": "Emlak portföyünü düzenli sunmak",
+      "text": "İlçede çok sayıda emlak ofisi aynı sitelerdeki daireleri listeliyor. Portföyünüzü site adı, oda sayısı ve kat bilgisiyle filtrelenebilir biçimde kendi sitenizde göstermek, ilan portallarındaki kalabalıktan ayrışmanıza yardım eder. Hazır altyapımız bu tür bir portföy sayfasını kurmaya uygundur ve ilanları kendiniz güncelleyebilirsiniz."
+    },
+    {
+      "heading": "Yeni taşınan komşuya kendini tanıtmak",
+      "text": "Esenyurt'a sürekli yeni aileler taşınıyor ve bu kişiler mahalledeki hiçbir dükkânı tanımıyor. Instagram'da semt adıyla paylaşım yapmak, açılış ya da kampanya duyurusunu dükkânın çevresindeki belirli bir alana hedeflenmiş reklamla göstermek, yeni gelen komşuya ilk sizin adınızı duyurmanın pratik yolu."
+    }
+  ],
+  "services": [
+    {
+      "slug": "hazir-web-site",
+      "why": "Bütçesini dikkatli kullanan Esenyurt esnafı için kendi alan adıyla açılan, sonradan büyütülebilen ve panelden güncellenen bir başlangıç sitesi."
+    },
+    {
+      "slug": "facebook-reklamciligi",
+      "why": "Instagram ve Facebook reklamları konuma göre daraltılabildiği için kampanyanızı yalnızca dükkânınızın çevresindeki sitelerde yaşayanlara göstermek mümkün."
+    },
+    {
+      "slug": "logo-calismasi",
+      "why": "Yeni açılan bir işletme için tabelada, poşette ve sosyal medya profilinde aynı görünen okunaklı bir logo, kalabalık caddede akılda kalmanın ilk adımıdır."
+    }
+  ],
+  "localSeo": {
+    "heading": "Haritada doğru noktada görünmek",
+    "text": "Google İşletme Profili'nde adresinizi gösterin; hizmet bölgesi olarak Esenyurt'un yanına gerçekten çalıştığınız komşu ilçeleri, örneğin Beylikdüzü, Avcılar ya da Büyükçekmece'yi ekleyin. Kategoriyi doğru seçmek, resmi tatillerde saatleri güncellemek ve her ay birkaç yeni fotoğraf yüklemek profilin canlı görünmesini sağlar. Sitenizde “Saadetdere'de kombi servisi” ya da “Kıraç'ta etüt merkezi” gibi semt adını doğal biçimde içeren açıklamalar yakın aramalarda ilgiyi güçlendirir. Memnun müşteriden yorum isterken hangi hizmeti aldığını yazmasını rica edebilirsiniz."
+  },
+  "neighborhoods": [
+    "Saadetdere",
+    "Mehterçeşme",
+    "Pınar",
+    "Akçaburgaz",
+    "Yenikent",
+    "Cumhuriyet",
+    "Kıraç",
+    "Esenkent"
+  ],
+  "faqs": [
+    {
+      "q": "Esenyurt'ta yeni açtığım dükkân için önce site mi, sosyal medya mı?",
+      "a": "Mahalle işletmelerinin çoğu için ilk adım Google İşletme Profili; ardından basit bir site ve düzenli paylaşım yapılan bir Instagram hesabı geliyor. Site, profildeki bilgilerin doğrulandığı ve müşterinin size doğrudan ulaştığı yer olur. Sıralamaya işinizin türüne bakarak birlikte karar verebiliriz."
+    },
+    {
+      "q": "Site yönetimlerine hizmet veren bir firmayım, internette nasıl ayrışırım?",
+      "a": "Temizlik, peyzaj ya da asansör bakımı gibi işlerde güven veren içerik, uydurma referans gerektirmez: iş sürecinizin anlatımı, ekipman fotoğrafları ve sözleşme koşullarının sade açıklaması yeterince ikna edicidir. Google Ads'te site yöneticilerinin yaptığı aramaları hedeflemek de bu firmalar için anlamlı bir kanal."
+    },
+    {
+      "q": "Görüşme için Şişli'ye gelmem şart mı?",
+      "a": "Şart değil. Tüm süreci telefon, WhatsApp ve görüntülü görüşmeyle yürütebiliriz. Yüz yüze konuşmayı tercih ederseniz Esentepe'deki ofisimizde randevulu bir buluşma ayarlayabiliriz."
+    }
+  ]
+}

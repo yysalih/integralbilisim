@@ -1,0 +1,69 @@
+{
+  "slug": "sile",
+  "name": "Şile",
+  "title": "Şile'de Turizm İşletmeleri ve Şile Bezi İçin Online Satış",
+  "description": "Şile ve Ağva'daki otel, pansiyon ve restoranlar ile Şile bezi üreticileri için online mağaza, rezervasyon odaklı web sitesi ve sezona göre reklam.",
+  "h1": "Şile'nin deniz turizmini ve el emeğini internete taşıyoruz",
+  "lead": "Şile'de bir pansiyon ya da Şile bezi atölyesi için müşteri hem İstanbul'un içinden hem de çok uzaklardan gelebilir. Rezervasyonu ve satışı bu iki kitleye göre ayrı ayrı kuruyoruz.",
+  "intro": [
+    "Şile, İstanbul'un Karadeniz kıyısındaki tatil ilçesi. Kumsalları, tarihi feneri ve iki derenin arasına kurulmuş Ağva'sıyla özellikle yaz aylarında ve hafta sonlarında şehirden kaçmak isteyenleri ağırlıyor. Otel ve pansiyonlar, dere kenarı restoranları, kamp alanları ve kahvaltı mekânları ilçenin turizm tarafını oluşturuyor.",
+    "Şile'nin bir de el emeği tarafı var: coğrafi işaretle korunan Şile bezi. Bu kumaştan yapılan giysiler ve ev tekstili, ilçedeki dükkânlarda olduğu kadar internet üzerinden de alıcı buluyor. Turizm işletmeleri için rezervasyon odaklı bir site, Şile bezi üreticileri için ise online mağaza kuruyoruz. Çalışmanın tamamını uzaktan yürütebiliriz; Şişli'deki ofisimizde görüşmek de mümkün."
+  ],
+  "economy": {
+    "heading": "Deniz, doğa ve dokuma",
+    "text": "Şile'nin ekonomisi belirgin biçimde mevsime bağlı. Yaz aylarında ve uzun tatillerde konaklama ve yeme içme işletmeleri dolarken, kış aylarında hareket azalıyor; bu dönemde ayakta kalabilen işletmeler genellikle şömineli odalar, kış kahvaltısı ya da hafta sonu kaçamağı gibi farklı bir teklif sunanlar. Ağva tarafında dere kenarındaki butik oteller ve bungalovlar, merkezde ise sahil otelleri ve pansiyonlar öne çıkıyor. Şile bezi üretimi ve satışı ise turizmden bağımsız, yıl boyu süren bir iş; internet bu ürüne İstanbul dışından da alıcı getirebiliyor."
+  },
+  "needs": [
+    {
+      "heading": "Yaz öncesi hazırlık",
+      "text": "Yaz tatili planları çoğunlukla ilkbaharda yapılır. Fotoğrafların, oda bilgilerinin ve fiyat politikasının sezon başlamadan güncellenmesi, erken rezervasyon yapan misafiri yakalamanın yoludur."
+    },
+    {
+      "heading": "Şile bezinin hikâyesini anlatmak",
+      "text": "Şile bezini sıradan pamuklu kumaştan ayıran şey dokuması ve geleneği. Online mağazada ürün fotoğraflarının yanında bu hikâyeyi, bakım bilgisini ve ölçü tablosunu vermek iadeyi azaltır."
+    },
+    {
+      "heading": "Ağva ile merkez arasında doğru konumlanma",
+      "text": "Ziyaretçi “Ağva otel” ile “Şile otel” aramalarını ayrı yapar. İşletmenizin gerçekte bulunduğu yeri net söyleyen site ve profil, yanlış beklentiyle gelen misafiri önler."
+    }
+  ],
+  "services": [
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Şile bezi giysi ve ev tekstili üreten atölyeler için beden, renk seçenekleri ve kargo ayarlarıyla Türkiye geneline satış yapan bir mağaza kuruyoruz."
+    },
+    {
+      "slug": "web-tasarim",
+      "why": "Otel, pansiyon ve bungalov işletmeleri için oda galerisi, konum, ulaşım bilgisi ve doğrudan rezervasyon talebi alan bir site tasarlıyoruz."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Reklam bütçesini bahar ve yaz aylarına, tatil öncesi haftalara yoğunlaştırıp kış aylarında kısarak sezonluk işletmeye uygun bir plan yapıyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Plaj, fener ve dere adlarıyla bulunmak",
+    "text": "Şile'ye gelen ziyaretçi çoğu zaman bir yer adını aratır: Ağva, Kumbaba, Şile feneri, Göksu deresi gibi. Google İşletme Profili'nde adresinizi doğru girin, açıklamaya yakın olduğunuz plaj veya dereyi ekleyin. Kış ve yaz için ayrı fotoğraf setleri yükleyin; kışın açık olduğunuzu göstermek o dönemde rakibinizden öne geçmenizi sağlar. Şile bezi dükkânları için profilde ürün bölümünü kullanmak ve online mağazanın bağlantısını eklemek, dükkânı ziyaret edenlerin sonradan internetten sipariş vermesini kolaylaştırır."
+  },
+  "neighborhoods": [
+    "Ağva",
+    "Kumbaba",
+    "Balibey",
+    "Çavuş",
+    "Sahilköy"
+  ],
+  "faqs": [
+    {
+      "q": "Şile bezi ürünlerimizi Türkiye'nin her yerine satabilir miyiz?",
+      "a": "Evet. Online mağazayla kargo firmanızın kapsadığı her yere satış yapabilirsiniz. Mağazada ürünün nerede ve nasıl üretildiğini anlatmak, el emeği arayan alıcının güvenini kazanmanıza yardım eder."
+    },
+    {
+      "q": "Kışın kapalıyız; reklamı ne zaman başlatmalıyız?",
+      "a": "Genellikle bahar aylarında, açılışınızdan birkaç hafta önce başlatmak doğru olur. Erken rezervasyon indirimi gibi bir teklifiniz varsa daha erken başlayıp küçük bütçeyle ilerleyebiliriz."
+    },
+    {
+      "q": "Ağva'daki otelimiz için ayrı bir site mi, Şile geneli bir site mi?",
+      "a": "İşletmeniz Ağva'daysa site ve profil Ağva'yı merkeze almalı. Şile adını tamamen dışarıda bırakmaya gerek yok, ama ziyaretçinin nereye geleceğini ilk ekranda bilmesi gerekir."
+    }
+  ]
+}

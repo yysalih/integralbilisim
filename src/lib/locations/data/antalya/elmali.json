@@ -1,0 +1,69 @@
+{
+  "slug": "elmali",
+  "name": "Elmalı",
+  "title": "Elmalı'da Elma Üreticisi ve Yayla İşletmelerine Web",
+  "description": "Elmalı'nın elma ve meyve üreticileri, soğuk hava depoları, yerel ürün satıcıları ve Teke yöresinin doğa turizmi işletmeleri için web sitesi ve e-ticaret.",
+  "h1": "Adını elmadan alan ilçede üretimi ve yöreyi dijitalde anlatmak",
+  "lead": "Elmalı, yüksek ovası ve serin iklimiyle elma bahçelerinin ve meyve üretiminin ilçesi. Sahildeki turizm kalabalığından uzakta, tarım ve yöresel ürünlerle kendi ekonomisini sürdürüyor.",
+  "intro": [
+    "Elmalı'daki bir elma üreticisi ya da soğuk hava deposu işletmesi için asıl müşteri, çoğu zaman başka şehirlerdeki toptancılar, market zincirleri ve meyve suyu fabrikaları. Bu alıcılar tedarikçiyi telefonla aramadan önce kapasitesini, depolama imkânını ve ürün çeşitlerini öğrenmek istiyor. Bir yandan da kentte yaşayan, doğrudan üreticiden elma, kurutulmuş meyve ya da yöresel ürün almak isteyen tüketici var.",
+    "Elmalı'daki işletmelerle İstanbul'dan çalışıyoruz; Antalya'da şubemiz bulunmuyor. Telefon ve görüntülü görüşmelerle işinizi tanıyor, siteyi ve tanıtım malzemelerini adım adım sizin onayınızla hazırlıyoruz."
+  ],
+  "economy": {
+    "heading": "Elma bahçeleri, depolar ve Teke yöresi kültürü",
+    "text": "Elmalı ovası, adını taşıyan elma başta olmak üzere meyve ve tahıl üretimiyle biliniyor. Hasat sonrası ürünün saklandığı soğuk hava depoları, kasalama ve nakliye firmaları üretimin etrafında bir iş zinciri oluşturuyor. İlçe aynı zamanda Teke yöresinin kültürel merkezlerinden: Ömerpaşa Camii ve tarihî konaklar ilçe merkezinde, Abdal Musa'nın türbesi Tekke'de, Avlan Gölü ise ovanın kenarında yer alıyor. Bu miras, kültür ve doğa turizmine ilgi duyanlar için ilçeyi ayrı bir durak yapıyor."
+  },
+  "needs": [
+    {
+      "heading": "Toptan alıcıya yönelik kurumsal sayfa",
+      "text": "Üretim alanı, ürün çeşitleri, depolama kapasitesi, paketleme seçenekleri ve iletişim. Büyük alıcılar tedarikçi değiştirirken önce bu bilgileri arar; düzenli bir kurumsal sayfa görüşmenin önünü açar."
+    },
+    {
+      "heading": "Yöresel ürünlerin doğrudan satışı",
+      "text": "Elma, pekmez, kuru meyve, bal gibi ürünleri kentteki tüketiciye ulaştırmak isteyen üreticiler ve kooperatifler için küçük ama güvenli bir çevrim içi mağaza."
+    },
+    {
+      "heading": "Konak ve yayla konaklaması için tanıtım",
+      "text": "Tarihî evlerde ya da yaylalarda konaklama ve köy kahvaltısı sunan işletmeler için fotoğraflı, ulaşım bilgisini net veren, rezervasyon talebi alan bir sayfa."
+    }
+  ],
+  "services": [
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Elma ve yöresel ürünlerin kargoyla satışında ödeme güvenliği, stok takibi ve sipariş bildirimleri sunan mağaza altyapısı."
+    },
+    {
+      "slug": "web-tasarim",
+      "why": "Soğuk hava depoları ve toptan satış yapan üreticiler için kapasite ve ürün bilgisini düzenli sunan kurumsal site."
+    },
+    {
+      "slug": "kurumsal-kimlik",
+      "why": "Kasa etiketinden kooperatif tabelasına kadar tutarlı bir görsel kimlik, Elmalı elmasını aracı ürünlerden ayıran güçlü bir işaret."
+    }
+  ],
+  "localSeo": {
+    "heading": "Ürün adı, ilçe adı ve hasat zamanı",
+    "text": "“Elmalı elması” ya da “Elmalı'dan elma siparişi” gibi aramalarda öne çıkmak için ürün sayfalarında elmanın çeşidini, bahçenin bulunduğu yeri ve hasat dönemini açık yazın. Soğuk hava depoları İşletme Profili'nde doğru kategoriyi seçmeli ve giriş kapısının konumunu haritada doğrulamalı; nakliye şoförleri sizi buradan buluyor. Konaklama işletmeleri Tekke, Akçay veya Avlan Gölü gibi bilinen yerlere uzaklıklarını belirterek doğa turizmi aramalarıyla eşleşebilir."
+  },
+  "neighborhoods": [
+    "Tekke",
+    "Akçay",
+    "Bayındır",
+    "Gölova",
+    "Yuva"
+  ],
+  "faqs": [
+    {
+      "q": "Elma gibi ağır bir ürünü kargoyla satmak kârlı olur mu?",
+      "a": "Kargo maliyeti ürün fiyatına oranla yüksek olabildiği için paket büyüklüklerini ve gönderim bölgelerini dikkatle belirlemek gerekir. Mağazayı kurarken bu hesabı sizinle birlikte yapıp fiyatlandırmaya yansıtırız."
+    },
+    {
+      "q": "Toptan alıcılar web sitesine gerçekten bakıyor mu?",
+      "a": "Yeni bir tedarikçiyle çalışmadan önce çoğu kurumsal alıcı firmayı internette araştırır. Site tek başına satış yapmaz ama telefon görüşmesine güvenle başlanmasını sağlar."
+    },
+    {
+      "q": "Kooperatifimiz için ortak bir site yapılabilir mi?",
+      "a": "Evet. Üyelerin ürünlerini tek bir marka altında tanıtan, siparişleri merkezden yöneten bir yapı kurabiliriz; kimin hangi ürünü sağladığı da istenirse sayfada gösterilir."
+    }
+  ]
+}

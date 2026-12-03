@@ -1,0 +1,68 @@
+{
+  "slug": "beypazari",
+  "name": "Beypazarı",
+  "title": "Beypazarı Konak Otel ve Yöresel Ürün Siteleri",
+  "description": "Beypazarı'nda konak otel, kurusu, telkari ve yöresel ürün satan işletmeler için doğrudan rezervasyon odaklı site, e-ticaret ve hafta sonu reklamları.",
+  "h1": "Tarihi Beypazarı sokaklarından gelen siparişleri kaçırmayın",
+  "lead": "Beypazarı'na hafta sonu gelen ziyaretçi, eve döndükten sonra da kurusu, havuçlu lokum ya da telkari takı arar. Konak otelinizi, dükkânınızı ya da atölyenizi bu ikinci alışverişe hazırlıyoruz.",
+  "intro": [
+    "Restore edilmiş Osmanlı evleri, Alaaddin Sokak'taki dükkânlar ve Hıdırlık Tepesi'nden görülen manzara, Beypazarı'nı Ankaralıların sık tercih ettiği bir hafta sonu durağı yaptı. Bu ziyaretçilerin çoğu yola çıkmadan önce telefonundan konaklama yeri, kahvaltı mekânı ve açık dükkânlara bakar. Sizi o kısa aramada bulamayan biri, sokakta yürürken de fark etmeyebilir.",
+    "İkinci önemli an ziyaret bittikten sonra gelir. Beypazarı kurusunu, havuç ürünlerini ya da gümüş telkari işini beğenen kişi birkaç hafta sonra tekrar sipariş vermek ister. Kargo yapan bir dükkânın küçük bir çevrim içi mağazası, turistin bir kerelik alışverişini düzenli müşteriliğe çevirebilir. Bu yapıyı İstanbul'daki ofisimizden, sizinle görüntülü görüşme ve WhatsApp üzerinden kuruyoruz."
+  ],
+  "economy": {
+    "heading": "Hafta sonu turizmi ve yöresel ürün ekonomisi",
+    "text": "Beypazarı'nın bugünkü ekonomisi tarım, turizm ve el sanatlarının iç içe geçtiği bir yapı gösterir. İlçe havuç üretimiyle tanınır ve bu ürün lokumdan reçele kadar pek çok yöresel ürüne dönüşür. Kurusu fırınları, maden suyu, gümüş telkari atölyeleri ve konak pansiyonları aynı ziyaretçiye hitap eder. Talebin hafta sonlarına ve bayramlara yığılması, hafta içinde boş kalan kapasiteyi dijital kanallarla doldurma ihtiyacını doğurur; erken rezervasyon, hafta içi fırsatı ya da çevrim içi satış bu boşluğu kapatmanın yollarıdır."
+  },
+  "needs": [
+    {
+      "heading": "Konak otellerde doğrudan rezervasyon",
+      "text": "Rezervasyon platformlarından gelen misafir değerlidir ama komisyonu da beraberinde getirir. Odalarınızı, kahvaltınızı ve evin hikâyesini anlatan kendi siteniz, tekrar gelen misafiri doğrudan size yönlendirir. Müsaitlik formu, WhatsApp butonu ve dar sokaklar için net bir yol tarifi bu sitenin temel parçalarıdır."
+    },
+    {
+      "heading": "Turistin dönüşte sipariş verebileceği mağaza",
+      "text": "Kurusu, havuç ürünleri, kurutulmuş meyve ya da telkari takı satan bir dükkân için küçük bir e-ticaret sitesi yeterlidir. Kasanın yanında duran QR kodlu bir kart, ziyaretçiyi eve döndüğünde doğrudan mağazanıza taşır."
+    },
+    {
+      "heading": "Yoğun dönemlere göre zamanlanan reklam",
+      "text": "Ziyaretçi akışının arttığı hafta sonları ve tatil dönemlerinden önce Ankara merkezli kısa reklam kampanyaları, “Beypazarı'nda nerede kalınır” gibi aramalarda görünmenizi sağlar. Hafta içi sosyal medyada yapılan paylaşımlar ise bir sonraki ziyaretin planlanmasına katkı verir."
+    }
+  ],
+  "services": [
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Kurusu ve yöresel ürünlerinizi Türkiye'nin her yerine kargolamak istiyorsanız ödeme ve kargo entegrasyonu olan bir mağaza, satışın hafta sonuyla sınırlı kalmasını engeller."
+    },
+    {
+      "slug": "web-tasarim",
+      "why": "Konak otelin ya da pansiyonun tarihi dokusunu fotoğraf ağırlıklı, mobilde hızlı açılan bir sitede anlatmak doğrudan rezervasyonun ilk koşuludur."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Tarihi sokaklar, sabah kahvaltısı ve atölye görüntüleri Instagram'da doğal ilgi görür; planlı paylaşım, ziyaret kararını daha Ankara'dayken etkiler."
+    }
+  ],
+  "localSeo": {
+    "heading": "Ziyaretçinin harita aramasında öne çıkmak",
+    "text": "Beypazarı'nda aramaların büyük bölümü haritadan yapılır: kahvaltı, konak otel, kurusu ya da telkari yazan kişi önüne çıkan ilk birkaç işletmeye bakar. Google İşletme Profili'nde doğru kategoriyi seçin, çalışma saatlerinizi bayram ve hafta sonuna göre güncelleyin, mekânınızı farklı açılardan gösteren güncel fotoğraflar ekleyin. Açıklamada Alaaddin Sokak, Hıdırlık ya da İnözü Vadisi gibi bilinen yer adlarına yakınlığınızı belirtin. Misafirlerden yorum istemek ve yorumlara kibarca cevap vermek, turizm işletmelerinde görünürlüğü ve güveni birlikte etkiler."
+  },
+  "neighborhoods": [
+    "Alaaddin Sokak",
+    "Hıdırlık",
+    "İnözü Vadisi",
+    "Karaşar"
+  ],
+  "faqs": [
+    {
+      "q": "Rezervasyon platformlarındayız, ayrıca kendi sitemiz neden gerekli?",
+      "a": "Platformlar yeni misafir bulmada etkilidir ama her rezervasyondan pay alır ve misafir ilişkisini size bırakmaz. Kendi siteniz, sizi daha önce ziyaret etmiş ya da adınızı duymuş kişinin doğrudan size ulaşmasını sağlar. İki kanal birlikte çalışabilir; sitede yalnızca güncel ve doğru bilgi vermeniz yeterlidir."
+    },
+    {
+      "q": "Kurusu gibi ürünleri kargoyla göndermek için nelere dikkat etmeliyim?",
+      "a": "Ürünün raf ömrü, paketleme biçimi ve tahmini teslimat koşulları sitede açıkça yazmalıdır. Kırılabilir ya da çabuk bozulan ürünlerde teslimat bölgesini sınırlamak mantıklı olabilir. Mağazayı kurarken bu kuralları kargo ayarlarına işliyor, ürün sayfalarına da kısa açıklamalar ekliyoruz."
+    },
+    {
+      "q": "Konağımızın fotoğraflarını Beypazarı'na gelmeden nasıl hazırlayacaksınız?",
+      "a": "Ankara'da ekibimiz yok; fotoğrafları siz gönderirsiniz ya da yerel bir fotoğrafçıyla çekim yaptırmanızı öneririz. Hangi odaların, hangi açılardan ve günün hangi saatinde çekilmesi gerektiğini görüntülü görüşmede birlikte planlıyor, bir çekim listesi hazırlayıp WhatsApp'tan iletiyoruz."
+    }
+  ]
+}

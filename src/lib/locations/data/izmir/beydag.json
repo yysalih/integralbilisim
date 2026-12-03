@@ -1,0 +1,70 @@
+{
+  "slug": "beydag",
+  "name": "Beydağ",
+  "title": "Beydağ'da Kestane ve İncir Üreticisine Dijital Destek",
+  "description": "Beydağ'da kestane ve incir üreticileri için logo, etiket, ön sipariş sayfası ve sosyal medya. Aracıya bağımlılığı azaltan sade dijital çözümler.",
+  "h1": "Beydağ'ın ürününü kendi adıyla satmak",
+  "lead": "Kestane ve incir yetiştiren Beydağlı işletmelerin ürünlerini aracıya bırakmadan tanıtabileceği sade, hızlı ve güncellemesi kolay dijital araçlar hazırlıyoruz.",
+  "intro": [
+    "Beydağ, İzmir'in doğusunda, Küçük Menderes havzasında Aydın sınırına yakın küçük bir ilçedir. Ekonomi büyük ölçüde tarıma dayanır; kestane ve incir ilçenin adıyla anılan ürünlerin başında gelir. Burada dijital iş, büyük bir kurumsal sitenin değil, üreticinin ve küçük esnafın kendini doğru anlatmasının meselesidir.",
+    "İntegral Bilişim'in Beydağ'da ofisi yok; Şişli'deki merkezimizden, İstanbul dışındaki müşterilerimizle uzaktan iletişim kurarak çalışıyoruz. Bize telefonla ya da WhatsApp'tan ulaştığınızda önce ne sattığınızı ve kime sattığınızı dinliyor, bütçenize uygun en yalın çözümü öneriyoruz."
+  ],
+  "economy": {
+    "heading": "Hasat takvimine bağlı bir ekonomi",
+    "text": "Beydağ'da gelir, hasat dönemlerinde yoğunlaşır. İncir yaz sonunda, kestane ise sonbaharda gündeme gelir; Beydağ Barajı da çevredeki tarım için önemli bir su kaynağıdır. Ürünün büyük kısmı tüccara ya da kooperatife gider, son tüketiciye doğrudan satış sınırlı kalır. Oysa büyük şehirlerde yaşayan pek çok kişi bilinen bir yöreden, üreticisini tanıyarak ürün almak ister. Bu talebi karşılamak için karmaşık sistemlere gerek yoktur; doğru kurulmuş bir sosyal medya hesabı, sipariş toplayan bir sayfa ve tutarlı bir ambalaj kimliği çoğu zaman yeter."
+  },
+  "needs": [
+    {
+      "heading": "Hasattan önce sipariş listesi",
+      "text": "Hasat başlamadan müşterilerinizden ön sipariş toplamak, ürünü depoda bekletmeden satmanızı sağlar. Ad, şehir ve miktar bilgisini alan basit bir form ya da WhatsApp kataloğu bu iş için yeterlidir; kurulumunu yapar, nasıl kullanacağınızı gösteririz."
+    },
+    {
+      "heading": "Kutunun üzerinde tanınır bir isim",
+      "text": "Kuru incir ya da kestane kutusunda tutarlı bir logo ve etiket bulunması, müşterinin ikinci siparişte sizi hatırlamasını kolaylaştırır. Etikette ürünün Beydağ'dan geldiğini açıkça yazmak, yöre adını değere dönüştürür."
+    },
+    {
+      "heading": "Kargo ve saklama bilgisinin tek sayfada olması",
+      "text": "Kargo süresi, paketleme şekli ve ürünün nasıl saklanacağı gibi pratik bilgileri tek sayfada toplamak, gelen soruların çoğunu önceden yanıtlar. Bu sayfanın bağlantısını sizi telefonla arayan müşteriye de gönderebilirsiniz."
+    }
+  ],
+  "services": [
+    {
+      "slug": "logo-calismasi",
+      "why": "Üretici ya da çiftlik adınızı taşıyan sade bir logo, kutudan sosyal medya profiline kadar her yerde aynı görünür ve Beydağ ürününüzü tanınır kılar."
+    },
+    {
+      "slug": "hazir-web-site",
+      "why": "Ürün çeşidi az olan bir üretici için hazır altyapılı, hızlı kurulan bir site, bütçeyi zorlamadan internette adres sahibi olmanın yoludur."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Hasattan, kurutmadan ve paketlemeden kısa paylaşımlar şehirdeki alıcıya ürünün hikâyesini anlatır; içerik takvimini sezona göre kurarız."
+    }
+  ],
+  "localSeo": {
+    "heading": "Küçük ilçede büyük fark: eksiksiz bir profil",
+    "text": "Beydağ'da aynı ürünü yetiştiren çok sayıda üretici var, ama Google İşletme Profili açmış olanlar azdır. Profilinizi gerçek konumunuzla açın, kategoriyi ürününüze uygun seçin ve hasat dönemlerinde fotoğraf ekleyin. Adaküre ya da Alakeçili gibi mahalle adlarını açıklamada geçirmek, yöreyi bilen alıcıya güven verir. Ürün sayfalarında “Beydağ kestanesi” gibi doğal ifadeler kullanmak, yöre adıyla arama yapanları size getirir."
+  },
+  "neighborhoods": [
+    "Atatürk",
+    "Cumhuriyet",
+    "Adaküre",
+    "Aktepe",
+    "Alakeçili",
+    "Çamlık"
+  ],
+  "faqs": [
+    {
+      "q": "Yalnızca hasat zamanı satış yapıyorum; yıl boyu site tutmaya değer mi?",
+      "a": "Alan adı ve barındırma giderleri yıllıktır ve düşük tutulabilir. Sezon dışında site kapanmaz; ön sipariş sayfası açık kalır ve bir sonraki hasat için liste toplamaya devam eder. Böylece her yıl müşteri aramaya sıfırdan başlamazsınız."
+    },
+    {
+      "q": "Bilgisayarım yok, sadece telefon kullanıyorum; yine de olur mu?",
+      "a": "Olur. Siteyi ve sosyal medya hesabını telefondan güncelleyebileceğiniz şekilde kurarız. Gerekli adımları görüntülü görüşmede ekranınızı birlikte izleyerek gösteririz."
+    },
+    {
+      "q": "Üreticiler olarak ortak bir site açabilir miyiz?",
+      "a": "Evet. Birden fazla üreticinin ürününü tek çatı altında gösteren, siparişleri kooperatif ya da birlik adına toplayan bir yapı kurulabilir. Bu durumda logo ve etiket gibi kimlik çalışmalarını da ortak bir dilde hazırlamak mantıklı olur."
+    }
+  ]
+}

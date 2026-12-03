@@ -1,0 +1,70 @@
+{
+  "slug": "sultanbeyli",
+  "name": "Sultanbeyli",
+  "title": "Sultanbeyli Esnafına Bütçe Dostu Web Sitesi ve Sosyal Medya",
+  "description": "Fatih Bulvarı ve çevresindeki esnaf, usta ve küçük hizmet işletmeleri için uygun maliyetli web sitesi, Instagram yönetimi ve karekodlu kartvizit tasarımı.",
+  "h1": "Sultanbeyli'deki dükkânınızı mahallenin dışına da tanıtın",
+  "lead": "Sultanbeyli'de işler çoğu zaman tavsiyeyle yürür. Bu tavsiyenin bir adım ötesine geçip, sizi tanımayan müşterinin de bulabileceği bir dijital adres kuruyoruz.",
+  "intro": [
+    "Sultanbeyli, Anadolu yakasının iç kesiminde, TEM otoyoluna ve Kurtköy'e yakın konumdaki, nüfusu genç ve kalabalık bir ilçe. Ticari hayat büyük ölçüde Fatih Bulvarı ve ona açılan caddeler boyunca yoğunlaşıyor: giyim ve ayakkabı mağazaları, gıda dükkânları, lokantalar, berberler ve çeşitli ustalar.",
+    "Bu işletmelerin önemli bir kısmı yıllardır aynı yerde ve müşterisinin büyük bölümü onları ağızdan ağıza duyarak geliyor. Ancak artık tavsiye edilen kişi bile adı duyduktan sonra telefondan arama yapıyor; sizi bulamazsa güveni azalıyor. Büyük bütçeler gerektirmeyen, işletme sahibinin kendisinin de güncelleyebileceği bir yapı öneriyoruz. Görüşmelerin hepsini telefonla, WhatsApp'tan ya da görüntülü yapabiliriz; ofisimiz Şişli'de, yüz yüze görüşmek isterseniz kapımız açık."
+  ],
+  "economy": {
+    "heading": "Bulvar ticareti ve mahalle hizmetleri",
+    "text": "Sultanbeyli'nin ekonomisi perakende ve hizmet esnafına dayanıyor. Fatih Bulvarı çevresinde mağazalar ve gıda işletmeleri, ara sokaklarda tamir, tadilat, nakliye ve oto bakım işletmeleri, mahalle aralarında küçük atölyeler bulunuyor. Komşu Pendik ve Sancaktepe'deki sanayi ve iş alanlarına yakınlık, ilçede hizmet ve taşımacılık işlerini de besliyor. Bu yapıda müşteri genellikle yakın çevreden geliyor, fiyat ve güven onun için belirleyici. Dijital tarafta asıl beklenti gösterişli bir site değil; doğru telefon numarası, açık adres, birkaç gerçek fotoğraf ve hızlı yanıt."
+  },
+  "needs": [
+    {
+      "heading": "Telefonla bulunabilir olmak",
+      "text": "Esnaf için en temel ihtiyaç, işletme adıyla arandığında doğru adres, saat ve telefonla karşılık vermek. Bunun için güncel bir Google profili ve tek sayfalık bir site bile büyük fark yaratır."
+    },
+    {
+      "heading": "Ürünleri ve işleri göstermek",
+      "text": "Giyim, mobilya ya da ev tekstili satan dükkânlar için ürün fotoğrafları satışın yarısıdır. Düzenli Instagram paylaşımı ve fotoğraflı ürün sayfaları müşteriyi dükkâna getirir."
+    },
+    {
+      "heading": "Müşterinin elinde kalan bir kart",
+      "text": "Ustalar ve servis işletmeleri işi bitirdikten sonra çoğu zaman bir numara bırakır. Karekodlu bir kartvizit, müşteriyi doğrudan WhatsApp'a ya da yorum sayfasına götürür."
+    }
+  ],
+  "services": [
+    {
+      "slug": "hazir-web-site",
+      "why": "Mağaza, usta ve servis işletmeleri için sınırlı bütçeyle kurulabilen, işletme sahibinin panelden kolayca güncelleyebildiği bir site."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Ürün ve iş fotoğraflarını düzenli paylaşmaya vakit bulamayan esnaf için içerik planlayıp paylaşımları yönetiyoruz."
+    },
+    {
+      "slug": "kartvizit-tasarimi",
+      "why": "Okunaklı, karekodla sitenize ve WhatsApp hattınıza yönlendiren kartvizitler, tavsiye zincirini dijitale bağlar."
+    }
+  ],
+  "localSeo": {
+    "heading": "Bulvar adını ve yakın semtleri kullanmak",
+    "text": "Sultanbeyli'de adres tarifleri çoğunlukla Fatih Bulvarı'na göre yapılır; sitede ve Google İşletme Profili açıklamasında bulvara olan konumunuzu belirtmek müşterinin sizi kolay bulmasını sağlar. Profilde kategoriyi doğru seçin, çalışma saatlerini bayram ve tatil günlerinde güncelleyin ve dükkânın dış cephesinin fotoğrafını mutlaka ekleyin. Evlere hizmet veren ustalar, hizmet bölgesi olarak Sultanbeyli'nin yanında Pendik, Sancaktepe ve Kartal'ı tanımlayabilir. Mahalle adlarını sitede yalnızca hizmet verdiğiniz yerler için kullanın."
+  },
+  "neighborhoods": [
+    "Battalgazi",
+    "Mehmet Akif",
+    "Turgut Reis",
+    "Necip Fazıl",
+    "Akşemsettin",
+    "Fatih"
+  ],
+  "faqs": [
+    {
+      "q": "Sitemizi kendimiz güncelleyebilir miyiz, yoksa her seferinde size mi yazmalıyız?",
+      "a": "Fiyat, fotoğraf, duyuru ve çalışma saati gibi gündelik değişiklikleri yönetim panelinden kendiniz yapabilirsiniz. Panelin kullanımını görüntülü görüşmede adım adım gösteriyoruz; takıldığınız yerde destek veriyoruz."
+    },
+    {
+      "q": "Instagram hesabımız var; ayrıca web sitesi gerçekten gerekli mi?",
+      "a": "Instagram ürün göstermek için çok iyi, ama Google aramalarında tek başına yeterince görünmez. Basit bir site, işletmenizin aramada ve haritada ciddiye alınmasını sağlar; iki kanal birbirini destekler."
+    },
+    {
+      "q": "Bayram ve düğün sezonunda talep artıyor; bu dönemlerde ne yapmalıyız?",
+      "a": "Sezondan birkaç hafta önce ürün fotoğraflarını yenilemek, sosyal medyada kampanya duyurusu yapmak ve gerekirse kısa süreli reklam açmak işe yarar. Takvimi birlikte planlarız."
+    }
+  ]
+}

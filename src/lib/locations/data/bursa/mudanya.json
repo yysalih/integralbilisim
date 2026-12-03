@@ -1,0 +1,70 @@
+{
+  "slug": "mudanya",
+  "name": "Mudanya",
+  "title": "Mudanya Sahil İşletmelerine Web Sitesi ve Rezervasyon",
+  "description": "Mudanya'daki otel, pansiyon, restoran, emlak ofisi ve sahil işletmeleri için rezervasyonlu web sitesi, Google Haritalar ve sezon reklamları; uzaktan hizmet.",
+  "h1": "Denizin, tarihin ve yeni yerleşimlerin ilçesi Mudanya için dijital tanıtım",
+  "lead": "Mudanya'da bir balık lokantası, bir Tirilye pansiyonu ya da Güzelyalı'daki bir emlak ofisi aynı şeyi ister: kendisini arayan kişiye ilk anda doğru izlenimi vermek.",
+  "intro": [
+    "Mudanya, Bursa'nın denize açılan sahil ilçesidir. Kurtuluş Savaşı'nın sonunda imzalanan Mudanya Mütarekesi'nin yapıldığı Mütareke Evi, tarihi çarşı ve sahil yolu, ilçeyi günübirlik ziyaretçiler için çekici kılar. Tirilye'nin taş evleri ve zeytinlikleri, Güzelyalı, Kumyaka ve Bademli gibi kıyı yerleşimleri ise hem turizme hem de yazlık ve sürekli konut talebine sahne olur. İstanbul'a deniz yoluyla bağlanması da Mudanya'yı hareketli tutar.",
+    "Bu yapı içinde Mudanya'daki işletmelerin büyük kısmı ziyaretçi ve yeni yerleşen sakinlerle çalışır: restoranlar, kafeler, butik oteller, emlak ofisleri, tekne turu işletmeleri. Ofisimiz İstanbul Şişli'de; Mudanya'daki işletmelerle telefon ve görüntülü toplantılar üzerinden çalışıyor, fotoğraf ve video çekimini sizin ya da sizin anlaşacağınız yerel bir fotoğrafçının yapmasını öneriyoruz."
+  ],
+  "economy": {
+    "heading": "Sahil turizmi, yeme-içme ve konut",
+    "text": "Mudanya'nın ekonomisinde turizm, yeme-içme ve konut sektörü öne çıkar. Hafta sonları Bursa'dan ve İstanbul'dan gelen ziyaretçiler restoran ve kafeleri doldurur; yaz aylarında konaklama talebi artar. Bursa'nın denize yakın konut arayışı, ilçeye çok sayıda emlak ofisi ve inşaat firması kazandırmıştır. Tirilye ve çevresindeki zeytincilik de yerel üretimin sürdüğünü gösterir. Dijital açıdan bu işletmeler için harita görünürlüğü, yorumlar ve mevsime göre ayarlanmış reklamlar belirleyicidir."
+  },
+  "needs": [
+    {
+      "heading": "Restoran ve kafeler için harita ve menü",
+      "text": "Sahil yolunda yürürken telefonundan arama yapan ziyaretçi, menüyü, fiyat aralığını ve fotoğrafları görmek ister. Güncel bir menü sayfası ve yorumlara düzenli cevap, masayı dolduran asıl etkenlerdir."
+    },
+    {
+      "heading": "Butik otel ve pansiyonlar için doğrudan rezervasyon",
+      "text": "Yalnızca aracı platformlara bağlı kalmak komisyon maliyetini artırır. Kendi sitenizde oda fotoğrafları ve basit bir rezervasyon talebi formu, doğrudan gelen misafir payını büyütür."
+    },
+    {
+      "heading": "Emlak ofisleri için düzenli ilan sunumu",
+      "text": "Deniz manzarası, okul ve ulaşım bilgisi içeren düzenli ilan sayfaları, Mudanya'ya taşınmayı düşünen alıcının bölgeyi tanımasına yardım eder ve ofisinizi uzman olarak konumlar."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Mudanya'daki butik otel, pansiyon ve emlak ofisleri için fotoğraf ağırlıklı, mobilde hızlı açılan ve rezervasyon ya da randevu talebi alan bir site tasarlıyoruz."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Hafta sonu ve yaz dönemine yoğunlaşan talep için reklamları belirli günlere ve Bursa ile İstanbul'dan yapılan aramalara göre zamanlamak bütçeyi verimli kullanır."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Gün batımı, deniz ürünleri ve Tirilye sokakları güçlü görsel içerik sunar; düzenli paylaşım planıyla işletmenizi ziyaret öncesi akılda kalıcı hâle getiriyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Mudanya'da semt adıyla yapılan aramaları kazanmak",
+    "text": "Ziyaretçiler çoğu zaman yalnızca “Mudanya” değil, “Tirilye kahvaltı”, “Güzelyalı balık restoranı” ya da “Kumyaka satılık daire” gibi daha dar aramalar yapar. Google İşletme Profili'nde bulunduğunuz semti açıkça yazın, gerçek iç ve dış mekân fotoğrafları ekleyin. Emlak ofisleri her semt için ayrı bir bölge sayfası hazırlayabilir. Sezon değişikliklerinde çalışma saatlerini güncellemek, kapalı bir işletmeye yönlendirilen misafirin olumsuz yorumunu önler."
+  },
+  "neighborhoods": [
+    "Güzelyalı",
+    "Tirilye",
+    "Kumyaka",
+    "Bademli",
+    "Ömerbey",
+    "Yalı"
+  ],
+  "faqs": [
+    {
+      "q": "Pansiyonumuz rezervasyon platformlarında var; ayrıca site neden gerekli?",
+      "a": "Platformlar görünürlük sağlar ama her rezervasyondan komisyon alır. Kendi siteniz, sizi daha önce ağırlanmış ya da adınızla arayan misafirin doğrudan size ulaşmasını sağlar. İkisini birlikte kullanmak en dengeli yoldur."
+    },
+    {
+      "q": "Emlak ilanlarımızı sitemize kendimiz ekleyebilir miyiz?",
+      "a": "Ekleyebilirsiniz. Fotoğraf, oda sayısı, metrekare ve konum bilgisini girebileceğiniz bir yönetim paneli kuruyoruz. İlan kaldırma ve satıldı işareti koyma da birkaç tıkla yapılır."
+    },
+    {
+      "q": "Kış aylarında Mudanya'daki restoranımız için reklam vermeli miyiz?",
+      "a": "Kışın hafta sonu talebi devam ettiği için reklamı tamamen kapatmak yerine bütçeyi cumartesi ve pazara yoğunlaştırmanızı öneririz. Yaz yaklaştıkça bütçeyi kademeli olarak artırmak daha verimlidir."
+    }
+  ]
+}

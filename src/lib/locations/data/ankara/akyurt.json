@@ -1,0 +1,69 @@
+{
+  "slug": "akyurt",
+  "name": "Akyurt",
+  "title": "Akyurt'ta Havalimanı Çevresi İşletmelerine Web Sitesi",
+  "description": "Esenboğa yakınındaki otel, transfer ve hizmet firmaları ile Akyurt'un yerel üreticileri için İngilizce site, ambalaj tasarımı ve hedefli reklam.",
+  "h1": "Esenboğa'nın yakınında, Akyurt'ta işinizi yolcuya ve bölgeye anlatın",
+  "lead": "Akyurt, Esenboğa Havalimanı'nın hemen yakınında, kırsal dokusunu koruyan ama havalimanı çevresiyle birlikte değişen bir ilçe. Buradaki işletmeler hem yoldan geçene hem de yerel halka hizmet ediyor.",
+  "intro": [
+    "Akyurt'ta bir işletmenin müşterisi iki gruba ayrılabilir: bir yanda havalimanına gidip gelen yolcular, havalimanı çalışanları ve onlara hizmet veren firmalar; diğer yanda ilçe merkezinde ve köy kökenli mahallelerde yaşayan yerel halk. Otel, pansiyon, araç kiralama, otopark ve yemek işletmeleri ilk gruba; market, tarım malzemesi, yapı ve günlük hizmetler ikinci gruba yönelir.",
+    "İntegral Bilişim'in ofisi İstanbul Şişli'de; Akyurt'taki işletmelerle telefon, WhatsApp ve görüntülü görüşmeyle çalışıyoruz. Ankara'da şubemiz ya da yerel temsilcimiz bulunmuyor. İlk görüşmede hangi müşteri grubuna ulaşmak istediğinizi netleştiriyor, buna göre site, harita profili ya da reklam önceliğini belirliyoruz."
+  ],
+  "economy": {
+    "heading": "Havalimanı çevresi ve kırsal üretim",
+    "text": "Esenboğa Havalimanı'nın Akyurt ve Çubuk sınırlarında yer alması, ilçenin ekonomisine ulaşım ve hizmet yönünden belirgin bir etki yapar. Havalimanına yakın konaklama, transfer, kiralama ve otopark işletmeleri yolcu trafiğinden beslenir; havalimanı çalışanları da çevredeki yerleşimlerde konut ve günlük hizmet talebi oluşturur. Havalimanı çevresindeki firmaların ihtiyaç duyduğu yemek, temizlik, personel servisi ve bakım gibi işler de yerel işletmelere iş alanı açar. Öte yandan Akyurt'un geniş bir kırsal alanı vardır; tarım ve hayvancılık, Güzelhisar ve Ahmetadil gibi mahallelerde gündelik hayatın parçası olmayı sürdürüyor. Dijital ihtiyaçlar da bu iki yüze göre ayrışıyor."
+  },
+  "needs": [
+    {
+      "heading": "Yolcuya hizmet veren işletmeler için çok dilli sayfa",
+      "text": "Havalimanına yakın bir otel veya transfer firması yabancı yolcuya da hitap eder. Temel bilgileri İngilizce sunan, rezervasyonu ya da WhatsApp iletişimini kolaylaştıran bir site, gece geç saatte iniş yapan bir yolcunun karar vermesini hızlandırır."
+    },
+    {
+      "heading": "Kurumsal müşteriye yönelik hizmet dosyası",
+      "text": "Havalimanı çevresindeki firmalara yemek, servis taşımacılığı, temizlik ya da teknik bakım hizmeti veren işletmeler için asıl müşteri bir satın alma birimidir. Hizmet kapsamını, araç ve ekipman bilgisini ve belgeleri içeren bir tanıtım dosyası ile sade bir kurumsal site, teklif süreçlerinde işinizi kolaylaştırır."
+    },
+    {
+      "heading": "Yerel üretici ve çiftlik işletmeleri",
+      "text": "Akyurt'ta süt ürünleri, yumurta ya da sebze üreten küçük işletmeler doğrudan satışa yöneldiğinde sosyal medya ve basit bir sipariş sayfası çoğu zaman yeterli olur. Ambalaj ve etiket tasarımı da ürünün şehirdeki marketlere ve şarküterilere girmesinde rol oynar."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Otel, transfer ve kiralama işletmeleri için İngilizce sürümü olan, rezervasyon talebini kolaylaştıran ve mobilde hızlı açılan bir site."
+    },
+    {
+      "slug": "grafik-tasarim",
+      "why": "Yerel üreticiler için ambalaj, etiket ve ürün görselleri; ürünün rafta ve sosyal medyada derli toplu görünmesine yardım eder."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Havalimanı adıyla yapılan konaklama, transfer ve otopark aramalarında görünmek; reklamlar uçuş yoğunluğuna göre gün ve saat bazında ayarlanabilir."
+    }
+  ],
+  "localSeo": {
+    "heading": "Havalimanı adı ile ilçe merkezi arasında denge",
+    "text": "Akyurt'taki ulaşım ve konaklama işletmeleri çoğunlukla ilçe adıyla değil “Esenboğa” ile aranır. İşletme açıklamanızda havalimanına yakınlığınızı ve hangi hizmetleri sunduğunuzu açıkça yazın, ama işletme adınıza havalimanı adını eklemeyin; bu Google kurallarına aykırıdır ve profilin askıya alınmasına yol açabilir. Gece hizmet veriyorsanız saatlerinizi profilde doğru gösterin. İlçe merkezindeki esnaf ve kırsal mahallelere hizmet veren işletmeler ise Yıldırım, Atatürk ve çevre mahalleleri hizmet bölgesi olarak tanımlamalı; kırsalda adresler haritada bazen eksik olduğundan konum iğnesini elle doğrulamak önemlidir."
+  },
+  "neighborhoods": [
+    "Yıldırım",
+    "Atatürk",
+    "Ahmetadil",
+    "Güzelhisar",
+    "Teberik"
+  ],
+  "faqs": [
+    {
+      "q": "Esenboğa'ya yakın pansiyonumuz için rezervasyon sistemi gerekir mi?",
+      "a": "Oda sayısı az olan bir işletmede tam bir rezervasyon motoru yerine müsaitlik soran bir form ya da WhatsApp yönlendirmesi çoğu zaman yeterlidir. Rezervasyon platformlarındaki ilanlarınızla sitenizdeki bilgilerin tutarlı olması önemlidir. Hacim büyüdükçe çevrimiçi rezervasyon ve ödeme eklenebilir."
+    },
+    {
+      "q": "Köyde ürettiğimiz ürünleri internetten satabilir miyiz?",
+      "a": "Satabilirsiniz, ancak gıda ürünlerinde gerekli izin ve kayıtların sizde olması gerekir; bu konuda yetkili kurumlardan bilgi almanızı öneririz. Biz satış sayfası, ürün fotoğraflarının düzenlenmesi, ambalaj tasarımı ve sosyal medya tarafında destek veriyoruz. Küçük başlayıp talebe göre büyümek en sağlıklısıdır."
+    },
+    {
+      "q": "Akyurt'a hiç gelmeden işletmemizi nasıl tanıyacaksınız?",
+      "a": "İlk görüntülü görüşmede işletmenizi telefon kamerasıyla kısaca göstermeniz bile çok şey anlatır. Ardından fotoğraf, belge ve bilgi listesini WhatsApp'tan topluyoruz. Konumunuzu ve çevrenizi harita üzerinden birlikte inceliyoruz."
+    }
+  ]
+}

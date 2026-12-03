@@ -1,0 +1,72 @@
+{
+  "slug": "kadikoy",
+  "name": "Kadıköy",
+  "title": "Kadıköy'de Butik, Kafe ve Markalar İçin E-Ticaret ve Web",
+  "description": "Moda, Bahariye ve Yeldeğirmeni'ndeki butik, kafe, restoran ve atölyeler için online satış sitesi, sosyal medya yönetimi ve kendine özgü logo tasarımı.",
+  "h1": "Kadıköy'ün karakterli işletmeleri için kendine benzeyen bir dijital yüz",
+  "lead": "Kadıköy'de müşteri ürünü kadar hikâyeye de bakıyor. Dükkânınızın tarzını sitenize, sosyal medyanıza ve online satışınıza aynı tonla taşıyoruz.",
+  "intro": [
+    "Kadıköy, Anadolu yakasının kültür ve eğlence merkezi. Çarşının balıkçıları ve şarküteri dükkânları, Moda'nın kafeleri, Bahariye'nin mağazaları, Yeldeğirmeni'nin atölyeleri, sahnesi ve sinemalarıyla gün boyu kalabalık bir ilçe. Burada açılan bir kahve dükkânı ya da tasarım butiği, onlarca benzeriyle aynı sokakta yarışıyor; fark yaratan şey çoğunlukla marka dili ve sadık müşteri kitlesi.",
+    "Kadıköylü müşteri bir yeri genellikle önce Instagram'da görüyor, sonra haritadan yolunu buluyor, beğenirse bir dahaki alışverişini internetten yapıyor. Bu zinciri kopmadan kurmak işimiz. Şişli'deki ofisimizde buluşabiliriz; ama atölyesinden ayrılamayan tasarımcılarla görüntülü görüşme çoğu zaman daha pratik oluyor."
+  ],
+  "economy": {
+    "heading": "Kafe, restoran, butik ve kültür ekonomisi",
+    "text": "Kadıköy'ün ticari hayatı perakende ve yeme içme etrafında dönüyor. Tarihi çarşı ve çevresinde gıda esnafı, Bağdat Caddesi boyunca mağazalar ve kafeler, Moda ile Yeldeğirmeni'nde bağımsız markalar, plak ve kitap dükkânları, el yapımı ürün atölyeleri yer alıyor. Kozyatağı tarafında ise ofis binaları ve kurumsal firmalar bulunuyor. Kültür ve sahne etkinlikleri ilçeye her akşam ziyaretçi çekiyor. Bu yoğunluk, bağımsız markaların yalnızca vitrine güvenmesini zorlaştırıyor; online satış ve sosyal medya, dükkânın kapalı olduğu saatlerde de çalışan ikinci bir vitrin haline geliyor."
+  },
+  "needs": [
+    {
+      "heading": "Dükkândan internete taşınan satış",
+      "text": "Butik ve atölyeler için en sık ihtiyaç, ürünlerin stok ve beden bilgisiyle internetten de satılabilmesi. Kargo, iade ve ödeme altyapısının baştan doğru kurulması sonradan çıkacak sorunları azaltır."
+    },
+    {
+      "heading": "Tutarlı ve kendine özgü bir görsel dil",
+      "text": "Kadıköy'de sıradan görünen marka kaybolur. Logo, renk ve fotoğraf tarzının bütün kanallarda aynı karakteri taşıması, işletmenizi kalabalıktan ayırır."
+    },
+    {
+      "heading": "Etkinlik ve menü duyuruları",
+      "text": "Canlı müzik, söyleşi, atölye ya da sezonluk menü gibi duyuruların hızlıca paylaşılabilmesi gerekir. Kolay güncellenen bir etkinlik sayfası ve düzenli paylaşım takvimi bu işi sistemli hale getirir."
+    }
+  ],
+  "services": [
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Giyim, aksesuar, kahve, kitap ya da el yapımı ürün satan Kadıköy markaları için stok, varyant ve kargo yönetimi olan bir online mağaza kuruyoruz."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "İlçede keşif çoğunlukla Instagram üzerinden başlıyor; markanızın sesine uygun bir içerik planı ve düzenli paylaşımla bu keşfi sürekli hale getiriyoruz."
+    },
+    {
+      "slug": "logo-calismasi",
+      "why": "Benzer işletmelerin yan yana olduğu sokaklarda akılda kalan, tabelada ve kahve bardağında da iyi duran bir logo fark yaratır."
+    }
+  ],
+  "localSeo": {
+    "heading": "Semt adıyla arama ve harita rekabeti",
+    "text": "Kadıköy'de aramalar çoğu zaman semt adıyla yapılır: “Moda kahve”, “Yeldeğirmeni kahvaltı”, “Bahariye ayakkabı”. Google İşletme Profili'nde kategoriyi olabildiğince dar seçin (örneğin “kafe” yerine “kahve dükkânı”), çalışma saatlerini her zaman güncel tutun ve menüyü ya da ürün fotoğraflarını profile ekleyin. Gelen her yoruma, iyi ya da kötü, kısa ve kişisel bir yanıt verin. Online mağazanız varsa sitenin iletişim sayfasında dükkânın adresini ve haritasını göstermek, “dükkânda görüp internetten alma” davranışını destekler."
+  },
+  "neighborhoods": [
+    "Moda",
+    "Caferağa",
+    "Osmanağa",
+    "Rasimpaşa",
+    "Fenerbahçe",
+    "Göztepe",
+    "Erenköy",
+    "Kozyatağı"
+  ],
+  "faqs": [
+    {
+      "q": "Ürünlerimizi hem dükkânda hem internette satıyoruz; stok nasıl takip edilir?",
+      "a": "Online mağazada her ürünün stoku tutulur; dükkânda yapılan satışı panelden düşerek iki kanalı aynı listede yönetebilirsiniz. Ürün sayınız ve iş akışınıza göre en sade yöntemi birlikte seçeriz."
+    },
+    {
+      "q": "Instagram'dan zaten satış yapıyoruz, ayrıca e-ticaret sitesi gerekli mi?",
+      "a": "Mesajla satış belli bir hacme kadar işler; sonrasında sipariş takibi, ödeme ve iade karışır. Site, siparişi düzenli bir yapıya alır ve hesabınıza bir şey olsa bile müşteri bağlantınızı korur."
+    },
+    {
+      "q": "Mekânımızın konsepti çok belirgin; hazır tema kullanmak zorunda mıyız?",
+      "a": "Zorunda değilsiniz. Konsepti belirgin işletmeler için tasarımı sıfırdan, sizin görsel dilinize göre hazırlıyoruz. Bütçe kısıtlıysa hazır bir yapıyı renk, yazı tipi ve fotoğraf diliyle size uyarlamak da mümkün."
+    }
+  ]
+}

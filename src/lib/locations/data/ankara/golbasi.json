@@ -1,0 +1,69 @@
+{
+  "slug": "golbasi",
+  "name": "Gölbaşı",
+  "title": "Gölbaşı'nda Teknoloji Firmaları ve Göl Çevresi İçin Web",
+  "description": "Mogan kıyısındaki restoranlar, teknoparktaki Ar-Ge şirketleri ve İncek'teki okullar için Gölbaşı'na özel web sitesi, reklam ve alan adı çözümleri.",
+  "h1": "Mogan kıyısından teknopark ofislerine, Gölbaşı işletmeleri için dijital çözümler",
+  "lead": "Gölbaşı iki farklı yüzü olan bir ilçe: bir yanda hafta sonu ziyaretçisini ağırlayan göl kıyısı, diğer yanda üniversite yerleşkeleri ve teknoparktaki teknoloji şirketleri.",
+  "intro": [
+    "Gölbaşı'ndaki bir restoranın web sitesinden beklediği ile bir yazılım şirketinin beklediği birbirinden çok farklıdır. Mogan Gölü çevresindeki işletme hafta sonu rezervasyonu ve menüyle ilgilenir; Gazi Üniversitesi Gölbaşı Yerleşkesi'ndeki teknoparkta çalışan bir Ar-Ge firması ise yatırımcıya, kamu kurumuna ve yabancı ortağa kendini anlatmak ister. İncek ve Kızılcaşar gibi gelişen konut bölgelerinde ise mahalle esnafı ve özel eğitim kurumları büyüyor.",
+    "Ankara'da ofisimiz bulunmuyor; İntegral Bilişim 2007'den beri İstanbul Şişli'den hizmet veriyor. Gölbaşı'ndaki firmalarla bütün süreci çevrimiçi yürütüyoruz: tanışma için görüntülü bir toplantı, taslaklar için paylaşılan bağlantılar, hızlı sorular için telefon ve WhatsApp. Teknoloji şirketlerinde teknik ekibinizle doğrudan konuşmak da mümkün."
+  ],
+  "economy": {
+    "heading": "Göl kıyısı, teknopark ve gelişen konut",
+    "text": "Gölbaşı adını Mogan ve Eymir göllerinden alır; göl kıyısı Ankaralıların hafta sonu yürüyüş, piknik ve yemek için uğradığı bir rota olarak bilinir. Bölge özel çevre koruma statüsünde olduğu için işletme çeşitliliği sınırlıdır, ziyaretçi sayısı ise mevsime ve havaya göre değişir. İlçenin diğer ekonomik ayağı eğitim ve teknolojidir: Gazi Üniversitesi'nin Gölbaşı yerleşkesindeki Gazi Teknopark, yazılım, elektronik ve savunma alanlarında çalışan pek çok şirkete ev sahipliği yapar. İncek, Kızılcaşar ve Taşpınar yönünde artan konutlar ise okul, sağlık ve günlük hizmet işletmelerine talep yaratıyor. Dijital ihtiyaç bu üç kesimde birbirinden belirgin biçimde ayrışıyor."
+  },
+  "needs": [
+    {
+      "heading": "Teknoloji şirketleri için ürün ve yetkinlik anlatımı",
+      "text": "Teknoparktaki bir şirketin müşterisi teknik bilgiye sahiptir; genel sloganlarla değil, ürün özellikleri, sertifikalar ve uygulama alanlarıyla ikna olur. İngilizce sürüm, indirilebilir ürün föyleri ve sade bir kariyer sayfası bu firmalarda sık istenen bileşenlerdir."
+    },
+    {
+      "heading": "Göl çevresindeki işletmelerde hava ve mevsime uyum",
+      "text": "Kıyıdaki restoran ve kafeler için güneşli bir cumartesi ile yağmurlu bir salı arasındaki fark büyüktür. Reklam ve sosyal medya paylaşımlarını hafta sonlarına, bayramlara ve havanın açtığı günlere yoğunlaştırmak, sabit bütçeyle daha fazla sonuç almayı sağlar."
+    },
+    {
+      "heading": "Özel okul ve kreşler için güven veren tanıtım",
+      "text": "İncek ve Kızılcaşar gibi aile yoğun bölgelerde kreş, anaokulu ve etüt merkezleri artıyor. Velinin karar sürecinde kadro, fiziki ortam fotoğrafları, servis güzergâhı ve iletişim kolaylığı belirleyicidir; bunların sitede açıkça yer alması gerekir."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Teknopark şirketleri için çok dilli, ürün föyü indirme alanı ve kariyer sayfası bulunan, teknik içeriği düzenli sunan bir kurumsal site."
+    },
+    {
+      "slug": "facebook-reklamciligi",
+      "why": "Göl kıyısındaki işletmeler için Instagram ve Facebook reklamlarını hafta sonu ve tatil günlerine göre zamanlamak; şehir içinden gelecek ziyaretçiye ulaşmanın pratik bir yolu."
+    },
+    {
+      "slug": "domain-hosting",
+      "why": "Ar-Ge firmalarında kurumsal e-posta güvenliği ve alan adı yönetimi önemlidir; alan adı, barındırma ve e-posta hesaplarını tek yerden düzenliyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Göl adıyla ve semt adıyla yapılan aramalar",
+    "text": "Gölbaşı'ndaki ziyaretçi aramaları çoğu zaman göl adıyla yapılır: “Mogan kahvaltı”, “Mogan Gölü restoran” gibi. Google İşletme Profili'nin açıklama alanında göle yakınlığınızı doğal bir dille belirtin, ama işletme adınıza anahtar kelime eklemeyin; bu, platform kurallarına aykırıdır. Manzara, bahçe ve kış düzeni fotoğraflarını mevsimine göre yenileyin. İncek ve Kızılcaşar'daki işletmeler bu semtleri hizmet bölgesine ayrıca eklemeli, çünkü buradaki aramalar çoğunlukla semt adıyla yapılır. Teknoloji şirketleri içinse yerel arama daha az önemlidir; asıl hedef ürün ve sektör adlarıyla yapılan aramalardır."
+  },
+  "neighborhoods": [
+    "İncek",
+    "Kızılcaşar",
+    "Taşpınar",
+    "Tulumtaş",
+    "Karagedik"
+  ],
+  "faqs": [
+    {
+      "q": "Teknoparktaki şirketimiz için savunma sanayii müşterilerine yönelik site nasıl olmalı?",
+      "a": "Bu müşteriler genellikle yetkinlikleri, kalite belgelerini ve geçmiş işlerin genel kapsamını görmek ister. Gizlilik kapsamındaki bilgileri paylaşmadan uzmanlık alanlarınızı ve test-üretim kabiliyetinizi anlatan sade, ciddi bir yapı öneriyoruz. Hangi bilginin yayımlanabileceğine siz karar verirsiniz."
+    },
+    {
+      "q": "Mogan kıyısındaki kafemiz kışın sakin geçiyor; dijitalde ne yapabiliriz?",
+      "a": "Kış aylarında sıcak menüleri, kapalı alanı ve özel gün organizasyonlarını öne çıkaran paylaşımlar yapılabilir. Reklam bütçesini kışın azaltıp baharda artırmak da makul bir yaklaşımdır. Harita profilindeki kış fotoğrafları, kapalı alanınız olduğunu ziyaretçiye gösterir."
+    },
+    {
+      "q": "Uzaktan çalışırken teknik ekibimizle iletişim nasıl kurulur?",
+      "a": "Projenin başında teknik sorumlunuzla bir görüntülü toplantı yapıyor, alan adı, DNS ve e-posta ayarları gibi konuları bir kontrol listesine bağlıyoruz. Sonraki adımlar e-posta ve ortak mesajlaşma üzerinden ilerler; gerektiğinde ekran paylaşımlı bir oturum açıyoruz."
+    }
+  ]
+}

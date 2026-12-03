@@ -1,0 +1,71 @@
+{
+  "slug": "uskudar",
+  "name": "Üsküdar",
+  "title": "Üsküdar'da Köklü Esnaf ve Turizm İşletmelerine Web Sitesi",
+  "description": "Üsküdar çarşısındaki köklü esnaf, sahil kafeleri ve tarihi mekânlara yakın turizm işletmeleri için web sitesi, logo yenileme ve menü-broşür tasarımı.",
+  "h1": "Üsküdar'ın köklü işletmeleri için geleneği koruyan dijital adım",
+  "lead": "Üsküdar'da pek çok işletmenin adı mahallede zaten biliniyor. Bu itibarı, sizi henüz tanımayan ziyaretçiye ve yeni nesil müşteriye de ulaştırıyoruz.",
+  "intro": [
+    "Üsküdar, İstanbul'un en eski yerleşimlerinden biri ve aynı zamanda Anadolu yakasının ulaşım kapılarından. İskele, Marmaray ve metro duraklarında gün boyu yoğun bir yolcu akışı var; Mihrimah Sultan Camii, Şemsi Paşa, Aziz Mahmud Hüdayi Türbesi ve Büyük Çamlıca Camii gibi yapılar ilçeye inanç turizmi için gelen ziyaretçiyi çekiyor. Kız Kulesi manzarası, Salacak sahili ve Kuzguncuk'un sokakları ise ayrı bir ziyaretçi kitlesi oluşturuyor.",
+    "Çarşıdaki pek çok işletme kuşaklardır aynı yerde. Bu köklü esnafın dijitale geçişi, eski müşterisini kaybetmeden yeni müşteri kazanmak demek. Biz de işletmenizin geçmişini ve kimliğini koruyan, ama ziyaretçinin telefonunda rahatça okunabilen bir dijital yüz kuruyoruz. Ofisimiz Şişli'de; yüz yüze görüşmek ya da sadece telefonla ilerlemek, sizin tercihiniz."
+  ],
+  "economy": {
+    "heading": "Çarşı esnafı, ziyaretçi trafiği ve Boğaz kıyısı",
+    "text": "Üsküdar'ın ticari hayatı birkaç katmandan oluşuyor. Merkezdeki çarşıda tatlıcılar, lokantalar, fırınlar, kitapçılar ve hediyelik dükkânları; sahil boyunca kafeler ve çay bahçeleri; Kuzguncuk, Beylerbeyi ve Çengelköy'de Boğaz kıyısına özgü restoranlar ve kahvaltı yerleri yer alıyor. Altunizade tarafında ise ofis binaları ve sağlık kuruluşları var. Ziyaretçilerin önemli bir kısmı İstanbul dışından ve yurt dışından geldiği için, yön tarifi, çalışma saatleri ve menü bilgisinin birden fazla dilde ulaşılabilir olması işletmelere doğrudan müşteri kazandırıyor."
+  },
+  "needs": [
+    {
+      "heading": "Köklü işletmenin hikâyesini anlatmak",
+      "text": "Uzun yıllardır aynı yerde olan bir dükkânın kuruluş hikâyesi, ürünlerin nasıl yapıldığı ve aile geleneği, siteyi sıradan bir menü sayfasından ayırır ve ziyaretçinin güvenini kazanır."
+    },
+    {
+      "heading": "Logo ve tabelayı yorulmadan güncellemek",
+      "text": "Eski logo çoğu zaman işletmenin hafızasıdır. Onu tamamen değiştirmek yerine sadeleştirip dijital ekranda ve küçük boyutta okunur hale getirmek, eski müşteriyi şaşırtmadan yeniyi kazandırır."
+    },
+    {
+      "heading": "Ziyaretçi için çok dilli menü ve broşür",
+      "text": "Yabancı ziyaretçi ne sipariş edeceğini anlayamazsa içeri girmez. İki dilde menü, karekodlu masa kartı ve basit bir tanıtım broşürü bu engeli kaldırır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "İşletmenin geçmişini, ürünlerini ve ziyaret bilgilerini birden fazla dilde sunan, iskeleden çıkan ziyaretçinin telefonunda hızla açılan siteler hazırlıyoruz."
+    },
+    {
+      "slug": "logo-calismasi",
+      "why": "Yıllardır kullanılan logoyu, tanınırlığını koruyarak yeniden çiziyor; tabelada, ambalajda ve dijital ekranda aynı netlikte duran bir sürüme dönüştürüyoruz."
+    },
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Çok dilli menüler, masa kartları ve ziyaretçiye verilecek tanıtım broşürlerini işletmenin görsel kimliğiyle uyumlu biçimde tasarlıyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Tarihi yapılara ve iskeleye göre konum anlatmak",
+    "text": "Üsküdar'a gelen ziyaretçi genellikle bir simgeyi referans alarak arama yapar: “Üsküdar iskele yakını kahvaltı”, “Kız Kulesi manzaralı kafe”, “Çamlıca yakınında restoran”. Google İşletme Profili açıklamasında ve sitenizin ulaşım bölümünde size en yakın bilinen yapıyı ve iskeleye olan konumunuzu belirtin. Kuzguncuk, Beylerbeyi veya Çengelköy'deyseniz semt adını öne çıkarın; bu adlar ilçe adından daha sık aranır. Yabancı dildeki yorumlara o dilde yanıt vermek, uluslararası ziyaretçi nezdinde profilinizi güçlendirir."
+  },
+  "neighborhoods": [
+    "Kuzguncuk",
+    "Beylerbeyi",
+    "Çengelköy",
+    "Altunizade",
+    "Selimiye",
+    "Bulgurlu",
+    "Kısıklı"
+  ],
+  "faqs": [
+    {
+      "q": "Dükkânımız çok eski; dijitale geçerken müşterilerimizi yabancılaştırır mıyız?",
+      "a": "Doğru yapılırsa hayır. Siteyi işletmenin bugünkü halinden yola çıkarak, aynı renkler, aynı ürünler ve aynı samimiyetle kuruyoruz. Eski müşteri tanıdık bir şey görür, yeni müşteri ise sizi bulmanın kolay bir yolunu."
+    },
+    {
+      "q": "Menümüzü hangi dillere çevirmeliyiz?",
+      "a": "İngilizce en temel seçenek. Gelen ziyaretçilerin dillerini siz bizden iyi bilirsiniz; Arapça ya da başka bir dil sık duyuluyorsa onu da ekleriz. Yemek adlarının birebir çevirisi yerine kısa bir açıklama daha anlaşılır olur."
+    },
+    {
+      "q": "Altunizade'deki ofisimiz için de aynı yaklaşım mı geçerli?",
+      "a": "Hayır. Ofis ve kurumsal hizmet firmaları için ziyaretçi turizmi değil, hizmet anlatımı ve iletişim öncelikli. Altunizade'deki şirketler için kurumsal bir yapı öneriyor, tarihi Üsküdar vurgusunu ancak işinizle ilgiliyse kullanıyoruz."
+    }
+  ]
+}

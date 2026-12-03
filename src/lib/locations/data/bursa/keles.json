@@ -1,0 +1,68 @@
+{
+  "slug": "keles",
+  "name": "Keles",
+  "title": "Keles'te Yayla Ürünleri ve Turizm İçin Dijital Tanıtım",
+  "description": "Keles'te hayvancılık, arıcılık ve yayla turizmiyle uğraşan aileler ile kooperatifler için basit web sitesi, logo, etiket ve sosyal medya; tamamen uzaktan.",
+  "h1": "Uludağ'ın güney yamacındaki Keles'te yayla emeğine dijital bir kapı",
+  "lead": "Keles, Uludağ'ın güneyinde yaylaları, hayvancılığı ve Türkmen kültürüyle bilinen bir dağ ilçesi. Bu yöreden çıkan ürünün ve deneyimin internette hak ettiği yeri bulması için çalışıyoruz.",
+  "intro": [
+    "Keles'te geçim büyük ölçüde hayvancılık, arıcılık ve dağ tarımına dayanır. Yaz aylarında Kocayayla'da düzenlenen Türkmen şenlikleri, yöre kültürünü yaşatan ve dışarıdan ziyaretçi çeken bir buluşmadır. Gelemiç, Kocakovacık ve Davutlar gibi dağ mahalleleri, Oğuz kökenli yerleşim geçmişleriyle bilinir. Bölge, son yıllarda büyükşehir belediyesinin dağ yöresine yönelik destekleriyle yeni üretim alanlarına da açılıyor.",
+    "Bu ilçede işletmelerin çoğu bir ailedir; ürün bazen bir kavanoz bal, bazen bir teneke peynir, bazen de yayla evinde birkaç gecelik konaklamadır. Böyle bir işte dijital tanıtım sade ve samimi olmalıdır. İntegral Bilişim, Keles'teki üreticilerle yüz yüze değil; WhatsApp, telefon ve gerektiğinde kısa görüntülü görüşmelerle çalışıyor."
+  ],
+  "economy": {
+    "heading": "Hayvancılık, arıcılık ve yayla kültürü",
+    "text": "Keles'in yüksek rakımı ve meraları, büyükbaş ve küçükbaş hayvancılığı ile arıcılığı öne çıkarır. Peynir, tereyağı, bal ve yayla ürünleri çoğunlukla yakın çevreye, Bursa merkezine ya da tanıdık çevresi üzerinden büyük şehirlere satılır. Yayla şenlikleri ve doğa turizmi ise sezonluk bir hareketlilik yaratır. Dijital açıdan öncelik, ürünün kaynağını ve üreticisini gösteren güvenilir bir tanıtım ile şenlik ve yayla dönemlerine göre zamanlanmış paylaşımlardır."
+  },
+  "needs": [
+    {
+      "heading": "Bal ve süt ürünlerini güvenle tanıtmak",
+      "text": "Şehirdeki alıcı, yöresel ürünün gerçekten yöreden geldiğini görmek ister. Kovan, ahır ve üretim ortamını gösteren fotoğraflar, üreticinin adı ve köyü, en ikna edici içeriktir."
+    },
+    {
+      "heading": "Etiket ve ambalajla tanınmak",
+      "text": "Aynı pazarda pek çok bal ve peynir satılır. Sade bir logo ve düzgün bir etiket, ürününüzün hatırlanmasını ve tekrar sipariş edilmesini kolaylaştırır."
+    },
+    {
+      "heading": "Yayla dönemine göre planlanan duyurular",
+      "text": "Şenlik tarihleri, yayla konaklaması ya da hasat zamanı gibi duyurular, doğru zamanda paylaşıldığında ziyaretçi ve sipariş getirir; geç kalınan duyuru ise kaybolur."
+    }
+  ],
+  "services": [
+    {
+      "slug": "logo-calismasi",
+      "why": "Keles'ten çıkan bal, peynir veya tereyağı için kavanoz ve teneke üzerinde kullanılacak sade bir logo, ürününüzü pazarda ve sosyal medyada aynı kimlikle tanıtır."
+    },
+    {
+      "slug": "grafik-tasarim",
+      "why": "Etiket, fiyat kartı, şenlik afişi gibi küçük ama sık ihtiyaç duyulan basılı işler için uzaktan, hızlı dönüşlü grafik tasarım desteği veriyoruz."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Yayla hayatını, sağımı ve bal hasadını gösteren kısa videolar, şehirdeki takipçiyi müşteriye dönüştürür; paylaşım takvimini sezonlara göre kuruyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Keles adıyla aranan ürün ve yerlerde görünmek",
+    "text": "Ürün satan üreticiler Google İşletme Profili'nde hizmet bölgesi olarak Keles ile birlikte ürün gönderdikleri Bursa ilçelerini seçebilir. Profilde mahalle adınızı (ör. Gelemiç, Kemaliye) ve ürün türünüzü yazmak, “Keles balı” veya “Keles peyniri” aramalarında eşleşmeyi artırır. Konaklama sunanlar yayla yolunun kış koşullarını ve açık olduğu ayları profilde belirtmeli; yanlış beklentiyle gelen ziyaretçi, olumsuz yorumun en yaygın sebebidir."
+  },
+  "neighborhoods": [
+    "Gelemiç",
+    "Davutlar",
+    "Kocakovacık",
+    "Kemaliye"
+  ],
+  "faqs": [
+    {
+      "q": "Sadece bal satıyorum; bunun için web sitesi şart mı?",
+      "a": "Şart değil. Başlangıç için bir Instagram hesabı, Google İşletme Profili ve WhatsApp sipariş hattı yeterli olabilir. Düzenli müşteri sayınız arttığında küçük bir ürün sayfası eklemek mantıklı hâle gelir."
+    },
+    {
+      "q": "Kocayayla şenliği döneminde tanıtım yapmak işe yarar mı?",
+      "a": "Yarar. Şenlik döneminde yöreye ilgi arttığı için bu dönemde yapılan paylaşımlar daha çok görülür. Ancak hazırlığı şenlikten birkaç hafta önce yapmak gerekir; afiş ve paylaşım görsellerini önceden hazırlıyoruz."
+    },
+    {
+      "q": "Kooperatifimiz ürünlerini ortak bir markayla satmak istiyor; nasıl ilerleriz?",
+      "a": "Önce ortak bir isim ve logo belirleyip tescil durumunu kontrol ediyoruz. Ardından etiket, ürün fotoğrafları ve basit bir tanıtım sitesi geliyor. Kararları kooperatif yönetimiyle görüntülü toplantılarda birlikte alıyoruz."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "konak",
+  "name": "Konak",
+  "title": "Konak'ta Esnaf ve Butikler İçin Web Sitesi",
+  "description": "Kemeraltı'ndaki dükkândan Alsancak'taki butiğe: Konak işletmeleri için web sitesi, haritada görünürlük ve sosyal medya, uzaktan ve tek elden.",
+  "h1": "Kemeraltı'ndan Kordon'a, Konak'taki işinizi internette de bulunur kılın",
+  "lead": "Konak'ta müşteri ya çarşının dar sokaklarında yürürken ya da Alsancak'ta bir kafede telefonuna bakarken karar verir. İki anı da yakalayan bir dijital düzen kuruyoruz.",
+  "intro": [
+    "Konak, İzmir'in tarihî ticaret merkezi. Kemeraltı Çarşısı'nın hanları, Kızlarağası Hanı çevresindeki dükkânlar, Saat Kulesi'nin etrafındaki hareket ve Basmane'deki toptancılar yüzyıllardır aynı işi yapıyor: yoldan geçeni müşteriye çevirmek. Bugün bu yürüyüşün bir kısmı telefon ekranında başlıyor. Ziyaretçi çarşıya gelmeden önce “Kemeraltı kuyumcu”, “Alsancak butik” ya da “Konak'ta tamirci” diye arıyor, çıkan sonuçlara göre rotasını çiziyor.",
+    "İntegral Bilişim 2007'den beri web sitesi, reklam ve tasarım işleri yapıyor. Ofisimiz İstanbul Şişli'de; İzmir'de ofisimiz ya da temsilcimiz yok. Konak'taki işletmelerle görüntülü görüşme, telefon ve WhatsApp üzerinden çalışıyor, ürün fotoğraflarınızı ve fiyat listenizi dijital olarak alıyoruz. Bu düzen, dükkânı bırakamayan esnaf için toplantı trafiğini de azaltıyor."
+  ],
+  "economy": {
+    "heading": "Çarşı, liman ve Kordon: üç ayrı ticaret iklimi",
+    "text": "Konak'ın ekonomisini tek cümleyle anlatmak zor. Kemeraltı'nda kuyumcular, kumaşçılar, aktarlar, kahveciler ve hediyelik eşya satıcıları yan yana; müşterileri hem İzmirliler hem de kruvaziyer ve şehir turistleri. Alsancak tarafında Kıbrıs Şehitleri Caddesi'nin mağazaları, restoranlar, barlar, avukatlık ve mali müşavirlik büroları, klinikler yoğun. Kordon boyunca ise kafe ve restoran işletmeciliği öne çıkıyor. Bu çeşitlilik, dijitalde de farklı öncelikler doğuruyor: çarşı esnafı için harita kaydı ve doğru çalışma saatleri, Alsancak'taki profesyonel büro için güven veren bir kurumsal site, Kordon'daki restoran için menü ve rezervasyon kolaylığı."
+  },
+  "needs": [
+    {
+      "heading": "Çarşıda kaybolmayan bir dükkân adresi",
+      "text": "Kemeraltı'nın sokakları ve hanları ilk kez gelen biri için labirent gibidir. Google Haritalar'daki işaretiniz doğru hanı, doğru katı ve kapı numarasını gösteriyorsa müşteri sizi bulur. Web sitenizde de bir “nasıl gelinir” bölümü, yakındaki tanıdık noktalarla (Saat Kulesi, Hisar Camii gibi) tarif sunmalı."
+    },
+    {
+      "heading": "Turiste ve İzmirliye aynı anda konuşmak",
+      "text": "Konak'ta müşterinin bir kısmı şehir dışından ya da yurt dışından geliyor. Hediyelik, lokum, kahve ya da takı satan bir işletme için İngilizce bir ürün sayfası, uluslararası kargo bilgisi ve WhatsApp ile hızlı iletişim butonu satışa doğrudan katkı sağlar."
+    },
+    {
+      "heading": "Alsancak bürolarında güven veren sunum",
+      "text": "Hukuk, mali müşavirlik, diş hekimliği ya da danışmanlık bürosu için site, vitrin değil kimlik kartıdır. Uzmanlık alanları, ekip bilgisi, ulaşım ve randevu formu sade bir düzende sunulmalı; abartılı vaatlerden kaçınan bir dil burada daha çok güven kazanır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Kemeraltı'nda kuşaklardır satılan ürünler (kahve, baharat, takı, tekstil) çarşıya gelemeyen müşteriye de ulaşabilir. Mevcut dükkân stoğunuzla uyumlu, kargo seçenekleri net bir mağaza kuruyoruz."
+    },
+    {
+      "slug": "web-tasarim",
+      "why": "Alsancak'taki büro ve klinikler için hızlı açılan, mobilde rahat okunan, randevu ve iletişim akışı kısa tutulmuş kurumsal siteler tasarlıyoruz."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Kordon'daki kafe ve restoranlar için günün menüsü, etkinlikler ve mekân atmosferi Instagram'da düzenli paylaşılınca hafta sonu planı yapan kitleye ulaşmak kolaylaşır."
+    }
+  ],
+  "localSeo": {
+    "heading": "Konak'ta aramada görünmek için semt adlarını doğru kullanın",
+    "text": "İzmirliler arama yaparken çoğu zaman ilçe adını değil semti yazar: “Alsancak”, “Kemeraltı”, “Basmane”, “Göztepe”, “Güzelyalı”. Google İşletme Profili'nde adresinizi tam girin, hizmet bölgesi olarak Konak'ın yanına müşterilerinizin geldiği komşu ilçeleri ekleyin. Web sitenizde semt adını başlıkta ve iletişim sayfasında doğal biçimde geçirin. Çarşıdaki işletmeler için fotoğraflar önemlidir: dükkân cephesini ve hanın girişini gösteren güncel görseller, müşterinin yerinde sizi tanımasını sağlar. Yorumlara kısa ve kibar yanıt vermek de profilin canlı göründüğünü gösterir."
+  },
+  "neighborhoods": [
+    "Alsancak",
+    "Kemeraltı",
+    "Basmane",
+    "Çankaya",
+    "Göztepe",
+    "Güzelyalı",
+    "Hatay",
+    "Kahramanlar"
+  ],
+  "faqs": [
+    {
+      "q": "Kemeraltı'nda bir handa dükkânım var; Google Haritalar'da doğru görünmem mümkün mü?",
+      "a": "Evet. İşletme Profili'nde haritadaki iğneyi elle hanın girişine taşıyabilir, adres satırına han adını ve kat bilgisini ekleyebilirsiniz. Doğrulama sürecini ve fotoğraf yüklemeyi birlikte, telefonda adım adım yapabiliriz."
+    },
+    {
+      "q": "İzmir'de ofisiniz yokken çalışma nasıl ilerliyor?",
+      "a": "İlk görüşmeyi görüntülü yapıyoruz; ürün fotoğraflarını, logoyu ve metinleri WhatsApp ya da e-postayla alıyoruz. Taslakları bağlantıyla paylaşıyor, düzeltmeleri aynı kanallardan topluyoruz. Konak'a gelip yerinde çekim ya da ziyaret yapmıyoruz; bunu baştan açıkça söylüyoruz."
+    },
+    {
+      "q": "Turistlere satış için sitenin İngilizce olması şart mı?",
+      "a": "Şart değil ama müşterinizin önemli bir kısmı yabancıysa faydalı olur. Tüm siteyi çevirmek yerine en çok satan ürünlerin ve iletişim sayfasının İngilizce sürümüyle başlamak çoğu işletme için yeterli bir ilk adımdır."
+    }
+  ]
+}

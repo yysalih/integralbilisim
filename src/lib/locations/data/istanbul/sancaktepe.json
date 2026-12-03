@@ -1,0 +1,70 @@
+{
+  "slug": "sancaktepe",
+  "name": "Sancaktepe",
+  "title": "Sancaktepe'de Yeni Açılan İşletmelere Uygun Web Sitesi",
+  "description": "Samandıra, Sarıgazi ve Yenidoğan'da açılan işletmeler için hızlı kurulan web sitesi, logo tasarımı ve mahalle ölçeğinde Google reklamı ile ilk adım.",
+  "h1": "Sancaktepe'de yeni bir işletmeyi ilk günden bulunur kılmak",
+  "lead": "Sancaktepe hızla büyüyor; her ay yeni bir dükkân, klinik ya da atölye açılıyor. Açılışınızla birlikte internette de var olmanız için sade ve uygun maliyetli bir başlangıç paketi kuruyoruz.",
+  "intro": [
+    "Sancaktepe, Samandıra, Sarıgazi ve Yenidoğan beldelerinin birleşmesiyle kurulmuş genç bir ilçe. Toplu konut projeleri ve yeni yollarla nüfusu hızla artıyor; bu da her türden mahalle işletmesine sürekli yeni müşteri demek. Ancak ilçe genç olduğu için pek çok işletmenin henüz düzgün bir web sitesi, hatta doğru işaretlenmiş bir harita kaydı bile yok.",
+    "Buradaki işletmeler için büyük bir kurumsal proje yerine, kısa sürede yayına alınan ve işletme büyüdükçe genişletilebilen bir yapı daha doğru. Logodan siteye, Google profilinden ilk reklam kampanyasına kadar tek elden ilerliyoruz. Görüşmeleri telefonla ya da görüntülü yapabiliriz; isterseniz Şişli'deki ofisimize de gelebilirsiniz."
+  ],
+  "economy": {
+    "heading": "Yeni yerleşim, yeni esnaf",
+    "text": "Sancaktepe'nin ekonomisi büyük ölçüde hızla artan nüfusa hizmet eden işlerden oluşuyor: market, fırın ve kasaplar, eczaneler, kuaförler, dershaneler, oto tamir ve lastik işletmeleri, inşaat ve yapı malzemesi satıcıları, emlak ofisleri. Yeni konut alanlarının çoğalması tadilat, mobilya, perde ve beyaz eşya gibi ev kurmaya dönük işleri de canlı tutuyor. İlçe sakinlerinin önemli bir bölümü gün içinde başka ilçelerde çalıştığı için, akşam ve hafta sonu saatlerinde yapılan telefon aramaları ve mesajlar işletmeler açısından belirleyici oluyor."
+  },
+  "needs": [
+    {
+      "heading": "Uygun maliyetli bir ilk site",
+      "text": "Yeni açılan bir işletmenin bütçesi sınırlıdır. Hizmetleri, çalışma saatlerini, konumu ve iletişim düğmelerini içeren sade bir site, ilk aşamada fazlasıyla yeterli olur."
+    },
+    {
+      "heading": "Tabeladan profile tek bir kimlik",
+      "text": "Logo, tabela, poşet, araç yazısı ve sosyal medya profil fotoğrafı aynı tasarımdan çıkmalı. Başta doğru yapılan bir logo, ileride baskı ve tabela masrafını tekrarlamanızı önler."
+    },
+    {
+      "heading": "Akşam saatlerinde ulaşılabilir olmak",
+      "text": "Gündüz başka ilçede çalışan müşteri sizi akşam arar. WhatsApp hattının, mesai dışı yanıt bilgisinin ve basit bir randevu formunun sitede görünür olması kaçan talebi azaltır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "hazir-web-site",
+      "why": "Kısa sürede yayına çıkması gereken yeni işletmeler için alan adı, barındırma ve temel sayfaları içeren hazır altyapı uygun bir başlangıç."
+    },
+    {
+      "slug": "logo-calismasi",
+      "why": "İşletme adıyla uyumlu, tabelada uzaktan okunan ve küçük ekranda da seçilebilen bir logo hazırlıyoruz."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Reklamı Sancaktepe ve komşu ilçelerle, gerekirse yalnızca akşam saatleriyle sınırlayarak küçük bütçeyle anlamlı sonuç almayı hedefliyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Eski belde adlarının hâlâ arandığını unutmayın",
+    "text": "Sancaktepe'de insanlar sıklıkla ilçe adı yerine Samandıra, Sarıgazi veya Yenidoğan diye arama yapar; bu eski belde adları gündelik dilde yaşamaya devam ediyor. Google İşletme Profili'nde resmî mahalle adınızı kullanın, ama sitede bu semt adlarını da doğal cümlelerle anın. Evlere servis veren işletmeler için profilde hizmet bölgesi olarak Sancaktepe'nin yanında Sultanbeyli, Çekmeköy ve Ümraniye'yi eklemek mantıklı. İlk müşterilerinizden yorum istemek, yeni bir işletmenin haritada görünürlüğünü belirgin biçimde artırır."
+  },
+  "neighborhoods": [
+    "Samandıra",
+    "Sarıgazi",
+    "Yenidoğan",
+    "Meclis",
+    "Paşaköy",
+    "Veysel Karani"
+  ],
+  "faqs": [
+    {
+      "q": "Hazır site ile özel tasarım arasındaki fark nedir, hangisi bize uygun?",
+      "a": "Hazır site, denenmiş bir altyapının sizin içeriğiniz ve renklerinizle uyarlanmasıdır; hızlı ve ekonomiktir. Özel tasarım ise yapıyı sıfırdan kurar. Yeni açılan bir mahalle işletmesi için çoğunlukla hazır site yeterli olur."
+    },
+    {
+      "q": "Logomuz yok, sadece işletme adımız var. Nereden başlamalıyız?",
+      "a": "Önce logo. Site renkleri, tabela ve sosyal medya görselleri logodan türetilir. Logo çalışmasında birkaç farklı yön sunar, sizin seçiminize göre son hale getiririz."
+    },
+    {
+      "q": "İşletmemiz yeni olduğu için hiç yorumumuz yok; haritada görünebilir miyiz?",
+      "a": "Görünebilirsiniz, ama yorum sayısı arttıkça sıralamanız güçlenir. Müşterilere kasada ya da teslimatta karekodlu küçük bir kart vermek, yorum bırakmayı kolaylaştırır; bu kartı da tasarlayabiliriz."
+    }
+  ]
+}

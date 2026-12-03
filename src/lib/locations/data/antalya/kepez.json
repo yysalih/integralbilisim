@@ -1,0 +1,72 @@
+{
+  "slug": "kepez",
+  "name": "Kepez",
+  "title": "Kepez Esnafı ve Sanayisi İçin Web Sitesi",
+  "description": "Kepez'deki usta, toptancı, mobilyacı ve mahalle esnafı için telefonla aranan, haritada bulunan, sade ve hızlı web siteleri. Kurulumdan reklama tek elden.",
+  "h1": "Kepez'in ustaları, atölyeleri ve mahalle esnafı internette nasıl bulunur?",
+  "lead": "Kepez'de iş, turistten çok kentin kendi ihtiyaçları üzerinden dönüyor: tamir, yedek parça, mobilya, malzeme, gıda. Müşteri genellikle acil bir sorunla, telefonu elinde arama yapıyor.",
+  "intro": [
+    "Arabası yolda kalan, kombisi bozulan ya da evine dolap yaptırmak isteyen biri Kepez'de bir usta ararken uzun metin okumaz. Telefon numarasını, çalışma saatini ve konumu ilk bakışta görmek ister. Bu yüzden Kepez'deki esnafın sitesi gösterişten çok netlik üzerine kurulmalı: ne yaptığınızı, hangi mahallelere gittiğinizi ve nasıl ulaşılacağınızı üç saniyede anlatan bir sayfa.",
+    "İstanbul Şişli'deki ofisimizden Kepez'deki işletmelerle telefon ve WhatsApp üzerinden çalışıyoruz. Dükkânınızdan çıkmanız gerekmiyor; fotoğrafları telefonla gönderiyorsunuz, metni kısa bir görüşmede birlikte çıkarıyoruz, onayınızla yayına alıyoruz."
+  ],
+  "economy": {
+    "heading": "Kentin üretim ve hizmet arka bahçesi",
+    "text": "Kepez, Antalya'nın en kalabalık ilçelerinden biri ve kent içi sanayi sitelerine, oto tamircilerine, mobilya ve doğrama atölyelerine, toptancılara ev sahipliği yapıyor. Varsak, Göksu ve Teomanpaşa gibi yoğun yerleşim alanlarında ise market, fırın, eczane, kuaför ve özel eğitim kurumları gibi gündelik hizmetler öne çıkıyor. Yukarı Düden Şelalesi çevresi hafta sonu ziyaretçisi çekse de ilçenin ekonomik ağırlığı turizmde değil, kentin kendi tüketim ve onarım ihtiyacında. Dijitalde başarının ölçüsü de bu yüzden telefonun çalması."
+  },
+  "needs": [
+    {
+      "heading": "Tıkla-ara ve konum odaklı sayfa",
+      "text": "Oto servis, çilingir, tesisatçı ya da beyaz eşya servisi için ana sayfada büyük bir arama düğmesi, WhatsApp bağlantısı ve haritada yol tarifi. Hizmet listesini sade tutmak, mobilde sayfanın hızlı açılmasını da sağlar."
+    },
+    {
+      "heading": "Atölye işleri için fotoğraflı galeri",
+      "text": "Mobilya, mutfak dolabı, demir doğrama gibi işlerde müşteri önceki işleri görmek ister. Telefonla çekilmiş ama düzenli kategorilere ayrılmış bir iş galerisi, uzun açıklamalardan daha ikna edicidir."
+    },
+    {
+      "heading": "Toptancılar için ürün kataloğu",
+      "text": "Bayilere ve esnafa satış yapan toptancılar için fiyatı gizli tutulabilen, ürün kodları ve görsellerle düzenlenmiş çevrim içi katalog ya da indirilebilir PDF."
+    }
+  ],
+  "services": [
+    {
+      "slug": "hazir-web-site",
+      "why": "Tek sayfalık ya da birkaç sayfalık, bütçesi küçük ama telefonun çalmasını hedefleyen esnaf siteleri için uygun başlangıç."
+    },
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Toptan satış yapan ya da bayi ağıyla çalışan işletmeler için hem basılabilen hem de WhatsApp'tan gönderilebilen ürün kataloğu."
+    },
+    {
+      "slug": "kartvizit-tasarimi",
+      "why": "Sanayide kartvizit hâlâ elden ele dolaşıyor; üzerine QR kodla konum ve WhatsApp bağlantısı eklemek kartı dijital kanala köprü yapar."
+    }
+  ],
+  "localSeo": {
+    "heading": "“Yakınımdaki usta” aramalarına hazırlanın",
+    "text": "Kepez'deki hizmet işletmelerinin çoğu için en değerli kanal Google Haritalar. İşletme Profili'nde doğru kategoriyi seçin, çalışma saatlerini güncel tutun, tatil günlerini işaretleyin. Gidip hizmet veriyorsanız adresi gizleyip hizmet bölgesi olarak Varsak, Göksu, Habibler, Santral ve komşu ilçeleri tanımlayabilirsiniz. İş bitiminde memnun müşteriden yorum istemek, yorumlara kısa yanıt vermek ve yaptığınız işin fotoğrafını profile eklemek, sıralamayı reklamdan daha kalıcı biçimde etkiler."
+  },
+  "neighborhoods": [
+    "Varsak",
+    "Göksu",
+    "Teomanpaşa",
+    "Habibler",
+    "Santral",
+    "Fabrikalar",
+    "Ahatlı",
+    "Gündoğdu"
+  ],
+  "faqs": [
+    {
+      "q": "Sanayi sitesindeki dükkânımızın internette görünmesi için mutlaka site gerekir mi?",
+      "a": "İlk adım ücretsiz Google İşletme Profili'dir; birçok usta işi buradan alır. Site ise profili destekler, hizmetlerinizi ve önceki işlerinizi ayrıntılı gösterir ve reklam verecekseniz yönlendireceğiniz bir sayfa olur."
+    },
+    {
+      "q": "Fiyatlarımız sık değişiyor, sitede fiyat yazmak zorunda mıyız?",
+      "a": "Zorunlu değil. “Fiyat için arayın” ya da “WhatsApp'tan fotoğraf gönderin, teklif verelim” gibi bir yönlendirme Kepez'deki onarım işlerinde çoğu zaman daha işlevseldir."
+    },
+    {
+      "q": "Siteyi kendim güncelleyebilir miyim?",
+      "a": "Evet, iş fotoğrafı eklemek ve kısa duyuru yazmak gibi işlemler için basit bir yönetim paneli kuruyoruz ve kullanımını görüntülü bir görüşmede gösteriyoruz."
+    }
+  ]
+}

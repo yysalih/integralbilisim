@@ -1,0 +1,69 @@
+{
+  "slug": "gundogmus",
+  "name": "Gündoğmuş",
+  "title": "Gündoğmuş'ta Yayla Turizmi ve Köy Ürünlerine Web",
+  "description": "Gündoğmuş'taki yayla konaklamaları, köy kahvaltısı yapan işletmeler, doğa yürüyüşü rehberleri ve yöresel ürün üreticileri için sade web sitesi ve tanıtım.",
+  "h1": "Gündoğmuş'un yaylalarını ve köy ürünlerini internette görünür kılmak",
+  "lead": "Gündoğmuş, Alanya ve Manavgat'ın sahil kalabalığının hemen arkasında yükselen Toroslar'da, sakin dağ köyleriyle bilinen bir ilçe. Burada dijital ihtiyaç küçük ama somut.",
+  "intro": [
+    "Sahilde tatil yapan ya da Alanya'da yaşayan birçok kişi, yazın sıcaktan kaçmak için dağlara çıkmak, köy kahvaltısı yapmak ya da doğa yürüyüşüne katılmak istiyor. Gündoğmuş bu talebe yakın bir seçenek sunuyor; ancak ilçedeki yayla evleri, kahvaltı yerleri ve yürüyüş rehberleri internette kolay bulunmuyor. Bilgisi dağınık olan bir yere gitmeye karar vermek ise ziyaretçi için zor.",
+    "Gündoğmuş'taki işletmelerle İstanbul'daki ofisimizden, telefon ve WhatsApp üzerinden çalışıyoruz. Teknik konuları biz üstleniyoruz; sizden yalnızca işletmenizi anlatmanızı ve birkaç fotoğraf göndermenizi istiyoruz."
+  ],
+  "economy": {
+    "heading": "Hayvancılık, küçük tarım ve doğa turizmi",
+    "text": "İlçenin geleneksel ekonomisi hayvancılık, ormancılık ve küçük ölçekli tarıma dayanıyor. Sahil ilçelerine yakınlığı, son yıllarda yayla konaklaması, köy kahvaltısı ve doğa yürüyüşü gibi küçük turizm işlerinin gelişmesine zemin hazırladı. Ziyaretçilerin önemli bir kısmı günübirlik geliyor ve kararını aynı gün veriyor. Bu nedenle Gündoğmuş'ta dijital görünürlük, büyük bir web projesinden çok, doğru kurulmuş bir harita profili ve sosyal medyayla başlıyor."
+  },
+  "needs": [
+    {
+      "heading": "Köy kahvaltısı yerleri için güncel bilgi",
+      "text": "Hangi günler açık olduğunuz, rezervasyon gerekip gerekmediği ve ulaşım bilgisi. Sahilden çıkıp gelecek ziyaretçi, yolu göze almadan önce bu üç bilgiyi mutlaka kontrol eder."
+    },
+    {
+      "heading": "Yürüyüş ve doğa rehberleri için program sayfası",
+      "text": "Rota zorluğu, süre, buluşma noktası ve neyin dahil olduğu açıkça yazılmış tur sayfaları. Sahilden gelecek misafirlere transfer seçeneği varsa bu da belirtilmeli."
+    },
+    {
+      "heading": "Yayla ürünlerinin satışı",
+      "text": "Yöresel peynir, bal ve mevsim ürünleri için ziyaretçinin eve döndükten sonra da sipariş verebileceği basit bir iletişim kanalı; çoğu zaman bir sosyal medya hesabı ve WhatsApp hattı yeterli."
+    }
+  ],
+  "services": [
+    {
+      "slug": "hazir-web-site",
+      "why": "Yayla evleri ve kahvaltı yerleri için bütçeyi zorlamayan, birkaç sayfalık, mobilde rahat okunan tanıtım sitesi."
+    },
+    {
+      "slug": "facebook-reklamciligi",
+      "why": "Alanya ve Manavgat'ta yaşayanlara ya da tatil yapanlara, yaz aylarında konum hedefli ve küçük bütçeli reklamlarla ulaşmak mümkün."
+    },
+    {
+      "slug": "logo-calismasi",
+      "why": "Yöresel ürünleri paketleyip satan üreticiler için basit, akılda kalıcı bir logo ve etiket, ürünün tekrar tanınmasını sağlar."
+    }
+  ],
+  "localSeo": {
+    "heading": "Sahilde arayana dağdan görünün",
+    "text": "Gündoğmuş'a gelecek ziyaretçilerin çoğu sahil ilçelerinde arama yapıyor. İşletme Profili açıklamanızda Alanya ve Manavgat'tan ulaşım yolunu anlatın, “köy kahvaltısı”, “yayla” gibi aranan kavramları doğal biçimde kullanın. Bulunduğunuz mahallenin adını (Balkaya, Umutlu, Ortakonuş gibi) ekleyerek kırsal adreslerdeki karışıklığı azaltın. Ziyaretçilerden fotoğraflı yorum istemek, az işletmenin bulunduğu bu bölgede profilinizi kısa sürede öne çıkarır."
+  },
+  "neighborhoods": [
+    "Balkaya",
+    "Kayabükü",
+    "Umutlu",
+    "Ortakonuş",
+    "Güneyyaka"
+  ],
+  "faqs": [
+    {
+      "q": "Yalnızca yaz aylarında açık olan kahvaltı yerimiz için ne yapmalıyız?",
+      "a": "Profilinizde sezonluk çalışma saatlerini belirtin, kışın kapalı olduğunuzu açıkça yazın. Sezon açılışını sosyal medyada duyurmak, geçen yıl gelen misafirlerin sizi hatırlamasını sağlar."
+    },
+    {
+      "q": "Dağ köyünde internet zayıf; sosyal medyayı kim yönetecek?",
+      "a": "İçerikleri bağlantınız olduğunda topluca gönderebilirsiniz; paylaşımları biz planlayıp yayına alırız. Mesajlara yanıt verme sorumluluğunu ise müşteriyle doğrudan sizin kurmanız daha sağlıklı olur."
+    },
+    {
+      "q": "Bizim gibi küçük bir işletme için reklam bütçesi ne olmalı?",
+      "a": "Sabit bir rakam önermiyoruz. Kısa bir deneme kampanyasıyla başlayıp gelen arama ve mesaj sayısına bakarak devam edip etmemeye birlikte karar vermek, küçük işletmeler için en güvenli yol."
+    }
+  ]
+}

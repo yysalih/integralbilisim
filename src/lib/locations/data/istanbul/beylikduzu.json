@@ -1,0 +1,71 @@
+{
+  "slug": "beylikduzu",
+  "name": "Beylikdüzü",
+  "title": "Beylikdüzü'nde Fuar Kataloğu ve Web Sitesi",
+  "description": "TÜYAP'ta stant açacak firmalar, Beylikdüzü OSB üreticileri ve yeni yerleşimlerin esnafı için katalog, broşür, web sitesi ve sosyal medya desteği.",
+  "h1": "Beylikdüzü'nde fuara, sanayiye ve yeni mahallelere hazır bir dijital yüz",
+  "lead": "TÜYAP'ta bir stant, Beylikdüzü OSB'de bir fabrika ya da Yakuplu'da yeni açılan bir dükkân: her biri müşterisine farklı bir yoldan ulaşır.",
+  "intro": [
+    "Beylikdüzü, son yıllarda yüksek konut projeleri ve geniş caddeleriyle hızla gelişen bir ilçe. Metrobüs hattının batı ucunun burada bulunması, ilçeyi şehrin merkezine bağlayan önemli bir ulaşım bağı. TÜYAP Fuar ve Kongre Merkezi ise yıl boyunca farklı sektörlerin fuarlarına ev sahipliği yaparak ilçeye ziyaretçi ve iş bağlantısı getiriyor.",
+    "Biz Şişli'de, 2007'den beri faaliyet gösteren bir ajansız. Beylikdüzü'ndeki firmalarla çalışırken görüşmelerin çoğunu uzaktan yapıyoruz; katalog provası ya da kimlik sunumu gibi görsel işlerde dilerseniz Esentepe'deki ofisimizde de bir araya gelebiliriz."
+  ],
+  "economy": {
+    "heading": "Fuar takvimi, OSB ve yeni yerleşim",
+    "text": "Beylikdüzü'nün ekonomik hayatında üç kol dikkat çeker. Birincisi Beylikdüzü Organize Sanayi Bölgesi ve çevresindeki üretim tesisleri; burada çoğunlukla başka firmalara satış yapan üreticiler yer alır. İkincisi TÜYAP'taki fuarlar; ilçedeki ya da başka şehirlerdeki pek çok firma bu fuarlarda yeni bayi ve alıcıyla tanışır. Üçüncüsü ise Yakuplu, Kavaklı ve Adnan Kahveci gibi semtlerde yeni konutlarla büyüyen perakende ve hizmet sektörü. Dijital ihtiyaç bu üç kolda farklılaşır: üretici için ürün kataloğu, fuar katılımcısı için hazırlık takvimi, esnaf için harita ve sosyal medya."
+  },
+  "needs": [
+    {
+      "heading": "Fuar öncesi ve sonrası iletişim",
+      "text": "Bir fuarın verimi stantta geçen günlerle sınırlı değildir. Fuardan haftalar önce hazırlanan katalog, stant numarasını duyuran paylaşımlar ve fuardan sonra kartvizit sahiplerinin yönlendirileceği bir ürün sayfası, toplanan bağlantıların satışa dönüşmesine yardım eder."
+    },
+    {
+      "heading": "OSB üreticileri için ürün odaklı içerik",
+      "text": "Sanayi alıcısı genel bir “hakkımızda” sayfasından çok ürün ölçülerini, malzeme bilgisini ve teslim kabiliyetini merak eder. Bu bilgileri net ve aranabilir biçimde sunan sayfalar, fuar dışındaki aylarda da talep getirir."
+    },
+    {
+      "heading": "Yeni açılan dükkânlar için hızlı tanınırlık",
+      "text": "Yeni konut sitelerinin çevresinde açılan kafe, kuaför ve market gibi işletmeler müşterisini ilk aylarda kazanır. Açılışla birlikte kurulmuş bir harita kaydı ve site sakinlerine ulaşan sosyal medya paylaşımları bu dönemde belirleyici olur."
+    }
+  ],
+  "services": [
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "TÜYAP'taki bir fuar için ürün kataloğunu, stantta dağıtılacak broşürü ve fuar sonrası e-postayla gönderilecek dijital sürümü aynı tasarım dilinde hazırlarız."
+    },
+    {
+      "slug": "web-tasarim",
+      "why": "Beylikdüzü OSB'deki bir üreticinin ürün gruplarını ve teklif yolunu düzenli sunan, fuar sonrası gelen ziyaretçiye hazır bir kurumsal site kurarız."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Yakuplu, Kavaklı veya Gürpınar'da yeni açılan işletmeler için açılış duyurusundan haftalık paylaşıma kadar içerik planını üstleniriz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Fuar ziyaretçisi ve semt sakini: iki farklı arama",
+    "text": "Beylikdüzü'nde iki tür arama öne çıkar: semt adıyla yapılan yerel aramalar ve fuar dönemindeki ziyaretçi aramaları. Esnafsanız Google İşletme Profili'nde adresinizi semt düzeyinde doğru girin ve “Gürpınar” ya da “Cumhuriyet Mahallesi” gibi yerel adları açıklamanızda kullanın. Fuar ziyaretçilerine yakın bir işletmeyseniz (otel, restoran, matbaa, kırtasiye) TÜYAP'a göre konum tarifini sitenize ve profilinize ekleyin; fuar takvimini takip ederek bu dönemlerde paylaşımlarınızı yoğunlaştırın."
+  },
+  "neighborhoods": [
+    "Yakuplu",
+    "Gürpınar",
+    "Kavaklı",
+    "Adnan Kahveci",
+    "Cumhuriyet",
+    "Büyükşehir",
+    "Barış"
+  ],
+  "faqs": [
+    {
+      "q": "TÜYAP'taki fuara katılacağız; hazırlığa ne zaman başlamalıyız?",
+      "a": "Katalog ve broşür için baskı süresini de hesaba katarak birkaç hafta öncesinden başlamak rahat bir takvim sağlar. Ürün bilgileri ve fotoğraflar hazırsa tasarım daha hızlı ilerler. Fuar sonrası ziyaretçileri yönlendireceğiniz sayfayı da aynı süreçte hazırlarız."
+    },
+    {
+      "q": "Fuarda topladığımız kartvizitlerle ne yapmalıyız?",
+      "a": "Fuardan sonraki ilk günlerde kısa bir teşekkür e-postası ve dijital katalog bağlantısı göndermek etkilidir. Pazarlama amaçlı toplu gönderimlerde ise KVKK ve ticari ileti kurallarına uymanız, yalnızca izin alınmış adreslere ileti göndermeniz gerekir."
+    },
+    {
+      "q": "Beylikdüzü'ndeki dükkânımız için Instagram yeterli mi?",
+      "a": "Başlangıç için güçlü bir araçtır ama tek başına yeterli değildir. Haritada sizi arayan kişi Instagram hesabınızı değil Google İşletme Profili'nizi görür. İkisini birlikte kurmanızı, ihtiyaç doğdukça basit bir web sayfası eklemenizi öneririz."
+    }
+  ]
+}

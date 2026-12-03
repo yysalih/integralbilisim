@@ -1,0 +1,68 @@
+{
+  "slug": "demre",
+  "name": "Demre",
+  "title": "Demre'de Sera Üreticisi ve İnanç Turizmine Web",
+  "description": "Demre'deki domates ve sera üreticileri, Noel Baba Kilisesi ile Myra çevresindeki restoranlar ve Kekova tekne turları için web sitesi ve dijital tanıtım.",
+  "h1": "Seralar ve Noel Baba Kilisesi: Demre'nin iki yüzü internette nasıl anlatılır?",
+  "lead": "Demre bir yandan geniş seralarıyla sebze üretiminin önemli merkezlerinden biri, öte yandan Aziz Nikolaos Kilisesi ve Myra'yla dünyanın dört bir yanından ziyaretçi çeken bir inanç turizmi durağı.",
+  "intro": [
+    "Demre'de dijital ihtiyaç iki ayrı hikâyeden doğuyor. Seracılık yapan üreticiler, komisyoncular ve tarım girdisi satan bayiler için konu ürünü doğru alıcıya ulaştırmak ve güven vermek. Turizm tarafında ise Noel Baba Kilisesi'ni ve Myra kaya mezarlarını görmeye gelen yabancı gruplarla Kekova tekne turuna katılanlar var; bu ziyaretçiler çoğunlukla kısa süre kalıyor ve kararlarını hızlı veriyor.",
+    "İntegral Bilişim, Demre'deki işletmelerle İstanbul'daki ofisinden telefon, WhatsApp ve görüntülü görüşme ile çalışıyor. Hasat ya da sezon yoğunluğunda vaktinizin kısıtlı olduğunu biliyoruz; içerik toplama sürecini kısa sorularla, sizi yormadan yürütüyoruz."
+  ],
+  "economy": {
+    "heading": "Örtü altı tarım ve tarihî Likya mirası",
+    "text": "Demre ovası seralarla kaplı ve domates başta olmak üzere sebze üretimi ilçe ekonomisinin temelini oluşturuyor. Sera malzemesi, fide, gübre, ilaç ve sulama sistemi satan bayiler bu üretimin etrafında bir ticaret ağı kuruyor. Turizmde Aziz Nikolaos Kilisesi, Myra Antik Kenti ve Andriake Limanı öne çıkarken, Üçağız ve Kaleüçağız'dan kalkan tekneler Kekova'nın batık kent kalıntılarına tur düzenliyor. Beymelek kıyısı ise daha sakin bir sahil yerleşimi olarak dikkat çekiyor."
+  },
+  "needs": [
+    {
+      "heading": "Tarım bayileri için ürün ve hizmet sitesi",
+      "text": "Sera kurulumu, sulama, fide ya da zirai ilaç satan bayilerin ürün gruplarını, servis verdiği bölgeleri ve teknik destek bilgisini anlatan sade bir site, üreticinin telefonla sorduğu soruları azaltır."
+    },
+    {
+      "heading": "Kilise çevresindeki işletmeler için yabancı dil",
+      "text": "Kilise ve Myra'yı ziyaret eden gruplar farklı ülkelerden geliyor. Restoran, kafe ve hediyelik işletmelerinin harita profilinde ve basit tanıtım sayfasında birkaç dilde temel bilgi vermesi bu misafirle buluşmayı kolaylaştırır."
+    },
+    {
+      "heading": "Kekova tekne turları için rezervasyon",
+      "text": "Tur saatleri, güzergâh, yüzme molaları ve kalkış iskelesi açıkça yazılmalı. Üçağız'dan kalkan bir turun Demre merkezden ulaşım bilgisini vermesi misafirin kafa karışıklığını giderir."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Tarım bayileri ve tur işletmeleri için ihtiyaca göre şekillenen, mobilde rahat okunan ve gerektiğinde çok dilli site."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Kekova tekne turu gibi aramalarda sezon boyunca, tarım girdileri için ise ekim ve dikim dönemlerinde zamanlanmış kampanyalar."
+    },
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Bayilerin üreticiye bıraktığı ürün broşürleri ve tur firmalarının otellere dağıttığı el ilanları, Demre'de hâlâ etkili bir tanıtım aracı."
+    }
+  ],
+  "localSeo": {
+    "heading": "“Myra”, “Noel Baba” ve “Kekova” ile birlikte görünün",
+    "text": "Turistlerin büyük bölümü ilçe adını değil, ziyaret etmek istedikleri yeri arıyor. Kilise çevresindeki işletmeler İşletme Profili açıklamasında ve sitede Aziz Nikolaos Kilisesi'ne ya da Myra'ya uzaklıklarını belirtmeli. Tekne turları Üçağız ve Kaleüçağız adlarını ve Kekova'yı bir arada kullanmalı. Tarım bayileri ise Demre ile birlikte Beymelek, Gökyazı gibi hizmet verdikleri mahalleleri ve komşu ilçeleri yazarak üreticinin yerel aramalarında görünür."
+  },
+  "neighborhoods": [
+    "Gökyazı",
+    "Beymelek",
+    "Üçağız",
+    "Kaleüçağız"
+  ],
+  "faqs": [
+    {
+      "q": "Sera ürünlerimizi doğrudan market zincirlerine satmak için site işe yarar mı?",
+      "a": "Satın alma birimleri tedarikçiyi araştırırken sitenize bakabilir. Üretim alanınızı, sertifikalarınızı, ürün çeşitlerinizi ve sezon takviminizi anlatan bir kurumsal sayfa bu görüşmelerde güven sağlar."
+    },
+    {
+      "q": "Kilise ziyaretçilerinin çoğu tur otobüsüyle geliyor; dijital tanıtım onlara ulaşır mı?",
+      "a": "Bir kısmı tur programına bağlı kalıyor, ama serbest zamanda yemek ya da kahve için telefonlarından arama yapıyorlar. Güncel bir harita profili ve fotoğraflı menü bu kısa pencerede karşılarına çıkmanızı sağlar."
+    },
+    {
+      "q": "Kekova turu sitemiz için hangi diller öncelikli?",
+      "a": "Müşterilerinizin uyruklarına göre belirleriz. Genellikle Türkçe ve İngilizce ile başlayıp talep gördüğünüz bir ya da iki dil eklemek yeterli olur."
+    }
+  ]
+}

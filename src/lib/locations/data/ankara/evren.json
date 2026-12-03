@@ -1,0 +1,67 @@
+{
+  "slug": "evren",
+  "name": "Evren",
+  "title": "Evren'de Küçük İşletmelere Düşük Bütçeli Dijital Başlangıç",
+  "description": "Hirfanlı Baraj Gölü kıyısındaki Evren'de üretici, esnaf ve göl çevresine hizmet veren işletmeler için harita kaydı, tek sayfalık site ve kartvizit tasarımı.",
+  "h1": "Küçük bir ilçede büyük fark: bulunabilir olmak",
+  "lead": "Evren, Ankara'nın en az nüfuslu ilçelerinden biri; burada dijital yatırımın amacı gösteriş değil, telefonunuzu ve adresinizi arayan kişinin karşısına doğru bilgiyle çıkmaktır. Bunu sade araçlarla, uzaktan kuruyoruz.",
+  "intro": [
+    "Kızılırmak üzerindeki Hirfanlı Barajı'nın göl kıyısında yer alan Evren, tarım ve hayvancılıkla geçinen sakin bir ilçedir. İşletme sayısı az olduğu için rekabet de sınırlıdır; bu, haritada doğru kaydı olan bir işletmenin ilçeyle ilgili aramalarda kolayca öne çıkabileceği anlamına gelir.",
+    "Evren gibi yerlerde önerimiz masrafı küçük tutmak: önce ücretsiz Google İşletme Profili, ardından gerekiyorsa tek sayfalık bir site ve basılı birkaç tanıtım malzemesi. İntegral Bilişim'in Ankara'da ofisi yok; süreci İstanbul'dan, telefon, WhatsApp ve görüntülü görüşmeyle yürütüyoruz."
+  ],
+  "economy": {
+    "heading": "Göl kıyısında tarım ve hayvancılık",
+    "text": "Evren'de geçim kaynakları büyük ölçüde hububat tarımı ve küçükbaş hayvancılıktır. Baraj gölü ve çevresindeki manzara, ilçeye zaman zaman dışarıdan ziyaretçi getirir. Nüfus küçük olduğu için esnaf hem yerel halka hem de yoldan geçenlere hizmet verir. Bu yapıda internetin rolü, uzaktan gelen alıcı ya da ziyaretçinin “orada kim var, nasıl ulaşırım” sorusunu hızlıca cevaplamaktır. Az sayıda ama doğru bilgi, kalabalık ilçelerdeki yoğun reklam yarışından daha fazla iş görür."
+  },
+  "needs": [
+    {
+      "heading": "Haritada var olmak",
+      "text": "Küçük ilçelerde işletmenin haritada hiç kaydının olmaması ya da yıllar önce başkasının açtığı sahipsiz bir kaydın bulunması sık rastlanan bir durumdur. Bu kaydı sahiplenmek ve bilgileri düzeltmek ücretsizdir ve etkisi kısa sürede görülür."
+    },
+    {
+      "heading": "Göl çevresine gelen ziyaretçiye bilgi",
+      "text": "Göl kıyısında yemek ya da konaklama hizmeti verenler için ziyaretçinin aradığı şey basittir: açık mı, nerede, nasıl yer ayırtılır. Bu üç sorunun cevabını veren tek bir sayfa çoğu zaman yeterlidir."
+    },
+    {
+      "heading": "Elden dağıtılan tanıtım",
+      "text": "İnternete daha az giren müşteriler için kartvizit ve küçük broşürler hâlâ işe yarar. Bu baskılara bir QR kod eklemek, genç müşteriyi de haritadaki kaydınıza yönlendirir."
+    }
+  ],
+  "services": [
+    {
+      "slug": "kartvizit-tasarimi",
+      "why": "Evren gibi herkesin birbirini tanıdığı bir yerde kartvizit, telefonunuzu ve haritadaki konumunuzu taşıyan en ucuz reklam aracıdır."
+    },
+    {
+      "slug": "hazir-web-site",
+      "why": "Tek sayfalık hazır bir site, işletmenizin ne yaptığını, nerede olduğunu ve nasıl ulaşılacağını düşük maliyetle internete taşır."
+    },
+    {
+      "slug": "domain-hosting",
+      "why": "Alan adını ve e-postayı kendi adınıza kaydettiriyor, yenilemeleri hatırlatıyoruz; böylece küçük bir işletme bile adresini kaybetme riskiyle karşılaşmaz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Evren'de haritadaki kaydınızı sahiplenin",
+    "text": "Google Haritalar'da işletme adınızı aratın; kayıt varsa sahiplenme bağlantısını kullanın, yoksa yeni kayıt açın. Doğrulama için posta, telefon ya da video seçeneklerinden hangisinin sunulduğuna bakıp adımları birlikte izleyebiliriz. Hizmet alanına Evren ile birlikte müşteri aldığınız çevre yerleşimleri ekleyin. Açıklamada göl kıyısına yakınlığınızı ya da ilçe merkezindeki konumunuzu kısa ve net yazın; çalışma saatlerini tatil günlerine göre güncel tutun."
+  },
+  "neighborhoods": [
+    "Evren merkez",
+    "Hirfanlı Baraj Gölü kıyısı",
+    "Kızılırmak vadisi"
+  ],
+  "faqs": [
+    {
+      "q": "Bu kadar küçük bir ilçede internete para harcamaya değer mi?",
+      "a": "Değer, ama doğru sırayla. Google İşletme Profili ücretsizdir ve çoğu zaman ilk ihtiyacı karşılar. Bir site ancak anlatacak daha fazla şeyiniz olduğunda, örneğin ürün listesi, konaklama ya da hizmet ayrıntıları, gündeme gelmelidir. Size gereksiz bir şey satmak yerine bu sırayı birlikte kuruyoruz."
+    },
+    {
+      "q": "İlk telefon görüşmesinde sizden neler istenecek?",
+      "a": "İşletmenizin adı, adresi, ne iş yaptığınız, çalışma saatleriniz ve birkaç fotoğraf ilk görüşme için yeterlidir. Gerisini WhatsApp yazışmasıyla tamamlarız. Ankara'da ofisimiz olmadığı için yüz yüze görüşme yerine görüntülü bağlantı öneriyoruz."
+    },
+    {
+      "q": "Haritada işletmemin konumu yanlış görünüyor, ne yapmalıyım?",
+      "a": "Kaydın sahibiyseniz yönetim panelinden iğneyi taşıyabilirsiniz; değilseniz önce sahiplenmeniz gerekir. Kırsal alanlarda adres bilgisi eksik olabileceği için iğnenin yerini uydu görüntüsü üzerinden kontrol etmek işe yarar. Bu adımları görüntülü görüşmede ekranınızı paylaşarak birlikte yapabiliriz."
+    }
+  ]
+}

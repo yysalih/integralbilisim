@@ -1,0 +1,70 @@
+{
+  "slug": "bayrakli",
+  "name": "Bayraklı",
+  "title": "Bayraklı Plaza Firmaları İçin Kurumsal Web ve Reklam",
+  "description": "Bayraklı'nın yeni iş merkezindeki şirketler, ofisler ve danışmanlık firmaları için kurumsal web sitesi, Google Ads ve kurumsal kimlik; uzaktan.",
+  "h1": "Bayraklı'daki plazalarda çalışan şirketler için kurumsal dijital kimlik",
+  "lead": "Bayraklı'da müşteriniz bir şirket, kararı veren kişi bir yönetici. Sitenizin ve reklamınızın bu ciddiyete uygun olmasını sağlıyoruz.",
+  "intro": [
+    "Bayraklı, son yıllarda İzmir'in yeni iş merkezi olarak şekillendi. Manavkuyu ve Adalet mahalleleri çevresinde yükselen yüksek binalar, şirket genel müdürlüklerine, bölge ofislerine, hukuk ve mali müşavirlik bürolarına, sigorta ve danışmanlık firmalarına, yazılım şirketlerine ev sahipliği yapıyor. Körfeze bakan bu yeni siluet, ilçenin eski Salhane ve Turan çevresindeki dokusuyla yan yana duruyor.",
+    "Plazada çalışan bir firmanın dijital ihtiyacı mahalle esnafından farklıdır: alıcısı başka bir şirkettir, satış süreci uzundur ve ilk izlenim çoğu zaman web sitesinden edinilir. İntegral Bilişim, 2007'den beri kurumsal sitelerle uğraşıyor. Bayraklı'daki şirketlerle İstanbul Şişli'deki ofisimizden, video konferans ve telefonla çalışıyoruz; İzmir'de ofisimiz bulunmuyor."
+  ],
+  "economy": {
+    "heading": "Hizmet sektörü ve şirketler arası iş",
+    "text": "Bayraklı'nın iş dünyası büyük ölçüde profesyonel hizmetlere dayanır: hukuk, muhasebe, finans, gayrimenkul geliştirme, insan kaynakları, yazılım ve dış ticaret danışmanlığı. Bu firmaların müşterileri, İzmir'in sanayi bölgelerinde ve limanlarında çalışan şirketlerdir. Böyle bir ortamda reklam, geniş kitleden çok doğru karar vericiye ulaşmakla ilgilidir. Web sitesinde ekip, uzmanlık alanı, hizmet süreci ve iletişim bilgisi net olmalı; LinkedIn ve Google aramalarında görünen kurumsal görüntü tutarlı olmalıdır. Yeni kurulan ya da İzmir'e bölge ofisi açan firmalar için alan adı, kurumsal e-posta ve kimlik çalışmasının en baştan doğru kurulması sonradan yaşanacak dağınıklığı önler."
+  },
+  "needs": [
+    {
+      "heading": "Uzmanlığı anlatan hizmet sayfaları",
+      "text": "Tek bir “hizmetlerimiz” sayfası yerine her uzmanlık alanı için ayrı ve içerik dolu sayfalar, hem arama motorunda daha çok sorguya cevap verir hem de ziyaretçinin aradığını hızlı bulmasını sağlar."
+    },
+    {
+      "heading": "Kurumsal e-posta ve alan adı düzeni",
+      "text": "Bir şirketin hâlâ ücretsiz e-posta adresleriyle yazışması güven kaybettirir. Alan adınızla çalışan kurumsal e-posta, ayrıca SPF ve DKIM gibi ayarlarla birlikte kurulmalı ki gönderdiğiniz teklifler spam klasörüne düşmesin."
+    },
+    {
+      "heading": "Ölçülebilir, hedefli reklam",
+      "text": "Şirketlere hizmet satan bir firmada her başvuru değerlidir. Google Ads'te geniş anahtar kelimeler yerine niyeti net aramalara odaklanmak ve form dönüşümlerini ölçmek, bütçenin nereye gittiğini görünür kılar."
+    }
+  ],
+  "services": [
+    {
+      "slug": "google-ads-reklami",
+      "why": "Hukuk, muhasebe ya da danışmanlık hizmeti arayan bir şirket yöneticisi genellikle Google'da arar; doğru sorgulara ve İzmir konumuna odaklanan kampanyalar kuruyoruz."
+    },
+    {
+      "slug": "kurumsal-kimlik",
+      "why": "Bayraklı'da bölge ofisi açan ya da yeni kurulan firmalar için logo, kurumsal renkler, antetli kâğıt, e-posta imzası ve sunum şablonunu tek bir sistemde hazırlıyoruz."
+    },
+    {
+      "slug": "domain-hosting",
+      "why": "Alan adı, hızlı hosting ve kurumsal e-posta altyapısını tek yerden kurup yönetiyoruz; böylece site ile e-posta sorunlarında muhatabınız tek olur."
+    }
+  ],
+  "localSeo": {
+    "heading": "Bayraklı'da kurumsal aramada görünürlük",
+    "text": "Plazada bulunan bir firma için İşletme Profili'nde bina adını ve kat bilgisini adres satırına eklemek ziyaretçinin doğru girişi bulmasını sağlar. Hizmet alanını yalnızca Bayraklı ile sınırlamayın; müşterileriniz Konak, Karşıyaka, Bornova ve Çiğli'deki şirketlerse bu ilçeleri de ekleyin. Sitenizde “İzmir” ve “Bayraklı” ifadelerini iletişim sayfasında ve hakkımızda bölümünde doğal biçimde kullanın. Kurumsal müşterilerden yorum almak zor olabilir; bunun yerine izin alınmış referans logoları ve kısa vaka anlatımları güven inşa eder."
+  },
+  "neighborhoods": [
+    "Manavkuyu",
+    "Adalet",
+    "Mansuroğlu",
+    "Salhane",
+    "Turan",
+    "Osmangazi"
+  ],
+  "faqs": [
+    {
+      "q": "İstanbul merkezli şirketimizin İzmir bölge ofisi Bayraklı'da; ayrı bir site mi açmalıyız?",
+      "a": "Genellikle ayrı site gerekmez. Ana sitenizde İzmir ofisi için adres, ekip ve iletişim bilgilerini içeren özel bir sayfa açmak ve bu ofis için ayrı bir İşletme Profili oluşturmak yeterlidir."
+    },
+    {
+      "q": "Toplantıları yüz yüze yapamıyorsak süreç nasıl yürür?",
+      "a": "Plaza ofislerinin çoğu zaten video konferansla çalışıyor. Açılış toplantısını, tasarım sunumlarını ve eğitimleri ekran paylaşımlı görüşmelerle yapıyoruz; onay ve geri bildirimler e-postayla kayıt altına alınıyor."
+    },
+    {
+      "q": "Google Ads'te rakip firmaların adını anahtar kelime olarak kullanabilir miyiz?",
+      "a": "Teknik olarak mümkün olsa da reklam metninde başka bir firmanın tescilli markasını kullanmak sorun yaratabilir. Bunun yerine hizmet ve niyet odaklı aramalara yatırım yapmanızı öneriyoruz."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "elmadag",
+  "name": "Elmadağ",
+  "title": "Elmadağ'da Yerel İşletmeler İçin Web ve Sosyal Medya",
+  "description": "Kayak merkezi yakınındaki sezonluk işletmeler, Ankara–Kırıkkale yolundaki tesisler ve Hasanoğlan esnafı için sosyal medya, sade site ve reklam.",
+  "h1": "Elmadağ'da işletmenizi kayak sezonundan köy pazarına kadar görünür kılın",
+  "lead": "Elmadağ, Ankara'nın doğusunda; adını aldığı dağdaki kayak merkezi, köklü bir savunma sanayii tesisi ve tarihi Hasanoğlan Köy Enstitüsü ile tanınan bir ilçe.",
+  "intro": [
+    "Elmadağ'daki işletmeler küçük ama çeşitli: Ankara–Kırıkkale yolu üzerindeki dinlenme tesisleri ve oto servisler, ilçe merkezindeki esnaf, Hasanoğlan çevresindeki yerleşimler ve kırsal mahallelerdeki üreticiler. Kar yağdığı dönemlerde Elmadağ Kayak Merkezi'ne gelen ziyaretçiler de ilçenin hareketini artırıyor.",
+    "İntegral Bilişim'in ofisi İstanbul'da, Şişli'de; Elmadağ'daki işletmelerle uzaktan çalışıyoruz. Görüşmeleri telefon ve görüntülü aramayla yapıyor, içerikleri WhatsApp ve e-postayla topluyoruz. Küçük işletmeler için büyük paketler yerine ihtiyaca göre seçilmiş birkaç hizmetle başlamayı öneriyoruz."
+  ],
+  "economy": {
+    "heading": "Yol üstü ticaret, sanayi ve kış turizmi",
+    "text": "Elmadağ'ın ekonomisi birkaç farklı damardan beslenir. Makine ve Kimya Endüstrisi'ne ait ilçedeki tesisler uzun yıllardır önemli bir istihdam kaynağıdır. Ankara–Kırıkkale karayolu üzerindeki konumu; akaryakıt, lokanta, oto bakım ve nakliye işletmelerine yoldan geçen müşteri getirir. Elmadağ Kayak Merkezi, kar durumuna bağlı olarak kış aylarında günübirlik ziyaretçi çeker; bu da ekipman kiralama, yemek ve ulaşım hizmetleri için sezonluk bir talep yaratır. Hasanoğlan, Türkiye'nin eğitim tarihinde özel yeri olan Köy Enstitüsü mirasıyla bilinir. Kırsal mahallelerde ise tarım ve hayvancılık sürer."
+  },
+  "needs": [
+    {
+      "heading": "Sezonluk işletmeler için esnek zamanlama",
+      "text": "Kayak sezonu kar yağışına bağlı olduğu için önceden kesin planlanamaz. Ekipman kiralama ya da yemek hizmeti veren işletmeler, sosyal medya paylaşımlarını ve reklamları karın yağdığı haftalara göre esnek tutmalı, sezon dışında ise bütçeyi azaltmalıdır."
+    },
+    {
+      "heading": "Yol üstü işletmeleri için harita görünürlüğü",
+      "text": "Ankara–Kırıkkale yolunu kullanan bir sürücü mola yerini, lastikçiyi ya da yol yardım hizmetini telefonda haritadan arar. Bu işletmeler için doğru konum, güncel çalışma saatleri, fotoğraflar ve telefon numarası, web sitesinden çok daha önce görülür."
+    },
+    {
+      "heading": "Yerel üreticiler için doğrudan satış",
+      "text": "Bal, süt ürünleri, kuru gıda ya da el emeği ürünler üreten işletmeler şehirdeki müşteriye sosyal medya üzerinden ulaşabilir. Ürün fotoğraflarını, sipariş yöntemini ve teslimat bilgisini açık yazan basit bir sayfa, satışın düzenli hâle gelmesine yardım eder."
+    }
+  ],
+  "services": [
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Kayak sezonuna ve hafta sonlarına göre planlanan paylaşımlar; sezonluk işletmeler için esnek bir içerik takvimi hazırlıyoruz."
+    },
+    {
+      "slug": "hazir-web-site",
+      "why": "Yol üstü tesis, oto servis ya da yerel üretici için kısa sürede yayına alınan, telefon ve konum bilgisini öne çıkaran sade bir site."
+    },
+    {
+      "slug": "facebook-reklamciligi",
+      "why": "Kar yağışının ardından şehirdeki kayak meraklılarına hedeflenen kısa süreli reklamlar, sezonluk talebi yakalamanın pratik bir yoludur."
+    }
+  ],
+  "localSeo": {
+    "heading": "Karayolu, kayak merkezi ve Hasanoğlan aramaları",
+    "text": "Elmadağ'da aramaların bir kısmı ilçe adıyla değil yer adıyla yapılır: kayak merkezi, Hasanoğlan ya da karayolu üzerindeki bir nokta gibi. Google İşletme Profili'nde konum iğnesinin yolun doğru tarafında olduğundan emin olun; yol üstü işletmelerde bu, sürücünün doğru yönden dönmesi için önemlidir. Kayakla ilgili hizmet veriyorsanız açıklamanızda kayak merkezine yakınlığınızı belirtin ve kış fotoğraflarını sezon başında yenileyin. Hasanoğlan'daki işletmeler hizmet bölgesine Hasanoğlan mahallelerini ayrıca eklemeli. Sezon dışında kapanıyorsanız özel çalışma saatlerini profilde işaretlemeyi unutmayın."
+  },
+  "neighborhoods": [
+    "Hasanoğlan Bahçelievler",
+    "Hasanoğlan Fatih",
+    "Hasanoğlan Havuzbaşı",
+    "Kayadibi",
+    "Karacahasan"
+  ],
+  "faqs": [
+    {
+      "q": "Yalnızca kayak sezonunda açık olan işletmemiz için yıl boyu site tutmalı mıyız?",
+      "a": "Evet; sezon dışında da siteyi açık tutmak alan adınızın ve arama görünürlüğünüzün korunmasını sağlar. Sezon dışında siteye bir sonraki sezonun bilgisini ve ön kayıt formunu koyabilirsiniz. Barındırma ve alan adı maliyetini düşük tutacak bir yapı önerebiliriz."
+    },
+    {
+      "q": "Karayolundaki tesisimiz için en etkili ilk adım nedir?",
+      "a": "Google Haritalar'da eksiksiz bir profil. Doğru konum, güncel saatler, net fotoğraflar ve sunduğunuz hizmetlerin listesi sürücünün sizi seçmesini sağlar. Yorumlara yanıt vermek de yol üstündeki tanımadığı bir işletmeye karşı sürücünün çekincesini azaltır."
+    },
+    {
+      "q": "Hasanoğlan'daki küçük işletmemiz için sosyal medya yönetimi pahalı olmaz mı?",
+      "a": "Kapsam ihtiyaca göre ölçeklendirilebilir. Haftada birkaç paylaşımlık temel bir plan ya da sizin paylaşacağınız içerikler için şablon tasarımı gibi daha hafif seçenekler var. İlk görüşmede bütçenize uygun bir kapsam belirliyoruz."
+    }
+  ]
+}

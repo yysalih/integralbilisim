@@ -1,0 +1,70 @@
+{
+  "slug": "karabaglar",
+  "name": "Karabağlar",
+  "title": "Karabağlar'da Dükkân ve Atölyeler İçin İnternet Varlığı",
+  "description": "Karabağlar'ın kalabalık semtlerinde dükkân, atölye ve hizmet işletmeleri için web sitesi, Google haritada görünürlük ve logo; telefonla, uzaktan.",
+  "h1": "Karabağlar'da mahalle esnafını telefon ekranına taşıyoruz",
+  "lead": "Karabağlar'da müşteri yürüyerek gelir ama önce telefonundan bakar. Dükkânınızın internette de açık ve ulaşılabilir görünmesini sağlıyoruz.",
+  "intro": [
+    "Karabağlar, Konak'tan ayrılarak kurulan, nüfusu yoğun ve büyük ölçüde konutlardan oluşan bir ilçe. Bozyaka, Uzundere, Günaltay, Limontepe ve Esentepe gibi semtlerde market, fırın, kasap, oto tamircisi, terzi, mobilya atölyesi, berber ve kafeler gündelik hayatın merkezinde duruyor. Yeşillik Caddesi çevresi ise ilçenin önemli ticaret akslarından biri.",
+    "Burada çoğu işletme küçük ve aile tarafından işletiliyor; dijital işlere ayıracak zamanı ve bütçesi sınırlı. Bu yüzden önerilerimiz sade: önce doğru bir harita kaydı, sonra işi anlatan küçük bir site, gerekirse düzenli birkaç paylaşım. İntegral Bilişim, Karabağlar'daki esnafla İstanbul'daki ofisinden telefon ve WhatsApp üzerinden çalışıyor; yerinde ziyaret yapmıyoruz."
+  ],
+  "economy": {
+    "heading": "Mahalle ticareti ve küçük üretim atölyeleri",
+    "text": "Karabağlar'ın ekonomisi büyük şirketlerden çok binlerce küçük işletmenin toplamıdır. Mahalle esnafı, ilçenin kalabalık nüfusuna günlük hizmet sunar; küçük atölyeler ise mobilya, döşeme, metal doğrama ya da tekstil gibi işlerde hem bireysel müşteriye hem de başka işletmelere çalışır. Bu tür işletmelerde iş çoğunlukla tavsiyeyle gelir, fakat tavsiye edilen kişi de artık telefonunu açıp işletmeyi kontrol ediyor. Haritada hiç görünmeyen ya da kapalı görünen bir dükkân, tavsiyeye rağmen müşteriyi kaybedebilir."
+  },
+  "needs": [
+    {
+      "heading": "Haritada doğru ve açık görünmek",
+      "text": "Çalışma saatleri yanlış girilmiş ya da telefonu eski kalmış bir harita kaydı, müşterinin kapıdan dönmesine yol açar. Profili sahiplenip bilgileri güncellemek ve bayram, tatil gibi dönemlerde özel saatleri girmek basit ama etkili bir adımdır."
+    },
+    {
+      "heading": "Atölye işlerini fotoğrafla göstermek",
+      "text": "Mobilya, döşeme ya da demir doğrama yapan bir atölye için en güçlü satış aracı bitmiş işlerin fotoğraflarıdır. Bunları düzenli bir galeride, iş türüne göre ayırarak sunmak müşterinin aklındaki işi size anlatmasını kolaylaştırır."
+    },
+    {
+      "heading": "Tanınır bir isim ve tabela",
+      "text": "Yıllardır aynı yerde çalışan pek çok dükkânın logosu yoktur. Basit, okunaklı bir logo tabelada, kartvizitte, araç üzerinde ve internette aynı kimliği kullanmanızı sağlar."
+    }
+  ],
+  "services": [
+    {
+      "slug": "hazir-web-site",
+      "why": "Karabağlar'daki küçük bir işletme için hizmet listesi, galeri, harita ve WhatsApp butonu olan hazır bir site, düşük maliyetle hızlıca yayına alınabilir."
+    },
+    {
+      "slug": "logo-calismasi",
+      "why": "Mahallede herkesin bildiği ama görsel kimliği olmayan dükkânlar için tabelada ve ekranda aynı derecede okunaklı bir logo hazırlıyoruz."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Acil çağrı alan işletmeler (çilingir, tesisatçı, oto çekici gibi) için yalnızca yakın semtlerde gösterilen küçük bütçeli arama reklamları işe yarar."
+    }
+  ],
+  "localSeo": {
+    "heading": "Karabağlar'da yakın çevreden müşteri çekmek",
+    "text": "Karabağlar'da insanlar aramayı çoğunlukla semt adıyla yapar: “Bozyaka berber”, “Uzundere oto tamir”, “Günaltay pastane”. Bu yüzden İşletme Profili açıklamanızda bulunduğunuz semti ve yakınındaki bilinen bir noktayı belirtin. Komşu ilçelerden de müşteri geliyorsa Konak, Buca ve Gaziemir'i hizmet alanına ekleyebilirsiniz. Fotoğraf eklemeyi ihmal etmeyin; dükkân dışı, içi ve yapılan işlerin görselleri, haritada profilinize tıklayan kişinin sizi seçmesini kolaylaştırır."
+  },
+  "neighborhoods": [
+    "Bozyaka",
+    "Uzundere",
+    "Günaltay",
+    "Limontepe",
+    "Esentepe",
+    "Bahçelievler"
+  ],
+  "faqs": [
+    {
+      "q": "Bilgisayar kullanmıyorum; siteyi yönetebilir miyim?",
+      "a": "Siteyi telefonla yönetilebilecek şekilde basit tutabiliriz. Güncellemeleri WhatsApp'tan bize iletmeniz de yeterli; fiyat değişikliği ya da yeni fotoğraf gibi işleri bizim yapmamızı tercih edebilirsiniz."
+    },
+    {
+      "q": "Haritada işletmemi başkası açmış görünüyor; ne yapmalıyım?",
+      "a": "Profilin sahipliğini Google üzerinden talep edebilirsiniz. Süreç genellikle telefon, posta ya da video ile doğrulama içerir; hangi adımları izleyeceğinizi telefonda birlikte yürütebiliriz."
+    },
+    {
+      "q": "Atölyemin müşterisi bireyler değil başka firmalar; yine de site gerekir mi?",
+      "a": "Evet. Size iş verecek bir firma, çalışmadan önce sizi araştırır. Yaptığınız işlerin örneklerini, makine parkurunuzu ve iletişim bilgilerinizi gösteren basit bir site, tavsiyeyle gelen talebi teklife dönüştürür."
+    }
+  ]
+}

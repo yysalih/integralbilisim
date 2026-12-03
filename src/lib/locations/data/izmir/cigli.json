@@ -1,0 +1,71 @@
+{
+  "slug": "cigli",
+  "name": "Çiğli",
+  "title": "Çiğli Atatürk OSB Firmalarına Web Sitesi ve Katalog",
+  "description": "Atatürk Organize Sanayi Bölgesi'ndeki üreticiler ve Çiğli'deki işletmeler için çok dilli web sitesi, ürün kataloğu ve reklam; uzaktan çalışıyoruz.",
+  "h1": "Çiğli'de üretim yapan firmalar için alıcıyı ikna eden bir dijital katalog",
+  "lead": "Çiğli'deki fabrikanızın kapasitesini yabancı bir alıcıya ekrandan anlatmak zorundasınız. Bunu açık, düzenli ve çok dilli yapıyoruz.",
+  "intro": [
+    "Çiğli denince İzmir'de akla ilk olarak Atatürk Organize Sanayi Bölgesi gelir. Gıda, makine, metal işleme, plastik, kimya, tekstil ve otomotiv yan sanayi gibi pek çok alanda üretim yapan firmalar bu bölgede bir arada çalışıyor. İlçede ayrıca İzmir Kâtip Çelebi Üniversitesi bulunuyor; Balatçık ve Harmandalı tarafındaki yeni konut alanları ile Küçükçiğli ve Egekent'teki yerleşik semtler hızla büyüyor.",
+    "OSB'deki bir üreticinin müşterisi çoğu zaman başka bir şehirde ya da başka bir ülkede. Bu yüzden web sitesi bir tanıtım broşürü değil, satış ekibinin parçası gibi çalışmalı. İntegral Bilişim, İstanbul Şişli'deki ofisinden Çiğli'deki firmalarla uzaktan çalışıyor; ihtiyaç analizini ve sunumları görüntülü toplantılarla yapıyoruz."
+  ],
+  "economy": {
+    "heading": "Organize sanayi ve ihracat odaklı üretim",
+    "text": "Atatürk OSB, İzmir'in büyük üretim alanlarından biridir ve firmaların önemli kısmı ihracat yapar. Alıcılar teklif istemeden önce ürün yelpazesine, kalite belgelerine, üretim kapasitesine ve referans pazarlara bakar. Bunun yanında bölgede çalışan binlerce kişi, Çiğli'nin konut semtlerinde yemek, ulaşım, sağlık ve günlük alışveriş için talep oluşturur. Kâtip Çelebi Üniversitesi'nin varlığı da ilçeye genç bir nüfus ve araştırma odaklı küçük teknoloji girişimleri getirir. Kısacası Çiğli'de hem şirketlere satış yapan üreticiler hem de bu çalışanlara hizmet veren yerel işletmeler bir arada bulunur."
+  },
+  "needs": [
+    {
+      "heading": "Çok dilli ürün ve teknik sayfalar",
+      "text": "İhracat yapan bir firma için İngilizce site temel ihtiyaçtır; hedef pazara göre Almanca, Arapça ya da Rusça sürüm de gerekebilir. Ürün kodları, teknik tablolar ve belgeler her dilde aynı düzende sunulmalıdır."
+    },
+    {
+      "heading": "Fuar dönemine hazır katalog",
+      "text": "Sanayi firmaları için fuar hâlâ önemli bir satış kanalı. Hem basılı hem de PDF olarak paylaşılabilen, ürün gruplarını sistemli biçimde gösteren bir katalog, fuar sonrası e-posta takibini de kolaylaştırır."
+    },
+    {
+      "heading": "Personel ilanı ve işveren görünürlüğü",
+      "text": "OSB'deki firmalar ara eleman ve teknik personel bulmakta zorlanabilir. Sitede bir “kariyer” bölümü, servis güzergâhı ve çalışma koşulları bilgisi, başvuru yapacak kişinin aklındaki soruları önceden cevaplar."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Çiğli'deki üreticiler için çok dilli, ürün kategorileri net, teklif formu öne çıkan ve yabancı alıcının mobilde de kolay gezebileceği kurumsal siteler kuruyoruz."
+    },
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Fuar standında dağıtılacak basılı katalogla e-postayla gönderilecek PDF sürümünü aynı tasarım sisteminde hazırlıyoruz."
+    },
+    {
+      "slug": "marka-tescil",
+      "why": "Ürünlerini kendi markasıyla satan üreticiler için Türkiye'deki marka başvurusu, yurt dışı satışa geçmeden önce atılması gereken temel adımdır."
+    }
+  ],
+  "localSeo": {
+    "heading": "Çiğli'de hem alıcının hem de çalışanın aramasında yer almak",
+    "text": "OSB içindeki bir firmanın İşletme Profili'nde adres, parsel ya da cadde bilgisinin doğru girilmesi tır şoförünün ve ziyaretçinin kapıyı bulması için kritiktir. Sanayi firmaları için asıl görünürlük ise ürün adıyla yapılan aramalardan gelir; bu yüzden sitede her ürün grubu için ayrı sayfa açılmalıdır. Konut semtlerinde hizmet veren işletmeler içinse Balatçık, Harmandalı, Egekent ve Küçükçiğli gibi semt adlarını profil açıklamasında ve sitenizde doğal şekilde kullanmak yerel aramada fark yaratır."
+  },
+  "neighborhoods": [
+    "Balatçık",
+    "Harmandalı",
+    "Küçükçiğli",
+    "Egekent",
+    "Ataşehir",
+    "Kaklıç",
+    "Sasalı"
+  ],
+  "faqs": [
+    {
+      "q": "Atatürk OSB'deki fabrikamız için sitenin kaç dilde olması gerekir?",
+      "a": "Bu, sattığınız pazarlara bağlı. Türkçe ve İngilizce ile başlayıp ihracatınızın yoğunlaştığı ülkenin dilini sonradan eklemek mantıklıdır. Altyapıyı en baştan çok dilli kurarsak yeni dil eklemek kolay olur."
+    },
+    {
+      "q": "Ürün fotoğraflarını kim çekiyor?",
+      "a": "İzmir'de ekibimiz bulunmadığı için fabrikanızda çekim yapmıyoruz. Profesyonel bir endüstriyel fotoğrafçıyla çalışmanızı öneririz; çekim listesini ve görsel ölçülerini biz hazırlayıp size iletebiliriz."
+    },
+    {
+      "q": "Yeni kurulan bir üretim firmasıyız; önce site mi marka tescili mi?",
+      "a": "İkisini paralel yürütmek en sağlıklısı. Marka başvurusunu erken yapmak, ileride logo ve alan adına yaptığınız yatırımın güvence altına alınmasını sağlar; site çalışması bu süreçte beklemek zorunda değildir."
+    }
+  ]
+}

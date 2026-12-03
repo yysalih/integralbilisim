@@ -1,0 +1,70 @@
+{
+  "slug": "yenimahalle",
+  "name": "Yenimahalle",
+  "title": "Yenimahalle Ostim ve İvedik Firmalarına Web Sitesi",
+  "description": "Ostim ve İvedik'teki savunma tedarikçileri, atölyeler ve Batıkent esnafı için yetkinlik odaklı kurumsal site, kurumsal kimlik ve uygulama danışmanlığı.",
+  "h1": "Ostim ve İvedik'teki üreticiler için tedarik zincirinde görünür olun",
+  "lead": "Yenimahalle'deki Ostim ve İvedik organize sanayi bölgeleri savunma, makine ve elektronik alanında çok sayıda küçük ve orta ölçekli üreticiyi barındırıyor. Bu firmaların web sitesi çoğu zaman bir tedarikçi dosyası işlevi görüyor.",
+  "intro": [
+    "Ostim'de bir talaşlı imalat atölyesi ya da İvedik'te bir kablo üreticisi için en önemli müşteri çoğu zaman bir ana yüklenicidir. Bu müşteriler tedarikçi seçerken firmanın yetkinliklerine, kalite belgelerine ve üretim kabiliyetine bakar; ilk araştırmayı da genellikle internette yapar.",
+    "İstanbul'daki ofisimizden (Şişli, Esentepe) Yenimahalle'deki firmalarla uzaktan çalışıyoruz; Ankara'da şubemiz yok. Görüntülü toplantılarda teknik sorumlunuzla yetkinlik listesini çıkarıyor, makine parkı ve belge bilgilerini e-postayla topluyoruz. Batıkent ve Demetevler'deki perakende ve hizmet işletmeleri için ise daha sade, yerel odaklı bir süreç izliyoruz."
+  ],
+  "economy": {
+    "heading": "Savunma sanayii tedarikçileri ve OSB ekonomisi",
+    "text": "Yenimahalle, Ostim OSB ve İvedik OSB ile Ankara'nın sanayi haritasının merkezinde yer alır. Ostim'deki savunma ve havacılık kümelenmesi, ana yüklenicilere parça, alt montaj ve mühendislik hizmeti veren çok sayıda KOBİ'yi bir araya getirir; aynı bölgede iş makineleri, medikal ve enerji gibi alanlarda da kümelenme çalışmaları vardır. İvedik ise metal işleme, matbaacılık ve farklı üretim kollarındaki atölye ve fabrikaları barındırır. ASELSAN'ın Macunköy tesisleri ve Ostim Teknik Üniversitesi bu ekosistemi tamamlar. Batıkent, Demetevler ve Şentepe gibi semtlerde ise yoğun bir konut dokusu ve cadde ticareti bulunur."
+  },
+  "needs": [
+    {
+      "heading": "Yetkinlik odaklı tedarikçi sitesi",
+      "text": "Ana yüklenicinin tedarik birimi, firmanızın hangi işlemleri yapabildiğini, hangi hassasiyette çalışabildiğini ve hangi kalite yönetim belgelerine sahip olduğunu hızlıca görmek ister. Makine parkı listesi, belge görselleri ve iş süreçlerini anlatan sade sayfalar, tedarikçi değerlendirmesinde ilk izlenimi oluşturur."
+    },
+    {
+      "heading": "Gizlilik sınırları içinde referans anlatımı",
+      "text": "Savunma projelerinde çalışan firmalar çoğu zaman müşteri adını ya da parça görselini paylaşamaz. Bu durumda sektörleri, işlem türlerini ve işlerin genel kapsamını anlatan bir dil kurmak gerekir; neyin yayımlanabileceğine her zaman firma karar verir."
+    },
+    {
+      "heading": "Batıkent ve Demetevler'de mahalle işletmeleri",
+      "text": "İlçenin konut tarafındaki klinikler, kafeler, kurslar ve mağazalar için öncelik farklıdır: harita profili, mobil uyumlu bir tanıtım sayfası ve düzenli sosyal medya. Metro hattına yakın işletmeler, istasyon adını adres tarifinde kullanarak bulunmayı kolaylaştırabilir."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Yetkinlikler, makine parkı, kalite belgeleri ve İngilizce sürüm içeren, tedarikçi değerlendirmesine hazır bir kurumsal site."
+    },
+    {
+      "slug": "kurumsal-kimlik",
+      "why": "Sunum dosyası, teklif şablonu ve firma profili için ortak bir görsel dil; ana yüklenici toplantılarında daha derli toplu bir izlenim bırakır."
+    },
+    {
+      "slug": "mobil-uygulama",
+      "why": "Saha servisi, bayi siparişi ya da stok takibi gibi iç süreçleri için uygulama düşünen üreticilerle ihtiyaç analizi yapıp uygun çözümü birlikte belirliyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "OSB adı, işlem türü ve semt: üç farklı arama",
+    "text": "Yenimahalle'de farklı arama davranışları yan yana durur. Sanayi alıcıları “Ostim CNC işleme” ya da “İvedik sac kesim” gibi OSB adı ile işlem türünü birleştirir; bu yüzden sitenizde her işlem için ayrı ve açıklayıcı bir sayfa bulunmalı. Google İşletme Profili'nde adresinizi OSB içindeki cadde ve numarayla eksiksiz girin, kategoriyi işlem türünüze göre seçin. Ostim'de aynı cadde üzerinde benzer işler yapan çok sayıda firma olduğundan, işletme açıklamanızda sizi ayıran yetkinliği net yazın. Batıkent ve Demetevler'deki mahalle işletmeleri ise semt adıyla aranır; bu semtleri hizmet bölgesine eklemek ve fotoğrafları güncel tutmak burada daha belirleyicidir."
+  },
+  "neighborhoods": [
+    "Batıkent",
+    "Demetevler",
+    "Şentepe",
+    "Ostim",
+    "İvedik",
+    "Macunköy"
+  ],
+  "faqs": [
+    {
+      "q": "Savunma sanayiine tedarikçi olmak istiyoruz; web sitesinde neler bulunmalı?",
+      "a": "Yetkinlik listesi, makine parkı, kalite yönetim belgeleri, iletişim kurulacak yetkili ve İngilizce sürüm temel bileşenlerdir. Proje görselleri yerine işlem türlerini ve çalıştığınız malzemeleri anlatmak gizlilik sorununu da ortadan kaldırır. Tedarikçi kayıt süreçlerinin kendisi bizim alanımız değil; biz tanıtım tarafını hazırlıyoruz."
+    },
+    {
+      "q": "Ostim'deki atölyemiz küçük; kurumsal site bize fazla mı?",
+      "a": "Kurumsal site büyük olmak zorunda değil. Birkaç sayfada ne yaptığınızı, hangi makinelerle çalıştığınızı ve size nasıl ulaşılacağını net anlatmak çoğu küçük atölye için yeterlidir. Önemli olan bilginin güncel ve doğru olmasıdır."
+    },
+    {
+      "q": "Teknik konulara hâkim olmayan bir ajansla çalışmak zor olmaz mı?",
+      "a": "Metinleri sizin teknik bilginize dayanarak yazıyoruz; işlem adlarını, hassasiyet değerlerini ve standartları sizden alıp düzenliyoruz. Teknik sorumlunuzun onayı olmadan hiçbir içerik yayına alınmaz. Böylece hem doğru hem anlaşılır bir dil ortaya çıkar."
+    }
+  ]
+}

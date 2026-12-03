@@ -1,0 +1,71 @@
+{
+  "slug": "atasehir",
+  "name": "Ataşehir",
+  "title": "Ataşehir Kurumsal Web Sitesi ve Marka Kimliği",
+  "description": "Ataşehir'deki plazalarda faaliyet gösteren finans, danışmanlık ve teknoloji şirketleri için kurumsal web sitesi, kimlik tasarımı ve marka tescili.",
+  "h1": "Plaza ofisleri için güven veren kurumsal web varlığı",
+  "lead": "Ataşehir'de karşınızdaki müşteri çoğu zaman bir satın alma birimi, bir yatırımcı ya da bir insan kaynakları uzmanıdır. Sitenizin ilk bakışta ciddiyet ve açıklık vermesini sağlıyoruz.",
+  "intro": [
+    "Ataşehir, kısa sayılabilecek bir sürede konut bölgesinden İstanbul'un önemli iş adreslerinden birine dönüştü. Yüksek ofis kuleleri, İstanbul Finans Merkezi projesi ve ana yollara yakın iş merkezleri; bankacılık, sigorta, danışmanlık, yazılım ve hukuk gibi sektörleri bir araya getiriyor. Bu firmalar için web sitesi bir satış broşürü değil, şirketin itibar belgesidir.",
+    "Kurumsal karar vericiler bir firmayı tanımadan önce sitesine, ekip sayfasına ve iletişim bilgisine bakar; tutarsız bir logo ya da yıllardır güncellenmemiş bir haber sayfası güveni zedeler. Biz bu ilk izlenimi düzenliyoruz. Ofisimiz karşı yakada, Şişli Esentepe'de; dilerseniz toplantıyı orada yaparız, dilerseniz görüntülü görüşmeyle ilerleriz."
+  ],
+  "economy": {
+    "heading": "Finans, danışmanlık ve genel merkezlerin buluştuğu ilçe",
+    "text": "İlçede genel müdürlükler, bölge ofisleri ve profesyonel hizmet firmaları yoğun. Bunların yanında Ataşehir'in konut tarafında klinikler, eğitim kurumları, kafe ve restoranlar da var; ama ilçenin dijital ihtiyacını belirleyen asıl grup kurumsal hizmet satan şirketler. Bu firmalar genellikle şirketten şirkete satış yapar; müşteri karar vermeden önce birden fazla kişiye danışır ve uzun süre araştırır. Bu yüzden sitede ne iş yaptığınızın açıkça anlatılması, hizmet sayfalarının ayrı ayrı bulunabilir olması ve kurumsal dilin her kanalda tutarlı olması önem kazanıyor."
+  },
+  "needs": [
+    {
+      "heading": "Hizmetlerin tek tek anlatıldığı bir yapı",
+      "text": "Tek sayfaya sıkıştırılmış “hizmetlerimiz” listesi aramada görünmez. Her uzmanlık alanı için ayrı, kendi başına okunabilen sayfalar hem müşteriye hem arama motoruna ne sunduğunuzu anlatır."
+    },
+    {
+      "heading": "Logo, sunum ve e-imza aynı dilde",
+      "text": "Teklif dosyası bir renkte, site başka renkte, e-posta imzası üçüncü bir yazı tipindeyse marka dağınık görünür. Kurumsal kimlik kılavuzu bu parçaları tek çatıda toplar."
+    },
+    {
+      "heading": "İşe alım ve yatırımcı sayfaları",
+      "text": "Plaza şirketlerinde site sadece müşteriye değil, aday çalışana ve iş ortağına da hitap eder. Kariyer, ekip ve basın sayfalarının güncel tutulabilir olması gerekir."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Çok sayfalı, yönetim paneliyle kendi ekibinizin güncelleyebildiği, gerektiğinde İngilizce sürümü olan kurumsal siteler tasarlıyoruz."
+    },
+    {
+      "slug": "kurumsal-kimlik",
+      "why": "Antetli kâğıttan sunum şablonuna, e-posta imzasından ofis girişindeki tabelaya kadar tutarlı bir görsel sistem hazırlıyoruz."
+    },
+    {
+      "slug": "marka-tescil",
+      "why": "Yeni kurulan danışmanlık ve teknoloji şirketlerinin, isim yatırımı büyümeden önce marka başvurusunu yapması ileride çıkabilecek anlaşmazlıkları önler."
+    }
+  ],
+  "localSeo": {
+    "heading": "Kurumsal aramalarda ilçe adı nasıl kullanılır?",
+    "text": "Kurumsal hizmet satan bir firma için “Ataşehir” kelimesi, müşteriyle yüz yüze görüşme beklentisi olan aramalarda değerlidir: “Ataşehir muhasebe bürosu”, “Ataşehir avukat” gibi. Google İşletme Profili'nde adresinizi plaza adı ve kat bilgisiyle eksiksiz girin, kategori olarak asıl uzmanlığınızı seçin. Hizmet bölgesine Ataşehir'in yanında Kadıköy, Ümraniye ve Üsküdar gibi komşu ilçeleri ekleyebilirsiniz. Site içinde Barbaros, Atatürk veya İçerenköy gibi mahalle adlarını yalnızca adresiniz gerçekten oradaysa kullanın; uydurma yerel sayfalar güveni azaltır."
+  },
+  "neighborhoods": [
+    "Barbaros",
+    "Atatürk",
+    "İçerenköy",
+    "Küçükbakkalköy",
+    "Kayışdağı",
+    "Ferhatpaşa",
+    "Esatpaşa"
+  ],
+  "faqs": [
+    {
+      "q": "Şirket içi onay süreçlerimiz uzun; proje bu hıza uyum sağlar mı?",
+      "a": "Evet. İçeriği ve tasarımı aşamalara bölüp her aşamada onayınızı alıyoruz. Birden fazla birimin görüş vereceği durumlarda tek bir iletişim sorumlusu belirlemenizi öneriyoruz; böylece geri bildirimler dağılmıyor."
+    },
+    {
+      "q": "Sitemizin İngilizce sürümü de olmalı mı?",
+      "a": "Yabancı ortaklarınız, yatırımcılarınız ya da yurt dışı müşterileriniz varsa evet. Çevirinin makine çevirisi değil, sektör terimlerine hâkim biri tarafından yapılması gerekir; yapıyı iki dile uygun kuruyoruz."
+    },
+    {
+      "q": "Mevcut logomuzu değiştirmeden kurumsal kimlik yapılabilir mi?",
+      "a": "Yapılabilir. Logonuzu koruyup renk, yazı tipi ve kullanım kurallarını netleştiren bir kılavuz hazırlarız. Logo gerçekten eskimişse bunu da açıkça söyleriz, karar sizindir."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "bakirkoy",
+  "name": "Bakırköy",
+  "title": "Bakırköy'de Klinik, Mağaza ve Bürolara Web Tasarım",
+  "description": "Bakırköy'ün alışveriş caddeleri, hastaneleri, klinikleri ve hukuk büroları için güven veren web sitesi, sosyal medya yönetimi ve Google reklamı.",
+  "h1": "Bakırköy'de alışveriş ve sağlık işletmelerine özenli bir dijital vitrin",
+  "lead": "Bakırköy'de müşteri seçici ve karşılaştırmayı sever. Sitenizin, sosyal medyanızın ve reklamlarınızın aynı özeni yansıtması bu yüzden önemli.",
+  "intro": [
+    "Bakırköy, İstanbul'un Avrupa yakasında köklü bir alışveriş ve hizmet merkezi. İstanbul Caddesi ve çevresindeki çarşı, Ataköy'deki alışveriş merkezleri ve Marmara kıyısındaki yerleşimler ilçeye hem yerel hem de dışarıdan müşteri çekiyor. Kamuya ve özel sektöre ait hastanelerin yanı sıra çok sayıda muayenehane ve klinik de Bakırköy'ü bir sağlık adresi hâline getiriyor.",
+    "Bu nedenle Bakırköy'de bir işletmenin internetteki görüntüsü, vitrinindeki düzen kadar dikkatle incelenir. Şişli Esentepe'deki ofisimizde 2007'den beri bu tür işletmelerle çalışıyoruz. Bakırköy'deki bir klinik ya da mağaza olarak bize ulaştığınızda ilk değerlendirmeyi uzaktan yapar, isterseniz ofisimizde birlikte üzerinden geçeriz."
+  ],
+  "economy": {
+    "heading": "Çarşı, sahil, hastane ve adliye",
+    "text": "Bakırköy'ün iş hayatı perakende, sağlık ve hizmet sektörleri etrafında döner. Çarşıdaki mağazalar ve kafeler hafta sonu yoğunluğuyla çalışırken Ataköy ve Yeşilköy tarafında daha seçici bir kitleye hitap eden işletmeler bulunur. Sağlık alanında diş klinikleri, göz merkezleri, fizik tedavi ve estetik uygulamaları yapan işletmeler hastanelerin çevresinde yoğunlaşır. Bakırköy Adliyesi'nin varlığı da avukatlık ve mali müşavirlik bürolarını ilçeye toplar. Bu çeşitlilik her işletmenin dijital önceliğinin farklı olduğu anlamına gelir; bir butik için Instagram, bir klinik için güvenilir bilgi sunan bir site öne çıkar."
+  },
+  "needs": [
+    {
+      "heading": "Sağlık işletmelerinde kurallara uygun tanıtım",
+      "text": "Sağlık alanında tanıtım içeriği mevzuata tabidir; abartılı vaatler ve yanıltıcı ifadeler sorun yaratabilir. Hekim bilgilerini, uygulanan tedavileri ve randevu yolunu sade ve bilgilendirici biçimde anlatan bir site hem güvenli hem de ikna edicidir."
+    },
+    {
+      "heading": "Butik ve mağazalar için düzenli görsel içerik",
+      "text": "Çarşıdaki bir butiğin müşterisi yeni gelen ürünü çoğu zaman Instagram'da görüp mağazaya gelir. Haftalık paylaşım düzeni, iyi fotoğraf ve hikâyelerde stok bilgisi, mağaza trafiğini doğrudan etkiler."
+    },
+    {
+      "heading": "Avukat ve müşavir büroları için sade kurumsal site",
+      "text": "Adliye çevresinde çalışan hukuk ve müşavirlik büroları için çalışma alanlarını, ekip bilgisini ve iletişim yolunu düzgünce sunan bir site yeterlidir. Avukatlık mesleğinde reklam yasağı bulunduğundan içerik tanıtım değil bilgilendirme odaklı kurulmalıdır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Bakırköy'deki bir klinik veya büro için hekim ya da avukat profillerini, uzmanlık alanlarını ve randevu sürecini mevzuata uygun bir dille sunan özel tasarım bir site hazırlarız."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Çarşıdaki mağaza ve kafeler için içerik takvimi, fotoğraf düzeni ve hikâye paylaşımlarını üstleniriz; yeni sezon ve kampanya dönemlerinde paylaşım sıklığını artırırız."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Göz, diş veya fizik tedavi gibi aranan hizmetlerde, sağlık reklamı kurallarına dikkat ederek Bakırköy ve yakın ilçelerde hedefli arama kampanyaları yürütürüz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Ataköy, Yeşilköy ve Florya'yı ayrı ayrı düşünün",
+    "text": "Bakırköy içindeki semtler kendi adlarıyla aranır; Ataköy'de yaşayan biri “Ataköy diş kliniği”, Yeşilköy'deki biri “Yeşilköy pastane” diye yazabilir. Google İşletme Profili'nde gerçek adresinizi doğru semtle girin ve açıklamanızda yakın semtleri doğal biçimde anın. Bir hastanenin ya da adliyenin yakınındaysanız tarifinizde bu bilgiyi kullanabilirsiniz. Sağlık ve hukuk işletmelerinde yorumlara yanıt verirken kişisel bilgi veya vaka ayrıntısı paylaşmamaya dikkat edin; kısa ve kibar bir teşekkür yeterlidir."
+  },
+  "neighborhoods": [
+    "Ataköy",
+    "Yeşilköy",
+    "Florya",
+    "Yeşilyurt",
+    "Zeytinlik",
+    "Osmaniye",
+    "Kartaltepe",
+    "Şenlikköy"
+  ],
+  "faqs": [
+    {
+      "q": "Kliniğimizin sitesinde fiyat yayınlayabilir miyiz?",
+      "a": "Sağlık hizmetlerinde fiyat ve kampanya duyurusu konusunda mevzuat sınırlamaları vardır; karar vermeden önce meslek kuruluşunuzun ve hukuk danışmanınızın görüşünü almanızı öneririz. Biz siteyi, tedavi ve süreç anlatımının bilgilendirici kalacağı şekilde kurarız."
+    },
+    {
+      "q": "Çarşıdaki mağazamız için e-ticarete geçmeli miyiz?",
+      "a": "Her mağaza için gerekli değil. Ürün çeşitliliğiniz ve stok takibiniz düzenliyse e-ticaret mantıklı olabilir. Önce sosyal medya ve WhatsApp üzerinden gelen siparişleri ölçmenizi, talep belirginleşince satış sitesine geçmenizi öneririz."
+    },
+    {
+      "q": "Bakırköy'deyiz, toplantı için ofisinize gelebilir miyiz?",
+      "a": "Elbette. Şişli Esentepe'deki ofisimizde randevuyla görüşebiliriz. Toplantıdan önce mevcut sitenizi ve profillerinizi inceleyip somut önerilerle gelmeyi tercih ederiz; isterseniz aynı görüşmeyi görüntülü de yapabiliriz."
+    }
+  ]
+}

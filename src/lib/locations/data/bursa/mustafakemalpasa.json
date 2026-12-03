@@ -1,0 +1,69 @@
+{
+  "slug": "mustafakemalpasa",
+  "name": "Mustafakemalpaşa",
+  "title": "Mustafakemalpaşa'da Tarım ve Gıda Firmalarına Web Sitesi",
+  "description": "Mustafakemalpaşa'daki tarım, gıda işleme ve madencilik çevresindeki firmalar ile tatlıcılar ve esnaf için web sitesi, online satış ve yerel arama desteği.",
+  "h1": "Ovadan sofraya, ocaktan sanayiye: Mustafakemalpaşa işletmelerinin dijital yüzü",
+  "lead": "Mustafakemalpaşa'nın adı akla önce verimli ovası ve peynir tatlısıyla gelir. Bu ilçeden çıkan ürünlerin ve hizmetlerin internette de doğru tanıtılması için yanınızdayız.",
+  "intro": [
+    "Mustafakemalpaşa, Bursa'nın batısında geniş bir ovaya yayılan, tarımın güçlü olduğu bir ilçedir. Sebze ve meyve üretimi, bu ürünleri işleyen gıda firmaları ve hayvancılık ekonominin temelidir. Kestelek'teki bor madeni ilçenin madencilik tarafını temsil eder. Mustafakemalpaşa peynir tatlısı ise ilçenin adını Türkiye'nin dört bir yanına taşıyan lezzettir; Suuçtu Şelalesi de doğa meraklılarını çeker.",
+    "Bursa'yı İzmir'e bağlayan karayolu üzerinde bulunan Tatkavaklı ve Devecikonağı gibi yerleşimler, ilçenin ticari hareketliliğine katkı sağlar. Bu yapıda tatlıcıdan gıda fabrikasına, nakliyeciden tarım makineleri bayisine kadar pek çok işletme internetten bulunmak ister. Biz Mustafakemalpaşa'daki işletmelerle İstanbul'dan, telefon ve görüntülü görüşme üzerinden çalışıyoruz; yerinde ziyaret yapmıyoruz."
+  ],
+  "economy": {
+    "heading": "Tarım ovası, gıda işleme ve maden",
+    "text": "İlçenin ekonomisi tarımsal üretimle başlar, işlenmiş gıdaya ve ticarete uzanır. Sebze ve meyve üreticileri ürünlerini toptancılara ve işleme tesislerine verir; bu tesisler de kurumsal alıcılara ve bazen ihracata çalışır. Peynir tatlısı üreten işletmeler hem ilçeye gelen ziyaretçiye hem de şehir dışından sipariş verenlere satış yapar. Madencilik ve karayolu ticareti ise nakliye, yedek parça ve hizmet firmalarına iş yaratır. Bu çeşitlilik, farklı ihtiyaçlara göre şekillenen dijital çözümler gerektirir."
+  },
+  "needs": [
+    {
+      "heading": "Peynir tatlısını şehir dışına göndermek",
+      "text": "Peynir tatlısı satan işletmeler için kargo bölgeleri, raf ömrü ve paketleme bilgisini açıkça veren bir online sipariş sayfası, telefonla alınan siparişlerin karışıklığını ortadan kaldırır."
+    },
+    {
+      "heading": "Gıda işleme firmaları için tedarikçi güveni",
+      "text": "Ürün yelpazesi, üretim kapasitesi yerine üretim süreçleri ve belgeler, kurumsal alıcıların tedarikçi seçerken baktığı ilk bilgilerdir; bunların düzenli bir sitede durması görüşmeleri hızlandırır."
+    },
+    {
+      "heading": "Karayolu üzerindeki işletmelerin bulunabilirliği",
+      "text": "Bursa–İzmir güzergâhındaki tamirci, lokanta veya tarım makinesi bayisi için haritada doğru görünmek, yoldan geçen müşteriyi yakalamanın en doğrudan yoludur."
+    }
+  ],
+  "services": [
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Mustafakemalpaşa peynir tatlısını Türkiye geneline göndermek isteyen işletmeler için soğuk zincir uyarısı ve kargo bölgesi seçimi içeren bir online mağaza kuruyoruz."
+    },
+    {
+      "slug": "web-tasarim",
+      "why": "Ovadaki gıda işleme ve tarım firmaları için ürün, belge ve iletişim bilgilerini derli toplu sunan, kurumsal alıcıya hitap eden bir site hazırlıyoruz."
+    },
+    {
+      "slug": "marka-tescil",
+      "why": "Yöresel bir lezzeti kendi adıyla satan işletmeler için marka tescili, başkalarının aynı ismi kullanmasının önüne geçer; başvuru sürecinde destek veriyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Mustafakemalpaşa adıyla yapılan aramalarda öne çıkmak",
+    "text": "“Mustafakemalpaşa peynir tatlısı” gibi aramalar ilçe dışından da yapılır; bu yüzden tatlıcıların Google İşletme Profili'nde kargo ile gönderim yaptığını belirtmesi ve sitede bu ifadeyi doğal biçimde kullanması önemlidir. Karayolu üzerindeki işletmeler Tatkavaklı veya Devecikonağı gibi mahalle adlarını profillerine eklemeli, çalışma saatlerini güncel tutmalıdır. Gıda firmaları ise fabrika adresi ile satış ofisini ayrı profillerle göstermeyi değerlendirebilir."
+  },
+  "neighborhoods": [
+    "Tatkavaklı",
+    "Devecikonağı",
+    "Kestelek",
+    "Çaltılıbük",
+    "Soğukpınar"
+  ],
+  "faqs": [
+    {
+      "q": "Peynir tatlısını kargoyla göndermek için sitede nelere dikkat etmeliyiz?",
+      "a": "Ürünün dayanma süresini, hangi bölgelere kaç günde ulaştığını ve paketleme biçimini net yazmanız gerekir. Sıcak aylarda gönderim günlerini sınırlamak gibi kuralları da sitede belirtmek, müşteri şikâyetlerini azaltır."
+    },
+    {
+      "q": "Tarım makineleri bayisiyiz; ürün listemizi sitede nasıl sunmalıyız?",
+      "a": "Marka ve model bazlı bir ürün listesi, teknik özellikler ve yedek parça talebi formu işinizi görür. Fiyatları göstermek istemiyorsanız “teklif isteyin” butonu ile ilerleyebiliriz."
+    },
+    {
+      "q": "Mustafakemalpaşa'daki işletmemiz için İstanbul'daki bir firmayla çalışmak zor olmaz mı?",
+      "a": "Sürecin büyük kısmı zaten yazışma, dosya paylaşımı ve onaylardan oluşur. Bunları WhatsApp, e-posta ve görüntülü görüşmeyle yürütüyoruz. Fotoğraf çekimi gibi yerinde yapılması gereken işler için size ayrıntılı bir çekim listesi veriyoruz."
+    }
+  ]
+}

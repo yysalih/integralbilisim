@@ -1,0 +1,68 @@
+{
+  "slug": "dosemealti",
+  "name": "Döşemealtı",
+  "title": "Döşemealtı: OSB Firmaları ve Halı Atölyeleri İçin Web",
+  "description": "Antalya OSB'deki üretici, ihracatçı ve Döşemealtı halısı dokuyan atölyeler için kurumsal web sitesi, ürün kataloğu, çok dilli içerik ve marka tescili.",
+  "h1": "Döşemealtı'nda üretim yapan firmalar için kurumsal web ve katalog",
+  "lead": "Döşemealtı, adını taşıyan el dokuması halıyla bilinirken bugün Antalya Organize Sanayi Bölgesi'yle kentin üretim merkezlerinden biri. Buradaki firmaların müşterisi çoğu zaman başka şehirlerde ya da başka ülkelerde.",
+  "intro": [
+    "Antalya OSB'de üretim yapan bir firmanın sitesine giren kişi genellikle bir satın alma uzmanı, bir distribütör ya da yurt dışındaki bir ithalatçıdır. Bu ziyaretçi ürün yelpazesini, üretim kapasitesini, sertifikaları ve teknik belgeleri arar; sloganlarla vakit kaybetmek istemez. Döşemealtı halısı dokuyan atölyeler ise el emeğini ve yöresel motifleri anlatacak, görsel ağırlıklı bir vitrine ihtiyaç duyar.",
+    "Döşemealtı'na yerinde ziyaret yapmıyoruz; Antalya'da ofisimiz yok. Ürün bilgilerini ve teknik dokümanları e-postayla alıyor, toplantıları görüntülü yapıyor, katalog ve site taslaklarını paylaşılan dosyalar üzerinden yorumlarınıza açıyoruz."
+  ],
+  "economy": {
+    "heading": "Organize sanayi, teknopark ve geleneksel dokuma",
+    "text": "Antalya OSB, gıda işleme, plastik, ambalaj, mermer, makine ve tarıma dönük üretim gibi farklı kollardan firmaları bir araya getiriyor; bölgedeki teknopark da yazılım ve Ar-Ge firmalarını barındırıyor. Yeşilbayır ve Kovanlık gibi mahalleler bir yandan sanayiye yakın konut alanı olarak gelişiyor, öte yandan villa tipi yerleşimler ve bahçeli evlerle kentten kaçanları çekiyor. Döşemealtı halısı ise ilçenin kültürel kimliğinin parçası olarak dokunmaya devam ediyor. Bu yapı, dijitalde hem B2B hem de zanaat odaklı anlatımı gerekli kılıyor."
+  },
+  "needs": [
+    {
+      "heading": "İhracata hazır kurumsal site",
+      "text": "İngilizce başta olmak üzere hedef pazarların dilinde ürün sayfaları, indirilebilir teknik föyler, kalite belgeleri ve teklif formu. Yurt dışı fuarlarda verilen kartvizitin yönlendirdiği yer bu site olacaktır."
+    },
+    {
+      "heading": "Basılı ve dijital ürün kataloğu",
+      "text": "Fuar standında dağıtılacak basılı katalog ile e-postaya eklenebilecek hafif PDF sürümü aynı tasarım dilinden çıkmalı. Ürün kodları ve ölçüler sitedeki sayfalarla birebir eşleşmeli."
+    },
+    {
+      "heading": "Halı atölyeleri için hikâye anlatan vitrin",
+      "text": "Motiflerin anlamı, kullanılan yün ve boyalar, dokuma süreci ve ölçü seçenekleri. Bu bilgiler hem yerli koleksiyoncuya hem de yabancı ziyaretçiye satışta güven yaratır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "OSB'deki üreticiler için ürün grupları, teknik belgeler ve çok dilli yapı içeren kurumsal site."
+    },
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Fuar ve bayi ziyaretleri için basılı katalog, e-postayla gönderilecek dijital sürüm ve ürün föyleri."
+    },
+    {
+      "slug": "marka-tescil",
+      "why": "İhracata açılan firmanın markasını yurt içinde tescil ettirmesi, yurt dışı başvuruların da temelini oluşturur; halı atölyeleri için de ayırt edici bir marka değer kazanır."
+    }
+  ],
+  "localSeo": {
+    "heading": "Sanayi aramalarında doğru adresle görünmek",
+    "text": "OSB'deki firmalar Google İşletme Profili'nde adresi parsel ve kısım bilgisiyle eksiksiz girmeli; tedarikçi ve kargo şirketleri sizi çoğu zaman haritadan buluyor. Sitede “Antalya OSB” ve “Döşemealtı” ifadelerini iletişim sayfasında ve alt bilgide kullanın, ürün sayfalarında ise yer adından çok ürünün teknik adını öne çıkarın. Halı atölyeleri, Döşemealtı halısının yanında Yeşilbayır, Kovanlık gibi bulundukları mahalleyi ve ziyaret saatlerini belirtmeli."
+  },
+  "neighborhoods": [
+    "Yeşilbayır",
+    "Kovanlık",
+    "Aşağıoba",
+    "Bademağacı"
+  ],
+  "faqs": [
+    {
+      "q": "Teknik ürünlerimizin İngilizce metinlerini siz mi hazırlıyorsunuz?",
+      "a": "Teknik terimleri en doğru bilen sizin ekibinizdir. Biz yapıyı kurar, metinleri sayfa düzenine uygun hâle getirir ve çeviriyi kontrol ettiririz; ürün özelliklerinin son onayı sizde kalır."
+    },
+    {
+      "q": "Fuar öncesinde hem katalog hem site yetişir mi?",
+      "a": "Fuar tarihini ilk görüşmede konuşur, öncelik sırasını ona göre belirleriz. Kesin süre taahhüdü vermiyoruz; içeriğin ne zaman hazır olacağı genellikle takvimi belirleyen asıl etkendir."
+    },
+    {
+      "q": "Halı atölyemiz için internetten satış yapabilir miyiz?",
+      "a": "Yapabilirsiniz; ancak el dokuması ürünlerde ölçü, renk ve kargo konuları dikkat ister. Çoğu atölye için önce talep formu ve görüntülü ürün gösterimiyle başlamak, sonra e-ticarete geçmek daha güvenlidir."
+    }
+  ]
+}

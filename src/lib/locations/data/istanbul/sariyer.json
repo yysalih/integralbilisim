@@ -1,0 +1,72 @@
+{
+  "slug": "sariyer",
+  "name": "Sarıyer",
+  "title": "Sarıyer'de Kurumsal Web Sitesi: Maslak'tan Boğaz'a",
+  "description": "Maslak'taki şirketler, Boğaz kıyısındaki restoranlar ve Zekeriyaköy'deki hizmet işletmeleri için kurumsal site, çok dilli içerik ve sezonluk reklam.",
+  "h1": "Maslak plazalarından Boğaz kıyısına Sarıyer işletmeleri için dijital tasarım",
+  "lead": "Sarıyer'de bir şirket yatırımcıya, bir balık restoranı hafta sonu gelen misafire, Zekeriyaköy'de bir anaokulu veliye ulaşmaya çalışıyor. Hepsinin dili de kanalı da ayrı.",
+  "intro": [
+    "Sarıyer'in güneyinde Maslak ve Ayazağa, İstanbul'un önemli iş merkezlerinden biri: şirket genel müdürlükleri, teknoloji ve danışmanlık firmaları ile İTÜ'nün Ayazağa yerleşkesi bu bölgede. Boğaz kıyısında İstinye, Yeniköy, Tarabya, Emirgan ve Rumelihisarı restoranları, kafeleri ve butikleriyle bambaşka bir ekonomi kuruyor. Kuzeyde ise Zekeriyaköy, Bahçeköy ve Kilyos'un daha sakin, ormanla iç içe yaşamı başlıyor.",
+    "Bu çeşitlilik Sarıyer'de dijital işleri ilginç kılıyor. Kurumsal bir sitede beklenen ciddiyet, bir sahil restoranının Instagram hesabında beklenen samimiyetle aynı değil. Maslak'taki bir firmayla yüz yüze toplantı planlamak isterseniz Esentepe'deki ofisimizde buluşabiliriz; süreci tamamen uzaktan yürütmek de mümkün."
+  ],
+  "economy": {
+    "heading": "İş merkezi, sahil ve sayfiye",
+    "text": "Maslak'taki şirketlerin dijital beklentisi yüksek: çok dilli kurumsal site, yatırımcı ve basın sayfaları, kariyer bölümü, güvenlik ve erişilebilirlik. Boğaz kıyısındaki restoran, kafe ve otellerde müşteri yoğunluğu mevsime ve havaya göre değişiyor; yaz aylarında ve hafta sonlarında talep belirgin biçimde artıyor. Sarıyer böreği ve kıyıdaki balıkçılar gibi ilçeyle özdeşleşmiş lezzetler, yerel markalara güçlü bir hikâye veriyor. Zekeriyaköy ve çevresinde villa yaşamına hizmet eden peyzaj, havuz bakımı ve eğitim işletmeleri var; Kilyos ise yaz sezonunda plaj işletmeleriyle hareketleniyor."
+  },
+  "needs": [
+    {
+      "heading": "Kurumsal sitede çok dillilik ve güven",
+      "text": "Maslak'ta yabancı ortakları olan ya da yurt dışına hizmet satan firmalar için İngilizce sürüm artık zorunluluk. Kurumsal kimlikle uyumlu, hızlı açılan, KVKK aydınlatma metinleri ve çerez tercihleri düzgün kurulmuş bir site, ilk görüşmeden önce sizi değerlendiren karşı tarafa doğru mesajı verir."
+    },
+    {
+      "heading": "Sezona göre ayarlanan reklam bütçesi",
+      "text": "Boğaz kıyısındaki bir restoran için kış ve yaz aynı bütçeyi hak etmiyor. Rezervasyon aramalarının arttığı dönemlerde reklamı yükseltip sakin aylarda kısmak, özel gün menülerini ve canlı müzik akşamlarını öne çıkarmak harcamayı verimli kılar. Kilyos'taki plaj işletmeleri için sezon açılmadan başlayan kampanyalar daha anlamlı."
+    },
+    {
+      "heading": "Villa bölgelerinde güven veren hizmet tanıtımı",
+      "text": "Zekeriyaköy ve Bahçeköy'de ev hizmeti, peyzaj ya da özel eğitim sunan işletmeler müşterinin evine ve çocuğuna dokunuyor. Ekibi, çalışma yöntemini ve sigorta gibi güvenceleri açıkça anlatan sade bir site, bu kitlenin karar verirken aradığı bilgiyi sunar."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Maslak'taki firmalar için kurumsal kimlik kılavuzuna uyan çok dilli bir site, sahil işletmeleri için ise menü ve rezervasyon odaklı sade bir yapı tasarlıyoruz."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Rezervasyon ve plaj sezonunun ritmine göre bütçeyi ayarlayan, yalnızca seçtiğiniz semtlerde gösterilen kampanyalar kuruyoruz."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Boğaz manzarası zaten güçlü bir içerik; restoran ve kafelerin bunu düzenli, tutarlı ve mevsime uygun paylaşımlarla değerlendirmesine yardım ediyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Semt adı burada markanın parçası",
+    "text": "Sarıyer'de arama yapanlar “İstinye kahvaltı”, “Tarabya balık restoranı”, “Maslak toplantı salonu” gibi semt adlarını kullanıyor. Google İşletme Profili'nde doğru semti adreste göstermek, kategoriyi işinize en uygun şekilde seçmek ve menü ya da hizmet listesini eksiksiz girmek bu aramalarda öne çıkmanıza yardımcı olur. Sahil işletmelerinde manzara, otopark ve vale bilgisinin fotoğraflarla verilmesi ziyaretçinin kararını kolaylaştırır. Maslak'taki firmalar ise bina adını ve resmi adresi her yerde aynı biçimde kullanmalı, ziyaretçi otoparkını ve giriş bilgisini iletişim sayfasına eklemeli."
+  },
+  "neighborhoods": [
+    "Maslak",
+    "Ayazağa",
+    "İstinye",
+    "Yeniköy",
+    "Tarabya",
+    "Emirgan",
+    "Zekeriyaköy",
+    "Kilyos"
+  ],
+  "faqs": [
+    {
+      "q": "Şirket sitemizin İngilizce sürümünü çeviri eklentisiyle mi yapalım?",
+      "a": "Otomatik çeviri eklentileri kurumsal sitelerde çoğu zaman yetersiz kalıyor; terimler yanlış çevrilebiliyor ve arama motorları bu sayfaları ayrı bir dil sürümü olarak değerlendirmeyebiliyor. Metinlerin profesyonelce çevrilip her dil için ayrı sayfa yapısıyla yayınlanmasını öneriyoruz."
+    },
+    {
+      "q": "Restoranımız yalnızca yaz aylarında yoğun; kışın reklam vermeli miyiz?",
+      "a": "Kışın bütçeyi tamamen kesmek yerine düşük seviyede tutmak, özel gün ve hafta sonu aramalarında görünür kalmanızı sağlar. Bahar aylarında sezon açılışına yönelik kampanya hazırlığına başlamak yaz yoğunluğuna hazırlıklı girmenizi kolaylaştırır."
+    },
+    {
+      "q": "Zekeriyaköy'deki anaokulumuz için hangi kanal daha etkili?",
+      "a": "Veliler genellikle önce Google'da arıyor, ardından okulun sitesini ve Instagram hesabını inceliyor. Eğitim programını, kadroyu ve fiziksel ortamı fotoğraflarla anlatan bir site ile kayıt döneminde dar bir bölgeye hedeflenmiş reklam birlikte iyi çalışan bir başlangıç."
+    }
+  ]
+}

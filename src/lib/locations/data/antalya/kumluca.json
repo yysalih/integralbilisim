@@ -1,0 +1,69 @@
+{
+  "slug": "kumluca",
+  "name": "Kumluca",
+  "title": "Kumluca Seracıları ve Tarım Firmaları İçin Web",
+  "description": "Kumluca'daki sera üreticileri, komisyoncular, fide ve tarım girdisi bayileri ile Adrasan ve Olimpos'taki konaklama işletmeleri için web sitesi ve tanıtım.",
+  "h1": "Seracılığın kalbi Kumluca'da tarım ticaretini dijitale taşıyın",
+  "lead": "Kumluca, örtü altı sebze üretiminde ülkenin öne çıkan ilçelerinden biri. Burada ekonomi sera, hal ve tarım girdisi ticareti etrafında dönüyor; kıyıda ise Adrasan ve Olimpos sakin bir turizm sunuyor.",
+  "intro": [
+    "Kumluca'da bir fide üreticisinin, sera konstrüksiyon firmasının ya da zirai ilaç bayisinin müşterisi aynı ilçedeki üretici kadar başka illerdeki çiftçiler de olabiliyor. Bu firmalar yıllarca tavsiye ve tanışıklıkla iş yaptı; bugün ise yeni nesil üretici bir firmayı aramadan önce internette ürününü, referans gösterdiği uygulamaları ve iletişim bilgilerini inceliyor.",
+    "Kumluca'ya ekip göndermiyoruz; Antalya'da ofisimiz yok. Firmanızla İstanbul'dan, görüntülü toplantı ve telefonla çalışıyor, ürün bilgilerini ve fotoğrafları WhatsApp ya da e-postayla topluyoruz. Sezonun yoğun haftalarında süreci size uygun bir tempoda ilerletiyoruz."
+  ],
+  "economy": {
+    "heading": "Sera, hal ve tarım girdisi ticareti",
+    "text": "İlçenin ovası ve yamaçları seralarla kaplı; domates, biber, patlıcan gibi sebzeler ve çeşitli meyveler örtü altında yetiştiriliyor. Ürün, Kumluca'daki hal ve komisyoncular aracılığıyla yurt içine ve yurt dışına gönderiliyor. Bu üretimin çevresinde fide, tohum, gübre, ilaç, sulama ve sera konstrüksiyonu gibi kollarda çok sayıda işletme faaliyet gösteriyor. Kıyıda Adrasan, Mavikent ve Olimpos tarafı ise doğa odaklı, daha küçük ölçekli konaklama işletmeleriyle farklı bir ekonomi sunuyor."
+  },
+  "needs": [
+    {
+      "heading": "Fide ve tohum firmaları için ürün kataloğu",
+      "text": "Çeşitlerin özellikleri, dikim dönemleri ve önerilen yetiştirme koşulları ürün kartlarında düzenli biçimde verilmeli. Basılı katalog ile sitedeki bilgilerin birebir aynı olması bayilere güven verir."
+    },
+    {
+      "heading": "Komisyoncu ve ihracatçı için kurumsal yüz",
+      "text": "Yurt dışındaki alıcı, ürünü satın almadan önce firmayı araştırır. İngilizce kurumsal site, paketleme ve soğuk zincir bilgisi ve kurumsal e-posta bu ilk temasta fark yaratır."
+    },
+    {
+      "heading": "Adrasan ve Olimpos'ta doğa konaklaması",
+      "text": "Ağaç evler, pansiyonlar ve kamp alanları için sade, fotoğraflı ve doğrudan iletişim sağlayan bir tanıtım sayfası; doğa yürüyüşü ve tekne turu bilgileriyle zenginleştirilmiş."
+    }
+  ],
+  "services": [
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Tarım fuarlarında ve bayi ziyaretlerinde kullanılan ürün katalogları, Kumluca'daki firmalar için en sık ihtiyaç duyulan tanıtım malzemesi."
+    },
+    {
+      "slug": "web-tasarim",
+      "why": "İhracat yapan komisyoncular ve fide üreticileri için çok dilli, teknik bilgiyi düzenli sunan kurumsal site."
+    },
+    {
+      "slug": "domain-hosting",
+      "why": "Yurt dışı alıcılarla yazışmada kurumsal e-posta adresi ve güvenli barındırma, firmanın ciddiyetini gösteren ilk işaret."
+    }
+  ],
+  "localSeo": {
+    "heading": "Üreticinin aradığı ürün adlarını kullanın",
+    "text": "Tarım girdisi ve fide firmaları için yerel aramalar çoğu zaman ürün adıyla birlikte yapılıyor: çeşit adı, ilaç etken maddesi, sera tipi. Sitenizde bu terimleri doğru ve tutarlı kullanın, iletişim sayfasında Kumluca ile birlikte servis verdiğiniz Finike, Demre gibi ilçeleri belirtin. Adrasan ve Olimpos'taki konaklama işletmeleri ise İşletme Profili'nde plaja ve antik kente uzaklığı, ulaşım tarifini ve sezonluk çalışma saatlerini güncel tutmalı."
+  },
+  "neighborhoods": [
+    "Adrasan",
+    "Mavikent",
+    "Beykonak",
+    "Beşikçi",
+    "Altınyaka"
+  ],
+  "faqs": [
+    {
+      "q": "Fide firmamızın sitesinde fiyat listesi yayınlamalı mıyız?",
+      "a": "Fiyatlar sık değişiyorsa açık liste yerine bayilere özel bir giriş alanı ya da talep üzerine gönderilen güncel liste daha pratik olabilir. Bunu satış yapınıza göre birlikte kararlaştırırız."
+    },
+    {
+      "q": "İhracat yaptığımız ülkelerin dilinde site gerekli mi?",
+      "a": "İngilizce çoğu durumda yeterli bir başlangıç. Belirli bir pazarda yoğun çalışıyorsanız o pazarın dilinde birkaç temel sayfa eklemek ilişkiyi güçlendirebilir."
+    },
+    {
+      "q": "Adrasan'daki pansiyonumuz için ayrı bir marka mı oluşturmalıyız?",
+      "a": "Pansiyonunuzun zaten tanınan bir adı varsa onu koruyup görsel kimliğini güçlendirmek daha akıllıca. Yeni bir işletmeyseniz ad ve logo çalışmasını sitenin öncesinde yapmayı öneririz."
+    }
+  ]
+}

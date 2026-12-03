@@ -1,0 +1,71 @@
+{
+  "slug": "seferihisar",
+  "name": "Seferihisar",
+  "title": "Seferihisar ve Sığacık İçin Web Sitesi ve Sosyal Medya",
+  "description": "Seferihisar ve Sığacık'taki üretici, kahvaltıcı ve pansiyonlar için yavaş şehir kimliğine uygun site, küçük mağaza, etiket ve sosyal medya.",
+  "h1": "Yavaş şehirde acele etmeden büyümek",
+  "lead": "Cittaslow kimliğiyle bilinen Seferihisar'da üretici pazarındaki tezgâhtan Sığacık'taki butik pansiyona kadar, yörenin ritmine uyan bir dijital yüz kuruyoruz.",
+  "intro": [
+    "Seferihisar, Türkiye'nin yavaş şehir ağına katılan ilk ilçesi olarak tanındı. Bu kimlik yerel üretimi, sakin turizmi ve küçük ölçekli işletmeciliği öne çıkarır. Sığacık'ın kale içindeki sokakları, Teos antik kenti, mandalina bahçeleri ve sahil boyunca uzanan Ürkmez ile Akarca, ilçeye farklı türden ziyaretçi çeker.",
+    "Seferihisar'da şube açmadık; işlerimizi Şişli'deki ofisimizden uzaktan yürütüyoruz. İlçenin ruhuna uygun olarak hızlı ve gürültülü kampanyalar yerine, işletmenizin hikâyesini sakin ve özenli biçimde anlatan bir dijital varlık öneriyoruz. Görüşmeler görüntülü arama ve telefonla, içerik akışı ise WhatsApp üzerinden yürür."
+  ],
+  "economy": {
+    "heading": "Mandalina, köy pazarı ve hafta sonu misafiri",
+    "text": "Seferihisar'ın ekonomisi tarım, özellikle yöreyle anılan mandalina, ve turizm üzerine kuruludur. Sığacık'ta kurulan üretici pazarı, yerel üreticinin ürününü doğrudan satması için önemli bir buluşma noktası hâline geldi. İzmir'e yakınlık ilçeyi hafta sonu kaçamakları için popüler kılar; misafir genellikle kahvaltı, balık ve yerel ürün alışverişi için gelir. Bu yapı işletmeler için hafta içi ile hafta sonu arasında belirgin bir talep farkı yaratır."
+  },
+  "needs": [
+    {
+      "heading": "Üreticinin pazar dışındaki satışı",
+      "text": "Pazarda tezgâh açan üretici, müşterisinin sonraki hafta da gelmesini ister. Bir Instagram hesabı ya da WhatsApp kataloğu, pazar dışında da sipariş almanızı ve düzenli müşterinize ürününüzü hatırlatmanızı sağlar. Reçel, zeytinyağı ya da mandalina gibi ürünler için küçük bir online mağaza da düşünülebilir."
+    },
+    {
+      "heading": "Hafta sonu kahvaltı ve balık sofrası",
+      "text": "Sığacık'ta hafta sonu masa bulmak zor olabilir. Rezervasyon talebini kolaylaştıran bir sayfa, güncel menü ve fotoğraflar misafiri yola çıkmadan önce sizinle buluşturur. Hafta içinin sakinliğini değerlendirmek için o günlere özel küçük kampanyalar da duyurulabilir."
+    },
+    {
+      "heading": "Yavaş şehir beklentisine uygun anlatım",
+      "text": "Cittaslow kimliği, ziyaretçinin özgün, yerel ve samimi bir deneyim beklemesine yol açar. Site metinlerinde ve paylaşımlarda bu beklentiyi karşılayan, abartısız ve hikâye odaklı bir dil kullanmak sizi kitlesel turizm işletmelerinden ayırır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Seferihisar'da hikâye anlatımı her şeydir; bahçeden toplanan mandalina ya da sabah tezgâhı gibi anları düzenli paylaşımlara dönüştürürüz."
+    },
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Pazarda tanıdığı üreticiden yeniden almak isteyen İzmirli müşteri için az ürünlü bir mağaza, hafta sonu satışını yılın tamamına yayar."
+    },
+    {
+      "slug": "grafik-tasarim",
+      "why": "Etiket, menü ve afiş gibi basılı ve dijital işlerde, yavaş şehir kimliğine uyan sade ve doğal bir görsel dil oluştururuz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Sığacık, Teos ve Ürkmez adlarını kullanın",
+    "text": "Seferihisar'a gelen ziyaretçinin arama kelimeleri çoğu zaman belirli bir yeri hedefler: “Sığacık kahvaltı”, “Teos'a yakın pansiyon”, “Ürkmez balık restoranı”. Google İşletme Profili'nizi bu yerlerden hangisine yakınsa ona göre düzenleyin ve açıklamada bunu belirtin. Doğanbey'in eski köy evleri ya da Orhanlı gibi iç kesim yerleşimlerindeyseniz konum iğnesini dikkatle yerleştirin. Hafta sonu yoğun saatlerini profilde doğru göstermek, misafirin kapıda hayal kırıklığı yaşamasını önler."
+  },
+  "neighborhoods": [
+    "Sığacık",
+    "Ürkmez",
+    "Doğanbey",
+    "Ulamış",
+    "Orhanlı",
+    "Gödence",
+    "Payamlı"
+  ],
+  "faqs": [
+    {
+      "q": "Sığacık pazarında tezgâhım var; site yerine yalnızca Instagram yeterli mi?",
+      "a": "Başlangıç için yeterli olabilir. Ancak Instagram hesabı tamamen size ait bir alan değildir; sipariş arttıkça kendi alan adınızla basit bir sayfa açmak, müşterilerinizi kalıcı olarak size bağlar."
+    },
+    {
+      "q": "Hafta içi sakin günlerde misafir çekmek mümkün mü?",
+      "a": "İzmir'de esnek çalışan ya da emekli kitleye yönelik, hafta içine özel menü ya da konaklama indirimini duyuran konum hedefli reklamlar denenebilir. Sonuçları birkaç hafta izleyip devam edip etmemeye birlikte karar veririz."
+    },
+    {
+      "q": "Cittaslow logosunu kendi tanıtımımızda kullanabilir miyiz?",
+      "a": "Bu logonun kullanımı ağın ve belediyenin kurallarına bağlıdır; izin almadan kullanmamanızı öneririz. Bunun yerine ilçenin yavaş şehir olduğunu metinlerinizde doğal biçimde anlatabilirsiniz."
+    }
+  ]
+}

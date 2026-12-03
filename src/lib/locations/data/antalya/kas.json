@@ -1,0 +1,69 @@
+{
+  "slug": "kas",
+  "name": "Kaş",
+  "title": "Kaş'ta Dalış Merkezi ve Butik Pansiyonlara Web Sitesi",
+  "description": "Kaş ve Kalkan'daki dalış okulları, butik pansiyonlar, villa kiralama ve yamaç paraşütü firmaları için karakterli, çok dilli ve rezervasyon alan web siteleri.",
+  "h1": "Kaş'ın küçük ve karakterli işletmeleri için kendine benzeyen bir site",
+  "lead": "Kaş'ta büyük otel zincirleri yerine butik pansiyonlar, dalış okulları ve aile işletmeleri öne çıkıyor. Misafir buraya standart bir tatil için değil, belirli bir deneyim için geliyor.",
+  "intro": [
+    "Kaş, berrak denizi ve sualtı yaşamıyla dalış yapanların, Asas Dağı'ndan kalkan yamaç paraşütüyle macera arayanların ve Likya Yolu'nu yürüyenlerin uğrak noktası. Bu misafirler araştırmayı uzun ve ayrıntılı yapıyor: dalış okulunun eğitmen sertifikalarını, teknesinin donanımını, pansiyonun manzarasını ve kahvaltısını önceden inceliyor. Burada site, yalnızca iletişim bilgisi değil, işletmenin kişiliğini aktaran bir araç.",
+    "Kaş'taki işletmelerle İstanbul'dan, uzaktan çalışıyoruz. Görüntülü görüşmede işletmenizin hikâyesini dinliyor, fotoğraf arşivinizi birlikte gözden geçiriyor, metinleri sizin sesinizle yazmaya özen gösteriyoruz."
+  ],
+  "economy": {
+    "heading": "Dalış, doğa sporları ve butik konaklama",
+    "text": "Kaş merkezinde dalış okulları, tekne turları ve butik pansiyonlar ekonominin omurgasını oluşturuyor; karşı kıyıdaki Meis Adası'na yapılan feribot seferleri de ilçeye ayrı bir hareketlilik getiriyor. Kalkan, villaları ve yabancı yerleşik ile ev sahipleriyle farklı bir dokuya sahip. Kaputaş Plajı, Patara'nın uzun kumsalı ve antik kenti, Gömbe üzerinden ulaşılan yaylalar doğa turizmini besliyor. Küçük ölçekli işletmelerin çokluğu, internette ayırt edici olmayı daha da önemli kılıyor."
+  },
+  "needs": [
+    {
+      "heading": "Dalış okulları için eğitim ve tur sayfaları",
+      "text": "Başlangıç ve ileri seviye eğitimler, dalış noktaları, teknedeki ekipman ve güvenlik prosedürleri ayrı sayfalarda anlatılmalı. Eğitmen belgeleri ve bağlı olunan kuruluş bilgisi güven için kritik."
+    },
+    {
+      "heading": "Butik pansiyonlar için atmosfer",
+      "text": "Oda fotoğrafları, kahvaltı, terasın manzarası ve merkeze yürüme mesafesi. Kaş'ta misafir pansiyonu fiyatından çok havasıyla seçtiği için görsel anlatım rezervasyonun belirleyicisi oluyor."
+    },
+    {
+      "heading": "Kalkan'da villa kiralama yönetimi",
+      "text": "Villa sahipleri ve kiralama ofisleri için müsaitlik takvimi, havuz ve oda bilgileri, havalimanından ulaşım tarifi ve İngilizce başta olmak üzere çok dilli talep formu."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Şablondan değil, işletmenin karakterinden yola çıkan, fotoğraf ağırlıklı ve çok dilli site Kaş'taki butik işletmeler için en önemli yatırım."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Sualtı ve doğa görüntüleri Kaş'ta güçlü bir paylaşım malzemesi; dalış okulları ve pansiyonlar bu içerikle sezon dışında da takipçi kazanabilir."
+    },
+    {
+      "slug": "logo-calismasi",
+      "why": "Küçük bir dalış okulunun ya da pansiyonun logosu tişörtten tekneye kadar her yerde görünür; akılda kalan bir işaret tavsiye zincirini güçlendirir."
+    }
+  ],
+  "localSeo": {
+    "heading": "Kaş, Kalkan ve Patara aramalarını ayrı ele alın",
+    "text": "Kaş merkezdeki işletmeler ile Kalkan'dakiler farklı aramalarla bulunuyor; her biri kendi yer adını sayfa başlığında ve İşletme Profili'nde kullanmalı. Dalış okulları, dalış noktalarını ayrı sayfalarda anlatarak bu adlarla yapılan aramalarda görünebilir. Pansiyonlar konumlarını Çukurbağ Yarımadası, merkez ya da liman gibi tanımlarla netleştirmeli. Yabancı dildeki yorumlara aynı dilde yanıt vermek, Kaş'ın uluslararası misafir kitlesinde önemli bir güven işareti."
+  },
+  "neighborhoods": [
+    "Kalkan",
+    "Çukurbağ",
+    "Gömbe",
+    "Bezirgan",
+    "Gelemiş"
+  ],
+  "faqs": [
+    {
+      "q": "Dalış okulumuz için online rezervasyonda depozito almak mantıklı mı?",
+      "a": "Özellikle eğitim kurslarında kontenjan sınırlı olduğu için kısmi ön ödeme işe yarayabilir. Günlük tekne dalışlarında ise basit bir talep formu ve WhatsApp onayı çoğu zaman yeterlidir."
+    },
+    {
+      "q": "Pansiyonumuzun fotoğrafları eski; yenilemek şart mı?",
+      "a": "Kaş'ta misafir kararı büyük ölçüde görsele dayanıyor. Eski fotoğraflar gerçeği yansıtmıyorsa yenilemenizi öneririz; hangi açılardan çekim yapılması gerektiğini bir liste hâlinde iletiriz."
+    },
+    {
+      "q": "Meis'e giden turistlere ulaşabilir miyiz?",
+      "a": "Meis feribotunu kullanan ziyaretçiler genellikle Kaş'ta konaklıyor veya yemek yiyor. Sitenizde ve sosyal medyanızda feribot iskelesine yakınlığınızı belirtmek bu aramalarla eşleşmenize yardımcı olur."
+    }
+  ]
+}

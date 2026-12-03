@@ -1,0 +1,72 @@
+{
+  "slug": "kagithane",
+  "name": "Kağıthane",
+  "title": "Kağıthane'de Ofisler ve Yeni İşletmeler İçin Web Tasarım",
+  "description": "Kağıthane'de yeni ofis binalarına taşınan firmalar, dönüşen sokaklarda açılan işletmeler ve köklü esnaf için kurumsal site, alan adı ve kurumsal e-posta.",
+  "h1": "Değişen Kağıthane'de işinizi yeni yüzüyle tanıtın",
+  "lead": "Atölyelerin yerini ofis binalarına, eski evlerin yerini yeni konutlara bıraktığı Kağıthane'de işletmeler de kabuk değiştiriyor. Dijital kimliğiniz bu değişime ayak uydurmalı.",
+  "intro": [
+    "Kağıthane, kentsel dönüşümün en görünür olduğu İstanbul ilçelerinden. Bir zamanlar küçük sanayi, depolar ve atölyelerle anılan bölgede bugün ofis kuleleri, rezidanslar ve yeni konut projeleri yükseliyor. Mecidiyeköy'e ve Levent'e komşu olması, merkezi iş bölgesinden taşan şirketleri ilçeye çekiyor. Öte yandan Gültepe, Çağlayan, Nurtepe ve Hamidiye gibi mahallelerde köklü esnaf ve aile işletmeleri çalışmaya devam ediyor. Lale Devri'nden kalma Sadabad adı da ilçenin tarihine tanıklık ediyor.",
+    "Ofisimiz komşu ilçe Şişli'nin Esentepe semtinde. Bu yakınlık sayesinde Kağıthane'deki firmalarla yüz yüze görüşme planlamak çoğu zaman kolay oluyor; dileyenlerle süreci tamamen uzaktan da yürütüyoruz. Aşağıda ilçedeki farklı işletme tiplerinin dijital ihtiyaçlarını ele alıyoruz."
+  ],
+  "economy": {
+    "heading": "Sanayiden ofise geçiş",
+    "text": "Yeni ofis binalarına taşınan yazılım, danışmanlık, medya ve lojistik firmaları kurumsal görünüm konusunda yüksek beklentiye sahip. Taşınma sürecinde adresin her yerde güncellenmesi, kurumsal e-postanın ve alan adının yeniden düzenlenmesi gibi işler sık sık gündeme geliyor. Eski sanayi dokusundan kalan atölyeler, oto servisleri ve toptancılar ise yeni gelen nüfusa ve ofis çalışanlarına hizmet ederek kendilerini yeniden konumlandırıyor. Ofis çalışanlarına yönelik yemek, kafe, spor salonu ve kuru temizleme gibi işletmeler de yaygınlaşıyor."
+  },
+  "needs": [
+    {
+      "heading": "Taşınmanın dijital ayağı",
+      "text": "Yeni bir binaya geçen firmalar için adresin web sitesinde, Google İşletme Profili'nde, e-posta imzalarında ve basılı malzemelerde aynı dönemde güncellenmesi gerekiyor. Eksik kalan tek bir kayıt, müşterinin eski adrese gitmesine yol açabilir. Bu güncellemeleri bir kontrol listesiyle birlikte yürütüyoruz."
+    },
+    {
+      "heading": "Kurumsal e-posta ve barındırma",
+      "text": "Büyüyen ekiplerde ücretsiz e-posta adresleriyle çalışmak hem güven hem güvenlik sorunu yaratır. Firma alan adınıza bağlı e-posta hesapları, düzgün yapılandırılmış DNS kayıtları ve sitenizin barındırılması tek elden yönetildiğinde yeni bir çalışan için hesap açmak da kolaylaşır."
+    },
+    {
+      "heading": "Plaza çalışanına ulaşmak isteyen işletmeler",
+      "text": "Öğle arasında yemek siparişi veren ya da iş çıkışı spor salonu arayan ofis çalışanı telefonundan yakın yerleri arıyor. Menüsü, fiyatları ve sipariş seçenekleri güncel bir sayfa ile çalışma saatleri doğru girilmiş bir harita kaydı, bu kitlenin sizi seçmesinde belirleyici oluyor."
+    }
+  ],
+  "services": [
+    {
+      "slug": "domain-hosting",
+      "why": "Kağıthane'ye taşınan ofisler için alan adı, kurumsal e-posta ve barındırmayı tek çatı altında toplayıp geçiş sırasında kesinti yaşanmamasına özen gösteriyoruz."
+    },
+    {
+      "slug": "web-tasarim",
+      "why": "Yeni binasıyla birlikte kimliğini yenileyen firmalar için hizmetlerini, ekibini ve çalışma yaklaşımını net anlatan özel tasarım bir kurumsal site hazırlıyoruz."
+    },
+    {
+      "slug": "kurumsal-kimlik",
+      "why": "Dönüşümle birlikte yeniden konumlanan köklü Kağıthane işletmeleri için logo yenileme, tabela ve basılı malzemede tutarlı bir görsel dil oluşturuyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Eski ve yeni adlar birlikte",
+    "text": "Kağıthane'de bazı bölgeler yeni projelerin adlarıyla anılmaya başladı; insanlar bir yeri bazen mahalle adıyla, bazen bulunduğu binanın ya da projenin adıyla arıyor. Google İşletme Profili'nizde resmi adresinizi eksiksiz girin, sitenizin iletişim sayfasında ise binanın adını, caddeyi ve yakındaki metro durağını birlikte yazın. Böylece hem genel aramalarla hem de bina adıyla yapılan aramalarla eşleşirsiniz. Müşteri kabul ediyorsanız bina girişi ve otopark bilgisini fotoğrafla göstermek ziyaretçinin işini kolaylaştırır."
+  },
+  "neighborhoods": [
+    "Gültepe",
+    "Çağlayan",
+    "Nurtepe",
+    "Hamidiye",
+    "Talatpaşa",
+    "Ortabayır",
+    "Gürsel",
+    "Çeliktepe"
+  ],
+  "faqs": [
+    {
+      "q": "Şirketimizi Kağıthane'ye taşıyoruz; adres değişikliği aramalarda görünürlüğümüzü etkiler mi?",
+      "a": "Adresin her yerde tutarlı biçimde güncellenmesi Google'ın işletmenizi doğru konumla eşleştirmesine yardımcı olur. Asıl risk eski adresin bazı kayıtlarda kalması. Google İşletme Profili'ni, siteyi ve kullandığınız dizinleri aynı dönemde güncellemenizi öneriyoruz."
+    },
+    {
+      "q": "Mevcut e-postalarımızı kaybetmeden barındırma firmasını değiştirebilir miyiz?",
+      "a": "Doğru planlandığında evet. Geçiş öncesinde hesaplar ve DNS kayıtları çıkarılır, değişiklik mesai dışında yapılır ve eski posta kutularındaki içerik yeni hesaplara aktarılır. Ayrıntıları mevcut altyapınıza bakarak netleştiriyoruz."
+    },
+    {
+      "q": "Komşu ilçedeyiz; ilk adımı bir toplantıyla atabilir miyiz?",
+      "a": "Memnuniyetle. Esentepe'deki ofisimizde randevulu bir ön görüşme yapıp ihtiyaçlarınızı dinleyebiliriz. Takvimler uymazsa ilk toplantıyı görüntülü görüşmeyle de yapabiliriz."
+    }
+  ]
+}

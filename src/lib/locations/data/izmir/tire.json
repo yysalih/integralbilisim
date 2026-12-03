@@ -1,0 +1,71 @@
+{
+  "slug": "tire",
+  "name": "Tire",
+  "title": "Tire'de Esnaf, Süt Üreticisi ve Sanayiciye Web Sitesi",
+  "description": "Tire'de Salı pazarı esnafı, süt ürünü üreticileri ve OSB firmaları için kurumsal kimlik, etiket tasarımı ve ihtiyaca göre ölçeklenen web siteleri.",
+  "h1": "Salı pazarından internete uzanan Tire ticareti",
+  "lead": "Köklü çarşısı, ünlü Salı pazarı ve güçlü süt üretimiyle Tire'de esnafa, üreticiye ve OSB'deki firmalara uygun dijital çözümler hazırlıyoruz.",
+  "intro": [
+    "Tire yüzyıllardır bir ticaret kentidir. Tarihi hanları ve çarşısı, her hafta kurulan ve çevre ilçelerden ziyaretçi çeken Salı pazarı, Tire'nin ticari kimliğinin canlı tanıklarıdır. Keçecilik gibi geleneksel zanaatlar hâlâ yaşar; Tire köftesi ise ilçenin adını İzmir dışına taşıyan lezzetlerden biridir.",
+    "İntegral Bilişim'in Tire'de ofisi yok; Şişli Esentepe'deki ofisimizden çalışıyoruz. Tireli işletmelerle telefon, görüntülü görüşme ve WhatsApp üzerinden iletişim kurar, fotoğraf ve belge alışverişini e-postayla yaparız. Çalışma takvimini işinizin yoğunluğuna göre birlikte belirleriz."
+  ],
+  "economy": {
+    "heading": "Kooperatif, pazar ve sanayi",
+    "text": "Tire'nin ekonomisi tarım ve hayvancılığa dayanır; süt üretimi bu yapının merkezindedir ve ilçenin süt kooperatifi ülke çapında tanınan bir markaya dönüşmüştür. Tire Organize Sanayi Bölgesi'nde üretim yapan firmalar, çarşıdaki esnaf ve pazarcılar ilçe ekonomisinin farklı katmanlarını oluşturur. Bu katmanların dijital ihtiyacı da farklıdır: Esnaf için yerel görünürlük, üretici için marka ve ambalaj, sanayici için ise kurumsal tanıtım ve yabancı alıcıya dönük içerik öne çıkar."
+  },
+  "needs": [
+    {
+      "heading": "Pazarcının ve çarşı esnafının dijitale adımı",
+      "text": "Salı pazarında tezgâh açan üretici ya da çarşıdaki esnaf için ilk adım genellikle bir WhatsApp kataloğu ve güncel bir Google İşletme Profili'dir. Bu araçlar, pazara gelemeyen müşterinin de sipariş vermesine imkân tanır."
+    },
+    {
+      "heading": "Süt ürünlerinde etiket ve ambalaj",
+      "text": "Peynir, yoğurt ya da tereyağı üreten küçük işletmeler için etiket tasarımı, ürünün market rafına girip girmemesini etkileyebilir. Size ait zorunlu bilgileri doğru yere yerleştiren, rafta okunabilir ve Tire kökenini vurgulayan etiketler hazırlarız."
+    },
+    {
+      "heading": "OSB firmasının kurumsal tanıtımı",
+      "text": "Tire OSB'de üretim yapan bir firma için kurumsal site, üretim alanlarını, belgeleri ve ürün gruplarını yabancı alıcıya da anlatabilmelidir. İngilizce içerik ve indirilebilir bir katalog, ilk temasta firmanızın ciddiyetini gösterir."
+    }
+  ],
+  "services": [
+    {
+      "slug": "kurumsal-kimlik",
+      "why": "Tire'nin köklü ticaret geleneğinden gelen bir işletme için eski adını koruyan ama bugüne uyan bir kimlik çalışması güven ve süreklilik mesajı verir."
+    },
+    {
+      "slug": "grafik-tasarim",
+      "why": "Süt ürünü ve gıda üreticileri için ambalaj ve etiket tasarımı, ürünün raftaki ilk izlenimini belirler."
+    },
+    {
+      "slug": "web-tasarim",
+      "why": "OSB'deki üretici için çok dilli kurumsal site, çarşıdaki esnaf için sade bir tanıtım sayfası; ihtiyaca göre ölçeklenen çözümler sunarız."
+    }
+  ],
+  "localSeo": {
+    "heading": "Tire köftesi gibi aranmak",
+    "text": "Tire'de bazı aramalar ürün adıyla yapılır: “Tire köftesi”, “Tire keçe” ya da “Tire pazarı”. Bu ürünlerden birini satıyorsanız Google İşletme Profili'nizde ve sitenizde bu ifadeleri doğal biçimde kullanın. Çarşıda ya da Turan, İpekçiler, Dere gibi merkeze yakın mahallelerdeyseniz açıklamada bunu belirtin. Pazar günü trafiği nedeniyle ulaşım değişiyorsa, müşterilerinize otopark ve giriş bilgisini profil üzerinden vermek faydalıdır."
+  },
+  "neighborhoods": [
+    "Turan",
+    "İpekçiler",
+    "Dere",
+    "Cumhuriyet",
+    "Karateke",
+    "Yeni",
+    "Atatürk"
+  ],
+  "faqs": [
+    {
+      "q": "Salı pazarında satış yapıyorum; internetten sipariş almak mantıklı mı?",
+      "a": "Evet, özellikle düzenli müşterileriniz için. Pazara gelemeyen müşteri WhatsApp üzerinden sipariş verip ürünü bir sonraki pazar günü teslim alabilir. Bu sistemi kurmak basittir ve ek bir mağaza gerektirmez."
+    },
+    {
+      "q": "Süt ürünlerimizi online satabilir miyiz?",
+      "a": "Soğuk zincir gerektiren ürünlerde kargo süreci dikkatle planlanmalıdır. Uzun ömürlü ürünlerle başlamak, soğutmalı gönderim için ise kargo firmalarının bu hizmeti verip vermediğini kontrol etmek gerekir. Uygun model netleşince mağazayı buna göre kurarız."
+    },
+    {
+      "q": "Keçe ürünlerimizi yurt dışına tanıtmak istiyoruz; nereden başlamalıyız?",
+      "a": "İngilizce bir ürün sayfası ve kaliteli fotoğraflarla başlamanızı öneririz. El emeği ürünlerde üretim sürecini gösteren kısa videolar da yabancı alıcının ilgisini çeker. Ardından hedef pazarlara göre sosyal medya reklamı planlanabilir."
+    }
+  ]
+}

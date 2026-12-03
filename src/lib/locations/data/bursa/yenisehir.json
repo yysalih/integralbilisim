@@ -1,0 +1,70 @@
+{
+  "slug": "yenisehir",
+  "name": "Yenişehir",
+  "title": "Yenişehir Biber Üreticisi ve Gıda Firmalarına Web Sitesi",
+  "description": "Yenişehir'deki biber ve sebze üreticileri, ihracatçılar, gıda firmaları ve OSB işletmeleri için ihracata uygun web sitesi, katalog ve kurumsal kimlik.",
+  "h1": "Yenişehir Ovası'nın ürününü ihracat masasına taşıyan dijital sunum",
+  "lead": "Yenişehir, biberi, bezelyesi ve taze fasulyesiyle Bursa'nın en önemli tarım ilçelerinden biri. Bu ürünleri toplayan, işleyen ve ihraç eden firmaların internette güven veren bir yüzü olmalı.",
+  "intro": [
+    "Yenişehir, Bursa'nın doğusunda, Bilecik sınırına yakın verimli bir ovaya kurulmuştur. Osmanlı'nın kuruluş döneminde önemli bir merkez olan ilçe, bugün daha çok tarımla, özellikle yeşil biber üretimiyle tanınır. Biber, bezelye ve taze fasulye gibi ürünler iç piyasanın yanında yurt dışına da gönderilir; ilçede bu ürünleri toplayan ve ihraç eden pek çok firma faaliyet gösterir. Bursa Yenişehir Havalimanı da ilçe sınırları içindedir.",
+    "Yenişehir Organize Sanayi Bölgesi ve ilçedeki gıda işletmeleri, tarımsal üretimi sanayiyle buluşturur. Bu yapıda dijital iş, ürünü ve üreticiyi alıcıya güvenle tanıtmak demektir. İntegral Bilişim olarak Yenişehir'deki firmalarla İstanbul'dan, telefon, e-posta ve görüntülü toplantılarla çalışıyor; hasat dönemi yoğunluğunu hesaba katarak iş takvimini sizinle birlikte planlıyoruz."
+  ],
+  "economy": {
+    "heading": "Biber ovası, ihracatçılar ve gıda sanayisi",
+    "text": "Yenişehir'in ekonomisi tarla ile ihracat arasındaki zincirin her halkasında iş üretir: tohum ve fide satıcıları, üreticiler, kooperatifler, toplayıcı firmalar, paketleme ve soğuk depo işletmeleri, nakliyeciler. İlçedeki işyerlerinin önemli kısmı gıda alanında faaliyet gösterir. Bu firmaların müşterisi çoğu zaman yurt dışındaki bir ithalatçı ya da büyük bir market zinciridir. Alıcı, tedarikçiyi önce web sitesinden ve kataloğundan tanır; ürün çeşitleri, sezon takvimi, paketleme seçenekleri ve belgeler bu ilk izlenimi belirler."
+  },
+  "needs": [
+    {
+      "heading": "Ürün takvimi ve çeşitlerini gösteren ihracat sitesi",
+      "text": "Hangi biber çeşitlerini, hangi aylarda ve hangi ambalajlarda gönderdiğinizi gösteren İngilizce ve Almanca sayfalar, ithalatçının ilk sorularını yanıtlar ve teklif sürecini hızlandırır."
+    },
+    {
+      "heading": "Kooperatif ve üretici birlikleri için ortak kimlik",
+      "text": "Çeltikçi gibi mahallelerde örgütlenen üretici kooperatifleri, ortak bir logo ve tanıtım materyaliyle hem alıcı görüşmelerinde hem de destek başvurularında daha güçlü görünür."
+    },
+    {
+      "heading": "OSB'deki firmalar için kurumsal görünüm",
+      "text": "Organize sanayideki gıda ve ambalaj firmaları için üretim süreçlerini, hijyen standartlarını ve iletişim bilgilerini sunan bir site, kurumsal müşteri edinmenin temelidir."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Yenişehir'deki ihracatçı ve toplayıcı firmalar için ürün çeşitlerini, sezon takvimini ve belgeleri çok dilli sunan bir kurumsal site hazırlıyoruz."
+    },
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Fuar ve alıcı görüşmelerinde kullanılan, ürün fotoğrafları, ambalaj tipleri ve lojistik bilgilerini içeren bir ürün kataloğu tasarlıyoruz."
+    },
+    {
+      "slug": "kurumsal-kimlik",
+      "why": "Koliden kamyon brandasına, faturadan sunum dosyasına kadar tutarlı bir kimlik, tarımsal ürün ihracatçısının yabancı alıcı gözünde ciddiyetini artırır."
+    }
+  ],
+  "localSeo": {
+    "heading": "Yenişehir'de üretici ve alıcı aramalarında bulunmak",
+    "text": "Yurt içindeki toptancılar “Yenişehir biber toptan” gibi aramalarla tedarikçi arar; bu ifadeler sitenizin ürün sayfalarında doğal biçimde yer almalı. Google İşletme Profili'nde paketleme tesisi veya depo adresinizin haritada doğru noktada olduğundan, tır girişinin tarif edildiğinden emin olun. Mahalle adını (ör. Çeltikçi, Karasıl, Koyunhisar) açıklamaya ekleyin. Havalimanı yakınındaki konaklama ve araç kiralama işletmeleri ise “Bursa havalimanı” aramalarını hedeflemelidir."
+  },
+  "neighborhoods": [
+    "Çeltikçi",
+    "Karasıl",
+    "Koyunhisar",
+    "Ulucami",
+    "Yenigün",
+    "Tabakhane"
+  ],
+  "faqs": [
+    {
+      "q": "Hasat döneminde çok yoğunuz; site projesini ne zaman başlatmalıyız?",
+      "a": "En uygun zaman, hasatın ve sevkiyatın yavaşladığı dönemdir. Süreç uzaktan ilerlediği için sizden istenen zaman sınırlıdır; yine de bilgi toplama ve onay aşamalarını yoğun olmadığınız aylara denk getirmek işi rahatlatır."
+    },
+    {
+      "q": "İhracat yaptığımız ülkenin dilinde site gerekli mi?",
+      "a": "Ana alıcılarınız Almanya'daysa Almanca bir sayfa, alıcıyla kurulan ilk ilişkide olumlu bir izlenim bırakır. Ancak tüm siteyi çevirmek yerine ürün ve iletişim sayfalarıyla başlamak çoğu zaman yeterlidir."
+    },
+    {
+      "q": "Kooperatifimizin sitesinde üye üreticileri tanıtabilir miyiz?",
+      "a": "Tanıtabilirsiniz. Her üretici için izin alınarak hazırlanan kısa tanıtımlar ve tarla fotoğrafları, alıcıya ürünün kaynağını gösterir ve kooperatifin şeffaflığını artırır."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "cesme",
+  "name": "Çeşme",
+  "title": "Çeşme ve Alaçatı'da Sezona Hazır Web Sitesi ve Reklam",
+  "description": "Çeşme ve Alaçatı'daki butik otel, restoran ve sörf okulları için rezervasyon odaklı site, sezon takvimine göre reklam ve Instagram yönetimi.",
+  "h1": "Yaz gelmeden Çeşme'de görünür olmak",
+  "lead": "Butik otel, restoran, beach ve sörf okulları için rezervasyonu kolaylaştıran site, sezon takvimine göre ayarlanmış reklam ve düzenli bir Instagram akışı kuruyoruz.",
+  "intro": [
+    "Çeşme'nin iş takvimi kısa ve yoğundur. Yaz aylarında Alaçatı'nın taş sokakları, Ilıca'nın plajları ve marina çevresi dolar; kışın ise birçok işletme kepenk kapatır ya da yavaşlar. Bu durum dijitaldeki her kararın zamanlamasını belirler: Rezervasyonlar sezondan haftalar, hatta aylar önce yapılır ve misafir kararını çoğu zaman Instagram'da gördüğü bir fotoğrafla verir.",
+    "Çeşme'de ofisimiz bulunmuyor; Şişli'deki ekibimizle görüntülü görüşme, telefon ve WhatsApp üzerinden çalışıyoruz. Bu, sezonluk işletmeler için çoğu zaman bir avantajdır: Kışın, işletmeniz sakinken planlamayı yapar, yaz başlamadan siteyi ve kampanyaları hazır hâle getiririz."
+  ],
+  "economy": {
+    "heading": "Kısa sezon, yoğun rekabet",
+    "text": "Çeşme ekonomisinin merkezinde turizm vardır: butik oteller, pansiyonlar, kiralık yazlıklar, restoranlar, beach kulüpleri ve Alaçatı'nın rüzgârından beslenen sörf okulları. Ilıca'nın termal suyu ve sakız ağacı kültürü de ilçenin kimliğine katkı verir. İşletme sayısı yüksek, sezon kısa olduğu için misafiri ilk aramada yakalayamayan işletme onu komşusuna kaptırır. Bu yüzden Çeşme'de dijital yatırım, genel bir “internette olmak” hedefinden çok, belirli haftalara odaklanmış bir hazırlık işidir."
+  },
+  "needs": [
+    {
+      "heading": "Komisyonsuz doğrudan rezervasyon",
+      "text": "Butik oteller için rezervasyon platformları vazgeçilmezdir ama her rezervasyondan komisyon keser. Sitenize eklenen bir talep formu ya da müsaitlik takvimi, sizi zaten tanıyan ve tekrar gelen misafirin doğrudan size yazmasını sağlar. Galeri, oda bilgisi ve iptal koşulları sade biçimde yer almalıdır."
+    },
+    {
+      "heading": "Sörf okulunda seviye ve ders paketi",
+      "text": "Alaçatı'daki sörf okullarına en sık sorulan sorular seviye, ekipman ve rüzgâr durumudur. Ders paketlerini, başlangıç seviyesinde neyle karşılaşılacağını ve rezervasyon yolunu açıkça anlatan bir sayfa, telefonda kaybolan zamanı azaltır. Yabancı sörfçüleri yakalamak için çok dilli içerik de önemlidir."
+    },
+    {
+      "heading": "Restoranda menü ve masa talebi",
+      "text": "Yazın Alaçatı'da masa bulmak zordur; misafir menüyü ve fiyat aralığını önceden görmek ister. Mobilde hızlı açılan bir menü sayfası ve WhatsApp üzerinden masa talebi, yoğun akşamlarda telefonun susmamasını engeller."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Rezervasyon talebi, çok dilli içerik ve galeri odaklı bir site, Çeşme'deki işletmenin sezon boyunca platformlara bağımlılığını azaltır."
+    },
+    {
+      "slug": "facebook-reklamciligi",
+      "why": "Instagram ve Facebook reklamlarını sezondan önce, büyük şehirlerde yaşayıp tatil planı yapan kitleye göre başlatır, yaz zirvesine doğru ölçeklendiririz."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Kışın hazırladığımız içerik arşiviyle yaz boyunca düzenli paylaşım yapılır; sezonun en yoğun günlerinde hesap ihmal edilmez."
+    }
+  ],
+  "localSeo": {
+    "heading": "Alaçatı, Ilıca, Dalyan: her semt ayrı bir arama",
+    "text": "Ziyaretçi “Çeşme otel” yerine çoğu zaman “Alaçatı butik otel”, “Ilıca plaja yakın pansiyon” ya da “Dalyan balık restoranı” diye arar. Google İşletme Profili'nde bulunduğunuz semti doğru seçin, açıklamada çevredeki plaj ve noktalara uzaklığınızı yazın. Sezon açılışından önce çalışma saatlerini güncellemek, kapalı görünen profil yüzünden kaybedilen misafiri önler. Yorumlara hızlı ve kişisel yanıtlar vermek, kalabalık rekabette fark yaratır."
+  },
+  "neighborhoods": [
+    "Alaçatı",
+    "Ilıca",
+    "Dalyan",
+    "Çiftlikköy",
+    "Germiyan",
+    "Ovacık",
+    "Reisdere",
+    "Boyalık"
+  ],
+  "faqs": [
+    {
+      "q": "Çeşme'de reklam bütçesini ne zaman harcamaya başlamalıyım?",
+      "a": "Konaklama işletmeleri için tatil planlarının yapıldığı bahar aylarında başlamak mantıklıdır; restoran ve beach gibi anlık karar verilen yerlerde ise reklamın ağırlığı sezonun içine kayar. Kesin takvimi geçmiş rezervasyon verinize bakarak birlikte belirleriz."
+    },
+    {
+      "q": "Kışın kapalıyız; sitemiz ve sosyal medyamız ne yapmalı?",
+      "a": "Kapalı dönemde de site açık kalmalı ve gelecek sezonun açılış tarihini göstermelidir. Sosyal medyada seyrek ama düzenli paylaşımlarla takipçiyi canlı tutar, erken rezervasyon dönemini duyururuz."
+    },
+    {
+      "q": "Yabancı misafirler için hangi dili eklemeliyiz?",
+      "a": "İngilizceyle başlamanızı öneririz. Misafir profilinize göre ikinci bir dil eklenebilir; hangi ülkelerden ziyaret aldığınızı site istatistiklerinden görüp karar vermek en sağlıklı yoldur."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "tuzla",
+  "name": "Tuzla",
+  "title": "Tuzla'da Tersane, OSB ve Kimya Firmalarına Kurumsal Web",
+  "description": "Tuzla'daki tersaneler, organize sanayi bölgeleri ve kimya firmaları için çok dilli kurumsal web sitesi, ürün kataloğu ve kurumsal kimlik tasarımı.",
+  "h1": "Tuzla sanayisi için ihracata hazır web sitesi ve katalog",
+  "lead": "Tuzla'da üretilen bir gemi parçasının ya da kimyasal ürünün alıcısı çoğu zaman başka bir ülkede. Sitenizi ve kataloğunuzu o alıcının okuyacağı dilde ve beklediği ciddiyette hazırlıyoruz.",
+  "intro": [
+    "Tuzla, İstanbul'un ağır sanayi ve denizcilik merkezlerinden biri. Tersaneler bölgesi gemi inşası, bakım ve onarım yapan firmaları; Tuzla'daki organize sanayi bölgeleri ise kimya, deri, makine ve metal işleme alanında çalışan üreticileri bir araya getiriyor. Bu firmaların büyük kısmı başka şirketlere satış yapıyor ve müşterilerinin önemli bir bölümü yurt dışında.",
+    "Bu ortamda web sitesi, fuar standının ve satış temsilcisinin işini tamamlayan bir referans belgesi gibi çalışır. Alıcı, numune istemeden ya da toplantıya girmeden önce sitenize bakar, kataloğunuzu indirir, sertifikalarınızı kontrol eder. Biz bu bilgileri düzenli, çok dilli ve güncel tutulabilir bir yapıya kavuşturuyoruz. Görüşmeleri görüntülü yapıyoruz; yüz yüze çalışmak isterseniz Şişli'deki ofisimizde de buluşabiliriz."
+  ],
+  "economy": {
+    "heading": "Tersaneler, OSB'ler ve üniversiteler",
+    "text": "Tuzla'nın kıyısında tersaneler ve onlara hizmet veren yan sanayi; iç kesimlerinde İstanbul Tuzla Organize Sanayi Bölgesi, Kimya Sanayicileri Organize Sanayi Bölgesi ve Deri Organize Sanayi Bölgesi yer alıyor. İlçede Sabancı Üniversitesi ve denizcilik eğitimiyle bilinen Piri Reis Üniversitesi de bulunuyor. Bu yapı, Tuzla'yı teknik ürün ve hizmet satan firmaların yoğunlaştığı bir yer yapıyor. Bu firmalar için dijitalin rolü perakendeden farklı: anlık satış değil, güven, teknik bilgi ve doğru iletişim kanalı. Ürün yelpazesi geniş olduğu için katalog ve teknik doküman yönetimi de ayrı bir ihtiyaç."
+  },
+  "needs": [
+    {
+      "heading": "Çok dilli ve teknik bir ürün yapısı",
+      "text": "Kimya ve makine firmalarında ürün sayfası; teknik veri, kullanım alanı ve güvenlik bilgi formu gibi belgeler içerir. Bunların birden fazla dilde, aranabilir ve indirilebilir olması alıcının işini kolaylaştırır."
+    },
+    {
+      "heading": "Fuarda ve e-postada aynı görünen bir katalog",
+      "text": "Basılı katalog, PDF katalog ve web sitesi farklı zamanlarda hazırlandığında bilgiler çelişir. Tek bir içerik kaynağından üretilen katalog hem baskıda hem ekranda tutarlı kalır."
+    },
+    {
+      "heading": "Mühendislikten çıkan markanın görsel düzeni",
+      "text": "Teknik firmalarda logo ve görsel kimlik çoğu zaman kuruluş yıllarından kalmadır. Ciddiyeti koruyarak sadeleştirilmiş bir kurumsal kimlik, uluslararası alıcı karşısında firmayı güncel gösterir."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Ürün grupları, teknik dokümanlar ve sertifikaları birden fazla dilde sunan, satış ekibinin rahatça güncelleyebildiği kurumsal siteler kuruyoruz."
+    },
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Fuarda dağıtılacak basılı katalog ile e-postayla gönderilecek PDF sürümünü aynı tasarım dilinde, sektörün beklediği teknik düzenle hazırlıyoruz."
+    },
+    {
+      "slug": "kurumsal-kimlik",
+      "why": "Antetli kâğıttan iş güvenliği tabelasına, araç giydirmeden fuar standına kadar firmanın tüm görsel malzemesini tek bir sisteme bağlıyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "OSB adı ve sektör terimleriyle aranmak",
+    "text": "Sanayi firmalarının yerel araması perakendeden farklıdır: alıcılar “Tuzla kimya OSB”, “Tuzla tersane bakım onarım” gibi bölge ve sektör adını birlikte kullanır. Google İşletme Profili'nde adresinize bulunduğunuz OSB'nin adını ekleyin, kategoriyi asıl üretim alanınıza göre seçin ve tesis fotoğraflarını yükleyin. Sitede ürün sayfalarında hem Türkçe hem İngilizce teknik terimleri kullanmak, iki dildeki aramalarda görünmenizi sağlar. Orhanlı, Aydınlı veya İçmeler gibi semt adları yön tarifinde işe yarar; ama asıl görünürlük sektör kelimelerinden gelir."
+  },
+  "neighborhoods": [
+    "Aydınlı",
+    "İçmeler",
+    "Orhanlı",
+    "Postane",
+    "Şifa",
+    "Akfırat",
+    "Tepeören"
+  ],
+  "faqs": [
+    {
+      "q": "Ürün sayımız çok fazla; hepsini siteye tek tek girmek zorunda mıyız?",
+      "a": "Zorunda değilsiniz. Ürünleri bir tablo veya mevcut sisteminizden toplu olarak aktarabileceğiniz bir yapı kurabiliyoruz. Başlangıçta ürün gruplarını öne çıkarıp ayrıntıyı katalog ve teknik dokümanlarla vermek de bir seçenek."
+    },
+    {
+      "q": "Sitemizin hangi dillerde olması gerekir?",
+      "a": "İngilizce neredeyse her zaman gerekli. Diğer diller satış yaptığınız pazarlara bağlı; ihracat yaptığınız ülkelerin listesine bakarak karar veriyoruz. Teknik çevirinin sektör bilgisi olan bir çevirmen tarafından yapılmasını öneriyoruz."
+    },
+    {
+      "q": "Fuar kataloğumuz basılmadan önce web sitesiyle birlikte hazırlanabilir mi?",
+      "a": "Evet, hatta en verimli yöntem bu. İçerik ve görseller bir kez hazırlanır, hem katalog hem site aynı kaynaktan beslenir. Fuar tarihinizi baştan bildirirseniz iş planını ona göre kurarız."
+    }
+  ]
+}

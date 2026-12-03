@@ -1,0 +1,72 @@
+{
+  "slug": "karsiyaka",
+  "name": "Karşıyaka",
+  "title": "Karşıyaka Çarşı Esnafı ve Bostanlı İçin Dijital Vitrin",
+  "description": "Karşıyaka çarşısının köklü esnafından Bostanlı ve Mavişehir'deki yeni işletmelere: web sitesi, Instagram ve harita kaydı, uzaktan tek ekip.",
+  "h1": "Karşıyaka'nın köklü esnafı için ikinci kuşak bir vitrin",
+  "lead": "Karşıyaka'da müşteri sadakati güçlüdür ama yeni gelen aileler sizi önce internette tanır. Yılların itibarını ekranda da göstermeye yardım ediyoruz.",
+  "intro": [
+    "Karşıyaka çarşısı, Kemalpaşa Caddesi çevresindeki dükkânlarıyla İzmir'in en canlı alışveriş akslarından biri. Burada babadan oğula geçen kuyumcular, şarküteriler, pastaneler, ayakkabıcılar ve konfeksiyon mağazaları var. Bostanlı'nın sahil şeridi, Mavişehir'in yeni konut alanları ve Alaybey, Bahariye, Donanmacı gibi yerleşik semtler de bu çarşıyı besliyor.",
+    "Köklü esnafın en büyük sermayesi itibardır; fakat bu itibar internette çoğu zaman görünmez. Dükkânın kuruluş hikâyesi, ürün çeşitliliği ve müşteriyle kurduğu ilişki sitede ya da sosyal medyada yer almıyorsa, yeni taşınan bir aile sizi bilmeden yanınızdan geçip gider. İntegral Bilişim, Şişli'deki ofisinden Karşıyakalı işletmelerle uzaktan çalışır; görüşmeler telefon ve görüntülü bağlantıyla yapılır."
+  ],
+  "economy": {
+    "heading": "Çarşı geleneği, sahil yaşamı ve yeni konut alanları",
+    "text": "Karşıyaka'nın ticareti üç katmanlıdır. Çarşının merkezinde uzun yıllardır aynı yerde duran esnaf ve ona bağlı sadık müşteri vardır. Bostanlı sahili ve iskele çevresinde kafeler, restoranlar ve spor salonları gençlere ve ailelere hitap eder. Mavişehir ve Atakent tarafında ise daha yeni konutlara yerleşen aileler; çocuk gelişimi, özel ders, güzellik ve evcil hayvan hizmetleri gibi talepler getirir. Körfezin karşı yakasına vapur ve metroyla bağlanan ilçe, aynı zamanda Konak ve Bayraklı'da çalışan bir nüfusa da ev sahipliği yapar; bu kişiler akşam ve hafta sonu alışverişini kendi semtinde yapmayı tercih eder."
+  },
+  "needs": [
+    {
+      "heading": "Yılların hikâyesini anlatan bir “hakkımızda” sayfası",
+      "text": "Çarşıda uzun süredir faaliyet gösteren bir dükkân için bu sayfa satış sayfası kadar değerlidir. Eski bir dükkân fotoğrafı, ustanın kısa anlatımı ve bugün sunulan ürünler, yeni müşteriye güven verir."
+    },
+    {
+      "heading": "Özel günlerde sipariş almak",
+      "text": "Pastane, çiçekçi ve kuyumcu gibi işletmeler için anneler günü, sevgililer günü, bayramlar ve düğün sezonu belirleyicidir. Bu dönemlerden birkaç hafta önce sosyal medya içeriğini ve reklamı hazırlamak, son günlerdeki telaşı satışa çevirir."
+    },
+    {
+      "heading": "Sahil işletmelerinde anlık bilgi",
+      "text": "Bostanlı'daki bir kafe ya da restoran için menü, çalışma saatleri ve rezervasyon bilgisinin güncel olması gerekir. Hikâye paylaşımlarıyla günün özel tabağını ya da canlı müzik akşamını duyurmak, karar aşamasındaki müşteriyi çeker."
+    }
+  ],
+  "services": [
+    {
+      "slug": "kurumsal-kimlik",
+      "why": "Uzun yıllardır çalışan bir dükkânın tabelası, poşeti ve dijital görselleri genellikle birbirinden farklıdır. Mevcut tanınırlığı koruyarak bu parçaları tek bir görsel dile kavuşturuyoruz."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Karşıyaka'da yerel hesaplar ve semt grupları güçlüdür; özel gün kampanyalarını ve yeni ürünleri düzenli paylaşmak çarşıya gelen müşteri sayısını artırır."
+    },
+    {
+      "slug": "web-tasarim",
+      "why": "Köklü esnafın hikâyesini, ürün yelpazesini ve adresini sade bir düzende anlatan, telefonda rahat gezilen bir site tasarlıyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Karşıyaka'da semt ve çarşı adıyla bulunmak",
+    "text": "Karşıyakalılar arama yaparken “Karşıyaka çarşı”, “Bostanlı”, “Mavişehir”, “Bahariye” gibi semt adlarını kullanır. İşletme Profili'nizde adresinizi eksiksiz, kategorinizi doğru girin; çarşının içindeyseniz yakınınızdaki bilinen bir noktayı açıklamada belirtin. Sitenizin iletişim sayfasına harita yerleştirin ve iskele ya da metro istasyonuna göre kısa bir tarif ekleyin. Sadık müşterileriniz çoktur; onlardan yorum istemekten çekinmeyin, çünkü yeni gelen biri için en ikna edici şey eski müşterinin sözüdür."
+  },
+  "neighborhoods": [
+    "Bostanlı",
+    "Mavişehir",
+    "Alaybey",
+    "Bahariye",
+    "Donanmacı",
+    "Nergiz",
+    "Atakent",
+    "Örnekköy"
+  ],
+  "faqs": [
+    {
+      "q": "Dükkânımız çok eski ama hiç internet sitemiz olmadı; nereden başlamalıyız?",
+      "a": "Önce Google İşletme Profili'nizin size ait olduğunu doğrulayın, çünkü çoğu köklü dükkânın profili müşteriler tarafından açılmış olabilir. Ardından birkaç sayfalık bir siteyle ürün gruplarınızı ve hikâyenizi anlatabilirsiniz."
+    },
+    {
+      "q": "Logomuzu değiştirmek müşteri kaybettirir mi?",
+      "a": "Köklü işletmelerde logoyu tamamen değiştirmek yerine yenilemeyi öneriyoruz. Tanınan renk, yazı karakteri ya da simgeyi koruyup dijitalde daha net görünen bir sürüm hazırlamak, müşterinin sizi tanımasını sürdürür."
+    },
+    {
+      "q": "Karşıyaka'daki işletmemize yerinde gelip çekim yapıyor musunuz?",
+      "a": "Hayır, ofisimiz İstanbul'da ve İzmir'de ekip bulundurmuyoruz. Fotoğraf ve video için yerel bir çekim ekibiyle çalışabilir ya da telefonla nasıl iyi çekim yapacağınızı birlikte planlayabiliriz."
+    }
+  ]
+}

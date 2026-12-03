@@ -1,0 +1,70 @@
+{
+  "slug": "narlidere",
+  "name": "Narlıdere",
+  "title": "Narlıdere'de Sahil ve Semt İşletmelerine Dijital Destek",
+  "description": "Narlıdere'nin sakin sahil semtlerinde kafe, klinik, kurs ve ev hizmeti veren işletmeler için web sitesi, harita kaydı ve sosyal medya; uzaktan.",
+  "h1": "Narlıdere'de komşuluk ilişkisiyle büyüyen işinizi internette de sürdürün",
+  "lead": "Narlıdere'de müşteri sizi çoğu zaman bir komşusundan duyar, sonra telefonundan kontrol eder. O ikinci adımı güçlendiriyoruz.",
+  "intro": [
+    "Narlıdere, körfezin güney kıyısında, Balçova ile Güzelbahçe arasında uzanan, sakin ve yeşil bir yerleşim ilçesi. Sahilevleri ve Ilıca'nın kıyı şeridi, Çamtepe gibi tepeye doğru yükselen semtleri ve ilçe merkezinin çarşısı, büyük ölçüde burada oturanlara hizmet veren bir ekonomi oluşturuyor. Metro hattının ilçeye uzanmasıyla Narlıdere, şehir merkezine daha yakın bir hissi de kazandı.",
+    "Böyle bir ilçede işletmeler genellikle küçük ve kişisel: aile hekimliği dışındaki özel klinikler, fizyoterapistler, pilates stüdyoları, özel ders veren öğretmenler, kafeler ve ev hizmeti sunan ustalar. İntegral Bilişim, Narlıdere'deki bu tür işletmelerle İstanbul Şişli'deki ofisinden, telefon ve WhatsApp üzerinden çalışıyor; yüz yüze ziyaret yapmıyoruz."
+  ],
+  "economy": {
+    "heading": "Yerleşim odaklı, güvene dayalı hizmet ekonomisi",
+    "text": "Narlıdere büyük bir sanayi ya da turizm merkezi değil; ekonomisinin ağırlığı ilçede yaşayan ailelere ve emeklilere verilen hizmetlerde. Bu müşteri kitlesi kararını yavaş ve dikkatli verir; fiyattan çok güvene, tavsiyeye ve sürekliliğe önem verir. Sahildeki kafe ve restoranlar ise hafta sonları komşu ilçelerden de ziyaretçi çeker. Bu nedenle Narlıdere'de dijital çalışmanın amacı agresif satış değil, işletmenin güvenilir, ulaşılabilir ve aktif olduğunu göstermektir. Düzenli güncellenen bir profil ve sade bir site, bu mesajı vermek için yeterli araçlardır."
+  },
+  "needs": [
+    {
+      "heading": "Kişisel hizmetlerde tanıtım",
+      "text": "Fizyoterapist, diyetisyen, psikolog ya da özel ders öğretmeni için site, uzmanın kendisini tanıtır. Eğitim geçmişi, çalışma yöntemi ve randevu bilgisi açık ve samimi bir dille yazılmalı; stok fotoğraflar yerine gerçek fotoğraflar tercih edilmeli."
+    },
+    {
+      "heading": "Ev hizmetlerinde hizmet alanı",
+      "text": "Tadilat, boya, temizlik ya da bahçe bakımı yapan biri için müşterinin “bu usta bizim semte gelir mi” sorusuna cevap vermek önemlidir. İşletme Profili'nde hizmet bölgesini tanımlamak ve sitede yapılan işlerin fotoğraflarını paylaşmak bu soruyu cevaplar."
+    },
+    {
+      "heading": "Sahil işletmelerinde hafta sonu trafiği",
+      "text": "Kıyıdaki bir kafe ya da balık restoranı için cuma ve cumartesi günleri yapılan paylaşımlar ve haftalık menü güncellemeleri, hafta sonu plan yapan kişiye ilham verir."
+    }
+  ],
+  "services": [
+    {
+      "slug": "hazir-web-site",
+      "why": "Narlıdere'de tek kişinin yürüttüğü klinik, stüdyo ya da özel ders işi için hızlı kurulan, randevu ve iletişim bilgisini öne çıkaran hazır siteler çoğu zaman yeterli olur."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Sahildeki kafe ve restoranlar için hafta sonuna dönük paylaşım takvimi ve düzenli hikâye içerikleriyle komşu ilçelerden gelen ziyaretçiyi hedefliyoruz."
+    },
+    {
+      "slug": "kartvizit-tasarimi",
+      "why": "Tavsiyeyle iş alan ustalar ve uzmanlar için kartvizit hâlâ elden ele dolaşan bir araç; üzerine eklenen karekod müşteriyi doğrudan sitenize ya da yorum sayfanıza götürür."
+    }
+  ],
+  "localSeo": {
+    "heading": "Narlıdere'de semt adlarıyla yerel aramada var olmak",
+    "text": "Narlıdere'de aramalar genellikle kısa ve yakınlık odaklıdır: “Narlıdere pilates”, “Sahilevleri kafe”, “Narlıdere fizyoterapist”. İşletme Profili'nizde adres ya da hizmet bölgesini doğru tanımlayın, yakınınızdaki metro istasyonunu açıklamada belirtin. Hizmet alanınız Balçova ve Güzelbahçe'yi de kapsıyorsa bunları ekleyin. Müşterileriniz büyük ölçüde güvene dayalı karar verdiği için yorumlar burada daha da önemlidir; her yoruma kısa, kişisel bir yanıt yazın."
+  },
+  "neighborhoods": [
+    "Sahilevleri",
+    "Ilıca",
+    "Çamtepe",
+    "Limanreis",
+    "Narlı",
+    "Yenikale"
+  ],
+  "faqs": [
+    {
+      "q": "Evde özel ders veriyorum; adres göstermeden haritada görünebilir miyim?",
+      "a": "Evet. Profilinizi hizmet alanı işletmesi olarak kurup adresinizi gizleyebilir, ders verdiğiniz semtleri hizmet bölgesi olarak tanımlayabilirsiniz. Böylece Narlıdere ve çevresindeki aramalarda görünürken ev adresiniz paylaşılmaz."
+    },
+    {
+      "q": "Müşterilerimiz genellikle ileri yaşta; sitemiz buna göre nasıl olmalı?",
+      "a": "Büyük ve okunaklı yazı, yüksek kontrast, az sayıda menü ve görünür bir telefon butonu bu kitle için en önemli unsurlar. Formları kısa tutmak, gereksiz açılır pencerelerden kaçınmak da kullanımı kolaylaştırır."
+    },
+    {
+      "q": "Sizinle çalışmak için İstanbul'a gelmem gerekir mi?",
+      "a": "Hayır. Tüm süreci telefon, WhatsApp ve görüntülü görüşmeyle yürütüyoruz. İstanbul'a yolunuz düşerse Şişli'deki ofisimizde de görüşebiliriz, ama bu zorunlu değil."
+    }
+  ]
+}

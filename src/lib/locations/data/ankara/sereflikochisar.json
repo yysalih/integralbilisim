@@ -1,0 +1,68 @@
+{
+  "slug": "sereflikochisar",
+  "name": "Şereflikoçhisar",
+  "title": "Şereflikoçhisar'da Tuz ve Tarım Firmalarına Web Sitesi",
+  "description": "Tuz Gölü kıyısındaki Şereflikoçhisar'da tuz işletmeleri, tarım üreticileri, yol üstü tesisler ve esnaf için web sitesi, ürün kataloğu ve harita kaydı.",
+  "h1": "Tuz Gölü kıyısından ürün ve hizmetinizi tanıtın",
+  "lead": "Şereflikoçhisar, Tuz Gölü ve tuz üretimiyle tanınan, Ankara–Aksaray yolu üzerindeki bir ilçe. Tuz işleyen firmalardan yol kenarındaki lokantalara kadar farklı işletmelerin dijital ihtiyaçlarını uzaktan planlıyoruz.",
+  "intro": [
+    "Türkiye'de tuz üretiminin önemli bir bölümünün yapıldığı Tuz Gölü'nün kıyısındaki Şereflikoçhisar, tuz üretimi ve işlenmesiyle bilinen bir ilçedir. Göl çevresindeki tuzlalarda üretilen ham tuz, işleme tesislerinde sofra tuzundan sanayi tuzuna kadar farklı ürünlere dönüşür. Bu ürünlerin alıcısı çoğunlukla toptancılar, gıda üreticileri ve sanayi firmalarıdır.",
+    "Ankara'yı Aksaray ve Adana yönüne bağlayan yol üzerinde bulunması ise ilçeye akaryakıt istasyonları, lokantalar ve dinlenme tesislerinden oluşan bir yol ekonomisi kazandırır. Göl manzarası ve tuz düzlükleri de fotoğraf için gelen ziyaretçilerin ilgisini çeker. Bu üç farklı kitleye hitap eden işletmelerle İstanbul'dan, görüntülü görüşme ve telefonla çalışıyoruz."
+  ],
+  "economy": {
+    "heading": "Tuz, hububat ve yol ekonomisi",
+    "text": "Şereflikoçhisar'da ekonomi tuz üretimi, hububat tarımı ve hayvancılık üzerine kuruludur. Tuz sektöründe satış çoğunlukla işletmeden işletmeye yapılır; alıcı ürün özelliklerini, ambalaj seçeneklerini ve sevkiyat imkânını sorgular. Bu kitle için gösterişli bir site değil, teknik bilgiyi düzenli sunan bir katalog ve güvenilir bir iletişim kanalı önemlidir. Tarım tarafında üreticiler kooperatifler ve tüccarlar üzerinden satış yapar; yol üstü işletmeler ise anlık, haritadan gelen müşteriye bağımlıdır."
+  },
+  "needs": [
+    {
+      "heading": "Tuz firmaları için teknik katalog",
+      "text": "Sofra tuzu, sanayi tuzu, yol tuzu ya da hayvan yalama tuzu gibi ürün gruplarını, ambalaj boyutlarını ve teknik özellikleri gösteren bir katalog hem sitede hem PDF olarak gönderilebildiğinde satış görüşmelerini kısaltır. Analiz belgelerini ve sertifikaları görünür kılmak kurumsal alıcının güvenini artırır."
+    },
+    {
+      "heading": "Yol üstü tesislerin haritadaki yeri",
+      "text": "Ankara ile güney illeri arasında yolculuk eden sürücü, mola yerini çoğu zaman yoldayken haritadan seçer. Doğru çalışma saatleri, menü fotoğrafları ve otopark, mescit gibi özelliklerin işaretli olması bu kısa kararı sizin lehinize çevirir."
+    },
+    {
+      "heading": "Tuz Gölü manzarasını tanıtıma dönüştürmek",
+      "text": "Göl kıyısında ya da yakınında hizmet veren bir işletme için gün batımı ve tuz düzlüğü fotoğrafları güçlü bir tanıtım malzemesidir. Bu görselleri sosyal medyada ve işletme profilinde kullanmak, göl için gelen ziyaretçiyi size yönlendirir."
+    }
+  ],
+  "services": [
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Tuz ürünlerinin çeşitlerini, ambalajlarını ve teknik değerlerini gösteren basılı ve dijital katalog, toptancı ve sanayi alıcısıyla yapılan görüşmelerde elinizin altında olur."
+    },
+    {
+      "slug": "web-tasarim",
+      "why": "Kurumsal alıcıya yönelik, ürün grupları ve teklif formu içeren, Türkçe ve gerekirse İngilizce bir firma sitesi tasarlıyoruz."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "“Toptan sanayi tuzu” ya da “yol tuzu tedarikçisi” gibi ticari aramalarda görünmek, Şereflikoçhisar'daki bir tuz firmasına il dışından yeni alıcı getirebilir."
+    }
+  ],
+  "localSeo": {
+    "heading": "Şereflikoçhisar'da haritada ve aramada doğru konum",
+    "text": "Tuz işleme tesisleri çoğu zaman yerleşim alanının dışında, göle yakın noktalarda bulunur; harita iğnesinin tesis girişini gösterdiğinden emin olun, çünkü sevkiyat için gelen kamyon şoförü de bu kaydı kullanır. Yol üstü işletmeler için kategori, çalışma saatleri ve özellikler bölümü kritik önemdedir. Açıklamada Tuz Gölü'ne, Yavşan çevresine ya da ana yola göre konumunuzu belirtin. Ürün ve hizmet sayfalarında ilçe adını doğal biçimde kullanın; aynı ifadeyi tekrar tekrar yazmak yerine somut bilgi verin."
+  },
+  "neighborhoods": [
+    "Şereflikoçhisar merkez",
+    "Yavşan",
+    "Tuz Gölü kıyısı",
+    "Ankara–Aksaray yolu çevresi"
+  ],
+  "faqs": [
+    {
+      "q": "Tuz ürünlerimizi internetten perakende satmalı mıyız?",
+      "a": "Tuz ağır ve birim fiyatı düşük bir ürün olduğu için perakende kargoda gönderim maliyeti çoğu zaman ürünün önüne geçer. Özel ambalajlı ya da katma değerli ürünleriniz varsa küçük bir çevrim içi mağaza denenebilir; asıl satışınız toptansa kurumsal site ve katalog daha doğru bir yatırımdır."
+    },
+    {
+      "q": "Yurt dışına satış yapmak istiyoruz, sitemizi buna nasıl hazırlarız?",
+      "a": "İngilizce ürün sayfaları, teknik değerler, ambalaj seçenekleri ve kolay bir teklif formu ilk adımlardır. Alan adınız ve kurumsal e-postanız da yabancı alıcının güveninde rol oynar. Ek dil seçeneklerini talebe göre sonradan ekleyebiliriz."
+    },
+    {
+      "q": "Yol üstündeki lokantamız için web sitesi gerekli mi?",
+      "a": "Yoldan geçen sürücü siteye değil haritaya bakar; bu yüzden ilk yatırım Google İşletme Profili olmalıdır. Menü, fotoğraflar ve özellikler eksiksiz girildiğinde çoğu durumda bu yeterlidir. Grup ya da otobüs yemeği gibi organizasyonlar alıyorsanız bunları anlatan tek sayfalık bir site ek fayda sağlar."
+    }
+  ]
+}

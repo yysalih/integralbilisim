@@ -1,0 +1,70 @@
+{
+  "slug": "adalar",
+  "name": "Adalar",
+  "title": "Adalar'da Otel, Pansiyon ve Restoran İçin Web Sitesi",
+  "description": "Büyükada, Heybeliada ve Burgazada'daki pansiyon, restoran ve kafeler için sezon öncesi hazırlanan web sitesi, menü sayfası ve doğru zamanlanmış reklam.",
+  "h1": "Adalar işletmeleri için sezona hazır dijital vitrin",
+  "lead": "Adalar'da kazanç birkaç aya sıkışır; ziyaretçi vapura binmeden önce telefonundan karar verir. Pansiyonunuzun, restoranınızın ya da bisiklet kiralama dükkânınızın o anda bulunabilmesi için sitenizi ve reklamınızı sezon takvimine göre kuruyoruz.",
+  "intro": [
+    "Adalar, İstanbul'un geri kalanından farklı işler. Motorlu araç trafiği yok, ziyaretçi iskeleden yürüyerek ya da bisikletle dağılıyor ve ilk gördüğü yer çoğu zaman yol üstündeki kafe veya balıkçı oluyor. Ama bugün bu ilk karar çoğunlukla iskelede değil, Kabataş ya da Bostancı'da vapuru beklerken, telefonda veriliyor. Ada adıyla “pansiyon”, “kahvaltı” veya “balık” araması yapan biri, karşısına çıkan ilk iki üç işletmeye bakıyor.",
+    "Bu yüzden ada işletmesi için web sitesi gösterişten çok pratiklik demek: açık olduğunuz aylar, iskeleye yürüme mesafesi, oda fotoğrafları, menü ve tek dokunuşla arama ya da WhatsApp. Ofisimiz Şişli'de; isterseniz orada yüz yüze konuşuruz, ama sezon ortasında adadan ayrılamayan işletmelerle görüntülü görüşme ve telefonla rahatça ilerliyoruz."
+  ],
+  "economy": {
+    "heading": "Sezona bağlı küçük işletmelerin adası",
+    "text": "Büyükada, Heybeliada, Burgazada ve Kınalıada'nın ekonomisi büyük ölçüde günübirlik ziyaretçiye ve yaz aylarında kalan misafire dayanıyor: pansiyonlar, butik oteller, restoranlar, kafeler, dondurmacılar, bisiklet kiracıları ve hediyelik eşya satan küçük dükkânlar. Kış aylarında hareket belirgin biçimde azalıyor. Dijital tarafta bunun anlamı şu: bütçeyi yıl boyuna yaymak yerine ilkbaharda hazırlanmak, sezon başında görünür olmak ve kışın sitedeki bilgileri güncel tutmak. Kapalı olduğunuz bir dönemde “açığız” görünmek de, açıkken haritada kapalı görünmek de müşteri kaybettirir."
+  },
+  "needs": [
+    {
+      "heading": "Oda ve masa talebini telefona yönlendirmek",
+      "text": "Küçük bir pansiyonun karmaşık bir rezervasyon motoruna çoğu zaman ihtiyacı yok. Oda tipleri, fotoğraflar, kahvaltı bilgisi ve doğrudan WhatsApp düğmesi olan sade bir site, aracı platform komisyonu ödemeden talep toplamanın en kolay yoludur."
+    },
+    {
+      "heading": "Sezon başı ve hafta sonu odaklı reklam",
+      "text": "Ada aramaları bahar aylarında ve hafta sonlarına doğru yükselir. Reklamı tüm yıla yaymak yerine bu dönemlere ve İstanbul içinden yapılan aramalara yoğunlaştırmak, küçük bütçenin boşa gitmesini önler."
+    },
+    {
+      "heading": "Menü ve fiyatın güncel kalması",
+      "text": "Restoran ve kafelerde ziyaretçi, oturmadan önce menüye bakmak ister. Kolayca güncellenebilen bir menü sayfası, masadaki karekodla da kullanılabilir ve eski fiyat yüzünden yaşanan tatsızlıkları azaltır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Pansiyon ve restoranlar için hızlı açılan, mobilde rahat okunan, oda veya menü odaklı bir site kuruyoruz; vapurda zayıf bağlantıda bile hafif kalmasına dikkat ediyoruz."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Kampanyayı açılış tarihinize göre başlatıp sezon bitince durduruyoruz; hedeflemeyi ada adlarıyla yapılan aramalara ve İstanbul'a sınırlıyoruz."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Adalar görsel bir yer; deniz, bahçe ve sofra fotoğrafları paylaşım yoluyla yeni misafir getirir. Sezon boyunca düzenli içerik takvimi hazırlıyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Haritada doğru adada, doğru saatlerle görünmek",
+    "text": "Google İşletme Profili'nde işletmenizin hangi adada olduğunu net yazın; Büyükada'daki bir pansiyonun Heybeliada aramalarında öne çıkması zordur, bu yüzden profil ve site metni gerçekte bulunduğunuz adayı esas almalı. Sezonluk açılış ve kapanış tarihlerini profilde özel çalışma saatleri olarak girin. Misafirlerden yorum isterken iskeleye uzaklık, kahvaltı ya da manzara gibi ayrıntılardan bahsetmelerini rica etmek, bu kelimelerle yapılan aramalarda işinize yarar. Sitede Nizam veya Maden gibi mahalle adlarını adresinizle uyumlu biçimde geçirin."
+  },
+  "neighborhoods": [
+    "Büyükada",
+    "Heybeliada",
+    "Burgazada",
+    "Kınalıada",
+    "Nizam",
+    "Maden"
+  ],
+  "faqs": [
+    {
+      "q": "Sadece yaz aylarında açığız; kışın siteyi kapatmalı mıyız?",
+      "a": "Kapatmayın. Alan adı ve barındırma süreklilik ister; site kışın da açık kalır, yalnızca “sezon şu tarihte açılıyor” bilgisini ve ön rezervasyon için iletişim yolunu öne çıkarırız. Böylece erken plan yapan misafiri kaçırmazsınız."
+    },
+    {
+      "q": "Fotoğraf çekimi için adaya gelmeniz gerekir mi?",
+      "a": "Yerinde çekim sunmuyoruz. Telefonla nasıl çekim yapmanız gerektiğini, hangi açıların ve ışığın işe yaradığını anlatan kısa bir liste veriyoruz; elinizdeki görselleri birlikte seçip düzenliyoruz."
+    },
+    {
+      "q": "Rezervasyon platformlarında zaten varız, ayrıca site neden gerekli?",
+      "a": "Platformlar görünürlük sağlar ama her rezervasyondan pay alır ve misafirle doğrudan iletişimi sınırlar. Kendi siteniz, sizi daha önce ağırlanmış misafirin tekrar bulduğu ve doğrudan yazdığı yer olur."
+    }
+  ]
+}

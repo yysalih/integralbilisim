@@ -1,0 +1,72 @@
+{
+  "slug": "besiktas",
+  "name": "Beşiktaş",
+  "title": "Beşiktaş ve Levent'te Kurumsal Kimlik ve Web Sitesi",
+  "description": "Levent ve Gayrettepe plazalarındaki şirketler, Beşiktaş çarşısı ve Bebek-Ortaköy işletmeleri için kurumsal kimlik, web sitesi ve mobil uygulama.",
+  "h1": "Levent'ten Ortaköy'e, Beşiktaş'ta markanızı her yerde tutarlı gösterin",
+  "lead": "Beşiktaş'ta bir şirketin ilk izlenimi çoğu zaman bir toplantı davetinin altındaki imzada, web sitesinde ya da LinkedIn sayfasında oluşur. Bu izlenimin her temas noktasında aynı kalitede olmasını sağlıyoruz.",
+  "intro": [
+    "Beşiktaş, Levent ve Gayrettepe hattındaki plazalarıyla İstanbul'un başlıca iş merkezlerinden biri. Holding merkezleri, finans ve teknoloji şirketleri, hukuk büroları, danışmanlık ve reklam ajansları bu bölgede yoğunlaşıyor. Sahil tarafında ise Beşiktaş çarşısı, Ortaköy ve Bebek'te kafe, restoran ve butiklerden oluşan canlı bir yerel ticaret var.",
+    "Ofisimiz Şişli Esentepe'de, yani Levent'in hemen komşusu. Beşiktaş'taki müşterilerimizle yüz yüze toplantı ayarlamak bu yüzden kolay; yine de pek çok proje görüntülü görüşmelerle yürüyor. 2007'den beri kurumsal kimlikten mobil uygulamaya kadar birbirine bağlı işleri tek ekip olarak üstleniyoruz."
+  ],
+  "economy": {
+    "heading": "Plaza ekonomisi ve sahil ticareti",
+    "text": "Levent ve çevresindeki şirketler genellikle başka şirketlere satış yapar; karar süreci uzundur, birden fazla kişi siteyi inceler ve sunum dosyasını okur. Bu kitle için tasarımın sade, bilgilerin doğru ve sitenin hızlı olması belirleyicidir. Yıldız Teknik Üniversitesi ile Boğaziçi Üniversitesi'nin ilçedeki kampüsleri, girişimlerin ve teknoloji odaklı ekiplerin bölgede kalmasına katkı sağlar. Sahil tarafında ise turistlerin ve hafta sonu ziyaretçilerinin uğradığı yeme-içme işletmeleri, butikler ve galeriler vardır; bunlar için görsel içerik ve harita görünürlüğü ön plandadır."
+  },
+  "needs": [
+    {
+      "heading": "Yatırımcıya ve kurumsal müşteriye hazır görünüm",
+      "text": "Yeni kurulan bir şirket yatırım görüşmesine, köklü bir şirket ise ihaleye girerken aynı soruyla karşılaşır: marka, ciddiyetini her temas noktasında gösteriyor mu? Logo, yazı karakterleri, sunum şablonları ve e-posta imzası arasındaki tutarlılık bu sorunun yanıtıdır."
+    },
+    {
+      "heading": "Müşteriye uygulama üzerinden hizmet",
+      "text": "Abonelik, randevu, sadakat programı veya saha ekibi yönetimi gibi tekrar eden işlemleri olan şirketler için mobil uygulama, müşteriyle ilişkiyi telefonun ana ekranına taşır. Önce web üzerinde denenmiş bir akışla başlamak riski azaltır."
+    },
+    {
+      "heading": "Sahil işletmelerinde yoldan geçeni yakalamak",
+      "text": "Ortaköy ve Bebek'te ziyaretçi, yürürken telefonundan yakındaki kahvaltı yerini veya galeriyi arar. Güncel menü, gerçek fotoğraflar ve çalışma saatleriyle eksiksiz bir harita kaydı, burada reklamdan önce gelen adımdır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "kurumsal-kimlik",
+      "why": "Levent'teki bir şirketin logo kullanım kılavuzundan sunum şablonuna, antetli kâğıttan e-posta imzasına kadar tüm temas noktalarını tek bir sistemde toplarız."
+    },
+    {
+      "slug": "web-tasarim",
+      "why": "Karar sürecinde birden fazla kişinin incelediği kurumsal siteler için hızlı, çok dilli ve içeriği kolayca güncellenebilen bir yapı kurarız."
+    },
+    {
+      "slug": "mobil-uygulama",
+      "why": "Beşiktaş'taki teknoloji ve hizmet şirketleri için iOS ve Android'de çalışan, müşteri hesabı, bildirim ve randevu gibi özellikler içeren uygulamalar geliştiririz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Plaza adresinde doğru kat, sahilde doğru semt",
+    "text": "Plazada çalışan bir firma için Google İşletme Profili adresinde bina adı ve kat bilgisini eksiksiz yazmak, ziyaretçinin ve kuryenin doğru yere ulaşmasını sağlar. Kurumsal firmalarda harita araması kadar marka adıyla yapılan arama da önemlidir; profilinizin ve sitenizin aynı adı, adresi ve telefonu göstermesi gerekir. Ortaköy, Bebek, Etiler ya da Beşiktaş çarşısındaki işletmeler ise semt adını açıklamada kullanmalı, çünkü bu bölgede arama yapan biri çoğu zaman ilçeyi değil semti yazar."
+  },
+  "neighborhoods": [
+    "Levent",
+    "Etiler",
+    "Gayrettepe",
+    "Ortaköy",
+    "Bebek",
+    "Akatlar",
+    "Ulus",
+    "Balmumcu"
+  ],
+  "faqs": [
+    {
+      "q": "Levent'teyiz; toplantıyı nerede yapabiliriz?",
+      "a": "Esentepe'deki ofisimiz Levent'e yakın; randevuyla burada görüşebiliriz. Ekibinizin farklı yerlerden katılması gerekiyorsa görüntülü toplantı da aynı verimle işler ve ekran paylaşarak tasarımları birlikte inceleyebiliriz."
+    },
+    {
+      "q": "Kurumsal kimlik yenilemesi mevcut logomuzu tamamen değiştirmek mi demek?",
+      "a": "Hayır. Çoğu zaman logo korunur; renkler, yazı karakterleri ve kullanım kuralları netleştirilir. Logonun kendisi güncel görünmüyorsa modernize edilmesini öneririz, ama kararı mevcut tanınırlığınızı da hesaba katarak birlikte veririz."
+    },
+    {
+      "q": "Mobil uygulama mı, mobil uyumlu site mi?",
+      "a": "Kullanıcılarınız hizmetinizi sık ve tekrarlı kullanıyorsa, bildirim veya çevrim dışı erişim gerekiyorsa uygulama anlamlı olur. Yalnızca bilgi vermek ve iletişim almak istiyorsanız mobil uyumlu bir site yeterlidir. İhtiyacı birlikte inceleyip gereksiz maliyetten kaçınmanızı sağlarız."
+    }
+  ]
+}

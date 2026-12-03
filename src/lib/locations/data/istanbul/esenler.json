@@ -1,0 +1,70 @@
+{
+  "slug": "esenler",
+  "name": "Esenler",
+  "title": "Esenler'de Atölye ve Otogar Esnafına Web Sitesi",
+  "description": "Esenler'deki küçük sanayi atölyeleri, otogar çevresindeki firmalar ve Davutpaşa'daki işletmeler için hazır web sitesi, alan adı, e-posta ve logo.",
+  "h1": "Esenler'in atölyeleri ve otogar esnafı için sade, işleyen bir başlangıç",
+  "lead": "Esenler'de pek çok işletme internette ya hiç yok ya da yalnızca bir telefon numarasıyla var. İlk adımı doğru atmak sonraki her şeyi kolaylaştırır.",
+  "intro": [
+    "Esenler, Büyük İstanbul Otogarı'nın da adıyla anıldığı, şehirlerarası ulaşımın ve küçük ölçekli üretimin iç içe olduğu bir ilçe. Konfeksiyon atölyeleri, mobilya ve metal işleri yapan küçük imalathaneler, oto tamir ve yedek parça dükkânları ilçede yoğun biçimde yer alıyor. Davutpaşa'daki Yıldız Teknik Üniversitesi kampüsü de ilçeye öğrenci ve akademik bir hareket katıyor.",
+    "Biz 2007'den beri Şişli Esentepe'den çalışıyoruz. Esenler'deki bir atölyeyle çalışırken görüşmeleri çoğunlukla telefon ve WhatsApp üzerinden yapıyor, ürün fotoğraflarını ve bilgileri bu yoldan topluyoruz. İsterseniz ofisimizde bir araya gelip planı birlikte de çıkarabiliriz."
+  ],
+  "economy": {
+    "heading": "Atölye, otogar ve mahalle esnafı",
+    "text": "Esenler'in iş hayatı büyük ölçüde küçük işletmelerden oluşur. Fason çalışan tekstil atölyeleri, sipariş üzerine üretim yapan mobilya ve metal ustaları ve bu işletmelere malzeme sağlayan dükkânlar ilçenin üretim tarafını oluşturur. Otogar çevresinde ise otobüs firmalarının acenteleri, kargo ve emanet hizmetleri, lokantalar ve oteller bulunur. Yoğun konut alanlarında mahalle esnafı canlıdır. Bu işletmelerin bir kısmı hâlâ kişisel e-posta adresiyle ve eksik bir harita kaydıyla çalışır; dijitalde ilk adım genellikle bu temel eksikleri tamamlamaktır."
+  },
+  "needs": [
+    {
+      "heading": "Atölyenin işini gösteren bir sayfa",
+      "text": "Fason iş arayan bir marka ya da özel sipariş vermek isteyen müşteri, atölyenin daha önce ne ürettiğini görmek ister. Makine parkı, üretilen ürün tipleri ve iş örneklerinin fotoğraflarından oluşan sade bir site, ilk görüşmeden önce güven oluşturur."
+    },
+    {
+      "heading": "Firma adıyla e-posta ve alan adı",
+      "text": "Bir tedarikçiye ya da kurumsal müşteriye kişisel bir e-posta adresinden teklif göndermek işin ciddiyetini zayıflatır. Firma adına alınmış bir alan adı ve onunla çalışan e-posta hesapları, düşük maliyetli ama etkili bir adımdır."
+    },
+    {
+      "heading": "Otogar içinde konum doğruluğu",
+      "text": "Otogarın geniş alanında acente, emanet veya lokanta arayan yolcu haritada gördüğü noktaya yürür. Peron ya da blok numarası gibi ayrıntıları profilinizde belirtmek, müşterinin sizi kaybolmadan bulmasını sağlar."
+    }
+  ],
+  "services": [
+    {
+      "slug": "hazir-web-site",
+      "why": "Esenler'deki bir atölye ya da tamirhane için iş örneklerini, iletişim bilgisini ve konumu gösteren, kendiniz güncelleyebileceğiniz bir site hızla yayına alınır."
+    },
+    {
+      "slug": "domain-hosting",
+      "why": "Firma adınıza uygun alan adını seçer, kurumsal e-posta hesaplarını kurar ve sitenizin barındırma hizmetini tek yerden yönetiriz; yenileme tarihlerini sizin yerinize takip ederiz."
+    },
+    {
+      "slug": "logo-calismasi",
+      "why": "Tabelası, iş önlüğü veya fatura başlığı için hâlâ logosu olmayan Esenler esnafına, her ölçüde okunabilen sade bir logo hazırlarız."
+    }
+  ],
+  "localSeo": {
+    "heading": "Davutpaşa'dan Atışalanı'na mahalle düzeyinde görünürlük",
+    "text": "Esenler'de esnaf aramaları genellikle mahalle adıyla yapılır; “Davutpaşa matbaa” ya da “Menderes oto elektrik” gibi. Google İşletme Profili açarken işletme adını tabelanızdaki gibi yazın, ada anahtar kelime eklemeyin; bu Google'ın kurallarına aykırıdır ve profilin askıya alınmasına yol açabilir. Atölye olarak müşteriyi yerinde ağırlamıyorsanız adresi gizleyip hizmet bölgesi olarak Esenler ve çevre ilçeleri seçebilirsiniz. Otogar içindeki işletmeler ise konumlarını peron veya blok bilgisiyle tarif etmeli."
+  },
+  "neighborhoods": [
+    "Davutpaşa",
+    "Atışalanı",
+    "Menderes",
+    "Oruçreis",
+    "Tuna",
+    "Kemer"
+  ],
+  "faqs": [
+    {
+      "q": "Atölyemiz fason çalışıyor; web sitesi bize iş getirir mi?",
+      "a": "Doğru kurulursa getirebilir. Fason üretici arayan markalar ürettiğiniz ürün tiplerine, makine kapasitenize ve iletişim bilginize bakar. Bu bilgileri açıkça veren bir site, sizi tanımayan firmanın ilk aramayı yapmasını kolaylaştırır; sonucu ise yine pazarlık ve iş kalitesi belirler."
+    },
+    {
+      "q": "Sadece alan adı ve e-posta alabilir miyiz, site sonra gelsin?",
+      "a": "Elbette. Alan adınızı ve kurumsal e-postanızı şimdi kurar, site için hazır olduğunuzda aynı alan adı üzerinde çalışmaya başlarız. Böylece kartvizit ve faturalarınızda kullandığınız adres hiç değişmez."
+    },
+    {
+      "q": "Otogarda bir acentemiz var; Google'da nasıl görünürüz?",
+      "a": "Önce Google İşletme Profili'nizi doğru kategoriyle açıp konumu otogarın içinde tam yerinize sabitleyin. Çalışma saatlerini, hangi firmaların biletini sattığınızı ve telefon numaranızı ekleyin. Yolculardan gelen yorumlara yanıt vermek de profilin güncel göründüğünü gösterir."
+    }
+  ]
+}

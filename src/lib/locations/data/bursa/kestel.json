@@ -1,0 +1,68 @@
+{
+  "slug": "kestel",
+  "name": "Kestel",
+  "title": "Kestel Sanayi ve Üretim Firmalarına Kurumsal Web Sitesi",
+  "description": "Kestel'de Barakfakih OSB çevresindeki üreticiler, yan sanayi firmaları ve bahçe tarımı yapan işletmeler için kurumsal site, katalog ve Google Ads desteği.",
+  "h1": "Kestel'de üretimden teklife giden yolu kısaltan kurumsal web siteleri",
+  "lead": "Kestel, Bursa'nın doğusunda sanayisi büyüyen, bir yandan da bahçe tarımını sürdüren bir ilçe. Burada üretim yapan firmaların internetteki yüzü, çoğu zaman ilk teklif görüşmesinden önce müşteriyle tanışır.",
+  "intro": [
+    "Kestel'in ekonomisinde sanayi belirleyici bir yer tutar. Barakfakih Organize Sanayi Bölgesi ve çevresindeki üretim tesisleri, ilçede istihdamın önemli bir kısmını sağlar. Metal işleme, yüzey işlem, makine ve yan sanayi gibi alanlarda faaliyet gösteren firmalar, Bursa'nın otomotiv ve beyaz eşya zinciriyle iş yapar. Dudaklı ve çevresindeki bahçelerde ise meyve tarımı sürer; Saitabat şelalesi ve köyü de ilçenin doğa tarafını temsil eder.",
+    "Metro hattının Kestel'e uzanması, ilçeyi kent merkezine daha da yaklaştırdı; yine de bir sanayi firmasının müşterisi çoğu zaman başka bir şehirde ya da ülkede oturur. Bu yüzden web sitesi, Kestel'deki üreticinin vitrinidir. Biz bu vitrini İstanbul'dan, uzaktan hazırlıyoruz: teknik bilgileri yazılı olarak topluyor, görselleri ve taslakları paylaşımlı klasörler üzerinden sizinle değerlendiriyoruz."
+  ],
+  "economy": {
+    "heading": "OSB merkezli sanayi ve ona eşlik eden bahçe tarımı",
+    "text": "Kestel'deki sanayi firmaları büyük ölçüde başka firmalara üretim yapar. Bu işletmelerde satış, kişisel ilişki ve tekliflerle yürür; ancak yeni bir müşteriye ulaşmak ya da ihale listesine girmek için firmanın kapasitesini, makine parkını ve kalite belgelerini düzgün anlatması gerekir. Tarım tarafında meyve bahçeleri ve küçük üreticiler, ürünlerini toptancıya veya pazara verir. Dijital iş burada iki yönlüdür: sanayici için güven ve teknik açıklık, üretici için doğrudan ulaşılabilirlik."
+  },
+  "needs": [
+    {
+      "heading": "Teknik yeterliliği gösteren kurumsal sunum",
+      "text": "Hangi malzemelerle, hangi toleranslarda ve hangi sektörlere üretim yaptığınızı anlatan sayfalar, satın alma uzmanının firmanızı ön değerlendirmeden geçirmesini kolaylaştırır."
+    },
+    {
+      "heading": "Teklif talebi için düzenli bir form",
+      "text": "Teknik çizim ve adet bilgisinin dosya olarak yüklenebildiği bir teklif formu, e-posta ve telefonla dağınık gelen talepleri tek yerde toplar."
+    },
+    {
+      "heading": "Yeni pazarlara açılmak için hedefli reklam",
+      "text": "Belirli bir üretim hizmetini arayan firmalara Google'da görünmek, fuar beklemeden yeni müşteriyle tanışmanın yollarından biridir."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Kestel'deki üretim firmaları için kapasite, makine listesi, sertifikalar ve teklif formunu içeren iki dilli bir kurumsal site hazırlıyoruz."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "“Yüzey işlem hizmeti” veya “CNC fason işleme” gibi teknik aramalarda görünmek için sektör ve bölge hedefli, dar kapsamlı reklam kampanyaları kuruyoruz."
+    },
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Ana sanayi ziyaretlerinde ve fuarlarda kullanılan, ürün ve hizmet yelpazesini teknik detaylarla anlatan bir firma kataloğu tasarlıyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Kestel'de sanayi adresinizi doğru göstermek",
+    "text": "OSB içindeki firmaların sık yaşadığı sorun, haritada yanlış parselde görünmek ya da hiç görünmemektir. Google İşletme Profili'nde adresi OSB ada ve parsel bilgisiyle tutarlı yazın, iğneyi giriş kapısına koyun ve tır girişini anlatan bir not ekleyin. Hizmet açıklamasında Barakfakih, Kestel ve Bursa adlarını doğal biçimde kullanın. Bahçe tarımı yapan üreticiler ise Dudaklı, Narlıdere veya Saitabat gibi mahalle adlarını profillerine eklemelidir."
+  },
+  "neighborhoods": [
+    "Barakfakih",
+    "Dudaklı",
+    "Narlıdere",
+    "Saitabat"
+  ],
+  "faqs": [
+    {
+      "q": "Fason üretim yapıyoruz ve müşteri isimlerini paylaşamıyoruz; sitede ne gösterebiliriz?",
+      "a": "Müşteri adı vermeden çalıştığınız sektörleri, üretim süreçlerinizi, makine parkınızı ve kalite belgelerinizi gösterebilirsiniz. Gizlilik gerektiren parçaların fotoğrafı yerine süreç fotoğrafları kullanmak da iyi bir çözümdür."
+    },
+    {
+      "q": "Teklif formuna teknik çizim yüklenebilmesi güvenli mi?",
+      "a": "Form üzerinden gelen dosyalar yalnızca sizin belirlediğiniz e-posta adresine ve korumalı bir alana iletilir. Dosya türü ve boyutu sınırlandırılır; böylece hem güvenlik hem de düzen sağlanır."
+    },
+    {
+      "q": "Sanayi firması için sosyal medya gerçekten gerekli mi?",
+      "a": "Her sanayi firması için Instagram öncelik değildir. Bizim önerimiz genellikle önce iyi bir site ve LinkedIn sayfası, ardından ihtiyaç varsa diğer kanallardır. Hedef müşterinizin nerede olduğuna göre karar veriyoruz."
+    }
+  ]
+}

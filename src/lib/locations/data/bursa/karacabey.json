@@ -1,0 +1,69 @@
+{
+  "slug": "karacabey",
+  "name": "Karacabey",
+  "title": "Karacabey Süt, Gıda ve Tarım Firmalarına Web Tasarım",
+  "description": "Karacabey'deki süt ürünleri, salça ve gıda işletmeleri, çiftlikler ve sahil tesisleri için kurumsal site, ambalaj uyumlu kimlik ve dijital reklam; uzaktan.",
+  "h1": "Ovanın bereketini markaya dönüştüren Karacabey işletmeleri için dijital çözümler",
+  "lead": "Karacabey'de süt, domates ve hayvancılık sadece geçim kaynağı değil, ilçenin kimliği. Bu ürünleri işleyen ve satan firmaların internette de aynı ciddiyetle görünmesine yardım ediyoruz.",
+  "intro": [
+    "Karacabey, Bursa'nın batısında, geniş bir ovaya ve Marmara kıyısına yayılan bir tarım ilçesidir. Süt ve süt ürünleri, domates ile salça başta olmak üzere tarıma dayalı gıda sanayisi ilçenin ekonomisinin belkemiğidir. Karacabey Harası ve adını ilçeden alan Karacabey merinosu, bölgenin hayvancılık geçmişinin bilinen simgeleridir. Kocasu deltasındaki longoz ormanı ve Bayramdere tarafındaki sahil ise ilçeye doğa ve yaz turizmi kimliği katar.",
+    "Bu ekonomik doku, Karacabey'deki firmaların dijital ihtiyacını da şekillendirir: gıda üreticisi tedarikçi ve zincir market alıcısına güven vermek, çiftlik ve üretici ürününü tanıtmak, sahil işletmesi de sezonu doldurmak ister. İstanbul'daki ofisimizden Karacabey'e gelmiyoruz; projeleri telefon, e-posta ve görüntülü toplantılarla, her aşamada yazılı onay alarak ilerletiyoruz."
+  ],
+  "economy": {
+    "heading": "Tarladan fabrikaya uzanan bir gıda ilçesi",
+    "text": "Karacabey'de ekonomi, ham ürünün işlenip pakete girdiği noktaya kadar uzanır. Süt toplayıcılarından mandıralara, domates üreticilerinden salça fabrikalarına kadar pek çok firma aynı zincirde yer alır. Bu firmaların müşterileri çoğu zaman kurumsal alıcılardır; satın alma birimleri tedarikçiyi önce internetten inceler, belgelere ve üretim bilgisine bakar. Küçük üretici ve çiftlikler ise doğrudan tüketiciye ulaşmanın yollarını arar. Sahil ve doğa turizmi tarafında ise yaz mevsimi, dijital tanıtımın takvimini belirler."
+  },
+  "needs": [
+    {
+      "heading": "Gıda firmaları için belgeleri öne çıkaran kurumsal site",
+      "text": "Gıda güvenliği sertifikaları, üretim süreci, ürün listesi ve ambalaj seçeneklerini net sunan bir site, zincir market ve ihracat alıcılarıyla yapılacak görüşmelerin ön koşuludur."
+    },
+    {
+      "heading": "Ambalajla uyumlu marka kimliği",
+      "text": "Peynir, yoğurt veya salça raftaki ambalajıyla tanınır. Logonun, renklerin ve etiket dilinin web sitesi ve sosyal medyayla birebir uyumlu olması, tüketicinin markayı her yerde tanımasını sağlar."
+    },
+    {
+      "heading": "Çiftlik ve üreticinin doğrudan satışı",
+      "text": "Köy yumurtası, süt veya mevsim sebzesi satan küçük üreticiler için sipariş günlerini ve teslimat bölgelerini gösteren sade bir sayfa, WhatsApp üzerinden yürüyen satışları düzene sokar."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Karacabey'deki süt ve salça üreticileri için belge, ürün ve üretim tesisi bilgilerini düzenli sunan, kurumsal alıcının aradığını hızlıca bulduğu bir site hazırlıyoruz."
+    },
+    {
+      "slug": "kurumsal-kimlik",
+      "why": "Ambalajdan araç giydirmesine kadar aynı renk ve yazı düzenini kullanan bir kurumsal kimlik, gıda markasının rafta ve ekranda tutarlı görünmesini sağlar."
+    },
+    {
+      "slug": "marka-tescil",
+      "why": "Yöresel bir gıda ürününe isim veren firmalar için marka tescili, ürün tanındıktan sonra yaşanabilecek isim anlaşmazlıklarının önüne geçer; başvuru sürecinde yanınızdayız."
+    }
+  ],
+  "localSeo": {
+    "heading": "Karacabey'de doğru aramalarda yer almak",
+    "text": "Gıda firmaları Google İşletme Profili'nde üretim tesisi ile satış noktasını ayrı ayrı göstermeli; fabrika satış mağazası varsa açılış saatlerini belirtmelidir. Sahil işletmeleri Bayramdere gibi yer adlarını açıklamada kullanmalı, yaz sezonu öncesinde fotoğrafları yenilemelidir. Longoz ormanı veya kuş gözlemi için gelen doğa meraklılarına hizmet eden işletmeler, bu konuya özel bir sayfa açarak “Karacabey longoz” gibi aramalarda bulunabilir."
+  },
+  "neighborhoods": [
+    "Runguşpaşa",
+    "Bayramdere",
+    "Ekmekçi",
+    "Yeni",
+    "Gazi"
+  ],
+  "faqs": [
+    {
+      "q": "Süt ürünleri firmamızın sitesinde hangi belgeleri göstermeliyiz?",
+      "a": "Sahip olduğunuz gıda güvenliği ve kalite belgelerini, işletme kayıt bilgisini ve varsa ihracat izinlerini göstermeniz alıcıya güven verir. Belgenin geçerlilik tarihini güncel tutmak da önemli; süresi geçmiş bir belge ters etki yapar."
+    },
+    {
+      "q": "Salça ve konserve ürünlerimizi online satabilir miyiz?",
+      "a": "Satabilirsiniz. Cam kavanoz gibi kırılabilir ambalajlar için uygun kargo paketlemesi ve koli bazlı satış seçenekleri kurmak gerekir. Toptan ve perakende fiyatı ayrı gösteren bir yapı da hazırlanabilir."
+    },
+    {
+      "q": "Bayramdere'deki tesisimiz için reklam ne zaman başlamalı?",
+      "a": "Yaz tatili planları genellikle ilkbaharda yapılır. Reklamları nisan-mayıs civarında başlatıp sezon ortasında bütçeyi doluluk durumuna göre ayarlamayı öneriyoruz. Kesin zamanlamayı geçmiş rezervasyon verilerinize bakarak birlikte belirleriz."
+    }
+  ]
+}

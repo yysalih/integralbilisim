@@ -1,0 +1,70 @@
+{
+  "slug": "yildirim",
+  "name": "Yıldırım",
+  "title": "Yıldırım Tekstil Atölyeleri ve Esnafına Web Sitesi",
+  "description": "Yıldırım'daki tekstil ve konfeksiyon atölyeleri, dokuma firmaları, mahalle esnafı ve Cumalıkızık'taki turizm işletmeleri için web sitesi, katalog ve tanıtım.",
+  "h1": "Dokuma tezgâhından vitrine: Yıldırım işletmeleri için dijital tanıtım",
+  "lead": "Yıldırım, Bursa'nın köklü tekstil geleneğini sürdüren, kalabalık mahalleleri ve tarihi yapılarıyla yaşayan bir ilçe. Atölyeden mahalle dükkânına kadar her işletmenin internette kendine yer bulması için çalışıyoruz.",
+  "intro": [
+    "Yıldırım, Bursa'nın doğu yakasında, Uludağ eteklerine doğru uzanan, nüfus yoğunluğu yüksek bir merkez ilçedir. Bursa'nın ipek ve dokuma geleneği bu ilçede atölyeler, konfeksiyon firmaları ve fason üretim yapan küçük tesislerle sürer. Yeşil Cami ve Yeşil Türbe, Emir Sultan Camii ve Yıldırım Bayezid Külliyesi gibi erken Osmanlı yapıları ilçenin tarihi kimliğini oluşturur. UNESCO Dünya Mirası Listesi'ndeki Cumalıkızık köyü de Yıldırım sınırları içindedir.",
+    "İlçe, Bursa Teknik Üniversitesi'nin yerleşkesine ve geniş bir mahalle esnafına da ev sahipliği yapar. Bu yapıda tekstil firması yurt içi ve yurt dışı alıcıya, mahalle esnafı çevresindeki sakinlere, Cumalıkızık'taki kahvaltıcı ise ziyaretçiye ulaşmak ister. Biz Yıldırım'daki işletmelerle İstanbul'dan, uzaktan çalışıyoruz: ihtiyacı telefonda konuşuyor, tasarımı ekran paylaşımlı görüşmede birlikte gözden geçiriyoruz."
+  ],
+  "economy": {
+    "heading": "Tekstil atölyeleri, mahalle ticareti ve tarihi turizm",
+    "text": "Yıldırım'ın ekonomisinde tekstil ve konfeksiyon önemli bir yer tutar. Dokuma, örme, dikim ve baskı yapan pek çok küçük ve orta ölçekli firma, markalara fason üretim yapar ya da kendi ürünlerini toptan satar. Bu firmaların büyümesi, yeni alıcı bulmalarına bağlıdır; alıcı da önce internete bakar. Kalabalık mahallelerde ise market, fırın, kuaför, eczane ve tamirci gibi esnaf yoğundur ve onlar için harita görünürlüğü belirleyicidir. Cumalıkızık ve tarihi yapılar çevresinde ise kahvaltı, hediyelik eşya ve rehberlik işletmeleri turizmden beslenir."
+  },
+  "needs": [
+    {
+      "heading": "Fason üretici için kabiliyet odaklı sunum",
+      "text": "Hangi kumaş türleriyle çalıştığınızı, hangi ürün gruplarını ürettiğinizi ve minimum sipariş adetlerini gösteren bir site, markaların ve toptancıların sizi ön değerlendirmeden geçirmesini sağlar."
+    },
+    {
+      "heading": "Toptan alıcıya sezon kataloğu",
+      "text": "Kendi koleksiyonunu üreten tekstil firmaları için her sezon güncellenen dijital ve basılı katalog, showroom'a gelmeyen alıcıya da ürün gösterme imkânı verir."
+    },
+    {
+      "heading": "Cumalıkızık ve tarihi bölgede ziyaretçiye ulaşmak",
+      "text": "Hafta sonu kahvaltı ve gezi için gelen ziyaretçiler, işletmeyi telefonundan seçer. Güncel menü, fotoğraflar, park bilgisi ve yorumlar bu seçimi belirler."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Yıldırım'daki tekstil ve konfeksiyon firmaları için üretim kabiliyetini, makine parkını ve ürün gruplarını iki dilde anlatan bir kurumsal site tasarlıyoruz."
+    },
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Toptan satış yapan tekstil firmaları için sezon koleksiyonunu model kodları, beden ve renk bilgileriyle sunan bir katalog hazırlıyoruz."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Cumalıkızık'taki kahvaltı ve hediyelik eşya işletmeleri ile mahalle esnafı için düzenli, yerel kitleye hitap eden sosyal medya paylaşımları planlıyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Yıldırım'da mahalle ölçeğinde arama görünürlüğü",
+    "text": "Yıldırım'da arama yapan kişi genellikle kendi mahallesine yakın bir işletme arar; bu yüzden Google İşletme Profili'nde Emirsultan, Yeşil veya Mimar Sinan gibi mahalle adını açıklamada belirtmek önemlidir. Tekstil atölyeleri, ziyaret kabul ediyorlarsa profilde randevulu çalıştıklarını yazmalıdır. Cumalıkızık'taki işletmeler “Cumalıkızık kahvaltı” gibi aramaları hedeflemeli, hafta sonu yoğunluğuna göre çalışma saatlerini güncel tutmalı ve ziyaretçi yorumlarına cevap vermelidir."
+  },
+  "neighborhoods": [
+    "Emirsultan",
+    "Yeşil",
+    "Mimar Sinan",
+    "Davutkadı",
+    "Teferrüç",
+    "Cumalıkızık"
+  ],
+  "faqs": [
+    {
+      "q": "Fason üretim yapan atölyemiz için site gerçekten müşteri getirir mi?",
+      "a": "Tek başına değil, ama yeni bir marka veya toptancı sizi önerildiğinde mutlaka internetten araştırır. Düzgün bir site bu aşamada güven verir. Ayrıca “fason triko üretimi” gibi aramalarda görünmek, yeni alıcılarla tanışmanın yollarından biridir."
+    },
+    {
+      "q": "Kataloğumuzu her sezon yeniden mi tasarlatmalıyız?",
+      "a": "Gerekmez. İlk katalogda bir şablon kuruyoruz; sonraki sezonlarda yalnızca ürün fotoğrafları ve bilgileri değişiyor. Bu hem maliyeti hem de hazırlık süresini düşürür."
+    },
+    {
+      "q": "Cumalıkızık'taki kahvaltı evimiz için web sitesi mi, Instagram mı?",
+      "a": "Öncelik genellikle Google İşletme Profili ve Instagram'dır; ziyaretçiler sizi bu iki kanaldan bulur. Rezervasyon alıyorsanız ya da grup ve organizasyon talepleri geliyorsa, bunları toplayan sade bir site eklemek mantıklıdır."
+    }
+  ]
+}

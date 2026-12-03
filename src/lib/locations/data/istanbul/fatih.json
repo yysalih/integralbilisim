@@ -1,0 +1,72 @@
+{
+  "slug": "fatih",
+  "name": "Fatih",
+  "title": "Fatih'te Otel, Toptancı ve Çarşı Esnafına Web Sitesi",
+  "description": "Sultanahmet'te otel, Laleli'de toptancı, Kapalıçarşı'da dükkân: Fatih'teki işletmeler için çok dilli site, e-ticaret ve turiste yönelik reklam.",
+  "h1": "Tarihi Yarımada'da turiste, toptan alıcıya ve İstanbullu müşteriye aynı anda seslenin",
+  "lead": "Fatih'te bir işletmenin müşterisi bazen Madrid'den gelen bir gezgin, bazen Orta Asya'dan sipariş veren bir toptancı, bazen de Aksaray'da oturan bir komşu. Dijital vitrininiz bu farkı görmeli.",
+  "intro": [
+    "Fatih, İstanbul'un tarihi yarımadasının tamamını kapsıyor: Sultanahmet, Ayasofya ve Topkapı Sarayı çevresindeki otel ve restoranlar; Kapalıçarşı, Mısır Çarşısı ve Mahmutpaşa'nın asırlık ticaret dokusu; Laleli ve Aksaray'ın toptan giyim firmaları; Balat ve Fener'in kafeleri ve butik pansiyonları. Kumkapı'nın balık lokantaları, Beyazıt'taki üniversite çevresi ve Çarşamba'nın mahalle esnafı da aynı ilçenin parçası.",
+    "Bu kadar farklı işletmenin ortak bir sorunu var: rekabet yalnızca komşu dükkânla değil, dünya çapındaki rezervasyon ve pazaryeri platformlarıyla. Fatih'teki işletmelerin kendi sitelerinden kendi müşteri ilişkilerini kurmalarına yardımcı oluyor, platformlara bağımlılığı azaltan ve birden fazla dilde çalışan çözümler üzerinde duruyoruz."
+  ],
+  "economy": {
+    "heading": "Asırlık çarşılar, toptan ticaret ve turizm",
+    "text": "Eminönü'den Beyazıt'a uzanan alanda Tahtakale'nin ev gereçleri, Mahmutpaşa'nın çeyiz ve tekstil ürünleri, Kapalıçarşı'nın kuyumcuları, halıcıları ve antikacıları perakende ile toptanı iç içe sürdürüyor. Laleli ise uzun süredir yurt dışından gelen toptan alıcılara hizmet veren hazır giyim firmalarıyla biliniyor. Sultanahmet ve Sirkeci'de otel, pansiyon, seyahat acentesi ve restoranlar yoğunlaşıyor. Bu karışım çok dilli içerik, uluslararası ödeme ve kargo, rezervasyon formları ve ürün katalogları gibi ihtiyaçları ilçede sıradan hâle getiriyor."
+  },
+  "needs": [
+    {
+      "heading": "Rezervasyonu tamamen platforma bırakmamak",
+      "text": "Sultanahmet ve Sirkeci'deki otel ve pansiyonlar için rezervasyon platformları önemli bir kanal, ancak her rezervasyonda komisyon ödeniyor. Oda tiplerini, fotoğrafları ve iletişim seçeneklerini gösteren, birkaç dilde çalışan kendi siteniz, tekrar gelen misafirlerin ve tavsiyeyle bulan ziyaretçilerin doğrudan size yazmasını sağlar."
+    },
+    {
+      "heading": "Toptan alıcılar için ürün kataloğu",
+      "text": "Laleli ve Mahmutpaşa'daki firmaların müşterisi yeni sezon ürünlerini çoğu zaman WhatsApp'tan fotoğraf olarak istiyor. Model kodu, beden aralığı ve seri bilgisiyle düzenlenmiş bir online katalog ya da yalnızca bayilere fiyat gösteren bir B2B sayfası, bu yazışmaları derli toplu hâle getirir."
+    },
+    {
+      "heading": "Tarihi dokuya yakışan bir marka görünümü",
+      "text": "Balat'ta kafe, Kapalıçarşı'da seramik dükkânı ya da Süleymaniye'de lokanta işletiyorsanız mekânın hikâyesi satışın parçası. Logo, menü, ambalaj ve sosyal medya görsellerinde bu hikâyeyi tutarlı anlatmak, turistlerin paylaşımlarıyla yayılan bir tanınırlık oluşturur."
+    }
+  ],
+  "services": [
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Kapalıçarşı ya da Mahmutpaşa'dan yurt dışına satış yapmak isteyen işletmeler için döviz, kargo seçenekleri ve çok dilli ürün sayfalarını destekleyen bir mağaza kuruyoruz."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Sultanahmet'e gelmeden önce otel ya da tur arayan ziyaretçilere kendi dillerinde ve seyahat tarihlerine yakın dönemde reklam göstermek mümkün."
+    },
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Laleli ve Mahmutpaşa'daki toptancılar için sezon kataloğu, fuar broşürü ve fiyat listesini hem basılı hem dijital kullanıma uygun hazırlıyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Turistin ve toptancının aradığı kelimeler farklı",
+    "text": "Fatih'te yerel arama tek dilli düşünülmemeli. Bir turist “hotel near Hagia Sophia”, bir alıcı “Laleli wholesale dress”, bir İstanbullu “Eminönü'de mutfak gereçleri” yazıyor. Google İşletme Profili'nizde kategoriyi ve özellikleri doğru seçin, fotoğrafları düzenli yenileyin ve yabancı dilde gelen yorumlara aynı dilde yanıt verin. Sitenizde Sultanahmet Meydanı, Kapalıçarşı kapıları ya da tramvay durakları gibi tanınan noktalara göre yol tarifi vermek harita aramalarıyla eşleşmenize yardımcı olur. Birden fazla dilde sayfa varsa her dil için ayrı adres ve hreflang etiketi kullanılmalı; bunu kurulumda biz ayarlıyoruz."
+  },
+  "neighborhoods": [
+    "Sultanahmet",
+    "Eminönü",
+    "Laleli",
+    "Aksaray",
+    "Beyazıt",
+    "Balat",
+    "Kumkapı",
+    "Çarşamba"
+  ],
+  "faqs": [
+    {
+      "q": "Otelimin sitesine doğrudan rezervasyon özelliği eklenebilir mi?",
+      "a": "Evet. Kullandığınız kanal yöneticisinin rezervasyon modülünü siteye bağlayabilir ya da daha basit bir talep formu kurabiliriz. Hangisinin uygun olduğu oda sayınıza ve mevcut yazılımınıza bağlı; görüşmede birlikte bakarız."
+    },
+    {
+      "q": "Laleli'de toptancıyım, fiyatlarımı herkes görmesin istiyorum. Mümkün mü?",
+      "a": "Mümkün. Üye olan ve onayladığınız bayilerin fiyatları gördüğü, diğer ziyaretçilerin yalnızca ürün görsellerini incelediği bir yapı kurulabilir. Böylece katalog herkese açık kalırken fiyat politikanız korunur."
+    },
+    {
+      "q": "Turistlere yönelik sitede hangi diller öncelikli olmalı?",
+      "a": "Misafir kitlenize bağlı. Otel ve turizm işletmelerinde İngilizce neredeyse şart; Arapça ve Rusça da sık tercih ediliyor. Toptan giyimde ise alıcılarınızın geldiği ülkeler belirleyici. Önce mevcut müşteri yazışmalarınıza ve rezervasyon kayıtlarınıza bakıp karar vermeyi öneriyoruz."
+    }
+  ]
+}

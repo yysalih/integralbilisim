@@ -1,0 +1,67 @@
+{
+  "slug": "gudul",
+  "name": "Güdül",
+  "title": "Güdül'de Köy Turizmi ve Üreticiler İçin Web Tasarım",
+  "description": "Güdül'de Kirmir Çayı vadisinde doğa gezisi, köy kahvaltısı ve bahçe ürünü sunan işletmeler için sade site, harita kaydı ve sosyal medya; uzaktan çalışıyoruz.",
+  "h1": "Kirmir vadisine gelen gezgine kapınızı internette açın",
+  "lead": "Güdül, kalabalıktan uzak bir doğa kaçamağı arayan Ankaralıların uğradığı sakin bir ilçe. Burada misafir ağırlayan ya da ürün satan işletmeler için az ama doğru dijital adımlar öneriyoruz.",
+  "intro": [
+    "Kirmir Çayı'nın açtığı vadi, eski köy evleri ve bahçeler Güdül'ün kimliğini oluşturur. Ayaş, Beypazarı ve Kızılcahamam arasında kalan konumu, ilçeyi bu yerleri birlikte gezen ziyaretçilerin güzergâhına sokar. Ancak bu ziyaretçiler Güdül'de duracak bir yer ararken çoğu zaman yeterli bilgiye ulaşamaz.",
+    "Bu boşluk küçük işletmeler için bir fırsat. Köy kahvaltısı sunan bir ev, yürüyüş rotası öneren bir pansiyon ya da bahçesinden sebze ve meyve satan bir aile, kendini internette doğru tanıttığında bu güzergâhın bir durağı olabilir. Tanıtımı İstanbul'daki ofisimizden, görüntülü görüşme ve WhatsApp ile birlikte hazırlıyoruz."
+  ],
+  "economy": {
+    "heading": "Vadi tarımı ve doğa gezisi",
+    "text": "Güdül'de ekonomi, vadideki bahçe tarımı ve hayvancılıkla şekillenir; doğa yürüyüşü, fotoğraf gezileri ve köy turizmi buna ek bir gelir kapısı açar. Ziyaretçi sayısı büyük turizm merkezleriyle kıyaslanamaz ama gelenler bilinçli bir tercihle gelir ve deneyimini paylaşmayı sever. Bu da yorumların ve sosyal medya paylaşımlarının Güdül'de sıradan bir reklamdan daha etkili olabileceği anlamına gelir. Küçük bir işletmenin her memnun misafiri, burada görünürlüğe doğrudan katkı yapar."
+  },
+  "needs": [
+    {
+      "heading": "Gezi planının bir parçası olmak",
+      "text": "Güdül'e gelen ziyaretçi günü genellikle birkaç durakla planlar. Sitenizde yakındaki yürüyüş alanlarını, yol durumunu ve size nasıl ulaşılacağını anlatmak, sizi bu planın içine yerleştirir."
+    },
+    {
+      "heading": "Yorum toplama alışkanlığı",
+      "text": "Az sayıda misafirin bıraktığı yorumlar, küçük bir işletmenin haritadaki görünürlüğünü belirgin biçimde etkiler. Misafir ayrılırken uzatılan QR kodlu küçük bir kart, yorum bırakmayı kolaylaştırır."
+    },
+    {
+      "heading": "Bahçe ürününe kendi adınızı vermek",
+      "text": "Sebze, meyve ya da kurutulmuş ürün satan bir aile, ürününe bir isim ve basit bir etiket verdiğinde, yol kenarındaki satış zamanla Ankara'dan gelen siparişlere dönüşebilir."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Güdül'ün doğasını öne çıkaran, fotoğraf ağırlıklı ve rota bilgisi içeren bir site, misafirin sizi gezi planına eklemesini kolaylaştırır."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Vadide çekilen mevsimlik fotoğraflar ve kısa videolar, düzenli bir paylaşım takvimiyle Ankara'daki doğa meraklılarına ulaşır."
+    },
+    {
+      "slug": "logo-calismasi",
+      "why": "Köy kahvaltısı ya da bahçe ürünü için küçük bir logo; tabelayı, etiketi ve sosyal medya profilini aynı kimlik altında toplar."
+    }
+  ],
+  "localSeo": {
+    "heading": "Güdül'de haritada görünmenin yolları",
+    "text": "Güdül'ü gezen kişi genellikle “yakınımdaki kahvaltı” ya da “Güdül pansiyon” gibi aramalar yapar. Google İşletme Profili'nizde doğru kategoriyi seçin, konumu yol tarifinin doğru çalışacağı şekilde ayarlayın ve açıklamada Kirmir Vadisi'ne ya da bulunduğunuz köye yakınlığınızı belirtin. Ürünlerinizi teslim ediyorsanız hizmet alanına Ayaş ve Beypazarı gibi çevre ilçeleri ekleyebilirsiniz. Fotoğraflarınızı mevsim değiştikçe yenileyin; yaz yeşili ile kış manzarası arasındaki fark, aramadaki kişiye güncel olduğunuzu gösterir."
+  },
+  "neighborhoods": [
+    "Güdül merkez",
+    "Kirmir Vadisi",
+    "Tahtacıörencik"
+  ],
+  "faqs": [
+    {
+      "q": "Misafirimiz az, sosyal medyaya ne kadar zaman ayırmalıyız?",
+      "a": "Her gün paylaşım yapmak gerekmez. Mevsim geçişlerinde, özel kahvaltı ya da hasat dönemlerinde yapılan düzenli birkaç paylaşım, hiç paylaşım yapmamaktan çok daha fazla ilgi toplar. Planı birlikte çıkarıyor, isterseniz paylaşımları sizin gönderdiğiniz fotoğraflarla biz hazırlıyoruz."
+    },
+    {
+      "q": "Güdül'deki küçük işletmemiz için çok sayfalı bir site şart mı?",
+      "a": "Çoğu küçük işletme için ana sayfa, fotoğraf galerisi, iletişim ve yol tarifinden oluşan birkaç sayfa yeterlidir. Önemli olan bu sayfaların telefonda hızlı açılması ve bilgilerin güncel olmasıdır. Sonradan rota önerileri ya da yazılar bölümü eklemek mümkündür."
+    },
+    {
+      "q": "Çevredeki diğer işletmelerle ortak tanıtım yapabilir miyiz?",
+      "a": "Evet. Birkaç pansiyon, kahvaltı mekânı ve üreticinin birlikte hazırladığı bir rota sayfası ya da ortak broşür, ziyaretçiye daha dolu bir gün vaat eder. Bu tür ortak işlerde tasarım ve içeriği tek elden hazırlayıp her işletmenin kendi kanalında kullanmasını sağlayabiliriz."
+    }
+  ]
+}

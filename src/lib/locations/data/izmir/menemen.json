@@ -1,0 +1,69 @@
+{
+  "slug": "menemen",
+  "name": "Menemen",
+  "title": "Menemen Çömlekçileri ve Üreticileri İçin Online Satış",
+  "description": "Menemen'in çömlek atölyeleri, Gediz ovasındaki tarım üreticileri ve ilçe esnafı için web sitesi, e-ticaret ve marka tescili; uzaktan çalışıyoruz.",
+  "h1": "Menemen'in toprağından çıkan ürünü daha uzaktaki alıcıya ulaştırın",
+  "lead": "Menemen'de el emeği çömlekten ovanın sebzesine kadar üretim güçlü; eksik olan çoğu zaman satış kanalı. Bunu dijitalde kurmanıza yardım ediyoruz.",
+  "intro": [
+    "Menemen, İzmir'in kuzeyinde, Gediz ovasının bereketli toprakları üzerinde kurulmuş bir ilçe. Asırlardır süren çömlekçilik geleneğiyle tanınıyor; ilçedeki atölyelerde güveç, testi, saksı ve süs eşyaları el ve çarkla şekillendiriliyor. Ova ise sebze ve meyve başta olmak üzere çeşitli tarım ürünleriyle ilçe ekonomisinin bir diğer ayağını oluşturuyor.",
+    "Son yıllarda Ulukent, Seyrek ve Koyundere gibi yerleşimlerde yeni konut alanlarının artmasıyla ilçenin yüzü de değişiyor. İntegral Bilişim, Menemen'deki atölyeler, üreticiler ve esnafla İstanbul Şişli'deki ofisinden telefon ve WhatsApp üzerinden çalışıyor; İzmir'de ofisimiz ya da saha ekibimiz yok."
+  ],
+  "economy": {
+    "heading": "Çömlek atölyeleri, ova tarımı ve büyüyen yeni yerleşimler",
+    "text": "Menemen çömlekçiliği, ilçenin tanıtımında öne çıkan bir zanaat. Atölyelerin önemli bir kısmı yol kenarındaki satış noktalarına, toptan alıcılara ve restoranlara çalışır; fakat el yapımı mutfak eşyasına ilgi duyan kitle Türkiye'nin her yerinde. Tarım tarafında üreticiler genellikle hal ve aracılar üzerinden satış yapar; doğrudan tüketiciye ya da restorana satış yapmak isteyen üretici için dijital kanal yeni bir kapı açabilir. İlçe merkezinde ve yeni yerleşim alanlarında ise günlük hizmet veren esnaf, artan nüfusla birlikte daha fazla rekabetle karşılaşıyor."
+  },
+  "needs": [
+    {
+      "heading": "Kırılabilir ürünün güvenle satılması",
+      "text": "Çömlek ve seramik satan bir atölye için online satışta en kritik konu paketleme ve kargodur. Sitede ürün ölçüleri, fırın ya da ocakta kullanım bilgisi ve kırılma durumunda ne yapılacağı açıkça yazılmalı."
+    },
+    {
+      "heading": "Üreticiden restorana doğrudan satış",
+      "text": "Güveçte yemek servis eden restoranlar, toptan alım için güvenilir bir atölye arar. Toptan fiyat talep formu ve ürün kataloğu içeren bir sayfa, bu alıcıyla bağlantı kurmayı kolaylaştırır."
+    },
+    {
+      "heading": "Adı ve ürünü korumak",
+      "text": "Kendi atölye adıyla tanınmaya başlayan bir üretici için marka tescili, adının başkaları tarafından kullanılmasını önlemenin yoludur. Online satışa açılmadan önce bu adımı atmak sonradan yaşanabilecek sorunları azaltır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Menemen çömleklerini perakende ve toptan satmak isteyen atölyeler için kargo, paketleme ve ürün ölçülerini net gösteren bir mağaza kuruyoruz."
+    },
+    {
+      "slug": "marka-tescil",
+      "why": "Atölye ya da çiftlik adını ürün etiketinde kullanan üreticiler için Türk Patent'e yapılacak marka başvurusunu hazırlıyor, süreci takip ediyoruz."
+    },
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Restoran ve toptancılara gönderilecek ürün kataloğunu, ölçüleri ve kullanım bilgilerini içerecek şekilde baskı ve PDF olarak hazırlıyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Menemen'de hem yoldan geçeni hem de uzaktaki alıcıyı yakalamak",
+    "text": "Çömlek atölyeleri için “Menemen çömlek”, “Menemen güveç satış” gibi aramalar hem İzmirliler hem de bölgeye gezmeye gelenler tarafından yapılır. İşletme Profili'nizde atölyenizin konumunu doğru işaretleyin, ürün fotoğraflarını ve atölyede çalışan ustanın fotoğrafını ekleyin. Atölye ziyaretine açıksanız bunu açıklamada belirtin. Ulukent, Seyrek ya da Emiralem gibi yerleşimlerde hizmet veren esnaf içinse semt adını profil açıklamasında ve sitede kullanmak, yakın çevredeki aramalarda görünmeyi kolaylaştırır."
+  },
+  "neighborhoods": [
+    "Ulukent",
+    "Seyrek",
+    "Koyundere",
+    "Emiralem",
+    "Asarlık"
+  ],
+  "faqs": [
+    {
+      "q": "Çömleklerimizi kargoyla satmak riskli değil mi?",
+      "a": "Doğru paketlemeyle risk azaltılabilir. Sitede kırılma durumunda nasıl bir yol izleyeceğinizi açıkça yazmak ve kargo firmasıyla bu konuda anlaşmak, hem müşterinin güvenini artırır hem de sizi korur."
+    },
+    {
+      "q": "Tarım üreticisiyiz; doğrudan tüketiciye satış için site mantıklı mı?",
+      "a": "Ürününüz kargoya uygunsa ve düzenli arz sağlayabiliyorsanız mantıklı. Taze sebze yerine zeytinyağı, kurutulmuş ürün ya da reçel gibi dayanıklı ürünlerle başlamak lojistiği kolaylaştırır."
+    },
+    {
+      "q": "Menemen'deki atölyemize gelip ürünleri görebilir misiniz?",
+      "a": "Hayır, İzmir'de ekibimiz yok. Ürünlerinizi görüntülü görüşmede gösterebilir, fotoğraf ve ölçüleri WhatsApp ile iletebilirsiniz; site ve katalog çalışmasını bu malzemeyle yürütüyoruz."
+    }
+  ]
+}

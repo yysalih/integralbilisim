@@ -1,0 +1,70 @@
+{
+  "slug": "dikili",
+  "name": "Dikili",
+  "title": "Dikili ve Çandarlı İşletmeleri İçin Web Sitesi ve Reklam",
+  "description": "Dikili, Çandarlı ve Nebiler'deki pansiyon, kaplıca ve sera işletmeleri için web sitesi, sezona göre ayrılmış reklam kampanyaları ve kurumsal kimlik.",
+  "h1": "Dikili'de sahil esnafından seracıya dijital düzen",
+  "lead": "Dikili'nin pansiyonlarına, balık restoranlarına ve tarım işletmelerine; yaz misafirini de yıl boyu çalışan alıcıyı da kaçırmayacakları bir internet varlığı kuruyoruz.",
+  "intro": [
+    "Dikili, Bergama'nın batısında körfeze açılan sakin bir sahil ilçesidir. Yazın Çandarlı, Bademli ve Kabakum'a gelen yerli tatilciler nüfusu belirgin biçimde artırır; Nebiler ve çevresindeki kaplıcalar ise yılın başka dönemlerinde de ziyaretçi çeker. İlçenin bir de tarım yüzü vardır: ova tarımı ve jeotermal kaynaklardan yararlanan seracılık.",
+    "İzmir'in hiçbir ilçesinde ofisimiz yok; İstanbul'dan uzaktan çalışıyoruz. Dikili'deki bir işletmeyle süreç genellikle kısa bir telefon görüşmesiyle başlar, görüntülü toplantıyla netleşir ve WhatsApp grubunda devam eder. Fotoğraf ve metinleri siz gönderirsiniz; biz düzenler ve onayınıza sunarız."
+  ],
+  "economy": {
+    "heading": "Yazlık turizm, termal su ve tarım",
+    "text": "Dikili'nin ekonomisi tek bir ayağa dayanmaz. Sahil şeridindeki pansiyonlar, kamp alanları ve restoranlar yaz aylarında yoğun çalışır; Çandarlı'nın kalesi ve plajı bu sezonun simgesidir. Jeotermal kaynaklar hem kaplıca turizmini hem de sera üretimini besler. Bu çeşitlilik, işletmelerin farklı takvimlerle çalışması demektir: Pansiyon sahibi bahar aylarında görünür olmak isterken, sera üreticisi kışın da ürün satar. Dijital plan bu takvim farkını hesaba katmalıdır."
+  },
+  "needs": [
+    {
+      "heading": "Telefonla rezervasyonu destekleyen tek sayfa",
+      "text": "Dikili'de birçok pansiyon rezervasyonu hâlâ telefonla alır. Bu alışkanlığı bozmadan; oda fotoğraflarını, fiyat aralığını ve plaja uzaklığı gösteren tek sayfalık bir site eklemek, arayan misafirin aklındaki soruların çoğunu önceden yanıtlar."
+    },
+    {
+      "heading": "Kaplıca misafirine yönelik açık bilgi",
+      "text": "Termal tesis işletiyor ya da kaplıcaya yakın konaklama sunuyorsanız, misafir havuz saatlerini, kullanım koşullarını ve konaklama paketlerini merak eder. Bu bilgileri açık bir sayfada toplamak, deniz sezonu dışındaki talebi de görünür kılar."
+    },
+    {
+      "heading": "Seracının toptan alıcıya ulaşması",
+      "text": "Sera ürünlerinde alıcı genellikle hal tüccarı ya da market zincirleridir. Kurumsal bir tanıtım sitesi, üretiminizi rakam vermeden de güven verecek biçimde anlatır; alıcının ilk araştırmasında sizi ciddi bir tedarikçi olarak görmesini sağlar."
+    }
+  ],
+  "services": [
+    {
+      "slug": "hazir-web-site",
+      "why": "Pansiyon ya da küçük restoran için hızlı kurulan hazır bir site, sezon başlamadan Dikili'de internette adres sahibi olmanın pratik yoludur."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "“Çandarlı pansiyon” ya da “Dikili kaplıca” gibi aramalarda yalnızca tatil planlanan haftalarda çalışan kampanyalar kurarak bütçeyi boşa harcamazsınız."
+    },
+    {
+      "slug": "kurumsal-kimlik",
+      "why": "Sera ya da tarım işletmesinin logodan ambalaj etiketine, sunum dosyasından antetli kâğıda kadar tutarlı görünmesi, toptan alıcıyla pazarlıkta ciddiyet katar."
+    }
+  ],
+  "localSeo": {
+    "heading": "Sahil yerleşimlerini ayrı ayrı düşünün",
+    "text": "Dikili'ye gelen tatilci çoğu zaman ilçe adıyla değil, Çandarlı, Bademli ya da Kabakum gibi yerleşim adlarıyla arama yapar. Google İşletme Profili'nde konumunuzu doğru işaretleyin ve açıklamada en yakın plajı belirtin. Kaplıca bölgesindeyseniz Nebiler adını kullanmak, termal amaçlı gelen ziyaretçiyle eşleşmenizi kolaylaştırır. Sezon açılışında güncel fotoğraf eklemek, profilin terk edilmiş görünmesini engeller."
+  },
+  "neighborhoods": [
+    "Çandarlı",
+    "Bademli",
+    "Kabakum",
+    "Nebiler",
+    "Salihler",
+    "Kocaoba"
+  ],
+  "faqs": [
+    {
+      "q": "Çandarlı'da küçük bir pansiyonum var; online rezervasyon sistemi şart mı?",
+      "a": "Şart değil. Oda sayınız azsa telefon ve WhatsApp üzerinden rezervasyon almaya devam edebilirsiniz; sitede bunu kolaylaştıran bir iletişim düğmesi yeterlidir. Talep arttıkça müsaitlik takvimi eklemek mümkündür."
+    },
+    {
+      "q": "Kaplıca sezonu ile deniz sezonu farklı; reklamları nasıl ayarlarız?",
+      "a": "İki ayrı kampanya kurarız. Deniz için yaz öncesi ve yaz aylarında, termal için daha serin aylarda çalışan reklamlar, aynı bütçeyi farklı kitlelere zamanında ulaştırır."
+    },
+    {
+      "q": "Sera ürünlerimiz için e-ticaret mantıklı mı?",
+      "a": "Taze sebzede son tüketiciye kargo çoğu zaman pratik değildir. Bu durumda toptan alıcıya yönelik bir tanıtım sitesi ve teklif formu daha doğru bir başlangıç olur."
+    }
+  ]
+}

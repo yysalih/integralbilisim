@@ -1,0 +1,68 @@
+{
+  "slug": "kizilcahamam",
+  "name": "Kızılcahamam",
+  "title": "Kızılcahamam Otelleri İçin Rezervasyon Odaklı Web Tasarım",
+  "description": "Kızılcahamam'da termal otel, toplantı tesisi, Soğuksu çevresi pansiyon ve yöresel ürün işletmeleri için rezervasyon odaklı site, reklam ve harita kaydı.",
+  "h1": "Toplantıdan termal tatile: Kızılcahamam tesisleri için dijital plan",
+  "lead": "Kızılcahamam'a gelen misafirlerin bir kısmı ailesiyle termal tatile, bir kısmı kurum toplantısına, bir kısmı da Soğuksu'da yürüyüşe gelir. Her biri farklı şey arar; sitenizin ve reklamlarınızın da bu farkı görmesi gerekir.",
+  "intro": [
+    "Ankara'nın kuzeyinde, eski İstanbul yolunun üzerinde yer alan Kızılcahamam, termal suları ve çevresindeki ormanlarıyla bilinir. İlçedeki büyük otellerin bir kısmı kongre, eğitim ve kurum kampı gibi toplu etkinliklere de hizmet verir; bu nedenle Kızılcahamam adı Ankara'da toplantı ve kamp sözcükleriyle birlikte sık duyulur.",
+    "Bu çeşitlilik, tek tip bir dijital stratejiyi yetersiz kılar. Bir aile pansiyonu ile geniş toplantı salonları olan bir otelin müşterisi, arama dili ve karar süreci birbirinden farklıdır. Bu farkı gözeterek İstanbul'daki ofisimizden uzaktan çalışıyoruz; tanışma ve planlama görüşmelerini görüntülü bağlantıyla, ara yazışmaları e-posta ve WhatsApp üzerinden yürütüyoruz."
+  ],
+  "economy": {
+    "heading": "Termal sular, orman ve toplantı turizmi",
+    "text": "Kızılcahamam ekonomisinde termal turizm, ormancılık ve hizmet sektörü öne çıkar. Soğuksu Milli Parkı doğa yürüyüşü ve piknik için, Güvem'deki peri bacaları ise fotoğraf gezileri için ziyaretçi çeker. Kurumsal etkinlikte karar veren kişi genellikle bir satın alma ya da insan kaynakları sorumlusudur; salon kapasitesini, teknik donanımı ve konaklama paketini karşılaştırır. Aile misafiri ise havuza, odaya ve kahvaltıya bakar. Aynı otelin iki ayrı müşteriye iki ayrı sayfayla seslenmesi bu yüzden gereklidir."
+  },
+  "needs": [
+    {
+      "heading": "Kurumsal etkinlik sayfası",
+      "text": "Toplantı ve eğitim organizasyonu yapan bir tesis için salon ölçüleri, oturma düzenleri, teknik ekipman ve paket seçeneklerinin yer aldığı ayrı bir sayfa teklif sürecini hızlandırır. İndirilebilir bir tanıtım dosyası, kurum içinde onay almayı kolaylaştırır."
+    },
+    {
+      "heading": "Bireysel misafir için hızlı rezervasyon",
+      "text": "Hafta sonu termal tatil planlayan bir aile, birkaç dokunuşla müsaitlik sormak ister. Mobilde öne çıkan bir arama butonu, mesaj hattı ve sade bir rezervasyon formu bu kitle için yeterlidir."
+    },
+    {
+      "heading": "Doğa turizmine yönelik küçük işletmeler",
+      "text": "Soğuksu ve Güvem çevresinde kahvaltı ya da köy ürünü sunan küçük işletmeler için büyük bir site gerekmez; doğru kurulmuş bir harita kaydı ve tek sayfalık bir tanıtım işin büyük kısmını görür."
+    }
+  ],
+  "services": [
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Etkinlik planlayan kurumlara gönderilen salon ve konaklama kataloğu, teklif aşamasında tesisinizin olanaklarını derli toplu ve karşılaştırılabilir biçimde sunar."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Ankara'daki kurumların toplantı tesisi aradığı dönemlerde ve tatil öncesinde ayrı kampanyalar kurarak iki farklı kitleye ayrı mesaj veririz."
+    },
+    {
+      "slug": "web-tasarim",
+      "why": "Aile misafiri ve kurumsal müşteri için ayrı giriş noktaları olan, termal tesisin fotoğraf ve bilgi yükünü taşıyabilen bir site tasarlıyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Kızılcahamam'da harita ve arama görünürlüğü",
+    "text": "Termal otel arayan kişi haritada puanları ve fotoğrafları karşılaştırır; kurumsal müşteri ise genellikle “Kızılcahamam toplantı salonu” gibi doğrudan aramalar yapar. Google İşletme Profili'nde ana kategoriyi tesisinizin asıl işine göre seçin, toplantı hizmeti veriyorsanız bunu ek kategori ve hizmetler bölümünde belirtin. Açıklamada Soğuksu Milli Parkı'na, Güvem'e ya da ilçe merkezine göre konumunuzu tarif edin. Sitede ise kurumsal etkinlik ve termal tatil için ayrı, açık başlıklı sayfalar açın."
+  },
+  "neighborhoods": [
+    "Kızılcahamam merkez",
+    "Soğuksu",
+    "Güvem",
+    "Pazar"
+  ],
+  "faqs": [
+    {
+      "q": "Toplantı ve termal tatil için tek site mi, iki ayrı site mi?",
+      "a": "Genellikle tek site, iki ayrı bölümle yeterlidir. Ana sayfadan iki net yol açılır: biri aile ve bireysel misafire, diğeri kurum ve organizatörlere. Böylece marka bütünlüğü korunur, her kitle de kendi bilgisine hızla ulaşır."
+    },
+    {
+      "q": "Kurumlardan gelen teklif taleplerini nasıl takip edebiliriz?",
+      "a": "Sitedeki teklif formunu kurumsal e-posta adresinize ve isterseniz bir tabloya bağlayabiliriz. Formda katılımcı sayısı, tarih aralığı ve konaklama ihtiyacı gibi alanlar olduğunda ilk dönüşünüzü daha hızlı ve eksiksiz yaparsınız."
+    },
+    {
+      "q": "Soğuksu çevresinde küçük bir kahvaltı yerimiz var; reklam vermemiz gerekir mi?",
+      "a": "Çoğu zaman gerekmez. Haritada doğru kayıt, güncel fotoğraflar ve misafir yorumları küçük bir kahvaltı mekânına ilk aşamada yeter. Hafta sonu yoğunluğunu artırmak isterseniz sosyal medyada küçük bütçeli, yakın çevreye yönelik bir tanıtım denenebilir."
+    }
+  ]
+}

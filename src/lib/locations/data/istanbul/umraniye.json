@@ -1,0 +1,72 @@
+{
+  "slug": "umraniye",
+  "name": "Ümraniye",
+  "title": "Ümraniye'de Sanayi ve Ofis Firmaları İçin Web ve Hosting",
+  "description": "Dudullu OSB'deki üreticiler ve Ümraniye'nin iş merkezlerindeki şirketler için kurumsal web sitesi, kurumsal e-posta, hosting ve Google Ads yönetimi.",
+  "h1": "Ümraniye'nin üretim ve ofis dünyası için sağlam dijital altyapı",
+  "lead": "Ümraniye'de bir firmanın web sitesi kadar e-postasının çalışması, sitesinin kesintisiz açılması da önemli. Tasarımı, barındırmayı ve reklamı birlikte ele alıyoruz.",
+  "intro": [
+    "Ümraniye, Anadolu yakasında hem üretimin hem de ofis hayatının yoğun olduğu bir ilçe. Dudullu Organize Sanayi Bölgesi'nde farklı sektörlerden çok sayıda üretici ve tedarikçi faaliyet gösteriyor. Öte yandan ilçenin Ataşehir'e yakın kesimleri ve ana yollar boyunca yükselen iş merkezleri, teknoloji, lojistik ve hizmet şirketlerine ev sahipliği yapıyor.",
+    "Bu iki grubun ortak noktası, dijital altyapının işin sorunsuz yürümesine doğrudan bağlı olması. Teklifler e-postayla gider, siparişler formla gelir, aday çalışan siteye bakar. Bir e-posta sunucusunun çökmesi ya da sitenin günlerce açılmaması doğrudan iş kaybı demektir. Biz siteyi tasarlarken alan adı, barındırma ve kurumsal e-posta tarafını da kuruyoruz. Görüşmeyi Şişli'deki ofisimizde ya da görüntülü yapabiliriz."
+  ],
+  "economy": {
+    "heading": "Dudullu sanayisi ve iş merkezleri",
+    "text": "Ümraniye'nin ekonomisi iki farklı ölçekte işliyor. Dudullu tarafında orta ölçekli üreticiler ve onların tedarikçileri, Yukarı Dudullu ve çevresinde sanayi siteleri ve atölyeler bulunuyor. İlçenin Ataşehir'e bakan kesimindeki ofis binalarında ise genel müdürlükler, yazılım şirketleri ve hizmet firmaları yer alıyor. Konut bölgelerinde de kalabalık bir mahalle esnafı var. Bu yapı, Ümraniye'deki firmaların dijital ihtiyacını çeşitlendiriyor: üretici güvenilir bir kurumsal yüz ve teklif formu isterken, ofis firması sürekli güncellenen içerik ve işe alım sayfası istiyor."
+  },
+  "needs": [
+    {
+      "heading": "Alan adına bağlı kurumsal e-posta",
+      "text": "Ücretsiz e-posta adresiyle teklif göndermek güven sorunu yaratır. Firmanın alan adına bağlı, spam klasörüne düşmeyecek şekilde ayarlanmış kurumsal e-posta bu sorunu ortadan kaldırır."
+    },
+    {
+      "heading": "Teklif ve sipariş talebi toplayan sayfalar",
+      "text": "Üreticiler için en değerli dönüşüm, doğru bilgilerle gelen bir teklif talebidir. Ürün, adet ve teknik ayrıntının sorulduğu formlar, satış ekibinin geri dönüş süresini kısaltır."
+    },
+    {
+      "heading": "Rakiplerin yoğun olduğu aramalarda görünmek",
+      "text": "Ümraniye'de aynı sektörde çok sayıda firma var. Belirli ürün ve hizmet aramalarına yönelik reklam, organik sıralama oluşana kadar talep akışını sürdürür."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Üreticiler için ürün grubu ve teklif formu odaklı, ofis firmaları için hizmet, ekip ve kariyer sayfaları içeren kurumsal siteler hazırlıyoruz."
+    },
+    {
+      "slug": "domain-hosting",
+      "why": "Alan adı, barındırma, SSL ve kurumsal e-posta hesaplarını tek yerden yönetiyor, e-postaların doğru ayarlanmasıyla teslim sorunlarını azaltıyoruz."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Ürün ve hizmet bazında anahtar kelime grupları kurup, iş günü ve mesai saatlerine göre zamanlanmış kampanyalarla teklif talebi topluyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Dudullu adını ve sektör kelimelerini birleştirmek",
+    "text": "Sanayi alıcıları sıklıkla bölge adıyla arar: “Dudullu OSB ambalaj”, “Dudullu matbaa”, “Ümraniye CNC işleme” gibi. Google İşletme Profili'nde adresinizi OSB veya sanayi sitesi adıyla birlikte girin, faaliyet alanınızı tam karşılayan kategoriyi seçin ve tesis fotoğrafları ekleyin. Ofis firmaları için ise bina adı ve kat bilgisi önemli. Sitede Yukarı Dudullu, Esenşehir veya Ihlamurkuyu gibi semt adlarını yalnızca adresinizin gerçekten bulunduğu yer için kullanın; sektör terimleri burada semt adından daha belirleyici."
+  },
+  "neighborhoods": [
+    "Yukarı Dudullu",
+    "Esenşehir",
+    "Ihlamurkuyu",
+    "Atakent",
+    "Çakmak",
+    "Tatlısu",
+    "Şerifali",
+    "Saray"
+  ],
+  "faqs": [
+    {
+      "q": "Mevcut e-postalarımızı kaybetmeden barındırmayı size taşıyabilir miyiz?",
+      "a": "Evet. Taşımayı mesai dışında planlıyor, eski posta kutularındaki iletileri yeni sunucuya aktarıyoruz. Alan adı ayarları değişirken kısa bir geçiş süresi olur; bunu önceden haber veriyoruz."
+    },
+    {
+      "q": "Fabrikamızın sitesi yıllardır güncellenmedi; baştan mı yapmalıyız?",
+      "a": "Çoğu durumda evet, çünkü eski siteler mobilde düzgün açılmaz ve güvenlik güncellemeleri eksiktir. Yine de mevcut içerik, fotoğraf ve ürün bilgilerini yeni siteye aktararak emeğinizin boşa gitmemesini sağlıyoruz."
+    },
+    {
+      "q": "Ofisimiz Ümraniye'de ama müşterilerimiz tüm Türkiye'de. Yerel arama bizim için önemli mi?",
+      "a": "Daha az önemli. Bu durumda reklam ve içerik stratejisini hizmetinizin adına ve sektör terimlerine göre kurarız; Google profili ise firmanızın gerçekliğini gösteren bir güven unsuru olarak kalır."
+    }
+  ]
+}

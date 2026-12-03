@@ -1,0 +1,68 @@
+{
+  "slug": "kalecik",
+  "name": "Kalecik",
+  "title": "Kalecik'te Bağ ve Üzüm Üreticilerine Web Sitesi",
+  "description": "Kalecik karası üzümü yetiştiren bağlar, butik üreticiler ve üzüm ürünleri satan işletmeler için mevzuata uygun marka, web sitesi ve yerel görünürlük.",
+  "h1": "Kalecik karasının bağından dijital vitrine",
+  "lead": "Kalecik, Anadolu'nun tanınmış kırmızı üzüm çeşitlerinden birine adını vermiş bir ilçe. Bağınızı, üretiminizi ve hikâyenizi mevzuata uygun, sade bir dijital kimlikle anlatmanıza yardım ediyoruz.",
+  "intro": [
+    "Kızılırmak kıyısındaki Kalecik, tepedeki kalesi ve yamaçlardaki bağlarıyla tanınır. İlçenin adını taşıyan Kalecik karası üzümü, Türkiye'nin yerli şaraplık üzümleri arasında sıkça anılır ve farklı bölgelerdeki bağlarda da yetiştirilir. Bu tanınırlık, ilçede bağcılık yapan aileler ve küçük üreticiler için bir kimlik fırsatıdır: alıcı, ürünün gerçekten Kalecik'ten geldiğini bilmek ister.",
+    "Ancak bağcılığın dijital tarafı kendine özgü bir dikkat ister. Şarap gibi alkollü içkilerin internetten satışı ve tanıtımı Türkiye'de yasal olarak sıkı biçimde sınırlandırılmıştır. Bu yüzden Kalecik'te önce neyi anlatabileceğinizi ve neyi anlatamayacağınızı netleştiriyor, odağı bağ, üzüm, alkolsüz ürünler ve kurumsal kimlik üzerine kuruyoruz. Görüşmeleri telefonla ve görüntülü bağlantıyla yapıyoruz; Ankara'da ofisimiz bulunmuyor."
+  ],
+  "economy": {
+    "heading": "Bağcılık, kale ve Kızılırmak",
+    "text": "Kalecik'te tarımın öne çıkan kolu bağcılıktır; bunun yanında sebze ve meyve yetiştiriciliği ile hayvancılık da ilçe ekonomisinde yer tutar. Bağ bozumu dönemi, ilçeye ilgi duyan ziyaretçilerin arttığı bir zaman olabilir. Kale ve nehir manzarası ise kısa bir gezi arayanlar için ayrı bir neden oluşturur. Dijital tarafta asıl iş bu dağınık ilgiyi bir yerde toplamaktır: üreticinin kim olduğu, bağın nerede bulunduğu, hangi ürünlerin hangi kanaldan alınabileceği."
+  },
+  "needs": [
+    {
+      "heading": "Mevzuatla uyumlu tanıtım",
+      "text": "Alkollü içki üreten bir işletme için site içeriği, sosyal medya paylaşımları ve reklam kampanyaları farklı kurallara tabidir. İçerik planını bu kurallara göre hazırlamak ve gerektiğinde bir hukukçunun görüşünü almak, sonradan çıkabilecek sorunları önler."
+    },
+    {
+      "heading": "Alkolsüz bağ ürünlerinin satışı",
+      "text": "Bağdan elde edilen pekmez, sirke ya da kuru üzüm gibi alkolsüz ürünler için çevrim içi satış mümkündür. Bu ürünlerde kolay sipariş verilebildiğinde üreticinin geliri yalnızca hasat haftalarına bağlı kalmaz."
+    },
+    {
+      "heading": "Bağın hikâyesini anlatan kimlik",
+      "text": "Küçük bir bağın en güçlü yanı hikâyesidir: hangi aile, hangi yamaç, kaç kuşaktır süren bir emek. Bu hikâyeyi taşıyan bir logo, etiket ve web sitesi, üreticiyi büyük markalardan ayırır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "kurumsal-kimlik",
+      "why": "Bağın adı, logosu, etiketleri ve basılı malzemeleri aynı kimlik altında toplandığında, üretici ürününü hangi kanalda sunarsa sunsun tanınır."
+    },
+    {
+      "slug": "web-tasarim",
+      "why": "Bağınızı, üretim anlayışınızı ve iletişim bilgilerinizi mevzuat sınırları içinde anlatan, gerektiğinde yaş doğrulaması gibi önlemleri gözeten bir kurumsal site tasarlıyoruz."
+    },
+    {
+      "slug": "marka-tescil",
+      "why": "Kalecik adının ve üzüm çeşidinin bilinirliği benzer isimli markaların ortaya çıkmasına yol açabilir; kendi markanızı tescil ettirmek emeğinizi korur."
+    }
+  ],
+  "localSeo": {
+    "heading": "Kalecik'te yerel aramada nasıl öne çıkılır",
+    "text": "Kalecik'i ziyaret etmeyi düşünen biri haritada bağ, üretici ya da kahvaltı gibi aramalar yapar. Google İşletme Profili'nde bağınızın ya da satış noktanızın konumunu doğru işaretleyin; ziyaretçi kabul ediyorsanız saatlerinizi ve randevu koşullarınızı yazın. Açıklamada Kalecik Kalesi'ne ya da bulunduğunuz köye göre yerinizi tarif edebilirsiniz. Alkollü ürünlerle ilgili kampanya ya da özendirici ifadeleri işletme profilinde kullanmaktan kaçının; kurallara uygun, bilgilendirici bir dil seçin."
+  },
+  "neighborhoods": [
+    "Kalecik merkez",
+    "Kale çevresi",
+    "Hasayaz",
+    "Kızılırmak kıyısı"
+  ],
+  "faqs": [
+    {
+      "q": "Şarabımızı web sitemizden satabilir miyiz?",
+      "a": "Türkiye'de alkollü içkilerin internet üzerinden satışı yasaktır ve tanıtımı da sıkı kurallara bağlıdır. Bu nedenle web sitenizi satış kanalı olarak değil, üreticiyi ve bağı tanıtan bir kurumsal sayfa olarak kurgulamanızı öneririz. İçerikte neyin kullanılabileceğine dair kesin karar için bir hukukçuya danışmanız gerekir."
+    },
+    {
+      "q": "Üzüm ve pekmez satışı için ayrı bir site mi açmalıyız?",
+      "a": "Bağ markanızla aynı çatı altında alkolsüz ürünler için ayrı bir bölüm açmak mümkün; ancak alkollü ürün tanıtımıyla karışmaması için içerikleri net biçimde ayırmak gerekir. Bazı üreticiler için ayrı bir alan adıyla açılmış küçük bir mağaza daha temiz bir çözümdür. Hangisinin size uyduğuna ürün yelpazenize bakarak birlikte karar veririz."
+    },
+    {
+      "q": "Bağ bozumu döneminde ziyaretçi kabul ediyoruz, bunu nasıl duyurmalıyız?",
+      "a": "Ziyaret koşullarını, randevu yöntemini ve ulaşım bilgisini sitede ve işletme profilinde sade bir dille yazın. Döneme yakın sosyal medya paylaşımları ve haritadaki güncel fotoğraflar ilgiyi toplar. Etkinlik alkollü ürün tadımı içeriyorsa duyuru dilini mevzuata göre birlikte düzenleriz."
+    }
+  ]
+}

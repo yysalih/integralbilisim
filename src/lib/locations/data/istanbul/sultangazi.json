@@ -1,0 +1,72 @@
+{
+  "slug": "sultangazi",
+  "name": "Sultangazi",
+  "title": "Sultangazi Esnafı İçin Web Sitesi, Harita ve Reklam",
+  "description": "Sultangazi'de Habipler, Cebeci ve Gazi Mahallesi'ndeki esnaf ve hizmet işletmeleri için uygun bütçeli site, Google Haritalar kaydı ve WhatsApp sipariş.",
+  "h1": "Sultangazi'de işinizi telefon ekranına sığdırın",
+  "lead": "Sultangazi'de müşteri sizi çoğu zaman ya komşusundan duyuyor ya da telefonunda “yakınımdaki” diye arıyor. Her iki yoldan da size ulaşılabilmeli.",
+  "intro": [
+    "Sultangazi, 2008'de Gaziosmanpaşa'dan ayrılarak kurulan, genç nüfuslu ve yoğun yerleşimli bir ilçe. Habipler, Cebeci, Gazi, Uğur Mumcu ve 50. Yıl gibi mahallelerde ticaret büyük ölçüde mahalle ölçeğinde yürüyor: marketler, fırınlar, kasaplar, kuaförler, kırtasiyeler, eczaneler, oto yıkama ve tamir dükkânları. Bu işletmelerin çoğu müşterisini yürüme mesafesindeki birkaç sokaktan alıyor.",
+    "Böyle bir ortamda dijitalleşme kapsamlı bir web projesiyle değil, küçük ve doğru adımlarla başlıyor. Bu sayfada Sultangazi'deki esnafın bütçesini zorlamadan atabileceği adımları sırasıyla anlatıyoruz."
+  ],
+  "economy": {
+    "heading": "Mahalle ölçeğinde canlı bir ticaret",
+    "text": "İlçede perakende ve hizmet işletmelerinin yanında inşaat, tadilat, nakliyat ve küçük imalat atölyeleri de var. Pek çok işletme sahibi işini telefon ve WhatsApp üzerinden yürütüyor; sipariş, randevu ve teklif yazışmaları kişisel hesaplarda birikiyor. Bu düzen işliyor, ama müşteri sayısı arttığında dağınık hâle geliyor. Basit bir sipariş sayfası, WhatsApp Business'ın katalog özelliği ve düzenli bir harita kaydı, alışkanlıkları bozmadan işleri toparlamaya yardımcı oluyor."
+  },
+  "needs": [
+    {
+      "heading": "“Yakınımdaki” aramalarında çıkmak",
+      "text": "“Yakınımdaki fırın”, “nöbetçi eczane”, “oto lastikçi” gibi aramalar telefonun konumuna göre sonuç veriyor. Doğru kategori, güncel saatler ve gerçek fotoğraflar bu sonuçlarda yer almanın temel şartı. Google İşletme Profili ücretsiz; asıl gereken düzenli ilgi."
+    },
+    {
+      "heading": "WhatsApp siparişini düzene sokmak",
+      "text": "Mahalle lokantası, pastane ya da su bayisi gibi işletmeler için ürünlerin fiyatlarıyla listelendiği ve siparişin tek düğmeyle WhatsApp'a aktarıldığı bir sayfa, telefonda ürünleri tek tek sayma yükünü azaltır. Müşteri neyi ne kadara alacağını önceden görür, siz de siparişi yazılı olarak alırsınız."
+    },
+    {
+      "heading": "Usta ve tadilatçılar için iş galerisi",
+      "text": "Boyacı, fayansçı, mobilyacı ve tadilatçılar için en güçlü tanıtım, yaptığınız işin fotoğrafı. Bu fotoğrafları telefonda kaybolmaktan kurtarıp bir galeri sayfasında toplamak yeni müşterinin size güvenmesini kolaylaştırır; bağlantıyı paylaştığınızda tüm işleriniz tek yerde görünür."
+    }
+  ],
+  "services": [
+    {
+      "slug": "hazir-web-site",
+      "why": "Sultangazi'deki küçük işletmeler için alan adı ve barındırmayla birlikte gelen, kendi başınıza güncelleyebileceğiniz uygun maliyetli bir başlangıç sitesi."
+    },
+    {
+      "slug": "logo-calismasi",
+      "why": "Tabelası, poşeti ve WhatsApp profil fotoğrafı birbirinden farklı görünen işletmelere sade ve tanınır bir logo hazırlıyoruz."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Nakliyat, tesisat ve çilingir gibi acil aranan hizmetlerde reklamı Sultangazi ve yakın çevresine daraltarak telefon aramasına yönelik kampanya kuruyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Mahalle adı, kategori ve yorumlar",
+    "text": "Sultangazi'de pek çok işletme aynı kategoride ve birbirine yakın. Fark yaratan, profilin bütünlüğü: doğru mahalle adı, tabelayla aynı yazılan işletme adı, telefonla açılan bağlantı ve düzenli yanıtlanan yorumlar. Gaziosmanpaşa, Eyüpsultan, Başakşehir ya da Arnavutköy'e de hizmet veriyorsanız bu ilçeleri hizmet bölgesi olarak ekleyin. Sitenizde “Habipler'de su tesisatı”, “Cebeci'de oto elektrik” gibi semt ile hizmeti birlikte anan kısa açıklamalar, harita dışındaki aramalarda da bulunmanıza yardımcı olur."
+  },
+  "neighborhoods": [
+    "Habipler",
+    "Cebeci",
+    "Gazi",
+    "Uğur Mumcu",
+    "50. Yıl",
+    "Sultançiftliği",
+    "Yunus Emre",
+    "Malkoçoğlu"
+  ],
+  "faqs": [
+    {
+      "q": "Hiç sitem yok, bütçem de kısıtlı. Nereden başlamalıyım?",
+      "a": "Önce ücretsiz Google İşletme Profili'ni kurup doğrulatmanızı, ardından işletme adınıza bir alan adı alıp hazır bir siteyle devam etmenizi öneriyoruz. İş büyüdükçe reklam ve sosyal medya gibi adımlar eklenebilir."
+    },
+    {
+      "q": "Müşteriden yorum istemek rahatsız edici olur mu?",
+      "a": "Doğru zamanda ve kibarca istendiğinde çoğu müşteri memnuniyetle yazıyor. Hizmet tamamlandıktan sonra gönderilen kısa bir WhatsApp mesajı ya da kasadaki QR kodlu kart yeterli. Olumsuz yorumlara sakin ve çözüm odaklı yanıt vermek de okuyan diğer müşterilere güven verir."
+    },
+    {
+      "q": "Reklam vermeden Google'da çıkabilir miyim?",
+      "a": "Haritalarda ve yerel sonuçlarda reklamsız görünmek mümkün; bunun için profilin eksiksiz, güncel ve yorumlu olması gerekiyor. Sıralama ise Google'ın kendi değerlendirmesine bağlı, kimse belirli bir sırayı garanti edemez. Rekabetin yoğun olduğu hizmetlerde küçük bir reklam bütçesi tamamlayıcı olabilir."
+    }
+  ]
+}

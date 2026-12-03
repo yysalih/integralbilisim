@@ -1,0 +1,70 @@
+{
+  "slug": "aksu",
+  "name": "Aksu",
+  "title": "Aksu'da Otel, Transfer ve Tarım İşletmelerine Web",
+  "description": "Kundu'daki otel, havalimanı yakınındaki transfer ve araç kiralama firması ya da Aksu ovasındaki üretici için web sitesi, çok dilli içerik ve reklam yönetimi.",
+  "h1": "Havalimanına komşu, Perge'ye ev sahibi Aksu'da işletmenizi görünür kılın",
+  "lead": "Aksu, bir yanda Kundu sahilindeki büyük oteller, öte yanda tarım alanları ve havalimanına yakınlığın doğurduğu ulaşım işleriyle karma bir ilçe. Her birinin müşterisi interneti farklı kullanıyor.",
+  "intro": [
+    "Antalya Havalimanı'na yakın konum, Aksu'da transfer, araç kiralama, otopark ve depolama gibi işletmelerin gelişmesine zemin hazırlıyor. Bu işlerin müşterisi çoğu zaman yurt dışından, uçağa binmeden önce telefonundan arama yapıyor; İngilizce, Almanca ya da Rusça sorgularla. Öte yandan Kundu'daki otellerin tedarikçileri, Perge çevresindeki küçük restoranlar ve ovadaki üreticiler bambaşka bir dilde, Türkçe ve yerel aramalarla bulunmak istiyor.",
+    "Biz İstanbul'dan, uzaktan çalışıyoruz. Aksu'daki işletmeyle önce görüntülü bir görüşmede hedef kitleyi netleştiriyor, ardından sitenin dil yapısını, rezervasyon ya da teklif formunu ve reklam planını buna göre kuruyoruz."
+  ],
+  "economy": {
+    "heading": "Sahil otelleri, ulaşım hizmetleri ve ova tarımı",
+    "text": "Kundu ve çevresi büyük konaklama tesisleriyle ilçenin turizm vitrinini oluşturuyor; Perge Antik Kenti ve Kurşunlu Şelalesi ise günübirlik ziyaretçi çekiyor. İçeride, Pınarlı, Solak ve Topallı gibi mahallelerde tarım, seracılık ve hayvancılık sürüyor. Bu üç kol birbirine de bağlı: otellerin gıda, temizlik, teknik servis ve tekstil gibi tedarik ihtiyaçları, ilçedeki ve kentteki küçük firmalara iş yaratıyor. Dijitalde ise turizme dönük işletmeler yabancı dilde, tedarikçiler B2B güven sinyalleriyle, üreticiler doğrudan satış kanallarıyla öne çıkabilir."
+  },
+  "needs": [
+    {
+      "heading": "Transfer ve kiralama için çok dilli rezervasyon",
+      "text": "Uçuş numarası, yolcu sayısı ve bagaj bilgisini alan, birkaç dilde çalışan, onay mesajını WhatsApp'a da düşen sade bir rezervasyon formu. Fiyatları güzergâh bazında net göstermek sonradan çıkan anlaşmazlıkları azaltır."
+    },
+    {
+      "heading": "Otellere satış yapan tedarikçiler için referans dili",
+      "text": "Otellere ürün veya hizmet sunan firmalar için kapasite, sertifika ve hizmet alanını anlatan kurumsal site ile satın alma sorumlusuna bırakılacak dosya formatında katalog."
+    },
+    {
+      "heading": "Üreticiler için doğrudan satış",
+      "text": "Sera ürünü, yumurta, bal ya da süt ürünü satan küçük üreticiler için sipariş alınan basit bir sayfa ve sosyal medya hesabı; kentte doğal ürün arayan aileye ulaşmanın düşük maliyetli yolu."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Transfer, kiralama ve otel tedarikçileri için dil seçenekli, rezervasyon veya teklif formu içeren özel tasarım siteler."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "“Antalya airport transfer” gibi yabancı dilde aramalar sezon boyunca yoğun rekabet görür; kampanyayı dil ve ülke bazında ayırmak bütçeyi korur."
+    },
+    {
+      "slug": "facebook-reklamciligi",
+      "why": "Ovadaki üreticilerin ve Perge çevresindeki restoranların Antalya merkezindeki ailelere ulaşmak için konum hedefli, düşük bütçeli reklamları."
+    }
+  ],
+  "localSeo": {
+    "heading": "Havalimanı ve Perge aramalarında yerinizi alın",
+    "text": "Turistik aramalarda yer adı olarak çoğu zaman “Aksu” değil “Antalya Airport”, “Lara” ya da “Perge” yazılıyor. Sayfa başlıklarınızda ve İşletme Profili açıklamanızda bu yer adlarını işinize uygun biçimde kullanın. Yerel tedarikçi ve üreticiler ise Kundu, Kemerağzı veya Pınarlı gibi mahalle adlarını ve hizmet verdikleri ilçeleri açıkça yazmalı. Haritada pin'in doğru noktada olduğunu kontrol edin; tarım arazisindeki işletmelerde yanlış konum sık görülen bir sorundur."
+  },
+  "neighborhoods": [
+    "Kundu",
+    "Kemerağzı",
+    "Kurşunlu",
+    "Pınarlı",
+    "Solak",
+    "Topallı"
+  ],
+  "faqs": [
+    {
+      "q": "Transfer firmamızın sitesi kaç dilde olmalı?",
+      "a": "Müşterilerinizin hangi ülkelerden geldiğine bakarak karar veriyoruz. Çoğu zaman Türkçe ve İngilizceye ek olarak bir ya da iki dil yeterli olur; her dili makine çevirisiyle değil, kontrol edilmiş metinle yayınlamayı öneririz."
+    },
+    {
+      "q": "Sera ürünlerimizi internetten satmak için e-ticaret sitesi mi kurmalıyız?",
+      "a": "Ürün çeşidi azsa ve teslimatı kendiniz yapıyorsanız önce WhatsApp siparişli bir tanıtım sayfası denemek daha mantıklıdır. Sipariş düzenli hâle gelince ödeme altyapılı bir mağazaya geçilebilir."
+    },
+    {
+      "q": "Sezon dışında reklamı durdurmalı mıyız?",
+      "a": "Turizme bağlı işlerde bütçeyi kışın büyük ölçüde kısmak mantıklıdır, ancak erken rezervasyon dönemini kaçırmamak için kampanyaları sezon başlamadan birkaç hafta önce yeniden açmak gerekir."
+    }
+  ]
+}

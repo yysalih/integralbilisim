@@ -1,0 +1,72 @@
+{
+  "slug": "silivri",
+  "name": "Silivri",
+  "title": "Silivri Üreticileri ve Yazlık İşletmeleri İçin Web Sitesi",
+  "description": "Silivri'de süt ürünleri, çiftlik ve yazlık bölgesi işletmeleri için ürün satış sitesi, sezona göre reklam planı ve İstanbul'a ulaşan sosyal medya.",
+  "h1": "Silivri'nin ürününü ve sahilini şehrin geri kalanına tanıtın",
+  "lead": "Silivri yoğurdu kadar bilinen bir ürününüz, yazın dolan bir sahiliniz ve şehrin içine uzanan bir pazarınız varsa, bu hikâyeyi dijitalde anlatmanın yolları var.",
+  "intro": [
+    "Silivri, İstanbul'un batı ucunda tarım ve hayvancılığın hâlâ güçlü olduğu bir ilçe. Yoğurdu ve süt ürünleriyle tanınıyor; çevresindeki köylerde buğday ve ayçiçeği tarlaları, mandıralar ve çiftlikler var. Sahil şeridinde Selimpaşa'dan Gümüşyaka'ya uzanan yazlık siteler, sezonda ilçenin nüfusunu ve ticaretini belirgin biçimde değiştiriyor.",
+    "Silivri'deki bir üretici için asıl fırsat, şehir merkezindeki tüketiciye doğrudan ulaşmak. Bir yazlık bölgesi işletmesi içinse mesele, kısa sezonda doğru kişilere görünmek. Bu sayfada iki ihtiyaç için de neler yapılabileceğini somut biçimde anlatıyoruz."
+  ],
+  "economy": {
+    "heading": "Mandıradan sofraya, kıyıdan sezona",
+    "text": "İlçenin ekonomisinde süt ve süt ürünleri, et, tahıl ve ayçiçeği üretimi önemli yer tutuyor. Küçük aile mandıraları ve köy ürünleri satan işletmeler ürünlerini artık yalnızca yol kenarındaki satış noktasında değil, internetten de satmak istiyor. Sahil bölgesinde emlak ofisleri, restoranlar, marketler, hırdavatçılar ve bakım-onarım işletmeleri yaz aylarında yoğun çalışıyor. Merkezde ise çevre köylere ve yazlıkçılara hizmet veren esnaf, ilçenin günlük ticaretini yıl boyunca sürdürüyor."
+  },
+  "needs": [
+    {
+      "heading": "Soğuk zincire uygun online satış",
+      "text": "Yoğurt, peynir ve tereyağı gibi ürünleri internetten satmak, teslimat planlamasını doğru kurmayı gerektiriyor. Teslimat günleri, sipariş kapanış saatleri ve hangi semtlere gönderim yapıldığı sitede açıkça yazılmalı. Başlangıçta yalnızca belirli ilçelere kendi aracınızla teslimat yapan sade bir sipariş sitesi, geniş bir kargo ağından daha yönetilebilir olabilir."
+    },
+    {
+      "heading": "Çiftliğin hikâyesini anlatmak",
+      "text": "Şehirde yaşayan tüketici, ürünün nereden geldiğini merak ediyor. Hayvanların beslenmesi, üretim süreci ve ailenin hikâyesi fotoğraflarla anlatıldığında sıradan bir ürün markaya dönüşür. Ambalaj, etiket ve logoda bu doğallığı yansıtan bir kimlik, rafta ve sosyal medyada fark edilmenizi kolaylaştırır."
+    },
+    {
+      "heading": "Yazlık sezonunu kaçırmamak",
+      "text": "Selimpaşa, Kavaklı ya da Gümüşyaka'daki bir restoran veya emlak ofisi için yılın en verimli dönemi birkaç ayla sınırlı. Sezon başlamadan Google İşletme Profili'ni güncellemek, yaz menüsünü ve kiralık ilanlarını sitede hazır etmek ve reklam bütçesini bu döneme yoğunlaştırmak, kısa sezonu iyi değerlendirmenin yolu."
+    }
+  ],
+  "services": [
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Silivri'deki mandıra ve çiftlikler için teslimat bölgesi, sipariş günü ve stok takibi yapılabilen, şehirdeki tüketiciye doğrudan satış imkânı veren bir mağaza kuruyoruz."
+    },
+    {
+      "slug": "kurumsal-kimlik",
+      "why": "Köy ürünlerini markalaştırmak isteyen üreticiler için logo, etiket, ambalaj ve kutu tasarımında tutarlı bir görünüm hazırlıyoruz."
+    },
+    {
+      "slug": "facebook-reklamciligi",
+      "why": "Yazın Silivri sahiline gelenlere, sezon dışında ise şehirdeki doğal ürün meraklılarına ayrı kampanyalar göstermek mümkün."
+    }
+  ],
+  "localSeo": {
+    "heading": "Sezona ve köye göre güncel kalmak",
+    "text": "Silivri'de yerel arama ikiye ayrılıyor: yazlıkçının sahilde yaptığı aramalar ve şehirden ürün arayan kişinin aramaları. Sahil işletmeleri Google İşletme Profili'nde sezon açılış ve kapanış tarihlerini mutlaka güncellemeli; kapalı olduğu dönemde açık görünen bir işletme kötü yorum alabilir. Üreticiler için sitede “Silivri yoğurdu”, “köy tereyağı” gibi ürün adlarının yanı sıra teslimat yapılan ilçelerin listelenmesi faydalı. Değirmenköy ya da Çanta gibi merkeze uzak bir yerde üretim yapıyorsanız, ziyaretçilerin çiftliği bulabilmesi için harita konumunu doğru işaretleyin."
+  },
+  "neighborhoods": [
+    "Selimpaşa",
+    "Gümüşyaka",
+    "Kavaklı",
+    "Değirmenköy",
+    "Çanta",
+    "Ortaköy",
+    "Alibey",
+    "Piri Mehmet Paşa"
+  ],
+  "faqs": [
+    {
+      "q": "Ürünlerimi internetten satmak için hangi belgeler gerekiyor?",
+      "a": "Gıda satışında işletme kayıt ya da onay belgeleri, ürün etiketleri ve mesafeli satış sözleşmesi gibi yükümlülükler var. Resmi bilgiyi ilgili il müdürlüğünden ve mali müşavirinizden almanızı öneriyoruz; biz sitedeki sözleşme sayfalarının ve ürün bilgilerinin düzgün yayınlanması tarafında yardımcı oluyoruz."
+    },
+    {
+      "q": "Yalnızca yazın açık olan bir restoran için site gerekli mi?",
+      "a": "Kısa bir sezonda bile misafirler menüyü, fiyat aralığını ve rezervasyon imkânını önceden görmek istiyor. Kışın güncelleme gerektirmeyen, sezon başında birkaç değişiklikle hazır hâle gelen tek sayfalık bir site çoğu zaman yeterli olur."
+    },
+    {
+      "q": "Mesafe uzak; tüm işi telefondan yürütebilir miyiz?",
+      "a": "Evet. Fotoğrafları ve ürün bilgilerini WhatsApp ya da e-postayla göndermeniz yeterli; taslakları görüntülü görüşmede birlikte inceliyoruz. Şehre geldiğiniz bir gün Şişli'deki ofisimizde buluşmak isterseniz de randevu ayarlayabiliriz."
+    }
+  ]
+}

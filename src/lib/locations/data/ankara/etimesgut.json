@@ -1,0 +1,69 @@
+{
+  "slug": "etimesgut",
+  "name": "Etimesgut",
+  "title": "Etimesgut'ta Esnaf ve Yeni İşletmeler İçin Web Sitesi",
+  "description": "Eryaman, Elvankent ve Bağlıca'da yeni açılan dükkânlar, kurslar ve ev hizmetleri için harita profili, başlangıç sitesi ve semt odaklı reklam.",
+  "h1": "Eryaman ve Elvankent'te açılan işletmeler için ilk dijital adım",
+  "lead": "Etimesgut'ta yeni konut sitelerinin çevresinde sürekli yeni eczaneler, kurslar, güzellik salonları ve marketler açılıyor. Mahalleye yeni taşınan aileler bu işletmeleri önce telefonlarında arıyor.",
+  "intro": [
+    "Hızlı büyüyen ilçelerde müşteri ile işletme arasındaki ilk bağ, komşu tavsiyesinden önce harita aramasıyla kurulur. Eryaman'da yeni bir siteye taşınan bir aile en yakın veteriner kliniğini, çocuğu için yüzme kursunu ya da çilingiri “yakınımdaki” aramasıyla bulur. Etimesgut esnafının dijital önceliği de bu yüzden görünür, güncel ve güvenilir bir yerel profildir.",
+    "İntegral Bilişim İstanbul'da, Şişli'de bulunuyor; Etimesgut'taki işletmelerle uzaktan çalışıyoruz. İlk görüşmeyi telefonla ya da görüntülü yapıyor, içerik ve fotoğrafları WhatsApp veya e-postayla topluyoruz. Küçük bir işletme için süreci sade tutuyoruz: birkaç sayfalık bir site, doğru kurulmuş bir harita profili ve isterseniz başlangıç için kısa bir reklam planı."
+  ],
+  "economy": {
+    "heading": "Konut büyümesiyle şekillenen mahalle ekonomisi",
+    "text": "Etimesgut'un ekonomisi büyük ölçüde son yıllarda gelişen konut alanlarına dayanıyor. Eryaman, Elvankent, Bağlıca ve Yapracık gibi bölgelerde yeni siteler yükseldikçe çevrelerinde market, kafe, eğitim kurumu, sağlık merkezi, emlak ofisi ve tamir-tadilat hizmetleri çoğaldı. Eryaman'daki hızlı tren istasyonu ve Başkentray banliyö hattı ilçeyi hem şehir merkezine hem de İstanbul ve Eskişehir yönüne bağlıyor. Bu yapı, müşterinin büyük kısmının yakın çevreden geldiği ama rekabetin de hızla arttığı bir esnaf düzeni yaratıyor. Dijitalde öne çıkan iş, yeni gelen sakine kendinizi doğru semt adıyla tanıtmak."
+  },
+  "needs": [
+    {
+      "heading": "Kurs ve eğitim merkezleri için kayıt sayfası",
+      "text": "Etüt merkezleri, dil kursları, spor ve dans okulları dönem başlarında yoğun talep görür. Program, yaş grubu ve ön kayıt formu içeren sade bir sayfa, telefonla tek tek bilgi verme yükünü azaltır ve velinin akşam saatlerinde bile başvurmasına imkân tanır."
+    },
+    {
+      "heading": "Emlak ofisleri için ilan ve bölge tanıtımı",
+      "text": "Yeni projelerin yoğun olduğu bölgelerde emlak danışmanları ilan portallarının yanında kendi sitelerine de ihtiyaç duyar. Site, portföyü ve bölge hakkındaki bilgilendirici yazıları bir araya getirerek danışmanın o semti ne kadar iyi tanıdığını gösterir."
+    },
+    {
+      "heading": "Ev hizmetlerinde hızlı arama düğmesi",
+      "text": "Tesisatçı, klima servisi, boya-badana ya da nakliye gibi hizmetlerde müşteri acele eder. Mobilde ilk ekranda arama ve WhatsApp düğmesi bulunan, hizmet verdiğiniz mahalleleri açıkça yazan tek bir sayfa bile çoğu zaman yeterli olur."
+    }
+  ],
+  "services": [
+    {
+      "slug": "hazir-web-site",
+      "why": "Yeni açılan bir işletme için hızlı yayına alınabilen, sonradan genişletilebilen bir başlangıç sitesi; ilk aylarda bütçeyi zorlamaz."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Reklamları Eryaman, Elvankent ve çevresiyle sınırlayıp “yakınımda” niyetli aramalara odaklanmak, açılış dönemindeki tanınırlık sorununu hafifletir."
+    },
+    {
+      "slug": "logo-calismasi",
+      "why": "Tabela, araç giydirme ve sosyal medya profilinde aynı görünecek, küçük boyutta da okunabilen bir logo; yeni dükkânın akılda kalmasını kolaylaştırır."
+    }
+  ],
+  "localSeo": {
+    "heading": "Yeni mahallelerde haritada yerinizi sağlamlaştırın",
+    "text": "Yeni yapılaşan bölgelerde haritadaki adresler bazen eksik ya da hatalı olur. Google İşletme Profili'nde iğnenin dükkânınızın gerçek girişine oturduğundan emin olun; bir sitenin çarşısındaysanız blok ya da çarşı adını ekleyin. Hizmet bölgesine yalnızca “Etimesgut” yazmak yerine Eryaman, Elvankent, Bağlıca ve Yapracık gibi gerçekten hizmet verdiğiniz semtleri tek tek tanımlayın. Açılışın ilk haftalarında memnun müşterilerden yorum istemek, yeni bir profilin güven kazanmasını hızlandırır. Web sitenizin iletişim sayfasına adres tarifi olarak bilinen bir yapıyı ya da durağı eklemek de yararlıdır."
+  },
+  "neighborhoods": [
+    "Eryaman",
+    "Elvankent",
+    "Bağlıca",
+    "Yapracık",
+    "Şeker"
+  ],
+  "faqs": [
+    {
+      "q": "Dükkânımızı yeni açtık, önce site mi yaptırmalıyız yoksa reklam mı vermeliyiz?",
+      "a": "Önce Google İşletme Profili ve basit bir site; reklam bunların üzerine kurulur. Reklama tıklayan kişi bilgi bulamayacağı bir sayfaya düşerse bütçe boşa gider. İlk ay profil ve site, sonraki aylarda ihtiyaç varsa sınırlı bir reklam bütçesi mantıklı bir sıralamadır."
+    },
+    {
+      "q": "Eryaman ve Elvankent için ayrı sayfalar açmak işe yarar mı?",
+      "a": "Her iki semtte de gerçekten hizmet veriyorsanız ve her sayfada farklı, işe yarar bilgi varsa evet. Yalnızca semt adı değiştirilmiş kopya sayfalar ise arama motorlarında olumsuz değerlendirilir; bunun yerine hizmet bölgelerinizi tek sayfada açıkça listelemek daha güvenlidir."
+    },
+    {
+      "q": "Ankara'ya hiç gelmeden logo ve tabela tasarımını nasıl yapacaksınız?",
+      "a": "Dükkânın cephe fotoğrafını ve ölçülerini almamız yeterli. Logoyu ve tabela yerleşimini dijital olarak hazırlıyor, cephe fotoğrafı üzerinde nasıl görüneceğini gösteriyoruz. Baskı dosyalarını, çalıştığınız tabelacıya doğrudan iletebileceğiniz biçimde teslim ediyoruz."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "alanya",
+  "name": "Alanya",
+  "title": "Alanya'da Çok Dilli Web Sitesi ve Dijital Reklam",
+  "description": "Alanya'daki emlak ofisi, otel, klinik ve hizmet işletmeleri için Almanca, Rusça, İngilizce ve Türkçe sürümlü web siteleri; dile göre ayrılan reklamlar.",
+  "h1": "Alanya'da müşteriniz birçok dil konuşuyor; siteniz de konuşmalı",
+  "lead": "Alanya'da bir işletmenin müşterisi aynı gün içinde Alman emekli, İskandinav aile, Rus turist ve Türk yazlıkçı olabiliyor. Tek dilli bir site bu kitlenin büyük kısmını kapıda bırakıyor.",
+  "intro": [
+    "Alanya'yı diğer tatil merkezlerinden ayıran şey, burada kalıcı olarak yaşayan yabancı nüfusun büyüklüğü. Mahmutlar, Oba, Cikcilli ve Kestel gibi mahallelerde yabancı yerleşikler yıl boyu ev alıyor, kiralıyor, tadilat yaptırıyor, diş hekimine, avukata, sigortacıya gidiyor. Bu kişiler hizmeti kendi dillerinde arıyor ve kendi dillerinde yazılmış bir site gördüklerinde güven duyuyor.",
+    "Ofisimiz İstanbul Şişli'de ve Alanya'da temsilcimiz bulunmuyor. Çalışmayı görüntülü toplantılar, e-posta ve WhatsApp üzerinden yürütüyoruz. Dil sürümlerinin metinlerini sizin onayınıza sunuyor, gerektiğinde ana dili o dil olan bir çevirmenin kontrolünü öneriyoruz."
+  ],
+  "economy": {
+    "heading": "Turizm, gayrimenkul ve yabancı yerleşiklere hizmet",
+    "text": "Alanya Kalesi, Kızıl Kule, Kleopatra Plajı ve Damlataş Mağarası ilçeyi uzun yıllardır yabancı turistin tanıdığı bir yer yaptı. Bu tanınırlık zamanla gayrimenkul satışına, kiralama yönetimine, tadilat ve mobilya işlerine, sağlık ve hukuk hizmetlerine dönüştü. Alanya Alaaddin Keykubat Üniversitesi ilçeye öğrenci ve akademik hareketlilik katıyor. Konaklı, Avsallar ve Türkler tarafında oteller, doğuda Kargıcak ve Mahmutlar hattında konut siteleri yoğunlaşıyor. Dijitalde rekabet de bu yüzden yalnızca Türkçe değil, birden çok dilde yaşanıyor."
+  },
+  "needs": [
+    {
+      "heading": "Dil sürümleri ayrı ayrı yönetilebilen site",
+      "text": "Her dil için ayrı adres yapısı, ayrı meta başlık ve doğru dil etiketleri. Böylece Almanca arama yapan biri doğrudan Almanca sayfaya iner; makine çevirisiyle üretilmiş, birbirine karışan sayfalar yerine her dil kendi başına anlaşılır olur."
+    },
+    {
+      "heading": "Emlak portföyü ve talep formu",
+      "text": "Satılık ve kiralık daireleri oda sayısı, denize uzaklık ve mahalleye göre filtreleyen bir portföy sayfası. Talep formunun ziyaretçinin dilinde gelmesi, satış ekibinizin hangi dilde dönüş yapacağını da belirler."
+    },
+    {
+      "heading": "Yabancı yerleşiklere dönük hizmet sayfaları",
+      "text": "Tadilat, havuz bakımı, sigorta, tercüme ya da sağlık hizmeti veren işletmeler için sık sorulan soruları o dilde yanıtlayan sayfalar. Yabancı müşteri, prosedürü anladığında telefonu açmaya daha istekli olur."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Alanya'da çok dilli yapı bir ek özellik değil, temel gereksinim; site mimarisini baştan buna göre kurarız."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Almanya, İskandinavya ya da Rusça konuşulan pazarlardan gelen aramalar için kampanyaları dile ve ülkeye göre ayırıp bütçeyi sezona göre dağıtmak gerekir."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Yabancı yerleşiklerin kendi aralarındaki topluluk grupları ve sayfaları Alanya'da güçlü bir tavsiye kanalı; düzenli ve çok dilli paylaşım bu kanala girişi kolaylaştırır."
+    }
+  ],
+  "localSeo": {
+    "heading": "Her dilde ayrı İşletme Profili açıklaması değil, doğru yönetilen tek profil",
+    "text": "Google İşletme Profili tek olmalı; ancak yorumlara yorumun yazıldığı dilde yanıt vermek, farklı ülkelerden gelen kullanıcıya işletmenin o dili konuştuğunu gösterir. Sitenizde Mahmutlar, Oba, Cikcilli, Tosmur gibi mahalle adlarını hem Türkçe hem yabancı dil sayfalarında aynen kullanın; yabancılar da bu adlarla arama yapıyor. Emlak ve kiralama işletmeleri için her mahalleye ayrı, gerçek bilgiler içeren bir rehber sayfası uzun vadede kalıcı trafik getirir."
+  },
+  "neighborhoods": [
+    "Mahmutlar",
+    "Oba",
+    "Cikcilli",
+    "Tosmur",
+    "Kestel",
+    "Konaklı",
+    "Avsallar",
+    "Türkler"
+  ],
+  "faqs": [
+    {
+      "q": "Sitemizin Almanca ve Rusça sürümleri için çeviri sizde mi?",
+      "a": "Metinleri çeviri sürecine hazırlar ve sayfa düzenine yerleştiririz. Hukuki, tıbbi veya sözleşme içeren metinlerde ana dili o dil olan uzman bir çevirmenin son kontrolünü yapmasını öneririz."
+    },
+    {
+      "q": "Yabancı müşteriye yönelik reklamları hangi ayda başlatmak gerekir?",
+      "a": "Bu, işinize göre değişir. Konaklama ve tur işlerinde tatil planlaması sezondan aylar önce başlar; emlak ve yerleşikler için hizmetlerde ise talep yıl boyu sürer. Geçmiş taleplerinize bakarak bir takvim çıkarırız."
+    },
+    {
+      "q": "Gazipaşa'daki havalimanını kullanan turistleri de hedefleyebilir miyiz?",
+      "a": "Evet. Gazipaşa-Alanya Havalimanı'na gelen yolcular için transfer, araç kiralama ve konaklama aramalarında görünmek, sayfalarınızda bu havalimanını da doğal biçimde anmaktan geçer."
+    }
+  ]
+}

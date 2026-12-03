@@ -1,0 +1,67 @@
+{
+  "slug": "camlidere",
+  "name": "Çamlıdere",
+  "title": "Çamlıdere Doğa Turizmi İşletmelerine Web Sitesi",
+  "description": "Çamlıdere'de çam ormanı ve baraj çevresinde konaklama, kahvaltı ve köy ürünü sunan işletmeler için sade site, harita kaydı ve mevsimlik sosyal medya planı.",
+  "h1": "Çam ormanlarının arasındaki işletmenizi bulunur hâle getirin",
+  "lead": "Çamlıdere'ye gelenlerin çoğu temiz hava, orman yürüyüşü ve sakin bir hafta sonu arar; ama nerede kalacağını ve ne yiyeceğini önceden internetten öğrenmek ister. Bu bilgiyi doğru veren bir dijital varlık kuruyoruz.",
+  "intro": [
+    "Ankara'nın kuzeyinde, ormanlarla çevrili Çamlıdere küçük nüfuslu ama doğası nedeniyle ilgi çeken bir ilçedir. Çamkoru Tabiat Parkı ve Ankara'ya içme suyu sağlayan Çamlıdere Barajı'nın çevresi, şehirden kaçmak isteyenlerin rotasındadır. Bu ziyaretçiler plan yapmadan önce yorumlara, fotoğraflara ve yol tarifine bakar.",
+    "İlçede işletmeler küçüktür: aile pansiyonları, köy kahvaltısı veren mekânlar, bal ya da köy ürünü satan üreticiler, yol üstü lokantalar. Bu ölçekte büyük bütçeli bir dijital proje gereksizdir. Çamlıdere için az sayfalı, bakımı kolay bir site ve iyi düzenlenmiş bir harita kaydıyla başlamayı öneriyoruz. Çalışmanın tamamı uzaktan yürür; görüşmeleri telefonla ya da görüntülü bağlantıyla yaparız."
+  ],
+  "economy": {
+    "heading": "Orman, su ve küçük ölçekli turizm",
+    "text": "Çamlıdere'nin ekonomisi ormancılık, hayvancılık, küçük ölçekli tarım ve doğa turizmi üzerine kuruludur. Ziyaretçi akışı havaya çok bağlıdır: ilkbahar ve yaz hafta sonları hareketli, kış ayları sakin geçer. Bu dalgalanma, dijital iletişimde zamanlamayı önemli kılar. Kar yağdığında yolun açık olup olmadığını, tesisin kışın hizmet verip vermediğini sitede ya da işletme profilinde belirtmek, boşuna yola çıkan misafirin olumsuz yorumunu önler."
+  },
+  "needs": [
+    {
+      "heading": "Mevsime göre güncellenen bilgi",
+      "text": "Çalışma saatleri, açık olan hizmetler ve fiyatlar mevsimle değişiyorsa bunu yansıtan kısa bir duyuru alanı şarttır. Güncel olmayan bilgi, küçük işletmelerde olumsuz yorumun en sık nedenlerinden biridir ve düzeltmesi birkaç dakika sürer."
+    },
+    {
+      "heading": "Fotoğrafla anlatılan doğa",
+      "text": "Orman manzarası, şömine başı ya da kahvaltı sofrası uzun metinlerden daha çok ikna eder. Galerisi düzenli, görselleri sıkıştırılmış ve mobilde hızlı açılan bir site, sinyalin zayıf olduğu yerlerde bile ziyaretçiyi bekletmez."
+    },
+    {
+      "heading": "Köy ürünlerinin şehre ulaşması",
+      "text": "Bal, reçel ya da kurutulmuş ürün satan bir üretici, ziyaretçinin dönüşte de sipariş verebilmesi için basit bir ürün listesine ve mesajla sipariş alınan bir hatta ihtiyaç duyar. Kargo koşullarının açık yazılması güveni artırır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "hazir-web-site",
+      "why": "Birkaç odalı bir pansiyon ya da kahvaltı mekânı için hazır altyapıyla kurulan bir site, maliyeti düşük tutar ve mevsim duyurularını kendiniz eklemenize izin verir."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Sonbahar renkleri, karlı orman ya da yaz yürüyüşleri gibi mevsimlik görüntüler paylaşıldığında Ankara'daki takipçiye gelme fikri verir."
+    },
+    {
+      "slug": "domain-hosting",
+      "why": "İşletmenizin adını taşıyan bir alan adı ve kurumsal e-posta, rezervasyon yazışmalarında güven verir; barındırma ve yenileme tarihlerini sizin adınıza takip ederiz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Çamlıdere'de haritada doğru yerde durmak",
+    "text": "Ormanlık alanlarda adres tarifi zordur; bu yüzden Google İşletme Profili'ndeki konum iğnesini kapınızın tam önüne yerleştirin ve yol tarifini kendiniz bir kez deneyin. Açıklamada Çamkoru Tabiat Parkı'na ya da baraja yakınlığınızı belirtmek, bu yerleri arayan kişinin sizi fark etmesini kolaylaştırır. Kategori olarak pansiyon, kahvaltı salonu ya da üretici gibi gerçek faaliyetinizi seçin. Kış aylarında özel çalışma saatleri tanımlamayı unutmayın."
+  },
+  "neighborhoods": [
+    "Çamlıdere merkez",
+    "Çamkoru Tabiat Parkı çevresi",
+    "Çamlıdere Barajı kıyısı"
+  ],
+  "faqs": [
+    {
+      "q": "Kışın neredeyse hiç misafirimiz olmuyor; site masrafı boşa gitmez mi?",
+      "a": "Alan adı ve barındırma yıllık sabit bir giderdir ve sayfa kış aylarında da çalışmaya devam eder; ilkbahar için erken rezervasyon ve bilgi talebi toplar. İsterseniz sakin dönemde yalnızca duyuru alanını güncelleyerek ek iş yükü oluşturmadan ilerleriz."
+    },
+    {
+      "q": "Ormanlık bölgede mobil internet zayıf; sitemiz ziyaretçide açılır mı?",
+      "a": "Görselleri sıkıştırıyor, gereksiz eklentileri kaldırıyor ve sayfaları mobil için hafif tutuyoruz. Böylece sinyalin zayıf olduğu yerlerde bile telefon numarası ve adres ilk anda yüklenir. Asıl ziyaretçiniz ise siteye çoğu zaman yola çıkmadan, şehirdeyken bakar."
+    },
+    {
+      "q": "Köy ürünlerimizi satmak için ayrı bir mağaza mı açmalıyız?",
+      "a": "Ürün çeşidiniz azsa ayrı bir mağazaya gerek yok; pansiyon sitesine eklenen bir ürün sayfası ve WhatsApp üzerinden sipariş yeterlidir. Ürün sayısı ve talep arttığında ödeme altyapısı olan bir mağazaya geçilebilir."
+    }
+  ]
+}

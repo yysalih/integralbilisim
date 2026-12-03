@@ -1,0 +1,71 @@
+{
+  "slug": "nilufer",
+  "name": "Nilüfer",
+  "title": "Nilüfer'de Otomotiv Yan Sanayi ve Ofislere Web Tasarım",
+  "description": "Nilüfer'deki otomotiv yan sanayi firmaları, OSB üreticileri, klinikler, ofisler ve yeni nesil işletmeler için kurumsal site, e-ticaret ve dijital reklam.",
+  "h1": "Nilüfer'de sanayiden kliniğe, her ölçekte işletme için dijital altyapı",
+  "lead": "Nilüfer, Bursa'nın en hızlı büyüyen ilçelerinden biri: bir yanda OSB'lerdeki üreticiler, öte yanda yeni konut bölgelerindeki klinikler, ofisler ve mağazalar. Her biri için ayrı bir dijital strateji kuruyoruz.",
+  "intro": [
+    "Nilüfer, otomotiv yan sanayinin yoğunlaştığı organize sanayi bölgeleri, Bursa Uludağ Üniversitesi'nin Görükle yerleşkesi ve kentin batıya doğru büyüyen yeni konut alanlarıyla öne çıkar. Nilüfer Organize Sanayi Bölgesi ve çevresindeki üretim tesisleri, ana sanayiye parça, kalıp ve hizmet sağlayan pek çok firmaya ev sahipliği yapar. Fatih Sultan Mehmet Bulvarı çevresi ise ofisler, sağlık kuruluşları, mağazalar ve restoranlarla kentin ticari akslarından biridir.",
+    "Bu çeşitlilik, Nilüfer'deki dijital ihtiyaçları da çeşitlendirir. Bir kalıp firmasının yabancı ana sanayi alıcısına, bir diş kliniğinin Özlüce'deki hastaya, bir kafenin Görükle'deki öğrenciye ulaşması farklı yollar ister. İntegral Bilişim, Nilüfer'deki müşterileriyle İstanbul'dan, görüntülü toplantılar ve paylaşımlı proje dosyalarıyla çalışır; Bursa'da ofisimiz bulunmuyor."
+  ],
+  "economy": {
+    "heading": "Otomotiv yan sanayi, üniversite ve yeni yerleşim alanları",
+    "text": "Nilüfer'in ekonomisini üç ayrı dinamik belirler. İlki, otomotiv ve beyaz eşya ana sanayisine tedarik yapan yan sanayi firmalarıdır; bu firmalar için kalite belgeleri, üretim kabiliyeti ve çok dilli sunum satışın parçasıdır. İkincisi üniversite çevresidir: öğrenci nüfusu, yeme-içme, konaklama, kırtasiye ve kurs gibi işletmeleri besler. Üçüncüsü ise Özlüce, Ataevler ve İhsaniye gibi yerleşim bölgelerinde gelişen sağlık, eğitim, emlak ve perakende işletmeleridir. Hepsinin müşterisi, karar vermeden önce interneti kullanır."
+  },
+  "needs": [
+    {
+      "heading": "Yan sanayi için ihracata hazır kurumsal kimlik",
+      "text": "Avrupa'daki ana sanayi alıcısıyla çalışan firmalar, İngilizce ve gerekirse Almanca içerikli bir site, kalite sertifikaları ve düzenli bir firma sunumuyla tedarikçi değerlendirmelerine daha güçlü girer."
+    },
+    {
+      "heading": "Klinik ve ofisler için randevu odaklı site",
+      "text": "Diş, göz, fizik tedavi gibi kliniklerin ve danışmanlık ofislerinin sitesinde uzmanlık alanları, ekip ve online randevu talebi bulunması, arayan hastanın ya da danışanın karar sürecini kısaltır."
+    },
+    {
+      "heading": "Öğrenciye ulaşan genç markalar",
+      "text": "Görükle çevresindeki kafe, yurt ve kurs işletmeleri için Instagram ve Google Haritalar, web sitesinden bile önemli olabilir. Kampanyaların akademik takvime göre planlanması etkiyi artırır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "kurumsal-kimlik",
+      "why": "Nilüfer'deki yan sanayi firmalarının fuarda, sunumda ve tedarikçi portallarında aynı profesyonel görünümle yer alması için logo, sunum şablonu ve antetli evrakı kapsayan bir kimlik hazırlıyoruz."
+    },
+    {
+      "slug": "web-tasarim",
+      "why": "Klinik, danışmanlık ve sanayi firmaları için randevu ya da teklif talebi alan, çok dilli ve arama motorlarına uygun kurumsal siteler tasarlıyoruz."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Özlüce, Ataevler veya Görükle gibi belirli bölgelerdeki hizmet aramalarına göre konum hedefli reklamlar, klinik ve hizmet işletmelerinin bütçesini doğru kitleye harcar."
+    }
+  ],
+  "localSeo": {
+    "heading": "Nilüfer'de semt bazlı yerel arama stratejisi",
+    "text": "Nilüfer geniş bir ilçe olduğu için “Nilüfer diş kliniği” kadar “Özlüce diş kliniği” veya “Görükle kafe” gibi semt aramaları da yapılır. Google İşletme Profili'nde doğru semt ve sokak bilgisini kullanın, binanın girişini gösteren fotoğraf ekleyin. Hizmet işletmeleri için her semte özel kısa açılış sayfaları hazırlamak işe yarayabilir; ancak bu sayfaların içerikleri gerçekten farklı olmalıdır. Sanayi firmaları ise OSB adını ve tam adresini tutarlı biçimde kullanmalıdır."
+  },
+  "neighborhoods": [
+    "Görükle",
+    "Özlüce",
+    "Ataevler",
+    "İhsaniye",
+    "Beşevler",
+    "Odunluk",
+    "Gölyazı"
+  ],
+  "faqs": [
+    {
+      "q": "Yan sanayi firmamız için Almanca site gerekli mi?",
+      "a": "Alıcılarınız ağırlıklı olarak Almanca konuşulan ülkelerdeyse faydalıdır. Değilse İngilizce çoğu zaman yeterlidir. Hangi dillerin gerektiğini mevcut müşteri ve teklif listenize bakarak birlikte belirliyoruz."
+    },
+    {
+      "q": "Kliniğimiz için online randevu sistemi kurulabilir mi?",
+      "a": "Kurulabilir. Basit bir talep formundan takvimli randevu sistemine kadar farklı seçenekler var. Sağlık alanındaki reklam ve tanıtım kurallarına uygun içerik hazırlamaya da özen gösteriyoruz."
+    },
+    {
+      "q": "Görükle'deki işletmemiz yaz tatilinde öğrenci kaybediyor; ne yapabiliriz?",
+      "a": "Yaz aylarında hedef kitleyi yerleşik sakinlere ve yaz okullarına kaydırmak, reklam bütçesini azaltıp dönem başında artırmak mantıklıdır. Sosyal medya takvimini akademik takvime göre birlikte planlıyoruz."
+    }
+  ]
+}

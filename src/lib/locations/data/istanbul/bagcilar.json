@@ -1,0 +1,70 @@
+{
+  "slug": "bagcilar",
+  "name": "Bağcılar",
+  "title": "Bağcılar ve Güneşli'de E-Ticaret ve Katalog Tasarımı",
+  "description": "Güneşli'nin tekstil atölyeleri ve Bağcılar'ın matbaacıları için e-ticaret sitesi, ürün kataloğu ve marka tescili. Toptan ve perakende satışa uygun.",
+  "h1": "Bağcılar'da üreten firmaların ürünlerini internete taşıyoruz",
+  "lead": "Konfeksiyon atölyesinden matbaaya, Bağcılar'da üretim yapan firmaların çoğu ürününü hâlâ telefonla ve WhatsApp'tan pazarlıyor. Düzenli bir katalog ve satış sitesi bu yükü hafifletir.",
+  "intro": [
+    "Bağcılar, özellikle Güneşli tarafında, tekstil ve hazır giyim atölyeleri, ambalaj ve basım işletmeleriyle İstanbul'un üretim yapan ilçelerinden biri. Matbaacılar Sitesi, ilçenin basım işlerindeki ağırlığını gösteren bilinen bir merkez. Bu firmaların büyük kısmı yıllardır kurulu müşteri ilişkileriyle çalışıyor; yeni alıcıya ulaşmak içinse internetin yerini tutacak bir kanal giderek azalıyor.",
+    "Biz Şişli Esentepe'deyiz ve 2007'den bu yana üretici firmalarla çok çalıştık. Bağcılar'daki bir atölyeyle sürecin büyük kısmını uzaktan yürütüyoruz: ürün listelerini e-postayla, fotoğrafları paylaşılan klasörle alıyoruz. Numune ya da baskı örneği göstermek istediğinizde ofisimizde de görüşebiliriz."
+  ],
+  "economy": {
+    "heading": "Kumaş, mürekkep ve sipariş defteri",
+    "text": "Güneşli ve çevresindeki atölyeler genellikle fason üretimle başlar; zamanla kendi koleksiyonunu çıkaran, toptancıya ve yurt dışına satan firmalar ortaya çıkar. Matbaalar ise kartvizitten ambalaja, broşürden etikete kadar geniş bir yelpazede iş alır ve müşteri çoğu zaman fiyat ile teslim süresini karşılaştırarak seçim yapar. İlçede ayrıca kalabalık bir konut nüfusuna hizmet veren mahalle ticareti de vardır. Dijital tarafta asıl fırsat, üretici firmanın kendi markasıyla doğrudan alıcıya ulaşabilmesidir; bunun için ürünün düzgün fotoğraflanması ve düzenli listelenmesi şarttır."
+  },
+  "needs": [
+    {
+      "heading": "Toptan alıcıya açık, herkese kapalı fiyat listesi",
+      "text": "Birçok konfeksiyon firması fiyatlarını herkese göstermek istemez. Bayi girişiyle fiyat gösteren, misafire yalnızca ürün ve beden bilgisi sunan bir yapı hem gizliliği korur hem de alıcının sürekli fotoğraf istemesini önler."
+    },
+    {
+      "heading": "Matbaalar için çevrim içi sipariş ve dosya yükleme",
+      "text": "Baskı müşterisi ölçüyü, kâğıt türünü ve adedi seçip dosyasını yükleyebildiğinde hem siz hem o zaman kazanır. Sık tekrarlanan ürünler için basit bir sipariş formu bile telefon trafiğini belirgin biçimde azaltır."
+    },
+    {
+      "heading": "Kendi markasını oluşturan üretici",
+      "text": "Fasondan kendi koleksiyonuna geçen firma için marka adı, logo ve tescil sırası önemlidir. Adı tescil ettirmeden yatırım yapmak, ileride aynı adı kullanan başka bir firmayla sorun yaşama riskini doğurur."
+    }
+  ],
+  "services": [
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Bağcılar'daki giyim üreticisinin ürünlerini beden, renk ve stok bilgisiyle listeler; bayi fiyatı ile perakende fiyatını ayrı yönetebileceğiniz bir altyapı kurarız."
+    },
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Toptancı ziyaretinde ya da WhatsApp'ta gönderilecek sezon kataloğunu hem baskıya hem PDF paylaşımına uygun hazırlarız; dosya formatını çalıştığınız matbaayla doğrudan netleştiririz."
+    },
+    {
+      "slug": "marka-tescil",
+      "why": "Kendi etiketini çıkaran üretici için marka araştırmasını yapar, Türk Patent ve Marka Kurumu başvurusunu sizin adınıza takip ederiz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Güneşli'yi ve Matbaacılar Sitesi'ni adresinizde belirgin kılın",
+    "text": "Basım ve tekstil alıcıları çoğu zaman “Güneşli” ya da “Matbaacılar Sitesi” gibi yer adlarıyla arama yapar; ilçe adı ikinci planda kalabilir. Google İşletme Profili'nde adresinizi blok ve kat bilgisine kadar doğru yazın, site içinde nasıl bulunacağınızı tarif edin. Toptan satış yapıyorsanız profil kategorisini toptancı ya da üretici olarak seçmek, perakende arayanlardan gelen gereksiz aramaları azaltır. Atölyenizin ve makinelerinizin gerçek fotoğraflarını yüklemek, uzaktan sipariş verecek alıcıya kapasiteniz hakkında fikir verir."
+  },
+  "neighborhoods": [
+    "Güneşli",
+    "Kirazlı",
+    "Mahmutbey",
+    "Evren",
+    "Yenimahalle",
+    "Demirkapı"
+  ],
+  "faqs": [
+    {
+      "q": "Fiyatlarımızı yalnızca bayilerimiz görsün istiyoruz; bu mümkün mü?",
+      "a": "Evet. Üyelik onayıyla çalışan bir bayi paneli kurabiliriz. Onaylanan hesaplar fiyat ve stok görür, sipariş verebilir; diğer ziyaretçiler ürünleri inceleyip bayilik başvurusu bırakabilir."
+    },
+    {
+      "q": "Ürün fotoğraflarını kim çekiyor?",
+      "a": "Ürün fotoğrafçılığı hizmet listemizde yok; fotoğrafları sizin ya da çalıştığınız bir fotoğrafçının sağlaması gerekir. Biz web için boyutlandırma, düzenleme ve isimlendirme konusunda yönlendirme yaparız. Aynı ışıkta ve aynı açılardan çekilmiş tutarlı fotoğraflar katalogda büyük fark yaratır."
+    },
+    {
+      "q": "Matbaamız için site yaptırırsak müşteri dosyasını oradan yükleyebilir mi?",
+      "a": "Yükleyebilir. Dosya boyutu sınırı, kabul edilen formatlar ve baskı öncesi kontrol notları sayfada belirtilir; gelen dosyalar size e-postayla ya da panelden bildirilir. Hangi ürünlerde hazır fiyat göstereceğinize birlikte karar veririz."
+    }
+  ]
+}

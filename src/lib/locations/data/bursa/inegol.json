@@ -1,0 +1,68 @@
+{
+  "slug": "inegol",
+  "name": "İnegöl",
+  "title": "İnegöl Mobilya Firmalarına E-Ticaret, Katalog ve Web",
+  "description": "İnegöl'deki mobilya üreticileri, showroom'lar ve köfteciler için ürün kataloğu, çok dilli web sitesi, e-ticaret ve reklam. Uzaktan, düzenli bir süreç.",
+  "h1": "Mobilyanın başkentinde ürünü fotoğraftan satışa taşıyan dijital altyapı",
+  "lead": "İnegöl'de koltuk takımından yemek odasına kadar binlerce model üretiliyor; asıl zorluk, bu ürünlerin internette düzgün sergilenmesi. Biz katalogdan mağazaya, reklamdan sosyal medyaya bu işi tek elden yürütüyoruz.",
+  "intro": [
+    "İnegöl, Türkiye'nin mobilya üretiminde en önemli merkezlerinden biridir. İlçedeki sanayinin büyük bölümü mobilya ve ağaç işlerine dayanır; İnegöl Mobilya Ağaç İşleri İhtisas OSB, atölyeler ve showroom'lar bu ekosistemin parçalarıdır. Üreticilerin bir kısmı yurt içi bayilere, bir kısmı doğrudan ihracata çalışır. Öte yandan İnegöl köftesi, ilçenin adını mutfakta da tanınır kılan bir markadır; Oylat kaplıcaları da ilçeye ziyaretçi çeker.",
+    "Mobilya sektöründe dijital iş, birkaç güzel fotoğraftan çok daha fazlasıdır: yüzlerce modelin ölçüleri, kumaş ve renk seçenekleri, bayi ağı ve yurt dışı alıcıları için düzenli bir sunum gerekir. İstanbul'daki ofisimizden İnegöl'deki üreticilerle görüntülü toplantılar yapıyor, ürün verisini tablo ve klasörlerle paylaşarak ilerliyoruz."
+  ],
+  "economy": {
+    "heading": "Mobilya üretimi ve onun etrafında dönen ticaret",
+    "text": "İnegöl'de mobilya, yalnızca fabrikalardan ibaret değildir: döşemeciler, boyahaneler, kumaşçılar, nakliyeciler ve showroom'lar aynı zincirin halkalarıdır. Alıcılar ise artık ilk incelemeyi internette yapıyor; bayi, ev sahibi ya da yabancı ithalatçı, modeli görmeden İnegöl'e gelmiyor. Bu da ürün kataloğunun, ölçü ve malzeme bilgilerinin, çok dilli sitenin ve görsel ağırlıklı sosyal medyanın satışın bir parçası olması anlamına geliyor. Köfteciler ve kaplıca işletmeleri ise daha çok ziyaretçi aramalarına, harita ve yorumlara bağlıdır."
+  },
+  "needs": [
+    {
+      "heading": "Yüzlerce modeli yönetilebilir bir katalogda toplamak",
+      "text": "Her koltuk, yatak odası ya da yemek odası takımı için ölçü, kumaş, renk ve parça bilgisinin düzenli girilmesi, bayilerin ve müşterilerin sizi aramadan karar vermesini sağlar."
+    },
+    {
+      "heading": "İhracat için çok dilli sunum",
+      "text": "Yurt dışı alıcıları İngilizce ve kimi zaman Arapça veya Almanca içerik bekler. Ürün sayfalarının ve katalogların bu dillerde hazırlanması, fuar sonrası iletişimi kolaylaştırır."
+    },
+    {
+      "heading": "Tüketiciye doğrudan satış ve nakliye bilgisi",
+      "text": "Üreticiden doğrudan satış yapan firmalar için teslimat bölgeleri, kurulum ve taksit seçeneklerinin sitede açıkça yazması, soru trafiğini azaltır ve güveni artırır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "İnegöl'den Türkiye geneline mobilya satan firmalar için varyantlı ürün yapısı, kargo ve nakliye bölgeleri ile taksit seçeneklerini yöneten bir e-ticaret sitesi kuruyoruz."
+    },
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Fuar standında ve bayi ziyaretlerinde dağıtılan, ölçü ve malzeme bilgilerini içeren bir koleksiyon kataloğu, mobilya satışında hâlâ en çok işe yarayan araçlardan biridir."
+    },
+    {
+      "slug": "facebook-reklamciligi",
+      "why": "Mobilya görsel bir üründür; Instagram ve Facebook reklamlarıyla yeni koleksiyonları ev kurma veya yenileme aşamasındaki kitleye göstermek, satış hunisinin başını besler."
+    }
+  ],
+  "localSeo": {
+    "heading": "İnegöl'de showroom'a ve köfteciye yol gösteren aramalar",
+    "text": "Showroom'u olan mobilya firmaları Google İşletme Profili'nde mağaza ve üretici kategorilerini birlikte kullanmalı, ziyaret saatlerini ve ürün fotoğraflarını düzenli güncellemeli. “İnegöl koltuk takımı” veya “İnegöl yatak odası” gibi aramalar için her ürün grubuna ayrı bir sayfa açmak işe yarar. Köfteciler ve kaplıca tesisleri ise yorumlara cevap vermeli, menü ve fiyat bilgisini güncel tutmalıdır; Cerrah, Alanyurt veya Oylat gibi yer adlarını profil açıklamasında belirtmek yerel eşleşmeyi güçlendirir."
+  },
+  "neighborhoods": [
+    "Mahmudiye",
+    "Osmaniye",
+    "Cerrah",
+    "Alanyurt"
+  ],
+  "faqs": [
+    {
+      "q": "Yüzlerce mobilya modelimizi siteye tek tek mi girmemiz gerekiyor?",
+      "a": "Gerekmez. Ürün bilgilerini bir tabloya toplarsanız toplu aktarım yapabiliriz. Fotoğrafları model koduyla adlandırmanız eşleştirmeyi hızlandırır; eksik bilgileri listeleyip size geri bildiriyoruz."
+    },
+    {
+      "q": "Bayilerimizin fiyatları görmesini, tüketicinin görmemesini sağlayabilir miyiz?",
+      "a": "Evet. Bayi girişi olan bir yapı kurulabilir; giriş yapan bayi kendi fiyat listesini ve stok bilgisini görür, ziyaretçi ise yalnızca ürün tanıtımını görür."
+    },
+    {
+      "q": "Köfte salonumuz için web sitesi mi, sosyal medya mı öncelikli?",
+      "a": "Bir köfte salonu için öncelik çoğunlukla Google İşletme Profili, yorumlar ve güncel menüdür. Ardından Instagram'da düzenli paylaşım gelir. Paket servis veya şehir dışına vakumlu ürün gönderimi yapıyorsanız basit bir site de anlamlı olur."
+    }
+  ]
+}

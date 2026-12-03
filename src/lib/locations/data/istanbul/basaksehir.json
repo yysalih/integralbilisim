@@ -1,0 +1,71 @@
+{
+  "slug": "basaksehir",
+  "name": "Başakşehir",
+  "title": "İkitelli OSB ve Başakşehir Firmalarına Kurumsal Web",
+  "description": "İkitelli Organize Sanayi Bölgesi'ndeki üreticiler, Masko'daki mobilyacılar ve Başakşehir'in yeni yerleşimleri için kurumsal site, e-ticaret ve katalog.",
+  "h1": "Başakşehir'de sanayiden mobilyaya, ürününüzü doğru anlatan site",
+  "lead": "İkitelli'de üretilen bir makine parçası da, Masko'da sergilenen bir koltuk takımı da internette doğru tanıtılmadıkça yalnızca bilenlerin bildiği bir iş olarak kalır.",
+  "intro": [
+    "Başakşehir, İstanbul'un büyük sanayi alanlarından İkitelli Organize Sanayi Bölgesi'ne ev sahipliği yapıyor. OSB içinde metal işleme, elektrik ve elektronik, otomotiv yan sanayi ve makine gibi alanlarda çok sayıda üretici faaliyet gösteriyor. Hemen yanındaki Masko Mobilyacılar Sitesi ise mobilya üretim ve satışının bilinen adreslerinden biri.",
+    "İlçenin öbür yüzü, Bahçeşehir ve Kayaşehir gibi planlı yerleşimler ve onlarla birlikte gelişen yeni bir perakende ve hizmet ekonomisi. Biz Şişli'de, 2007'den beri hem endüstriyel firmalar hem de yerel işletmelerle çalışıyoruz. Başakşehir'deki bir üreticiyle teknik içeriği uzaktan toplayarak ilerleyebilir, gerektiğinde Esentepe'deki ofisimizde görüşebiliriz."
+  ],
+  "economy": {
+    "heading": "OSB, mobilya ve planlı yerleşimler",
+    "text": "İkitelli OSB'deki firmaların çoğu başka şirketlere satış yapar: müşterisi satın alma birimleri, mühendisler ve distribütörlerdir. Bu alıcılar teknik özellikleri, sertifikaları ve üretim kapasitesini görmek ister. Masko'daki mobilya firmaları ise hem toptan hem perakende satar; bir kısmı Türkiye geneline ve yurt dışına gönderim yapar. Bahçeşehir, Kayaşehir ve Başakşehir merkezdeki yerleşimlerde eğitim, sağlık, spor ve yeme-içme işletmeleri ailelere hizmet verir. Başakşehir Çam ve Sakura Şehir Hastanesi de ilçenin sağlık alanındaki ağırlığını artırmıştır."
+  },
+  "needs": [
+    {
+      "heading": "Teknik alıcıya göre yazılmış ürün sayfaları",
+      "text": "Bir satın alma uzmanı ürününüzü ölçü, malzeme, tolerans ve standart bilgisiyle arar. Her ürün grubu için teknik tablo, indirilebilir PDF ve teklif isteme bağlantısı içeren sayfalar, Google'da da bu teknik terimlerle bulunmanızı kolaylaştırır."
+    },
+    {
+      "heading": "Mobilyada görsel ağırlıklı satış",
+      "text": "Mobilya alıcısı kumaş rengini, ölçüleri ve takımın farklı odalarda nasıl durduğunu görmek ister. Yüksek çözünürlüklü fotoğraflar, varyant seçenekleri ve teslimat bölgesi bilgisi olan bir satış sitesi, showroom'a gelmeden karar vermek isteyen müşteriyi de kazanır."
+    },
+    {
+      "heading": "İhracata hazırlanan üreticiler",
+      "text": "Yurt dışı alıcıyla çalışmak isteyen OSB firmaları için İngilizce, gerekirse başka dillerde sayfalar ve fuarda dağıtılacak basılı katalog, ilk temasın ciddiyetini belirler."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "İkitelli OSB'deki bir üreticinin ürün gruplarını, makine parkını ve kalite belgelerini düzenli sunan, çok dilli yapıya uygun kurumsal bir site tasarlarız."
+    },
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Masko'daki mobilya firmaları için renk, kumaş ve ölçü seçenekleri olan ürün sayfaları, taksit ve kargo ayarlarıyla doğrudan satış yapılabilen bir mağaza kurarız."
+    },
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Teknik ürün kataloğunu ya da mobilya koleksiyon broşürünü hem fuarda dağıtılacak baskıya hem de e-postayla gönderilecek dijital sürüme uygun hazırlarız."
+    }
+  ],
+  "localSeo": {
+    "heading": "OSB içinde bulunmak: blok, cadde ve sektör adı",
+    "text": "Sanayi bölgelerinde harita araması yapan kişi genellikle sektör adını ve bölgeyi birlikte yazar: “İkitelli OSB lazer kesim” gibi. Google İşletme Profili'nde birincil kategoriyi üretim alanınıza göre seçin, adresinizi site ve blok bilgisiyle eksiksiz girin ve fabrika girişinin fotoğrafını ekleyin; ziyarete gelen kişi doğru kapıyı bulsun. Bahçeşehir veya Kayaşehir'deki perakende işletmeler ise semt adını ön planda tutmalı, çünkü bu bölgelerde arama çoğunlukla semt adıyla yapılır."
+  },
+  "neighborhoods": [
+    "İkitelli OSB",
+    "Bahçeşehir",
+    "Kayabaşı",
+    "Altınşehir",
+    "Güvercintepe",
+    "Ziya Gökalp",
+    "Şahintepe"
+  ],
+  "faqs": [
+    {
+      "q": "Ürün yelpazemiz çok geniş; yüzlerce ürünü siteye nasıl ekleyeceğiz?",
+      "a": "Ürünlerinizi Excel listesi olarak alıp toplu aktarım yapabiliriz. Kategori yapısını sizinle birlikte kurar, teknik özellik alanlarını standart hâle getiririz; sonradan yeni ürünleri yönetim panelinden kendiniz ekleyebilirsiniz."
+    },
+    {
+      "q": "Sitemiz İngilizce de olsun istiyoruz; teknik çevirinin doğruluğunu nasıl sağlarız?",
+      "a": "Teknik terimlerin doğruluğu için çevirinin sektörünüzü bilen bir çevirmen veya sizin ekibiniz tarafından kontrol edilmesini öneririz. Biz çok dilli yapıyı, her dilin kendi adreslerini ve arama motoru ayarlarını kurarız."
+    },
+    {
+      "q": "Masko'daki mağazamız için hem showroom ziyareti hem online satış mümkün mü?",
+      "a": "Mümkün. Sitede hem sepet hem de “showroom'da görmek istiyorum” randevu formu olabilir. Bazı müşteriler ürünü yerinde görüp siparişi sonradan internetten verir; iki yolu da açık tutmak satış şansını artırır."
+    }
+  ]
+}

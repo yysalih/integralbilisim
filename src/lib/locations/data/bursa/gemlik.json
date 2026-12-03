@@ -1,0 +1,69 @@
+{
+  "slug": "gemlik",
+  "name": "Gemlik",
+  "title": "Gemlik Web Tasarım: Liman, Lojistik ve Zeytin İşletmeleri",
+  "description": "Gemlik'te liman ve serbest bölge çevresindeki lojistik firmaları, zeytin üreticileri ve sahil işletmeleri için iki dilli web sitesi ve dijital tanıtım.",
+  "h1": "Gemlik Körfezi'nden dünyaya açılan işletmeler için dijital vitrin",
+  "lead": "Gemlik'te bir yanda konteyner gemileri ve serbest bölge, öbür yanda zeytinlikler ve yazlık sahiller var. Bu iki farklı dünyanın dijital ihtiyacı da farklı; biz ikisine de ayrı ayrı bakıyoruz.",
+  "intro": [
+    "Gemlik, Bursa'nın Marmara'ya açılan ticari kapısıdır. Gemport başta olmak üzere limanlar, Bursa Serbest Bölgesi ve çevresindeki depolama, gümrük ve nakliye firmaları ilçenin ekonomisine yön verir. Aynı zamanda “Gemlik zeytini” adıyla bilinen siyah sofralık zeytin, ilçenin yüzyıllık tarımsal kimliğidir. Kurşunlu ve Kumla tarafında ise yaz aylarında canlanan pansiyonlar, restoranlar ve kamp alanları vardır.",
+    "Bu kadar çeşitli bir ekonomide tek tip bir web sitesi işe yaramaz. Bir gümrük müşavirliği firmasının yabancı alıcıya güven vermesi, bir zeytin işletmesinin ürününü şehir dışına göndermesi ve bir sahil pansiyonunun sezonu doldurması farklı araçlar ister. Ofisimiz İstanbul'da; Gemlik'teki firmalarla toplantılarımızı görüntülü yapıyor, dosya ve onayları e-postayla paylaşıyoruz."
+  ],
+  "economy": {
+    "heading": "Liman, serbest bölge ve zeytinlik: üç ayaklı bir ekonomi",
+    "text": "Liman ve serbest bölge çevresinde çalışan lojistik, depolama, gümrük ve dış ticaret firmalarının müşterileri çoğunlukla yurt dışındadır; bu firmalar web sitesine bir kurumsal kartvizit gibi bakar ve İngilizce içerik olmadan eksik kalır. Zeytin ve zeytinyağı üreticileri ise hem toptan alıcıya hem de son tüketiciye ulaşmak ister. Sahil tarafındaki konaklama ve yeme-içme işletmeleri için mevsimsellik belirleyicidir; dijital tanıtımın zamanlaması burada sitenin kendisi kadar önemlidir."
+  },
+  "needs": [
+    {
+      "heading": "Yabancı alıcıya hitap eden çok dilli kurumsal site",
+      "text": "Nakliye, gümrük ve depolama firmalarının sitesinde hizmet kapsamı, sertifikalar ve iletişim bilgileri hem Türkçe hem İngilizce olmalı. Teklif formunun yük tipi ve rota bilgisini istemesi, gereksiz yazışmayı azaltır."
+    },
+    {
+      "heading": "Zeytin ve zeytinyağı için doğrudan satış",
+      "text": "Hasat sonrası ürünü şehir dışındaki tüketiciye kargoyla göndermek isteyen üreticiler için ürün sayfaları, kalibre ve salamura bilgisini açıkça veren küçük bir online mağaza iyi çalışır."
+    },
+    {
+      "heading": "Sezona göre zamanlanmış sahil tanıtımı",
+      "text": "Kurşunlu ve Kumla'daki pansiyon ve restoranların rezervasyonu ilkbaharda başlar. Reklam ve sosyal medya paylaşımlarını bu takvime göre planlamak, bütçeyi boş aylarda harcamamayı sağlar."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Liman çevresindeki lojistik ve dış ticaret firmaları için iki dilli, hizmetleri ve referans belgeleri düzenli sunan kurumsal bir site, yabancı muhatabın ilk baktığı yerdir."
+    },
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Gemlik zeytinini kendi markasıyla satmak isteyen üreticiler için kargo, kalibre ve ambalaj seçeneklerini yöneten bir online mağaza kuruyoruz."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Yaz öncesinde “Kurşunlu pansiyon” gibi aramalarda görünmek için kısa süreli, bölge hedefli reklam kampanyaları sezon işletmeleri için verimli bir başlangıçtır."
+    }
+  ],
+  "localSeo": {
+    "heading": "Gemlik'te aramada bulunmak için pratik adımlar",
+    "text": "Lojistik firmaları Google İşletme Profili'nde kategori olarak nakliye, gümrük müşavirliği veya depolama hizmetini doğru seçmeli; serbest bölge içindeki adresin haritada doğru noktada durduğunu kontrol etmelidir. Sahil işletmeleri profillerine Kurşunlu, Küçükkumla ya da Umurbey gibi semt adlarını eklemeli, mevsimlik çalışma saatlerini güncel tutmalıdır. Zeytin üreticileri için “Gemlik zeytini satın al” gibi ürün odaklı ifadeler, sayfa başlıklarında ve ürün açıklamalarında doğal biçimde yer almalıdır."
+  },
+  "neighborhoods": [
+    "Kurşunlu",
+    "Küçükkumla",
+    "Büyükkumla",
+    "Umurbey",
+    "Karacaali"
+  ],
+  "faqs": [
+    {
+      "q": "Serbest bölgedeki firmamız için İngilizce ve Türkçe site birlikte yapılabilir mi?",
+      "a": "Yapılabilir. Siteyi baştan iki dilli kuruyoruz; her sayfanın İngilizce karşılığı ayrı adreste durur, böylece yurt dışından yapılan aramalarda da doğru dil gösterilir. Metinlerin teknik doğruluğunu sizin onayınızla netleştiriyoruz."
+    },
+    {
+      "q": "Zeytin satışı yaparken coğrafi işaretten sitede nasıl söz edebiliriz?",
+      "a": "Ürününüz coğrafi işaret şartlarını karşılıyorsa bunu belgeleriyle birlikte ürün sayfasında belirtebilirsiniz. Belgesi olmayan bir iddiayı siteye koymayı önermiyoruz; tüketici güveni burada her şeydir."
+    },
+    {
+      "q": "Pansiyonumuz yalnızca yazın açık; sitenin kışın bir faydası olur mu?",
+      "a": "Olur. Pek çok misafir yaz tatilini kış sonunda planlar. Kışın sitede fotoğrafları ve fiyat bilgisini güncel tutmak, ilkbaharda gelen rezervasyon taleplerini artırır."
+    }
+  ]
+}

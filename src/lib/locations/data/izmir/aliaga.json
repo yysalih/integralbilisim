@@ -1,0 +1,69 @@
+{
+  "slug": "aliaga",
+  "name": "Aliağa",
+  "title": "Aliağa Ağır Sanayi ve Liman Firmaları İçin Kurumsal Site",
+  "description": "Aliağa'nın rafineri, petrokimya, çelik, gemi geri dönüşüm ve liman çevresindeki tedarikçileri için kurumsal web sitesi ve katalog; uzaktan çalışıyoruz.",
+  "h1": "Aliağa'da büyük tesislere hizmet veren tedarikçiler için güven veren bir sunum",
+  "lead": "Aliağa'da iş, büyük sanayi tesislerinin etrafında dönen bir tedarik zinciriyle yürür. Bu zincirde yer alan firmanın ciddiyetini dijitalde de gösteriyoruz.",
+  "intro": [
+    "Aliağa, Türkiye'nin önemli ağır sanayi merkezlerinden biri. Tüpraş'ın İzmir rafinerisi, Petkim'in petrokimya kompleksi, ark ocaklı çelik tesisleri, Nemrut Körfezi'ndeki limanlar ve dünyada bilinen gemi geri dönüşüm (söküm) tesisleri ilçenin ekonomisini belirliyor. Bu büyük yapıların çevresinde bakım-onarım, mühendislik, iskele, iş güvenliği, nakliye, makine ve yedek parça sağlayan çok sayıda tedarikçi firma faaliyet gösteriyor.",
+    "Bunun yanında Aliağa'nın merkezinde, Helvacı ve Yenişakran gibi yerleşimlerde sanayi çalışanlarına hizmet veren bir yerel ekonomi de var. İntegral Bilişim, Aliağa'daki firmalarla İstanbul Şişli'deki ofisinden uzaktan çalışıyor; sahaya ya da tesise gelmiyoruz, toplantıları görüntülü yapıyoruz."
+  ],
+  "economy": {
+    "heading": "Rafineri, petrokimya, çelik, gemi söküm ve liman",
+    "text": "Aliağa'daki büyük tesisler, tedarikçilerini seçerken yeterlilik, belge ve referansa bakar. Bir tedarikçi firmanın web sitesi, satın alma biriminin ilk incelediği kaynaklardan biridir; iş güvenliği belgeleri, kaynak ve muayene sertifikaları, ekipman listesi ve hizmet kapsamı burada açıkça görünmelidir. Liman tarafında gemi acenteliği, kumanya, gemi tedariği ve nakliye işleri yürütülür; bu işlerin müşterileri çoğu zaman yabancı armatörler ve acentelerdir. Gemi söküm sektörü ise geri dönüştürülen malzemenin satışı ve uluslararası standartlara uyumun gösterilmesi gibi kendine özgü iletişim ihtiyaçları doğurur."
+  },
+  "needs": [
+    {
+      "heading": "Satın alma biriminin aradığı belgeler",
+      "text": "Tedarikçi onay süreçlerinde belge listesi kritik önemdedir. Kalite, çevre ve iş sağlığı güvenliği belgelerinin, personel yetkinlik bilgilerinin ve ekipman parkının sitede düzenli bir bölümde sunulması, satın alma uzmanının işini kolaylaştırır."
+    },
+    {
+      "heading": "Yabancı armatöre ve acenteye İngilizce iletişim",
+      "text": "Liman çevresinde hizmet veren firmalar için İngilizce site zorunlu sayılır. Hizmet kalemleri, iletişim kanalları ve yanıt süresi bilgisi yabancı müşterinin beklentisine uygun biçimde verilmelidir."
+    },
+    {
+      "heading": "Sahadan güncel kanıtlar",
+      "text": "Tamamlanan işlerin izin alınmış fotoğrafları, kısa iş tanımlarıyla birlikte paylaşıldığında firmanın deneyimini somut olarak gösterir. Gizlilik gerektiren tesislerde müşteri adını vermeden iş türünü anlatmak da mümkündür."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Aliağa'daki tedarikçiler için belgeleri, ekipman parkını ve hizmet kapsamını satın alma birimlerinin beklediği düzende sunan, Türkçe ve İngilizce kurumsal siteler kuruyoruz."
+    },
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Tedarikçi kayıt süreçlerinde ve ihale dosyalarında kullanılacak firma tanıtım kataloğunu, belge ve ekipman listeleriyle birlikte hazırlıyoruz."
+    },
+    {
+      "slug": "kurumsal-kimlik",
+      "why": "Saha ekipmanı, iş kıyafeti, araç giydirme ve dijital belgelerde aynı kimliği kullanan bir firma, büyük tesislerin gözünde daha düzenli ve güvenilir görünür."
+    }
+  ],
+  "localSeo": {
+    "heading": "Aliağa'da sanayi aramalarında doğru görünmek",
+    "text": "Aliağa'da yapılan aramaların önemli kısmı hizmet türüyle birlikte yapılır: “Aliağa iskele kiralama”, “Aliağa gemi kumanya”, “Aliağa iş güvenliği eğitimi”. Her ana hizmetiniz için sitenizde ayrı bir sayfa açın ve bu sayfalarda ilçe adını doğal bir biçimde kullanın. İşletme Profili'nde kategoriyi titizlikle seçin; şantiye ya da tesis girişinde çalışıyorsanız adresi gizleyip hizmet bölgesini Aliağa, Foça, Menemen ve Bergama gibi çevre ilçelerle tanımlayabilirsiniz. Yabancı müşteriler için profil açıklamasına İngilizce bir cümle eklemek de faydalıdır."
+  },
+  "neighborhoods": [
+    "Helvacı",
+    "Yenişakran",
+    "Bozköy",
+    "Çakmaklı",
+    "Horozgediği"
+  ],
+  "faqs": [
+    {
+      "q": "Büyük bir tesise tedarikçi olarak kaydolmaya çalışıyoruz; site bu süreçte etkili olur mu?",
+      "a": "Tek başına yeterli olmasa da önemlidir. Satın alma birimi firmanızı araştırdığında belgelerinizi, ekipmanınızı ve iletişim bilgilerinizi düzenli bir sitede bulursa değerlendirme süreci kolaylaşır."
+    },
+    {
+      "q": "Gizlilik nedeniyle tesis fotoğrafı paylaşamıyoruz; sitemizi nasıl doldurmalıyız?",
+      "a": "Kendi atölyenizden, ekipmanınızdan ve ekibinizden fotoğraflar kullanabilir, tamamlanan işleri müşteri adı vermeden iş türü ve kapsamıyla anlatabilirsiniz. Belge listeleri ve hizmet tanımları da önemli bir içerik kaynağıdır."
+    },
+    {
+      "q": "Aliağa'daki sahamıza gelip çalışmayı yerinde planlayabilir misiniz?",
+      "a": "Hayır, İzmir'de ekibimiz yok ve tesis ziyareti yapmıyoruz. İhtiyaç analizini görüntülü toplantıyla yapıyor, gerekli fotoğraf ve belgeleri e-postayla alıyoruz."
+    }
+  ]
+}

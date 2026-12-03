@@ -1,0 +1,70 @@
+{
+  "slug": "gursu",
+  "name": "Gürsu",
+  "title": "Gürsu'da İmalatçı ve Meyve Üreticisine Dijital Tanıtım",
+  "description": "Gürsu'daki atölye, depo ve imalat firmaları ile meyve, sera üreticileri için web sitesi, katalog ve Google İşletme Profili desteği. Uzaktan, net bir süreçle.",
+  "h1": "Ova ile sanayinin buluştuğu Gürsu'da işinizi internette görünür kılın",
+  "lead": "Gürsu, Bursa ovasının doğu ucunda hem meyve bahçelerinin hem de büyüyen sanayi ve depo alanlarının ilçesi. İşinizin hangisine yakın olduğuna göre farklı bir dijital yol çiziyoruz.",
+  "intro": [
+    "Gürsu, Yıldırım ve Kestel arasında, ovanın verimli topraklarına kurulmuş bir ilçedir. Uzun yıllar meyve üretimiyle anılan bölgede, kent büyüdükçe atölyeler, depolar ve küçük-orta ölçekli imalathaneler de çoğaldı. Ağaköy, Kumlukalan ve Adaköy çevresinde bugün tarım arazileri ile depo ve iş yerleri yan yana durur; İğdir tarafında ise seracılık gelişmiştir.",
+    "Bu karma yapı, Gürsu'daki işletmelerin dijital ihtiyacını da ikiye ayırıyor: imalatçı ve depo işletmecisi müşteriye ciddiyet göstermek ister, meyve ve sebze üreticisi ise alıcıyla doğrudan bağ kurmak. Şişli'deki ofisimizden Gürsu'ya uzaktan hizmet veriyoruz; brif, taslak sunumu ve revizyon turları görüntülü görüşmeyle ilerliyor."
+  ],
+  "economy": {
+    "heading": "Meyve bahçelerinden atölyelere uzanan değişim",
+    "text": "Gürsu'nun ekonomisi tarım ile sanayi arasında bir geçiş hâlinde. Meyve üretiminin bir kısmı ihracata gider; seracılık ve soğuk depolama da bu zincirin parçasıdır. Öte yandan Bursa'nın sanayi merkezlerine yakınlık, ilçeye yan sanayi atölyeleri, tekstil ve metal işleme firmaları ile depolama işletmeleri çekiyor. Bu firmaların müşterisi çoğu zaman bir satın alma sorumlusudur; internette ilk baktığı şey firmanın gerçekten var olup olmadığı, ne ürettiği ve nasıl ulaşılacağıdır."
+  },
+  "needs": [
+    {
+      "heading": "Atölye ve imalathaneler için güven veren kurumsal sayfa",
+      "text": "Makine parkı, üretim kapasitesi yerine yapılan iş türleri, fotoğraflar ve açık adres bilgisi içeren düzenli bir site, ana sanayiye ya da toptancıya teklif verirken firmanın ciddiyetini gösterir."
+    },
+    {
+      "heading": "Depo ve soğuk hava işletmeleri için kiralama tanıtımı",
+      "text": "Depo veya soğuk hava deposu kiraya veren işletmeler için alan büyüklüğü, ulaşım kolaylığı ve iletişim bilgisi tek sayfada toplanırsa, arayan kişi telefon açmadan ön elemeyi yapabilir."
+    },
+    {
+      "heading": "Sera ve meyve üreticileri için alıcı ilişkisi",
+      "text": "Toptan alıcı ve ihracatçıyla çalışan üreticiler, ürün takvimini ve ürün çeşitlerini gösteren basit bir katalogla görüşmelere daha hazırlıklı gider."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Gürsu'daki imalat ve depolama firmaları için iş türlerini, tesis fotoğraflarını ve teklif formunu içeren, mobilde hızlı açılan bir kurumsal site hazırlıyoruz."
+    },
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Ürün çeşitlerini ve hasat dönemlerini gösteren bir katalog, meyve ve sera üreticilerinin toptancı ve ihracatçı görüşmelerinde elinde tutabileceği somut bir araçtır."
+    },
+    {
+      "slug": "kurumsal-kimlik",
+      "why": "Aile atölyesinden kurumsal firmaya geçiş yapan işletmeler için antetli kâğıttan fatura şablonuna kadar tutarlı bir kimlik, büyük müşterilerle çalışırken fark yaratır."
+    }
+  ],
+  "localSeo": {
+    "heading": "Gürsu'da haritada doğru yerde durmak",
+    "text": "Depo ve atölyelerin büyük kısmı ana cadde üzerinde değil, ara yollarda veya tarla içindeki parsellerde. Google İşletme Profili'nde iğnenin tam giriş kapısına konması ve tesise ulaşımı anlatan bir fotoğraf eklenmesi, tır ve kamyon şoförlerinin işini kolaylaştırır. Açıklamada Ağaköy, Kumlukalan veya Hasanköy gibi mahalle adını belirtin; hizmet bölgesine Yıldırım ve Kestel'i de ekleyin, çünkü müşteriniz çoğu zaman bu ilçelerden arama yapar."
+  },
+  "neighborhoods": [
+    "Ağaköy",
+    "Adaköy",
+    "Kumlukalan",
+    "Hasanköy",
+    "İğdir",
+    "Kurtuluş"
+  ],
+  "faqs": [
+    {
+      "q": "Atölyemizin fotoğrafları pek düzenli değil; siteye ne koymalıyız?",
+      "a": "Tezgâh, makine ve bitmiş ürün fotoğraflarını gün ışığında, telefonla çekmeniz yeterli. Size neyi nasıl çekeceğinizi anlatan kısa bir liste gönderiyoruz; seçimi ve düzenlemeyi birlikte yapıyoruz."
+    },
+    {
+      "q": "Soğuk hava depomuzu kiraya vermek için ayrı bir sayfa mantıklı mı?",
+      "a": "Mantıklı. Kiralama arayan kişi, alan, ısı aralığı ve erişim bilgisini hızlıca görmek ister. Bu bilgileri tek sayfada toplayıp arama motorlarında bulunur hâle getirmek, telefon trafiğini de azaltır."
+    },
+    {
+      "q": "Meyve ihracatı yapan alıcılara İngilizce katalog hazırlayabilir misiniz?",
+      "a": "Hazırlayabiliriz. Ürün adları ve teknik bilgiler sizden gelir, tasarımı ve İngilizce düzenlemeyi biz yaparız. Katalog hem basılı hem de e-postayla gönderilebilecek PDF olarak teslim edilir."
+    }
+  ]
+}

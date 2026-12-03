@@ -1,0 +1,70 @@
+{
+  "slug": "bergama",
+  "name": "Bergama",
+  "title": "Bergama'da Turizm ve Tarım İşletmelerine Web Sitesi",
+  "description": "Bergama'da antik kent ziyaretçisine hizmet veren işletmeler ve Kozak fıstığı üreticileri için çok dilli site, e-ticaret ve konum odaklı reklam.",
+  "h1": "Pergamon'un gölgesinde dijital görünürlük",
+  "lead": "Antik kenti gezmeye gelen yolcuya da, Kozak'ın fıstığını arayan alıcıya da aynı ciddiyetle ulaşmanız için site, reklam ve sosyal medya kuruyoruz.",
+  "intro": [
+    "Bergama iki farklı müşteriyle yaşar. Bir yanda Akropol'e, Asklepion'a ve Kızıl Avlu'ya gelen yerli ve yabancı ziyaretçiler; öte yanda ovanın ve Kozak Yaylası'nın ürünlerini satın alan tüccarlar ve son tüketiciler. Pansiyon, restoran ya da tur hizmeti verenler kısa süreliğine uğrayan yolcuyu yakalamaya çalışırken, üretici daha uzun soluklu bir güven ilişkisi kurmak ister.",
+    "Bergama'da şubemiz ya da temsilcimiz yok; işlerimizi İstanbul'daki ofisimizden yürütüyoruz. İlk konuşmayı telefonla ya da görüntülü yapar, işletmenizin hangi müşteriye öncelik vermesi gerektiğini birlikte belirleriz. Metinler, fotoğraflar ve onaylar sonrasında WhatsApp ve e-posta üzerinden ilerler."
+  ],
+  "economy": {
+    "heading": "UNESCO listesi ve bereketli ova",
+    "text": "Pergamon ve çok katmanlı kültürel peyzajı 2014'te UNESCO Dünya Mirası Listesi'ne girdi; bu, Bergama'yı yabancı tur programlarında daha görünür kıldı. Ziyaretçilerin önemli bir kısmı günübirlik gelir ve konaklama, yemek, alışveriş kararlarını telefonundan hızlıca verir. Tarım tarafında Bakırçay ovası, zeytinlikler ve coğrafi işaretli Kozak çam fıstığı öne çıkar. Bu ikili yapı dijitalde iki ayrı dil gerektirir: Turiste yönelik çok dilli, haritaya bağlı ve anlık karar verdiren içerik; alıcıya yönelik ise menşe, hasat ve sevkiyat bilgisini açıkça veren sayfalar."
+  },
+  "needs": [
+    {
+      "heading": "İngilizce sayfa ve yol tarifi bağlantısı",
+      "text": "Antik kent ziyaretçisi Bergama'yı çoğu zaman rotasının bir durağı olarak görür ve yoldayken arama yapar. Restoran ya da pansiyon sitenizde İngilizce bir sayfa, yol tarifi bağlantısı ve açık çalışma saatleri, ziyaretçinin sizi seçmesi için gereken bilgiyi saniyeler içinde verir."
+    },
+    {
+      "heading": "Coğrafi işaretli ürünü doğru anlatmak",
+      "text": "Kozak çam fıstığı ya da ovadan çıkan zeytinyağı gibi ürünlerde alıcı, ürünün gerçekten oradan geldiğini görmek ister. Üretim yerini, hasat dönemini ve paketleme biçimini anlatan sade bir ürün sayfası, taklitlerle dolu pazaryerlerinde sizi ayırt eder."
+    },
+    {
+      "heading": "Tur ve transfer taleplerini toplamak",
+      "text": "Araçlı tur ya da transfer hizmeti sunuyorsanız, ziyaretçinin tarih ve kişi sayısını bırakabildiği basit bir talep formu telefon trafiğini azaltır. Talepleri WhatsApp'a yönlendirmek, yabancı misafirle yazışmayı da kolaylaştırır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Turizm işletmesi için çok dilli, haritaya ve rezervasyon talebine bağlı bir site; üretici için menşe bilgisini öne çıkaran bir ürün sitesi kurarız."
+    },
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Fıstık ve zeytinyağı gibi raf ömrü uzun ürünlerde Bergama dışındaki son tüketiciye kargoyla satış için ödeme altyapılı bir mağaza mantıklıdır."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Antik kente yakın konaklama ve yemek aramalarında konum hedefli reklamlar, ziyaretin yoğun olduğu haftalarda öne çıkmanızı sağlar."
+    }
+  ],
+  "localSeo": {
+    "heading": "Akropol aramasının yanında çıkmak",
+    "text": "Turist çoğu zaman yalnızca “Bergama” yazmaz; “Pergamon yakınında restoran” ya da “Asklepion'a yakın otel” gibi aramalar yapar. Google İşletme Profili'nizin açıklamasında bu noktalara uzaklığınızı doğal biçimde yazın, fotoğraflara Türkçe ve İngilizce açıklamalar ekleyin. Almanca ya da İngilizce yazılmış bir yoruma, misafirin kendi diliyle teşekkür etmek profilinizi canlı tutar. Üreticiyseniz profili Kozak ya da Zeytindağ gibi gerçek üretim noktasına göre açmak, alıcının sizi doğru yerde bulmasını sağlar."
+  },
+  "neighborhoods": [
+    "Zeytindağ",
+    "Ayaskent",
+    "Kozak",
+    "Hisar",
+    "Kaplan",
+    "Göbeller"
+  ],
+  "faqs": [
+    {
+      "q": "Kozak Yaylası'ndaki bahçem için tanıtım sitesi mi, mağaza mı açmalıyım?",
+      "a": "Ürün çeşidiniz azsa ve satışın çoğu toptan ise, iletişim formlu bir tanıtım sitesi yeterlidir. Son tüketiciye paketli ürün göndermeye başladıysanız ödeme ve kargo entegrasyonu olan bir mağaza daha uygun olur. İkisini aynı alan adı altında da kurabiliriz."
+    },
+    {
+      "q": "Antik kente gelen yabancılar için kaç dil gerekir?",
+      "a": "Çoğu işletme için Türkçe ve İngilizce iyi bir başlangıçtır. Misafirlerinizin belirgin bir kısmı belli bir ülkeden geliyorsa o dili sonradan ekleyebiliriz. Çevirilerin yapay durmaması için metinleri kısa ve net tutarız."
+    },
+    {
+      "q": "Ziyaretçinin azaldığı kış aylarında reklamı durdurmalı mıyım?",
+      "a": "Tamamen kapatmak yerine bütçeyi düşürmeyi öneririz. Kışın da okul gezisi ve kültür turu planlayanlar arama yapar; küçük ama sürekli bir kampanya, sezon başında sıfırdan başlamanızı önler."
+    }
+  ]
+}

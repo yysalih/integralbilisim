@@ -1,0 +1,70 @@
+{
+  "slug": "arnavutkoy",
+  "name": "Arnavutköy",
+  "title": "Arnavutköy'de Web Sitesi ve Dijital Tanıtım",
+  "description": "Havalimanı çevresinde büyüyen Arnavutköy'de lojistik firmaları, sanayi ve yeni mahalle esnafı için web sitesi, Google reklamı ve kurumsal kimlik.",
+  "h1": "Havalimanıyla değişen Arnavutköy'de işinizi internette görünür kılın",
+  "lead": "Arnavutköy, köy dokusundan lojistik depolarına ve yeni konut projelerine hızla geçen bir ilçe. İşletmenizin bu değişimde aranınca bulunması için sitesini, reklamını ve kimliğini birlikte ele alıyoruz.",
+  "intro": [
+    "İstanbul Havalimanı'nın açılmasıyla Arnavutköy'ün adı artık yalnızca şehrin kuzeybatısındaki bir ilçe olarak değil, ülkenin en yoğun hava kapılarından birinin komşusu olarak anılıyor. Bu durum depolama, nakliye, araç kiralama, konaklama ve yemek hizmeti veren firmalar için yeni bir müşteri kitlesi doğurdu. Bu kitlenin önemli bir kısmı ilçeyi tanımıyor ve aradığı firmayı ilk kez internette görüyor.",
+    "Ofisimiz 2007'den beri Şişli Esentepe'de. Arnavutköy'deki bir firmayla ilk konuşmayı telefonda, görüntülü ya da WhatsApp üzerinden yapıyoruz; isterseniz Şişli'deki ofisimizde de bir masa etrafında oturabiliriz. Siteden alan adına, reklam yönetiminden logoya kadar işin her parçası aynı ekipte kaldığı için farklı tedarikçiler arasında mekik dokumazsınız."
+  ],
+  "economy": {
+    "heading": "Tarla, depo ve şantiye aynı ilçede",
+    "text": "Arnavutköy uzun süre tarım ve hayvancılıkla geçinen köylerden oluşuyordu; ilçenin kuzeyinde bu doku bugün de sürüyor. Güneyde ise Hadımköy çevresindeki sanayi tesisleri ve lojistik depoları, Trakya'ya uzanan yollar üzerindeki konumdan yararlanıyor. Havalimanının ardından gelen yol yatırımları ve konut projeleri ilçeye yeni sakinler ve yeni esnaf getirdi. Bu karışık yapının dijital karşılığı şu: bir yanda kurumsal alıcıya kendini anlatması gereken nakliye ve üretim firmaları, öte yanda mahalleye yeni taşınan ailelerin “yakınımda” diye aradığı market, fırın, oto servis ve kreşler var. İkisi için doğru kanal da farklı."
+  },
+  "needs": [
+    {
+      "heading": "Lojistik ve depolama firmaları için güven veren site",
+      "text": "Bir ithalatçı ya da e-ticaret şirketi depo kiralamadan veya taşıma anlaşması yapmadan önce firmayı araştırır. Depo alanının fotoğrafları, hizmet verdiğiniz güzergâhlar, sigorta ve evrak süreçleri ile teklif formu açıkça yer alan bir site, telefonda anlatmaya çalıştığınız her şeyi önceden anlatır."
+    },
+    {
+      "heading": "Havalimanı yolcusuna dönük hizmetler",
+      "text": "Transfer, otopark, araç kiralama ve konaklama işletmelerinin müşterisi çoğu zaman uçağa yetişmeye çalışan ya da yeni inmiş biridir. Bu kişi telefonundan arar ve hızlı karar verir. Mobilde hızlı açılan, fiyat veya rezervasyon yolunu ilk ekranda gösteren bir sayfa ile doğru saatlerde yayında olan arama reklamları burada belirleyici olur."
+    },
+    {
+      "heading": "Yeni yerleşimlerde mahalle esnafının görünürlüğü",
+      "text": "Yeni konut sitelerine taşınanlar çevredeki eczaneyi, kuaförü ya da tesisatçıyı haritadan bulur. Güncel çalışma saatleri, gerçek fotoğraflar ve düzenli yanıtlanan yorumlarla dolu bir Google İşletme Profili, küçük bir esnaf için çoğu zaman ilk ve en verimli adımdır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Nakliye, depolama ve üretim firmalarının kurumsal müşteriye sunduğu bilgiyi düzenli bir yapıya oturtur; teklif formu, depo ve araç bilgileriyle satış görüşmesini kısaltır."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Havalimanı transferi, otopark veya araç kiralama gibi anlık kararla alınan hizmetlerde, aramayı yapan kişiye tam o anda görünmenizi sağlar; bütçe uçuş trafiğinin yoğun olduğu saatlere göre ayarlanabilir."
+    },
+    {
+      "slug": "kurumsal-kimlik",
+      "why": "Filosu, deposu ve sahada çalışan ekibi olan firmalarda logo, araç giydirme, iş kıyafeti ve evrak tasarımının aynı dili konuşması, büyük müşterinin gözünde ciddiyet işaretidir."
+    }
+  ],
+  "localSeo": {
+    "heading": "Hadımköy mü, Arnavutköy mü: aramayı doğru adla yakalayın",
+    "text": "Arnavutköy'de pek çok kişi ilçe yerine semt adıyla arama yapar; “Hadımköy depo” ya da “Bolluca kuaför” gibi. Google İşletme Profili'nde adresinizi mahalle düzeyinde doğru girin, hizmet bölgesi olarak yalnızca gerçekten gittiğiniz semtleri seçin. Havalimanına hizmet veriyorsanız sayfa metninde bunu açıkça belirtin ve terminale göre konum tarifi ekleyin. Beşiktaş'ın Boğaz kıyısında da Arnavutköy adlı bir semt bulunduğundan, sitenizde ve profilinizde “İstanbul Havalimanı tarafındaki Arnavutköy” gibi ayırt edici bir ifade kullanmanız karışıklığı azaltır."
+  },
+  "neighborhoods": [
+    "Hadımköy",
+    "Bolluca",
+    "Haraççı",
+    "Taşoluk",
+    "Durusu",
+    "Karaburun"
+  ],
+  "faqs": [
+    {
+      "q": "Yabancı müşterilerle de çalışan bir lojistik firmasıyız; sitemiz İngilizce de olabilir mi?",
+      "a": "Evet. Çok dilli bir yapı kurarız; her dilin kendi adresi ve başlıkları olur, böylece arama motorları iki sürümü ayrı ayrı tanır. Sektör terimlerinin doğru kullanılması için metinleri sizinle birlikte hazırlar, yayından önce onayınıza sunarız."
+    },
+    {
+      "q": "Arnavutköy'den Şişli'deki ofisinize gelmemiz gerekiyor mu?",
+      "a": "Gerekmiyor. Çoğu proje görüntülü görüşme, telefon ve e-postayla baştan sona yürüyor. Yine de tasarımı birlikte ekranda incelemek isterseniz Esentepe'deki ofisimizde randevuyla görüşebiliriz."
+    },
+    {
+      "q": "Henüz açılmamış bir işletme için şimdiden ne yapmalıyız?",
+      "a": "Önce alan adını ve sosyal medya kullanıcı adlarını güvenceye alın, ardından logo ve kimlik üzerinde çalışalım. Açılış tarihi netleşince basit bir tanıtım sayfası ve Google İşletme Profili hazırlarız; yeni yerleşimlerde haritada erken yer almak, mahalleye taşınanların ilk tercihleri arasına girmenize yardım eder."
+    }
+  ]
+}

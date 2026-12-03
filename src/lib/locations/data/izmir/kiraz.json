@@ -1,0 +1,71 @@
+{
+  "slug": "kiraz",
+  "name": "Kiraz",
+  "title": "Kiraz'da Üretici ve Esnafa Uzaktan Web Sitesi Desteği",
+  "description": "Kiraz'daki üretici, kooperatif ve esnaf için e-ticaret, alan adı, kurumsal e-posta ve hasat dönemine göre planlanan sosyal medya reklamları.",
+  "h1": "İzmir'in doğu ucundan internete açılan bir kapı",
+  "lead": "Bozdağlar'ın eteğinde tarım ve hayvancılıkla geçinen Kiraz'daki işletmeler için, büyük şehre uzaklığı dijitalde kapatan pratik araçlar kuruyoruz.",
+  "intro": [
+    "Kiraz, İzmir'in en doğusunda, Küçük Menderes'in yukarı havzasında yer alır. Kent merkezine uzak olması, ilçedeki üreticinin büyük pazarlara ulaşmasını zorlaştırır. Kestane ve incir gibi ürünler, hayvancılık ve dağ köylerinin geleneksel üretimi, doğru anlatıldığında ilçe dışındaki alıcının ilgisini çekecek niteliktedir.",
+    "Kiraz'da bir ofisimiz bulunmuyor ve zaten mesafenin önemini yitirdiği bir iş yapıyoruz. Görüntülü görüşmede ihtiyacınızı dinler, WhatsApp üzerinden fotoğraf ve bilgi alır, hazırladığımız taslakları telefonunuzdan onaylamanız için size göndeririz. Ekibimiz İstanbul Şişli'de çalışır."
+  ],
+  "economy": {
+    "heading": "Dağ ile ova arasında üretim",
+    "text": "Kiraz'ın ekonomisi tarım ve hayvancılığa dayanır. Ovada tarla tarımı, yamaçlarda kestane ve meyve, yüksek kesimlerde hayvancılık birbirini tamamlar. Ürünün önemli bir kısmı aracılar üzerinden İzmir'e ve diğer şehirlerdeki pazarlara gider; ilçe merkezindeki esnaf ise çevre köylere hizmet verir. Bu yapıda dijital kanalın değeri, aracı zincirini kısaltmak ve ürünün yöre kimliğini korumaktır: Kiraz'dan gelen bir ürün, adıyla satılabildiğinde daha değerli hâle gelir."
+  },
+  "needs": [
+    {
+      "heading": "Yöre adıyla satış",
+      "text": "Ürününüzü “Kiraz'dan” diye satabilmek, alıcının aklında bir yer ve bir üretici canlandırır. Bunun için üretici adınızı, köyünüzü ve üretim biçiminizi anlatan kısa bir tanıtım sayfası ve tutarlı bir etiket tasarımı yeterli olabilir."
+    },
+    {
+      "heading": "Tanımadığı üreticiden alan müşteriye güven",
+      "text": "İzmir'de ya da İstanbul'da yaşayan bir müşteri, daha önce görmediği bir üreticiden ürün alırken tereddüt eder. Fatura bilgileri, iletişim adresi ve kargo koşullarının açıkça yazıldığı bir sipariş sayfası bu tereddüdü azaltır."
+    },
+    {
+      "heading": "Kooperatif ve derneklerin ortak sesi",
+      "text": "Üreticilerin bir araya geldiği kooperatif ya da dernekler, ortak bir site ve sosyal medya hesabıyla tek başına bir üreticinin ulaşamayacağı kitleye ulaşabilir. Bu tür ortak yapılarda içerik planını üyelerin katkısıyla oluştururuz."
+    }
+  ],
+  "services": [
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Kestane, kuru meyve ya da süt ürünü gibi kargolanabilen ürünlerde, Kiraz'dan büyük şehirdeki tüketiciye aracısız satış için sade bir mağaza kurarız."
+    },
+    {
+      "slug": "domain-hosting",
+      "why": "Üretici ya da kooperatif adına alınmış bir alan adı ve kurumsal e-posta, uzaktaki alıcıyla yazışmada güven veren küçük ama etkili bir adımdır."
+    },
+    {
+      "slug": "facebook-reklamciligi",
+      "why": "Hasat döneminde İzmir ve diğer büyük şehirlerdeki ilgili kitleye yönelik kısa süreli reklamlar, ürünün sezon içinde satılmasına yardım eder."
+    }
+  ],
+  "localSeo": {
+    "heading": "Uzak ilçede yerel profilin önemi",
+    "text": "Kiraz gibi büyük şehre uzak bir ilçede Google Haritalar'da kayıtlı işletme sayısı azdır; bu, profil açanlar için bir avantajdır. İşletmenizi doğru adres ve kategoriyle kaydedin, Karaburç ya da Uzunköy gibi bir mahalledeyseniz bunu açıklamada belirtin. Yoldan geçip ürün almak için duran ziyaretçiler için çalışma saatlerinizi ve telefonunuzu güncel tutun. Gelen her yorum, küçük bir ilçede büyük bir fark yaratır."
+  },
+  "neighborhoods": [
+    "Cumhuriyet",
+    "İstiklal",
+    "Karaburç",
+    "Uzunköy",
+    "Akpınar",
+    "Umurlu",
+    "Cevizli"
+  ],
+  "faqs": [
+    {
+      "q": "Kiraz'dan kargo gönderiyorum; site üzerinden kargo ücretini nasıl hesaplarız?",
+      "a": "E-ticaret altyapılarında kargo ücreti ağırlık ya da desi üzerinden otomatik hesaplanabilir. Anlaştığınız kargo firmasının tarifesini sisteme tanımlar, müşterinin ödeme sırasında toplam tutarı görmesini sağlarız."
+    },
+    {
+      "q": "Ürünüm yılın yalnızca belli aylarında var; site boş görünmez mi?",
+      "a": "Görünmez. Ürün sayfasını “sezon yakında” olarak işaretler, müşterinin haber almak için iletişim bilgisini bırakmasını sağlarız. Hasat geldiğinde bu listeye haber vermek, sezona hazır bir müşteri kitlesiyle başlamanızı sağlar."
+    },
+    {
+      "q": "Görüşmelerimizi hangi saatlerde yapabiliriz?",
+      "a": "Tarla ya da ahır işiniz sabah ve akşam yoğunsa görüşmeyi gün içindeki en sakin saatinize ayarlarız. Yazılı iletişimi WhatsApp üzerinden yürüttüğümüz için mesajlara müsait olduğunuzda dönmeniz yeterlidir."
+    }
+  ]
+}

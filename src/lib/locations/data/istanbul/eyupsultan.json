@@ -1,0 +1,72 @@
+{
+  "slug": "eyupsultan",
+  "name": "Eyüpsultan",
+  "title": "Eyüpsultan'da Web Sitesi, Reklam ve Kurumsal Tasarım",
+  "description": "Eyüp Sultan çevresindeki esnaf, Alibeyköy'deki firmalar ve Göktürk'teki hizmet işletmeleri için web sitesi, harita kaydı ve sezona göre reklam planı.",
+  "h1": "Eyüpsultan'da ziyaretçiye de mahalleliye de ulaşan dijital vitrin",
+  "lead": "Eyüp Sultan Camii çevresinde ziyaretçiyle, Alibeyköy'de atölye ve ticaretle, Göktürk ile Kemerburgaz'da site yaşamıyla iç içe bir ilçe. Her birinin müşterisi farklı arar; siteniz de buna göre kurulmalı.",
+  "intro": [
+    "Eyüpsultan tek bir kimliğe sığmayan ilçelerden. Haliç kıyısındaki tarihi merkez, Eyüp Sultan Türbesi ve Pierre Loti Tepesi ile yıl boyunca ziyaretçi ağırlıyor; sünnet öncesi ziyaretler, kandil geceleri ve Ramazan ayı bu hareketi belirgin biçimde artırıyor. Kuzeye çıkıldıkça Alibeyköy'ün ticaret dokusu, ardından Göktürk ve Kemerburgaz'ın müstakil ev ve site yaşamı başlıyor.",
+    "Bu çeşitlilik, aynı ilçede çalışan iki işletmenin tamamen farklı dijital stratejilere ihtiyaç duyması anlamına geliyor. Türbe çevresinde lokanta işleten biriyle Göktürk'te özel ders veren bir eğitim kurumu aynı reklamı vermemeli. Aşağıda ilçenin bölgelerine göre ayrışan ihtiyaçları ve bu ihtiyaçlara nasıl karşılık verdiğimizi bulacaksınız."
+  ],
+  "economy": {
+    "heading": "İnanç turizmi, ticaret ve banliyö yaşamı bir arada",
+    "text": "Tarihi merkezde ekonomi büyük ölçüde ziyaretçiye dayanıyor: lokantalar, tatlıcılar, tespih, kitap ve hediyelik eşya satan dükkânlar, sünnet kıyafeti ve organizasyon işletmeleri. Haliç kıyısındaki Feshane'de düzenlenen etkinlikler de bölgeye ayrıca hareket getiriyor. Alibeyköy tarafında küçük imalat atölyeleri ve toptan ticaret öne çıkıyor. Göktürk ve Kemerburgaz'da ise anaokulları, spor kulüpleri, veteriner klinikleri, peyzaj ve ev hizmetleri gibi beklentisi yüksek site sakinlerine yönelik işletmeler var. Ortak payda şu: herkes doğru zamanda, doğru kitleye görünmek istiyor."
+  },
+  "needs": [
+    {
+      "heading": "Ziyaretçiye birkaç dilde ulaşan bir sayfa",
+      "text": "Eyüp Sultan'a gelenlerin bir kısmı yurt dışından. Arapça ve İngilizce arama yapan ziyaretçiler yakındaki lokantayı ya da hediyelik eşya dükkânını telefonla buluyor. Menüsü, yol tarifi ve çalışma saatleri birden fazla dilde yer alan basit bir sayfa, bu kitleye ulaşmanın en az zahmetli yolu."
+    },
+    {
+      "heading": "Sünnet ve organizasyon işleri için galeri",
+      "text": "Organizasyon, sünnet kıyafeti ve kiralama yapan işletmelerde müşteri kararını görselle veriyor. Paket içeriklerini, örnek çalışmaları ve rezervasyon talebi formunu tek sayfada toplamak, telefonda aynı soruları defalarca yanıtlama yükünü de hafifletir."
+    },
+    {
+      "heading": "Göktürk ve Kemerburgaz'daki hizmetlere güven",
+      "text": "Site sakinlerine ders, bakım ya da sağlık hizmeti veren işletmeler için profesyonel bir kurumsal kimlik, düzgün bir web sitesi ve tutarlı sosyal medya görünümü fark yaratır. Bu kitle karar vermeden önce sitenizi inceler, ekibinizi ve yaklaşımınızı tanımak ister."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Tarihi merkezdeki bir lokantadan Göktürk'teki bir eğitim kurumuna kadar, hedef kitlenize göre dil seçeneği ve içerik yapısı belirlenen özel bir site tasarlıyoruz."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Ramazan, kandil ve tatil dönemlerinde artan aramalara bütçeyi yoğunlaştırıp sakin aylarda kısmak, bu ilçedeki ziyaretçiye bağlı işletmeler için verimli bir yaklaşım."
+    },
+    {
+      "slug": "kurumsal-kimlik",
+      "why": "Kemerburgaz ve Göktürk'te hizmet veren işletmelerin tabeladan broşüre, web sitesinden araç giydirmeye kadar tek bir görsel dille görünmesini sağlar."
+    }
+  ],
+  "localSeo": {
+    "heading": "Semt adlarıyla doğru eşleşme",
+    "text": "Eyüpsultan'da arama yapan kişi çoğu zaman ilçe adını değil semt adını yazıyor: “Alibeyköy kargo”, “Göktürk anaokulu”, “Eyüp Sultan yakını lokanta” gibi. Google İşletme Profili'nde adresinizi semtle uyumlu girin, kategori ve hizmet listesini eksiksiz doldurun. Ziyaretçiye hitap ediyorsanız menünüzü ve fotoğraf açıklamalarınızı İngilizce de hazırlayın. Sitenizde işletmenize yürüme mesafesindeki bilinen noktaları, örneğin meydanı, iskeleyi ya da tramvay durağını yol tarifinde anmak hem ziyaretçiye yardımcı olur hem de yerel aramalarla eşleşmeyi kolaylaştırır."
+  },
+  "neighborhoods": [
+    "Eyüp Merkez",
+    "Alibeyköy",
+    "Göktürk",
+    "Kemerburgaz",
+    "Defterdar",
+    "İslambey",
+    "Nişanca",
+    "Rami"
+  ],
+  "faqs": [
+    {
+      "q": "Türbe çevresindeki dükkânım için birkaç dilde site yaptırmak zor mu?",
+      "a": "Kapsam, sayfa sayısına ve çevirilerin nasıl hazırlanacağına göre değişir. Küçük işletmelerin çoğu için menü, iletişim ve kısa bir tanıtımdan oluşan birkaç sayfalık yapı yeterli oluyor. Kapsamı konuştuktan sonra net bir teklif hazırlıyoruz."
+    },
+    {
+      "q": "Göktürk'te ev hizmeti veriyorum; reklamda hangi bölgeyi seçmeliyim?",
+      "a": "Yalnızca gerçekten hizmet verdiğiniz alanları hedeflemek bütçeyi korur. Göktürk ve Kemerburgaz'ı, gerekiyorsa ulaşabildiğiniz komşu semtleri ayrı ayrı eklemek mümkün; İstanbul'un tamamına reklam göstermek genellikle boşa harcama demek."
+    },
+    {
+      "q": "Alibeyköy'deki atölyem için kurumsal site gerekli mi?",
+      "a": "Toptan ya da fason çalışıyorsanız alıcılarınız sizi büyük olasılıkla internetten araştırıyor. Üretim kabiliyetinizi, ürün gruplarınızı ve iletişim bilgilerinizi gösteren düzenli bir kurumsal site, telefondaki ilk görüşmede oluşan güveni pekiştirir. Gerekirse ürün kataloğunu da PDF olarak hazırlayabiliriz."
+    }
+  ]
+}

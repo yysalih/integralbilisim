@@ -1,0 +1,70 @@
+{
+  "slug": "balcova",
+  "name": "Balçova",
+  "title": "Balçova'da Termal Tesis, Klinik ve AVM Çevresine Web",
+  "description": "Balçova'nın termal tesisleri, sağlık kurumları ve öğrenci çevresi için tanıtım sitesi, rezervasyon akışı ve sosyal medya; İstanbul'dan uzaktan.",
+  "h1": "Balçova'da şifa arayan misafirden kampüsteki öğrenciye uzanan bir müşteri profili",
+  "lead": "Balçova küçük bir ilçe ama termal suları, hastaneleri ve üniversitesiyle şehrin dört bir yanından ziyaretçi çekiyor. Bu ziyaretçiye ekranda doğru bilgiyi sunuyoruz.",
+  "intro": [
+    "Balçova adı İzmir'de önce termal kaynaklarla anılır. Antik dönemden beri bilinen sıcak su kaynakları, bugün termal otel ve kaplıca hizmetleri olarak yaşıyor. İlçe aynı zamanda İnciraltı'ndaki Dokuz Eylül Üniversitesi sağlık yerleşkesine ve İzmir Ekonomi Üniversitesi'ne ev sahipliği yapıyor. Teleferik ile çıkılan tepe, alışveriş merkezleri ve cadde boyunca sıralanan dükkânlar da ilçenin gündelik hareketini oluşturuyor.",
+    "Bu tablo, Balçova'daki işletmelerin müşterisinin büyük kısmının ilçe dışından geldiği anlamına geliyor: tedavi için gelen hasta yakını, termal tatil planlayan emekli çift, ders çıkışı yemek arayan öğrenci. İntegral Bilişim, bu işletmelerle İstanbul'dan, telefon ve görüntülü bağlantıyla çalışıyor; Balçova'da ofisimiz bulunmuyor."
+  ],
+  "economy": {
+    "heading": "Termal turizm, sağlık ve eğitim üçgeni",
+    "text": "Termal tesisler, misafirini çoğunlukla birkaç gün kalmak üzere ağırlar ve rezervasyon kararı genellikle haftalar önce internette verilir. Hastane çevresindeki eczane, medikal ürün satıcısı, kafeterya ve hasta yakınlarına yönelik konaklama işletmeleri ise anlık ihtiyaçlara yanıt verir. Üniversite çevresinde de öğrenci yurtları, kafeler, fotokopi ve kırtasiye dükkânları dönem takvimine göre yoğunlaşır. Bu üç kitle farklı zamanlarda, farklı sorularla arama yapar; dolayısıyla Balçova'da bir işletmenin dijital önceliği, hangi kitleye hizmet ettiğine göre değişir."
+  },
+  "needs": [
+    {
+      "heading": "Termal paketleri anlaşılır biçimde sunmak",
+      "text": "Kaplıca ve termal otel misafiri; havuz saatlerini, kür programlarını, oda tiplerini ve ulaşım bilgisini önceden görmek ister. Bunları karışık bir PDF yerine sitenin içinde, mobilde okunur sayfalarla vermek rezervasyon talebini artırır."
+    },
+    {
+      "heading": "Hasta yakınlarına hızlı bilgi",
+      "text": "Sağlık yerleşkesine yakın bir pansiyon, eczane ya da medikal satış noktası için harita kaydı, çalışma saatleri ve telefon bilgisi her şeyden önemlidir. Bu kişiler sitenizi inceleyecek zamana sahip değildir; tek ekranda sonuç bulmak ister."
+    },
+    {
+      "heading": "Sağlık alanında dikkatli dil",
+      "text": "Termal tedavi ya da klinik hizmeti tanıtırken iyileşme vaadi veren ifadelerden kaçınmak gerekir. Hizmetin ne olduğunu, kimin uyguladığını ve nasıl randevu alınacağını tarafsız bir dille anlatmak hem mevzuata uygun hem de daha güven verici olur."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Termal tesisler ve klinikler için oda, kür ve hizmet sayfalarını düzenli sunan, rezervasyon ya da randevu talebini kısa bir formla alan siteler kuruyoruz."
+    },
+    {
+      "slug": "facebook-reklamciligi",
+      "why": "Termal tatil kararını genellikle ileri yaştaki çiftler ve aileler verir; Facebook ve Instagram'da bu kitleye sezon öncesinde ulaşan kampanyalar planlıyoruz."
+    },
+    {
+      "slug": "grafik-tasarim",
+      "why": "Resepsiyonda verilecek broşürden sosyal medya görsellerine kadar termal tesisin sakin ve temiz imajını yansıtan görseller hazırlıyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Balçova'da ilçe dışından gelen aramaları yakalamak",
+    "text": "Balçova'ya gelen ziyaretçi çoğunlukla “İzmir termal otel”, “İnciraltı hastane yakını pansiyon” ya da “Ekonomi Üniversitesi yakını kafe” gibi geniş ifadelerle arar. İşletme Profili'nde kategoriyi titizlikle seçin; termal tesisler için ilgili hizmetleri (havuz, spa, kür) özellik olarak işaretleyin. Sitenizde Balçova adını, yakınınızdaki tanıdık noktalarla (teleferik, hastane, üniversite) birlikte doğal bir dille kullanın. Uzaktan gelen misafirler için ulaşım bölümü, otoparkın olup olmadığı ve toplu taşıma seçenekleri özellikle değerlidir."
+  },
+  "neighborhoods": [
+    "İnciraltı",
+    "Teleferik",
+    "Korutürk",
+    "Onur",
+    "Eğitim",
+    "Çetin Emeç"
+  ],
+  "faqs": [
+    {
+      "q": "Termal tesisimiz için online rezervasyon şart mı, yoksa telefonla talep almak yeter mi?",
+      "a": "Misafirlerinizin önemli kısmı ileri yaştaysa telefon ve WhatsApp ile talep almak çoğu zaman daha rahat bir yoldur. Basit bir talep formuyla başlayıp ihtiyaca göre online rezervasyon sistemine geçmek mümkün."
+    },
+    {
+      "q": "Sağlıkla ilgili reklamlarda kısıtlamalar var mı?",
+      "a": "Evet. Google ve Meta, sağlık ürün ve hizmetleri için bazı içerik kısıtlamaları uygular; ayrıca Türkiye'de sağlık hizmetlerinin tanıtımına dair mevzuat bulunur. Reklam metinlerini bu sınırları gözeterek, iyileşme vaadi içermeyecek şekilde hazırlıyoruz."
+    },
+    {
+      "q": "Balçova'da bir kafemiz var ve müşterimiz büyük ölçüde öğrenci; ne önerirsiniz?",
+      "a": "Instagram'da düzenli paylaşım, öğrenci menüsünü ve çalışma için uygun alanlarınızı öne çıkaran görseller ve harita kaydında güncel saatler genellikle yeterlidir. Dönem başı haftalarında küçük bir reklam bütçesi de etkili olur."
+    }
+  ]
+}

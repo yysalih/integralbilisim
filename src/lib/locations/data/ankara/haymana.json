@@ -1,0 +1,66 @@
+{
+  "slug": "haymana",
+  "name": "Haymana",
+  "title": "Haymana Kaplıca Otelleri İçin Site ve Google Reklamı",
+  "description": "Haymana'daki kaplıca otelleri, termal pansiyonlar ve tarım üreticileri için fiyatı ve odaları net anlatan site, Google reklamları ve harita kaydı.",
+  "h1": "Haymana'da termal tatil arayanlar sizi bulsun",
+  "lead": "Haymana kaplıcaları, Ankara'dan kısa bir yolculukla ulaşılabilen termal tatil seçeneklerinden biri olarak bilinir. Tesisinizin oda, havuz ve fiyat bilgisini bu tatili planlayan kişinin önüne doğru zamanda çıkarıyoruz.",
+  "intro": [
+    "Haymana'nın termal suları çok eski dönemlerden beri kullanılır ve ilçe adını Ankara'da büyük ölçüde kaplıcalarıyla duyurur. Bugün ilçedeki termal oteller ve pansiyonlar Ankara'dan ve çevre illerden gelen misafirleri ağırlar. Bu misafirlerin önemli bir kısmı karar vermeden önce fiyat, oda ve havuz düzenini karşılaştırır.",
+    "Kaplıcanın yanında Haymana geniş tarım arazileri olan bir ilçe; buğday, arpa ve hayvancılık burada da ekonominin temelini oluşturur. Bu yüzden ilçede iki farklı dijital ihtiyaç yan yana durur: turizm işletmesinin rezervasyon ve tanıtım ihtiyacı, üreticinin ise alıcıya doğrudan ulaşma ihtiyacı. Her ikisi için de bütçeye göre ölçeklenen çözümleri uzaktan, görüntülü görüşmelerle planlıyoruz."
+  ],
+  "economy": {
+    "heading": "Termal turizm ve bozkır tarımı",
+    "text": "Haymana'da ekonomi iki kolda ilerler. Bir yanda termal otel, pansiyon, lokanta ve hediyelik eşya satan esnaftan oluşan kaplıca ekonomisi; öbür yanda hububat ekimi ve hayvancılık. Kaplıca tarafında rekabet yalnızca fiyatla sınırlı değildir; temizlik, havuz düzeni, aile ya da bireysel kullanım seçenekleri gibi ayrıntılar karar verdirir. Bu ayrıntıları fotoğraf ve kısa açıklamalarla dürüstçe gösteren işletme, misafirin beklentisini doğru kurar ve olumsuz yorum riskini azaltır."
+  },
+  "needs": [
+    {
+      "heading": "Oda ve havuz bilgisini net göstermek",
+      "text": "Termal tatil planlayan biri; odada termal su olup olmadığını, havuzların kullanım saatlerini, varsa ayrı seansları, kahvaltı ya da tam pansiyon seçeneklerini merak eder. Bu bilgiler sitenin ilk sayfalarında ve sorulmadan verilmelidir."
+    },
+    {
+      "heading": "Yoğun dönem öncesi reklam",
+      "text": "Hafta sonları, bayramlar ve okul tatilleri öncesinde açılan kısa süreli arama reklamları, “Haymana kaplıca otel” gibi aramalarda tesisinizi öne çıkarır. Bütçeyi yalnızca bu dönemlerde kullanmak, yıl boyu dağıtmaktan daha verimli olabilir."
+    },
+    {
+      "heading": "Memnun misafirle bağı sürdürmek",
+      "text": "Termal tatilden memnun kalan misafir aynı tesise dönmek isteyebilir. Misafirin onayıyla alınan iletişim bilgisine gönderilen dönemsel duyurular, ilk rezervasyon kadar değerli bir gelir kaynağına dönüşebilir."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Oda tipleri, havuz saatleri, fiyat aralıkları ve fotoğraflarla misafirin sorularını önceden cevaplayan bir site, telefon trafiğinizi azaltır ve rezervasyonu hızlandırır."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Ankara ve çevre illerde termal tatil arayanlara bayram ve hafta sonu öncesi kısa kampanyalar açarak bütçeyi yoğun dönemlerde kullanırız."
+    },
+    {
+      "slug": "facebook-reklamciligi",
+      "why": "Aileler ve emekliler gibi kaplıcaya ilgi duyan kitlelere Facebook ve Instagram üzerinden görsel ağırlıklı kampanyalarla ulaşmak mümkündür."
+    }
+  ],
+  "localSeo": {
+    "heading": "Haymana kaplıca aramalarında harita",
+    "text": "Kaplıca arayan kişi çoğu zaman harita sonuçlarına bakar ve puanlara göre seçim yapar. Google İşletme Profili'nde termal otel, kaplıca ya da pansiyon kategorilerinden size uyanı seçin; özellikler bölümüne havuz, otopark ve aile odası gibi bilgileri girin. Misafir yorumlarına, özellikle eleştirel olanlara, sakin ve açıklayıcı cevaplar verin. İşletme adınıza anahtar kelime eklemeyin; bu Google kurallarına aykırıdır ve kaydınızın askıya alınmasına yol açabilir."
+  },
+  "neighborhoods": [
+    "Haymana merkez",
+    "Kaplıca bölgesi"
+  ],
+  "faqs": [
+    {
+      "q": "Fiyatlarımızı sitede yazmalı mıyız?",
+      "a": "Kesin fiyat yazmak istemiyorsanız en azından fiyat aralığını ve nelerin dahil olduğunu belirtin. Kaplıca misafiri karşılaştırma yaparak karar verir; fiyat bilgisi olmayan bir site telefonla sorulacak soruları çoğaltır ve bazı misafirleri başka tesise yönlendirir. Dönemsel fiyatları kolayca güncelleyebileceğiniz bir yapı kuruyoruz."
+    },
+    {
+      "q": "Termal suyun faydalarını sitede nasıl anlatmalıyız?",
+      "a": "Suyun belirli hastalıklara iyi geldiğini kesin bir dille söylemek hem yanıltıcı olabilir hem de reklam mevzuatı açısından sorun yaratabilir. Suyun özelliklerine dair resmi bir analiz raporunuz varsa ona atıf yapmanızı, yoksa konfor ve dinlenme odaklı bir dil kullanmanızı öneririz."
+    },
+    {
+      "q": "Haymana'da tarlamızdan ürün satıyoruz, bizim için hangi adım öncelikli?",
+      "a": "Üretici için ilk adım genellikle Google İşletme Profili ve bir WhatsApp hattıdır. Alıcılarınız tüccar ya da toptancıysa ürünlerinizi ve kapasitenizi anlatan tek sayfalık bir tanıtım sitesi ve bir broşür yeterlidir. Perakende satış düşünüyorsanız e-ticaret seçeneğini birlikte değerlendiririz."
+    }
+  ]
+}

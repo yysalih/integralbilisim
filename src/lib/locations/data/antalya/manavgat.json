@@ -1,0 +1,71 @@
+{
+  "slug": "manavgat",
+  "name": "Manavgat",
+  "title": "Manavgat ve Side Otelleri İçin Web Sitesi, Reklam",
+  "description": "Side'deki otel ve restoranlar, Manavgat Irmağı tekne turları, Kumköy ve Çolaklı'daki işletmeler için rezervasyonlu web sitesi ve sezona göre reklam planı.",
+  "h1": "Side ve Manavgat'ta otelcilik ile tur işletmeleri için dijital plan",
+  "lead": "Manavgat, Side'nin antik limanından Manavgat Şelalesi'ne, ırmak kıyısındaki tekne turlarından Çolaklı'nın büyük otellerine kadar geniş bir turizm alanı. Her işletmenin aynı misafiri farklı bir noktada yakalaması gerekiyor.",
+  "intro": [
+    "Side'de konaklayan bir aile tatilinin ilk gününde akşam yemeği için restoran, ikinci gününde ırmak turu, üçüncü gününde Yeşil Kanyon gezisi arıyor. Bu aramaların çoğu telefondan, otel odasından ve çoğu zaman yabancı dilde yapılıyor. Manavgat'taki tur, restoran ve küçük otel işletmeleri için mesele, bu anlık kararlarda karşıya çıkabilmek.",
+    "İntegral Bilişim'in Antalya'da ofisi yok; Manavgat ve Side'deki işletmelerle İstanbul'dan, uzaktan çalışıyoruz. Sezon yoğunluğunda sizi toplantıya boğmamak için işleri kış aylarında planlamayı, yaz boyunca ise kısa WhatsApp yazışmalarıyla ilerlemeyi tercih ediyoruz."
+  ],
+  "economy": {
+    "heading": "Antik kentten şelaleye uzanan bir otelcilik bölgesi",
+    "text": "Side Antik Kenti ve Apollon Tapınağı, Manavgat'ın en çok tanınan simgeleri. Kumköy, Evrenseki, Kızılağaç ve Çolaklı hattı ise büyük otel ve tatil köylerine ev sahipliği yapıyor. Manavgat Irmağı'nda tekne turları, şelale çevresinde restoran ve hediyelik işletmeler, Oymapınar Barajı göletinde Yeşil Kanyon turları turizmi çeşitlendiriyor. İlçe merkezi ise turizme tedarik sağlayan toptancılar, servis firmaları ve çalışanlar için yerleşim alanı olarak büyüyor. Dijital rekabet de büyük otel zincirlerinin bütçeleri karşısında küçük işletmelerin akıllıca konumlanmasını gerektiriyor."
+  },
+  "needs": [
+    {
+      "heading": "Tur ve aktivite rezervasyonu",
+      "text": "Tekne turu, safari ya da kanyon gezisi düzenleyen firmalar için tarih ve kişi sayısı seçilebilen, otelden alınış saatini bildiren, birden çok dilde çalışan bir rezervasyon sayfası."
+    },
+    {
+      "heading": "Küçük otelin büyüklerle rekabeti",
+      "text": "Side'deki aile işletmesi bir otel, büyük tesislerle fiyatta değil karakterde yarışır. Sitenin fotoğrafları, odaların hikâyesi ve antik kente yakınlığı öne çıkarması, doğrudan rezervasyonun anahtarıdır."
+    },
+    {
+      "heading": "Restoranlar için menü ve yorum yönetimi",
+      "text": "Çok dilli menü, rezervasyon için tek tıkla arama ve yorumlara düzenli yanıt. Turist bölgelerinde yorumların sayısı ve tonu, restoran seçiminde belirleyici rol oynar."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Side'deki butik otel ve tur firmaları için çok dilli, rezervasyon formu içeren, mobilde hızlı açılan özel tasarım siteler."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Tatildeki misafir aynı gün karar veriyor; konum ve saat hedefli kampanyalar, tur ve restoran aramalarında anlık görünürlük sağlar."
+    },
+    {
+      "slug": "grafik-tasarim",
+      "why": "Otel resepsiyonlarına bırakılan tur broşürleri, menüler ve tabela tasarımları sitedeki görsel dille uyumlu olmalı."
+    }
+  ],
+  "localSeo": {
+    "heading": "Side, Manavgat ve otel bölgesi adlarını ayırın",
+    "text": "Turist “Manavgat” değil çoğu zaman “Side” ya da konakladığı bölgenin adını yazıyor. İşletme Profili açıklamanızda ve sitenizde Side, Kumköy, Kızılağaç, Çolaklı gibi adları doğru bağlamda kullanın. Tur firmaları hangi bölgelerdeki otellerden misafir aldığını açıkça listelemeli. Restoranlar için çalışma saatlerinin sezon başı ve sonunda güncellenmesi önemli; kapalı bir işletmenin açık görünmesi, kötü yorumların sık nedenlerinden biri."
+  },
+  "neighborhoods": [
+    "Side",
+    "Kumköy",
+    "Evrenseki",
+    "Kızılağaç",
+    "Çolaklı",
+    "Ilıca",
+    "Sorgun"
+  ],
+  "faqs": [
+    {
+      "q": "Tekne turu firmamız için online ödeme almak gerekli mi?",
+      "a": "Zorunlu değil. Birçok tur firması kaporasız rezervasyon alır, ödemeyi teknede yapar. Ancak sezon yoğunluğunda gelmeyen müşteri sorunu yaşıyorsanız kısmi ön ödeme seçeneği ekleyebiliriz."
+    },
+    {
+      "q": "Sitemizi sezon başlamadan ne zaman hazırlamalıyız?",
+      "a": "İdeal olan kış aylarında başlamak. Böylece erken rezervasyon dönemi açıldığında site yayında olur, reklam kampanyaları da ilk aramalardan veri toplamaya başlar."
+    },
+    {
+      "q": "Otel misafirleri sitemize hangi dilde girer?",
+      "a": "Bunu tahminle değil, mevcut rezervasyonlarınızın uyruklarına ve site ziyaretçi verilerinize bakarak belirlemeyi öneririz. Ana dilleri seçtikten sonra her birini özenle hazırlamak, çok sayıda zayıf sürümden daha iyi sonuç verir."
+    }
+  ]
+}

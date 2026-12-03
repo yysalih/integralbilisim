@@ -1,0 +1,70 @@
+{
+  "slug": "torbali",
+  "name": "Torbalı",
+  "title": "Torbalı Sanayi ve Lojistik Firmalarına Dijital Çözüm",
+  "description": "Torbalı'da İzmir-Aydın yolu boyunca üretim ve lojistik yapan firmalar ile ilçe esnafı için web sitesi, katalog ve reklam; İstanbul'dan uzaktan.",
+  "h1": "Torbalı'da büyüyen sanayi ve lojistik için sağlam bir dijital zemin",
+  "lead": "Torbalı, İzmir'in güneyinde fabrikaların ve depoların hızla çoğaldığı bir ilçe. Firmanızın bu büyümede ekranda da yer almasını sağlıyoruz.",
+  "intro": [
+    "Torbalı, İzmir'in güneyinde, İzmir-Aydın yolu ve otoyolu boyunca uzanan, son yıllarda sanayi ve lojistik yatırımlarıyla hızla büyüyen bir ilçe. Pancar Organize Sanayi Bölgesi ve yol boyundaki fabrikalar, depolar ve lojistik merkezleri ilçenin ekonomik yüzünü belirliyor. İZBAN hattının Torbalı'ya ulaşması da şehir merkeziyle bağlantıyı kolaylaştırdı.",
+    "Sanayinin yanında Torbalı, verimli ovasındaki tarımsal üretimle de bilinir; Ayrancılar ve Tepeköy gibi yerleşimlerde konut alanları büyürken ilçe merkezinde esnaf da çeşitleniyor. İntegral Bilişim, Torbalı'daki firmalarla İstanbul Şişli'deki ofisinden uzaktan çalışıyor; tüm görüşmeleri telefon, görüntülü bağlantı ve e-postayla yürütüyoruz."
+  ],
+  "economy": {
+    "heading": "Yol üzerindeki sanayi ve lojistik ekonomisi",
+    "text": "Torbalı'nın stratejik konumu, onu İzmir limanları ile Ege'nin iç bölgeleri arasında bir aktarma noktası hâline getiriyor. Depolama, nakliye, gümrük ve dağıtım hizmeti veren firmalar, müşterilerini çoğunlukla diğer şirketler arasından bulur. Üretim tesisleri ise ihracat ve yurt içi satış için kurumsal bir görünürlüğe ihtiyaç duyar. Bu hızlı büyüme, yeni kurulan firmaların sayısını artırırken işçi ve teknik personel talebini de yükseltiyor. İlçenin konut tarafında ise yeni taşınan aileler, okul, sağlık, alışveriş ve günlük hizmetler için yerel arama yapıyor."
+  },
+  "needs": [
+    {
+      "heading": "Lojistik hizmetini somut anlatmak",
+      "text": "Depolama ya da nakliye firması için alan büyüklüğü, araç filosu, hizmet verilen güzergâhlar ve teklif formu sitenin merkezinde olmalı. Belirsiz “hızlı ve güvenilir” vaatleri yerine somut hizmet tanımları karar vericiyi ikna eder."
+    },
+    {
+      "heading": "Yeni kurulan firmanın temel altyapısı",
+      "text": "Torbalı'da yeni tesis açan bir firma için alan adı, kurumsal e-posta, logo ve temel bir web sitesi aynı anda kurulmalı. Bu parçaların farklı kişilerde dağınık kalması, ileride yönetimi zorlaştırır."
+    },
+    {
+      "heading": "Personel bulmak için işveren sayfası",
+      "text": "Hızla büyüyen bir sanayi bölgesinde iyi çalışan bulmak rekabet konusudur. Sitede servis güzergâhları, vardiya düzeni ve açık pozisyonlar bilgisi, iş arayanların başvurusunu kolaylaştırır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "domain-hosting",
+      "why": "Torbalı'da yeni tesis kuran firmalar için alan adı, kurumsal e-posta ve hosting altyapısını tek seferde ve düzenli biçimde kuruyoruz."
+    },
+    {
+      "slug": "web-tasarim",
+      "why": "Lojistik ve üretim firmaları için hizmet kapsamını, filo ya da makine bilgisini ve teklif sürecini net anlatan kurumsal siteler tasarlıyoruz."
+    },
+    {
+      "slug": "logo-calismasi",
+      "why": "Yeni kurulan bir firma için araçların üzerinde, depo cephesinde ve web sitesinde aynı şekilde okunabilen bir logo, kurumsal görünümün ilk adımıdır."
+    }
+  ],
+  "localSeo": {
+    "heading": "Torbalı'da hem tır şoförünü hem de alıcıyı doğru yere yönlendirmek",
+    "text": "Sanayi ve lojistik firmaları için İşletme Profili, müşteriden çok sürücü ve ziyaretçi için önemlidir; yükleme kapısının konumunu ve kabul saatlerini doğru girmek, kapıda yaşanacak karışıklıkları önler. Pancar OSB ya da Ayrancılar gibi bilinen bir bölgedeyseniz bunu adreste ve açıklamada belirtin. Kurumsal alıcılar için ise “İzmir depolama”, “Ege bölgesi nakliye” gibi daha geniş aramalara yönelik hizmet sayfaları hazırlamak, yalnızca ilçe adına odaklanmaktan daha verimlidir."
+  },
+  "neighborhoods": [
+    "Ayrancılar",
+    "Pancar",
+    "Tepeköy",
+    "Yazıbaşı",
+    "Subaşı",
+    "Çaybaşı"
+  ],
+  "faqs": [
+    {
+      "q": "Lojistik firmasıyız; sitemizde online takip sistemi olmalı mı?",
+      "a": "Müşterileriniz gönderi takibini sık soruyorsa faydalı olur, ancak bu genellikle kullandığınız yazılımla entegrasyon gerektirir. Önce kurumsal siteyi kurup takip özelliğini mevcut sisteminizin olanaklarına göre sonradan eklemek daha gerçekçidir."
+    },
+    {
+      "q": "Torbalı'da yeni bir fabrika açıyoruz; dijital işlere ne zaman başlamalıyız?",
+      "a": "İnşaat ve kurulum sürerken başlamanızı öneriyoruz. Alan adı, e-posta ve logo hazır olursa açılışla birlikte siteniz yayında olur ve personel ilanlarınızı da bu site üzerinden yayınlayabilirsiniz."
+    },
+    {
+      "q": "İzmir'de bir temsilciniz var mı?",
+      "a": "Hayır. İntegral Bilişim'in tek ofisi İstanbul Şişli'de. Torbalı'daki firmalarla tüm süreci uzaktan yürütüyoruz; bu bizim için olağan bir çalışma biçimi."
+    }
+  ]
+}

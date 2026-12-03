@@ -1,0 +1,72 @@
+{
+  "slug": "gaziosmanpasa",
+  "name": "Gaziosmanpaşa",
+  "title": "Gaziosmanpaşa İşletmeleri İçin Web Sitesi ve Sosyal Medya",
+  "description": "Gaziosmanpaşa'da mağaza, atölye ve hizmet işletmeleri için mobil uyumlu site, Google Haritalar düzeni ve mahalle müşterisine yönelik sosyal medya yönetimi.",
+  "h1": "Gaziosmanpaşa'da komşunun tavsiyesini internete taşıyın",
+  "lead": "Gaziosmanpaşa'da işler hâlâ büyük ölçüde tavsiyeyle yürüyor. Tavsiye edilen kişi ise artık önce adınızı internette aratıyor.",
+  "intro": [
+    "Gaziosmanpaşa, kalabalık mahalleleri ve canlı çarşılarıyla Avrupa yakasında esnaf kültürünün güçlü olduğu ilçelerden. Küçükköy'den Karadeniz Mahallesi'ne, Yıldıztabya'dan Bağlarbaşı'na kadar her mahallenin kendi fırını, kuaförü, giyim mağazası ve tamircisi var. Komşunun önerisi hâlâ en güçlü reklam; ama önerilen işletmenin adı aratıldığında hiçbir şey çıkmazsa müşteri tereddüt ediyor.",
+    "Bu sayfa Gaziosmanpaşa'daki mağazaların, konfeksiyon atölyelerinin ve hizmet işletmelerinin dijital görünürlüğünü artırmak için atabileceği adımları anlatıyor. Büyük bütçe gerektirmeyen, ama düzenli yapıldığında fark yaratan işlere odaklanıyoruz."
+  ],
+  "economy": {
+    "heading": "Esnaf, atölye ve aile işletmeleri",
+    "text": "İlçenin ekonomisi perakende ve hizmet ağırlıklı. Ana caddelerdeki giyim, ayakkabı ve beyaz eşya mağazaları, kuaför ve güzellik salonları, eğitim kurumları ve mahalle aralarındaki küçük konfeksiyon atölyeleri iş hayatını şekillendiriyor. Bu işletmelerin çoğu aile işletmesi; dijital işler genellikle aileden genç birinin üzerinde kalıyor ve zamanla aksıyor. Bu nedenle tek seferlik bir siteden çok, sürdürülebilir bir düzen kurmak önem taşıyor."
+  },
+  "needs": [
+    {
+      "heading": "Adınız aratıldığında karşılayan bir sayfa",
+      "text": "Tavsiyeyle gelen müşteri işletmenizin adını yazdığında telefon numarası, adres, çalışma saatleri ve birkaç gerçek fotoğraf görmek ister. Bunu sağlayan şey güncel bir Google İşletme Profili ve onu destekleyen kısa bir web sitesidir. Büyük bir site gerekmez; doğru ve güncel bilgi yeter."
+    },
+    {
+      "heading": "Sosyal medyayı düzenli tutmak",
+      "text": "Mağazalar ve kuaförler için Instagram vitrinin devamı. Ancak paylaşımlar düzensiz olduğunda hesap terk edilmiş görünür. Aylık içerik planı, ürün ve hizmet fotoğraflarının şablonlarla düzenlenmesi ve kampanya dönemlerinin önceden hazırlanması bu yükü sizin üzerinizden alır."
+    },
+    {
+      "heading": "Atölyeler için üretim kapasitesini anlatmak",
+      "text": "Fason çalışan bir konfeksiyon atölyesi yeni markalarla bağlantıyı çoğu zaman tanıdık üzerinden kurar. Makine türlerini, çalıştığınız ürün gruplarını ve iletişim bilgilerinizi gösteren basit bir kurumsal sayfa, aracıya gerek kalmadan size ulaşılmasını kolaylaştırır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Gaziosmanpaşa'daki mağaza ve salonların Instagram hesaplarını aylık planla yönetip mahalle müşterisine düzenli görünmelerini sağlıyoruz."
+    },
+    {
+      "slug": "hazir-web-site",
+      "why": "Aile işletmeleri için yönetimi kolay, fiyat ve fotoğrafları kendi başınıza güncelleyebileceğiniz hazır bir site bakım yükünü azaltır."
+    },
+    {
+      "slug": "kartvizit-tasarimi",
+      "why": "Tavsiyeyle büyüyen işlerde elden ele geçen kartvizit hâlâ değerli; üzerine eklenen bir QR kod müşteriyi doğrudan haritadaki konumunuza ya da WhatsApp hattınıza götürür."
+    }
+  ],
+  "localSeo": {
+    "heading": "Mahalle adıyla aranmak",
+    "text": "Gaziosmanpaşa'daki aramaların önemli bir kısmı mahalle ya da semt adıyla yapılıyor: “Küçükköy kuaför”, “Karadeniz Mahallesi tesisatçı” gibi. Google İşletme Profili'nde adresinizi doğru mahalleyle girmek ve hizmet bölgesine yalnızca gerçekten gittiğiniz yerleri eklemek bu aramalarda öne çıkmanızı kolaylaştırır. Komşu Sultangazi, Eyüpsultan ve Bayrampaşa'ya da hizmet veriyorsanız bunları ayrıca belirtin. Kasaya ya da masaya bırakılan QR kodlu küçük bir kart, müşteriden yorum istemenin zahmetsiz bir yolu."
+  },
+  "neighborhoods": [
+    "Küçükköy",
+    "Karadeniz",
+    "Yıldıztabya",
+    "Bağlarbaşı",
+    "Sarıgöl",
+    "Karayolları",
+    "Fevzi Çakmak",
+    "Merkez"
+  ],
+  "faqs": [
+    {
+      "q": "Sitemi kendim güncelleyebilir miyim?",
+      "a": "Evet. Kurduğumuz sitelerde ürün, fiyat, fotoğraf ve duyuru güncellemesini yönetim panelinden yapabilirsiniz. Teslimde kısa bir kullanım anlatımı veriyor, takıldığınız yerde telefonla ya da WhatsApp'tan yardımcı oluyoruz."
+    },
+    {
+      "q": "Konfeksiyon atölyem için yalnızca Google'da görünmek yeterli olur mu?",
+      "a": "Fason üretimde alıcılar firmanızı araştırır ve bir web adresi ile kurumsal e-posta bekler. Google profili tek başına bu güveni tam vermez; kısa bir kurumsal site ile firma adınıza alınmış alan adı ve e-posta, ilk izlenimi belirgin biçimde iyileştirir."
+    },
+    {
+      "q": "İşin başında yüz yüze tanışabilir miyiz?",
+      "a": "Elbette. Şişli Esentepe'deki ofisimizde randevuyla buluşabiliriz. Dükkândan ayrılmanız zorsa aynı görüşmeyi görüntülü ya da telefonla da yapabiliriz."
+    }
+  ]
+}

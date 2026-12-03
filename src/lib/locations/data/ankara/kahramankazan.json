@@ -1,0 +1,70 @@
+{
+  "slug": "kahramankazan",
+  "name": "Kahramankazan",
+  "title": "Kahramankazan Havacılık Tedarikçilerine Kurumsal Web",
+  "description": "TUSAŞ ve Akıncı çevresindeki tedarikçiler, hizmet firmaları ve Kahramankazan merkezdeki yeni işletmeler için kurumsal site, logo yenileme ve LinkedIn.",
+  "h1": "Kahramankazan'da havacılık ve savunma ekosistemi için kurumsal tanıtım",
+  "lead": "Kahramankazan, TUSAŞ'ın tesisleri ve Akıncı Hava Üssü ile Türkiye'nin havacılık sanayisinde önemli bir yer tutuyor. Bu ekosisteme tedarik veren firmalar için ciddi, net ve güncel bir kurumsal tanıtım şart.",
+  "intro": [
+    "Kahramankazan'daki işletmelerin bir bölümü doğrudan ya da dolaylı olarak havacılık sanayisine çalışır: parça üretimi, yüzey işlem, test, mühendislik hizmeti, personel taşımacılığı, yemek ve tesis yönetimi gibi. Bu firmaların muhatabı satın alma ve kalite birimleridir; kurumsal görünüm, belge düzeni ve yazılı iletişimin kalitesi değerlendirmenin bir parçasıdır.",
+    "Biz İstanbul Şişli'deki ofisimizden çalışıyoruz ve Ankara'da bir ofisimiz bulunmuyor. Kahramankazan'daki firmalarla görüntülü toplantılar yapıyor, içerik ve belgeleri e-postayla topluyor, kısa soruları telefon ve WhatsApp üzerinden yanıtlıyoruz. Gizlilik gerektiren konularda yalnızca sizin yayımlanabilir dediğiniz bilgilerle çalışıyoruz."
+  ],
+  "economy": {
+    "heading": "Havacılık sanayii, hava üssü ve tarım bir arada",
+    "text": "İlçenin adı 2016'da Kazan'dan Kahramankazan'a değiştirildi; bugün daha çok TUSAŞ'ın tesisleri ve Akıncı Hava Üssü ile anılıyor. Havacılık yatırımları, çevresinde mühendislik, imalat, lojistik ve hizmet firmalarından oluşan bir tedarik zinciri oluşturdu ve ilçeye yeni çalışan nüfus çekti. Kazan Soda tesisleri de ilçedeki büyük sanayi yatırımlarından biridir. Bununla birlikte Kahramankazan'ın geniş bir kırsal alanı vardır; tarım ve hayvancılık pek çok mahallede sürer. İlçe merkezinde ise artan nüfusla birlikte konut, perakende ve günlük hizmet işletmeleri çoğalıyor."
+  },
+  "needs": [
+    {
+      "heading": "Tedarikçi değerlendirmesine hazır kurumsal site",
+      "text": "Havacılık müşterileri tedarikçilerinde kalite yönetim belgelerine, izlenebilirliğe ve süreç disiplinine önem verir. Sitenizde bu belgeleri, işlem kabiliyetlerinizi ve iletişim kurulacak yetkiliyi açıkça göstermek, ilk değerlendirme aşamasını kolaylaştırır."
+    },
+    {
+      "heading": "Teknik personel için işveren tanıtımı",
+      "text": "Bölgede teknik personel bulmak rekabetli bir konu. Çalışma ortamını, eğitim olanaklarını ve açık pozisyonları gösteren bir kariyer sayfası ile LinkedIn'de tutarlı bir şirket profili, başvuruların hem sayısını hem niteliğini artırmaya yardımcı olur."
+    },
+    {
+      "heading": "Yeni nüfusa hizmet veren mahalle işletmeleri",
+      "text": "İlçeye çalışmak için gelen aileler kreş, sağlık, market, kafe ve kişisel bakım hizmetlerini çevrimiçi arar. Bu işletmeler için harita profili ve sosyal medya, kapsamlı bir siteden daha hızlı sonuç verebilir."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Kalite belgeleri, işlem kabiliyetleri, makine listesi ve İngilizce sürüm içeren, tedarik zinciri müşterisinin beklentisine göre düzenlenmiş kurumsal site."
+    },
+    {
+      "slug": "logo-calismasi",
+      "why": "Yıllardır aynı logoyu kullanan ama sunumlarda eskimiş görünen firmalar için, tanınırlığı kaybetmeden yapılan sade bir logo yenilemesi."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "LinkedIn başta olmak üzere profesyonel kanallarda şirket haberlerini, belge yenilemelerini ve işe alım duyurularını düzenli paylaşmak."
+    }
+  ],
+  "localSeo": {
+    "heading": "Havacılık aramaları ve ilçe merkezi aramaları",
+    "text": "Tedarik zincirindeki firmalar için yerel aramanın rolü sınırlıdır; asıl önemli olan işlem türü ve sektör adıyla yapılan aramalardır, örneğin “havacılık talaşlı imalat Ankara”. Yine de Google İşletme Profili'nizin doğru adres, kategori ve çalışma saatleriyle bulunması, ziyaretçilerin ve sevkiyat yapacak firmaların sizi bulmasını kolaylaştırır. İlçe merkezindeki işletmeler ise Fatih, Atatürk ve Yıldırımbeyazıt gibi mahalleleri hizmet bölgesine eklemeli. Kırsal mahallelere hizmet veren tarım ve veteriner işletmeleri için harita iğnesinin doğru yerde olduğunu kontrol etmek ayrıca önemlidir."
+  },
+  "neighborhoods": [
+    "Fatih",
+    "Atatürk",
+    "Yıldırımbeyazıt",
+    "Akıncı",
+    "Fethiye",
+    "Alpagut"
+  ],
+  "faqs": [
+    {
+      "q": "Havacılık müşterilerimiz için hangi bilgileri sitede paylaşabiliriz?",
+      "a": "Kalite belgeleriniz, çalıştığınız malzeme ve işlem türleri, makine parkınız ve genel kabiliyetleriniz paylaşılabilecek bilgilerdir. Müşteri adları, parça görselleri ve proje ayrıntıları ise genellikle sözleşme gereği gizlidir. Yayın öncesinde içerikleri onayınıza sunuyoruz."
+    },
+    {
+      "q": "Kahramankazan'da yeni açılan kafemiz için ne önerirsiniz?",
+      "a": "Önce Google İşletme Profili'ni oluşturup fotoğraf, menü ve çalışma saatlerini eklemenizi öneririz. Instagram hesabınızda mekânı ve ürünleri düzenli göstermek, ilçeye yeni taşınan çalışanlara ulaşmanın pratik yoludur. Sade bir web sitesi daha sonra eklenebilir."
+    },
+    {
+      "q": "Marka tescili için de destek veriyor musunuz?",
+      "a": "Evet, marka başvurusunun hazırlığında ve süreç takibinde destek veriyoruz. Özellikle kendi ürününü geliştiren ya da hizmetini markalaştıran firmaların logo tasarımıyla tescil sürecini birlikte planlaması, sonradan çıkabilecek sorunları azaltır."
+    }
+  ]
+}

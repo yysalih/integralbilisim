@@ -1,0 +1,68 @@
+{
+  "slug": "orhaneli",
+  "name": "Orhaneli",
+  "title": "Orhaneli Üretici ve Esnafına Web Sitesi ve Tanıtım",
+  "description": "Orhaneli'de hayvancılık, ormancılık, maden ve enerji çevresindeki işletmeler ile ilçe esnafı için sade web sitesi, kartvizit ve harita kaydı; uzaktan destek.",
+  "h1": "Orhaneli'nin dağ köylerinden ilçe çarşısına uzanan işletmeler için internet varlığı",
+  "lead": "Orhaneli'de bir yanda meralar ve ormanlar, öbür yanda linyit ocakları ve mermer sahaları var. Bu farklı işlerin ortak ihtiyacı, internette doğru ve güncel bilgiyle bulunabilmek.",
+  "intro": [
+    "Orhaneli, Bursa'nın güneyinde, Uludağ'ın arka yamaçlarına yaslanan bir dağ ilçesidir. İlçe ekonomisi tarım, hayvancılık, ormancılık ve madenciliğe dayanır. Gümüşpınar, Dündar ve Altıntaş çevresinden çıkarılan linyit hem ısınmada hem de ilçedeki termik santralde kullanılır; Serçeler civarında mermer işletilir. Orhaneli Ovası'nda yapılan sulama yatırımları ise tarımsal üretimin geleceği açısından önem taşır.",
+    "Nüfusun yaşlandığı ve gençlerin büyük şehirlere yöneldiği bir ilçede, işletmeler genellikle ailelerin ve küçük esnafın elindedir. Bu işletmelerin dijital ihtiyacı yalın ama gerçektir: telefonun doğru yazılması, haritada yerin doğru görünmesi, ürünün birkaç güzel fotoğrafla tanıtılması. Biz Orhaneli'deki işletmelerle İstanbul'dan, telefon ve mesajlaşma uygulamaları üzerinden çalışıyoruz."
+  ],
+  "economy": {
+    "heading": "Maden, orman ve hayvancılık arasında bir ekonomi",
+    "text": "Orhaneli'de madencilik ve enerji, ilçeye dışarıdan çalışan, tedarikçi ve hizmet talebi getirir. Bu talep nakliye, iş makinesi, oto tamir, lokanta ve konaklama gibi işletmeleri besler. Hayvancılık ve orman ürünleri ise köylerin temel geçim kaynağıdır; süt, peynir ve bal gibi ürünler çoğunlukla yakın çevreye satılır. Dijital açıdan bu iki dünyanın ortak noktası güvenilir iletişim bilgisidir: dışarıdan gelen ekip de, şehirdeki müşteri de işletmeyi önce internette arar."
+  },
+  "needs": [
+    {
+      "heading": "Maden ve enerji sahalarına hizmet veren firmaların tanıtımı",
+      "text": "Nakliye, iş makinesi kiralama ve bakım firmaları için araç listesi, belgeler ve iletişim bilgisini gösteren kısa bir tanıtım sayfası ya da PDF dosyası, kurumsal muhataplara teklif verirken işe yarar."
+    },
+    {
+      "heading": "Köy ürünlerini şehre ulaştırmak",
+      "text": "Hayvancılıkla uğraşan aileler, ürünlerini ve sipariş yöntemini anlatan sade bir sayfayla Bursa merkezindeki ve büyük şehirlerdeki müşterilere doğrudan ulaşabilir."
+    },
+    {
+      "heading": "Esnaf için harita ve kartvizit",
+      "text": "İlçe çarşısındaki lokanta, fırın, hırdavatçı ve tamirci için Google Haritalar kaydı ve QR kodlu bir kartvizit, küçük bütçeyle büyük fark yaratır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "hazir-web-site",
+      "why": "Orhaneli'deki küçük işletmeler için bakım derdi olmayan, telefon ve konumu öne çıkaran hazır bir site, ilk dijital adım olarak hem hızlı hem ekonomiktir."
+    },
+    {
+      "slug": "kartvizit-tasarimi",
+      "why": "Maden sahasında, pazarda ya da çarşıda elden verilen bir kartvizit, QR kod aracılığıyla müşteriyi doğrudan WhatsApp hattınıza veya haritadaki konumunuza yönlendirir."
+    },
+    {
+      "slug": "grafik-tasarim",
+      "why": "Ürün etiketi, tabela, el ilanı veya kooperatif duyurusu gibi küçük tasarım işlerini uzaktan, hızlı dönüşle hazırlıyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Orhaneli'de rakipsiz bir alanda doğru görünmek",
+    "text": "Orhaneli gibi ilçelerde Google İşletme Profili'ni eksiksiz dolduran işletme sayısı azdır; bu da düzenli bir profilin hızla öne çıkması demektir. Kategori, çalışma saatleri, gerçek fotoğraflar ve telefon bilgisi doğru olmalı. Köy ya da mahalle adınızı açıklamaya ekleyin; dışarıdan gelen ekiplerin aradığı “Orhaneli oto tamir” veya “Orhaneli lokanta” gibi ifadeler, profilinizde doğal biçimde yer alsın. Müşterilerden gelen yorumlara kısa ve nazik cevaplar verin."
+  },
+  "neighborhoods": [
+    "Gümüşpınar",
+    "Dündar",
+    "Altıntaş",
+    "Serçeler"
+  ],
+  "faqs": [
+    {
+      "q": "Orhaneli'de işletmem için en az maliyetle nereden başlamalıyım?",
+      "a": "Ücretsiz bir Google İşletme Profili ve QR kodlu kartvizit iyi bir başlangıçtır. Ürün satıyor ya da kurumsal müşteriye teklif veriyorsanız, ardından tek sayfalık hazır bir site eklemenizi öneriyoruz."
+    },
+    {
+      "q": "Madencilik firmalarına hizmet veren bir işletme olarak sitede ne anlatmalıyım?",
+      "a": "Araç ve ekipman listesi, iş güvenliği ve sigorta belgeleri, daha önce çalıştığınız iş türleri ve ulaşılabilir olduğunuz saatler kurumsal muhatap için en önemli bilgilerdir. Müşteri adı vermek zorunda değilsiniz."
+    },
+    {
+      "q": "Yaşlı bir üreticiyim; sitemi kim güncelleyecek?",
+      "a": "Bu konuda iki seçenek var: ya ailenizden genç birine paneli kısaca anlatıyoruz ya da güncellemeleri siz WhatsApp'tan bize iletiyorsunuz, biz yapıyoruz. Hangisi kolaysa onu seçiyoruz."
+    }
+  ]
+}

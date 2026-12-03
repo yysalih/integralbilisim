@@ -1,0 +1,71 @@
+{
+  "slug": "bayindir",
+  "name": "Bayındır",
+  "title": "Bayındır'da Çiçek ve Fidan Üreticilerine Web Sitesi",
+  "description": "Bayındır'daki çiçek, fidan ve süs bitkisi üreticileri için katalog site, teklif formu ve sezonluk reklam. Uzaktan çalışır, toptan alıcıya ulaştırırız.",
+  "h1": "Bayındır'ın seralarından alıcının ekranına",
+  "lead": "Bayındır'da çiçek, fidan ve süs bitkisi yetiştiren işletmelerin ürünlerini, toptan alıcıların ve peyzajcıların internette kolayca bulabileceği bir düzene kavuşturuyoruz.",
+  "intro": [
+    "Bayındır denince İzmir'de pek çok kişinin aklına önce çiçek gelir. Küçük Menderes ovasının bu köşesinde seralar, fidanlıklar ve süs bitkisi üreticileri ilçenin ekonomik kimliğini belirler. Bu üreticilerin müşterisi çoğu zaman sokaktan geçen biri değildir; başka şehirlerdeki çiçekçiler, peyzaj firmaları, belediyelerin park birimleri ve site yönetimleridir. Satış yalnızca telefon rehberine ve tanıdık zincirine dayandığında büyüme de sınırlı kalır.",
+    "Bayındır'da bir ofisimiz bulunmuyor. 2007'den beri Şişli Esentepe'deki ekibimizle çalışıyor, ilçedeki üreticilerle görüntülü arama, telefon ve WhatsApp üzerinden görüşüyoruz. Ürün listenizi ve fotoğraflarınızı e-postayla alırız; seranızda çektiğiniz birkaç örnek kareyle bile işe başlayıp eksik kalanı birlikte planlayabiliriz."
+  ],
+  "economy": {
+    "heading": "Ovada üretim, ülke çapında alıcı",
+    "text": "Bayındır'ın ekonomisi tarıma, özellikle süs bitkisi ve kesme çiçek üretimine dayanır. Üreticilerin önemli bir kısmı aile işletmesidir ve ürününü toptancı ya da aracı üzerinden satar. Dijitalde görünür olmak, bu zincirde doğrudan alıcıyla temas kurmanın yolunu açar: Bir peyzaj mimarı belli bir türün hangi boyda ve hangi saksıda bulunduğunu aradığında stok listenize ulaşabilmelidir. Takvim de belirleyicidir; dikim dönemleri ve özel günler öncesinde talep yükselir, internetteki varlığınızın bu dalgaları karşılamaya hazır olması gerekir."
+  },
+  "needs": [
+    {
+      "heading": "Tür, boy ve saksı ölçüsüyle aranabilir ürün listesi",
+      "text": "Peyzajcı ya da çiçekçi sizden belirsiz bir şey değil, belirli bir türü belirli ölçüde ister. Ürünlerinizi türe, saksı çapına ve boya göre süzülebilen bir katalogda göstermek, telefonda aynı soruları tekrar tekrar yanıtlamanızın önüne geçer. Stok sık değişiyorsa bu listeyi kendinizin güncelleyebileceği bir yönetim paneli kurarız."
+    },
+    {
+      "heading": "Toptan fiyat talebini hızlı toplamak",
+      "text": "Herkese açık fiyat yazmak istemeyen üreticiler için “teklif iste” formu iyi bir ara yoldur. Alıcı ihtiyacını, teslim şehrini ve adedi yazar; talep doğrudan e-postanıza ya da WhatsApp hattınıza düşer. Böylece aracıya uğramadan gelen işleri ayırt edebilirsiniz."
+    },
+    {
+      "heading": "Canlı ürünün doğru fotoğrafı",
+      "text": "Bitkinin rengi, yaprak dokusu ve gerçek boyu fotoğrafta yanlış görünürse iade ve tartışma kaçınılmazdır. Doğal ışıkta, ölçü veren bir nesneyle çekilmiş sade görseller hazırlamanız için basit bir çekim rehberi verir, gelen kareleri katalog düzenine uygun hâle getiririz."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Katalog ağırlıklı, teklif formlu bir kurumsal site, Bayındırlı üreticinin toptan alıcıyla aracısız konuşmasını sağlar."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Dikim mevsimi öncesinde “toptan süs bitkisi” gibi aramalarda kısa süreli kampanyalar açıp sezon kapanınca bütçeyi kısmak mümkündür."
+    },
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Fuarlarda dağıtılan ya da peyzaj firmalarına gönderilen PDF katalog, sitedeki ürün listesiyle aynı düzende hazırlanınca iki kanal birbirini besler."
+    }
+  ],
+  "localSeo": {
+    "heading": "Haritada üretim yeri, aramada ürün adı",
+    "text": "Google İşletme Profili'nde işletmenizi fidanlık ya da sera kategorisinde açın ve konumu tam olarak işaretleyin; alıcılar araç yüklemeye gelirken haritayı kullanır. Hizmet alanına yalnızca Bayındır'ı değil, ürün gönderdiğiniz illeri de ekleyebilirsiniz. Site sayfalarında ilçe adını ürün adlarıyla birlikte doğal biçimde geçirin; “Bayındır toptan süs bitkisi” gibi somut aramalar, genel ifadelerden daha nitelikli ziyaretçi getirir. Ziyarete gelen alıcılardan yorum istemek de profilinizin güvenilirliğini artırır."
+  },
+  "neighborhoods": [
+    "Fatih",
+    "Arıkbaşı",
+    "Çınardibi",
+    "Elifli",
+    "Pınarlı",
+    "Zeytinova",
+    "Yakapınar"
+  ],
+  "faqs": [
+    {
+      "q": "Seram ilçe merkezinden uzak bir mahallede; haritada nasıl görünür olurum?",
+      "a": "Google İşletme Profili'nde açık adres yerine tam konum iğnesi kullanılabilir. Arıkbaşı ya da Çınardibi gibi bir mahallede olsanız da profili doğru kategoriyle açar, giriş yolunun ve tabelanın fotoğrafını eklersek alıcı sizi kolayca bulur. Profil doğrulamasını telefon başında adım adım birlikte yaparız."
+    },
+    {
+      "q": "Fiyatlarım sezona göre değişiyor; sitede fiyat göstermek zorunda mıyım?",
+      "a": "Hayır. Ürünleri fiyatsız listeleyip her birinin yanına teklif isteme düğmesi koyabiliriz. İsterseniz yalnızca perakende sattığınız ürünlerde fiyat gösterir, toptan talepleri formla toplarız."
+    },
+    {
+      "q": "İstanbul'daki bir ekiple çalışmak yazışmada zaman kaybettirmez mi?",
+      "a": "Süreci tek bir WhatsApp grubunda yürüttüğümüz için fotoğraf, onay ve düzeltmeler gün içinde aynı yerde toplanır. Ürün tanıtımı gibi ayrıntılı konularda ekran paylaşarak görüntülü görüşme yaparız; seradan ayrılmanız gerekmez."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "bornova",
+  "name": "Bornova",
+  "title": "Bornova'da Firma Sitesi, Katalog ve Öğrenciye Ulaşma",
+  "description": "Üniversite çevresindeki esnaf ve Bornova'nın sanayi firmaları için web sitesi, katalog, sosyal medya ve reklam; İstanbul'dan uzaktan, tek ekip.",
+  "h1": "Bornova'da iki farklı müşteri: kampüsteki genç kitle ve sanayideki alıcı",
+  "lead": "Bornova'da bir kafe ile bir makine üreticisi aynı ilçede ama bambaşka dünyalarda iş yapıyor. Her birine uygun dijital yolu ayrı ayrı planlıyoruz.",
+  "intro": [
+    "Bornova, İzmir'in üniversite ilçesi olarak bilinir. Ege Üniversitesi'nin geniş kampüsü ve Yaşar Üniversitesi burada; bu da ilçeye her yıl yenilenen büyük bir öğrenci ve akademisyen nüfusu getiriyor. Küçükpark, Kazımdirik ve Erzene gibi semtlerde kafeler, kırtasiyeler, kurslar, yurtlar ve ev arkadaşı arayanlara hizmet veren emlakçılar bu kitle için çalışıyor.",
+    "Aynı ilçenin öbür yüzü üretim. Pınarbaşı yönündeki sanayi alanları, Işıkkent'teki ayakkabıcılar sitesi ve ilçeye dağılmış atölyeler, alıcısı şehir dışında ya da yurt dışında olan firmalar barındırıyor. İntegral Bilişim olarak bu iki gruba da İstanbul Şişli'deki ofisimizden, uzaktan hizmet veriyoruz; Bornova'da şubemiz yok, görüşmeler görüntülü ve telefonla yapılıyor."
+  ],
+  "economy": {
+    "heading": "Kampüs ekonomisi ile üretim ekonomisi yan yana",
+    "text": "Öğrenci ağırlıklı bir ekonomide müşteri dönemlik değişir: eylülde yeni gelenler kira, eşya ve yemek arar; sınav dönemlerinde kütüphane benzeri çalışma kafeleri dolar; yazın bu hareket azalır. Bu ritim, reklam bütçesinin ne zaman artırılıp ne zaman kısılacağını doğrudan belirler. Sanayi tarafında ise satın alma kararı aylar sürebilir; alıcı önce web sitesine, ürün kataloğuna ve üretim kapasitesine bakar, sonra teklif ister. Işıkkent'teki ayakkabı üreticileri gibi toptan çalışan firmalar için model sayfası ve indirilebilir katalog, perakende vitrininden daha önemlidir."
+  },
+  "needs": [
+    {
+      "heading": "Dönem başında görünür olmak",
+      "text": "Kampüse yakın bir kafe, kurs merkezi ya da yurt için en kritik haftalar akademik yılın başıdır. Instagram ve Google reklamlarını bu haftalara yoğunlaştırmak, bütçeyi yıla eşit dağıtmaktan daha verimli sonuç verir."
+    },
+    {
+      "heading": "Teklif isteyen alıcıya hazır sayfalar",
+      "text": "Makine, ambalaj ya da ayakkabı üreten bir firmanın sitesinde ürün grupları, teknik bilgiler, sertifikalar ve teklif formu bulunmalı. Yabancı alıcıyla çalışıyorsanız bu sayfaların İngilizce sürümü kararı hızlandırır."
+    },
+    {
+      "heading": "Kurs ve eğitim merkezleri için kayıt akışı",
+      "text": "Dil kursu, yazılım eğitimi ya da sınav hazırlık merkezi olan işletmelerin sitesinde ders programı, ücret bilgisi için iletişim ve kısa bir ön kayıt formu yer almalı; WhatsApp butonu öğrencilerin en sık kullandığı kanal."
+    }
+  ],
+  "services": [
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Bornova'daki üretici firmalar fuarda ve e-postada dağıtılacak ürün kataloğuna ihtiyaç duyar; baskıya hazır ve PDF olarak paylaşılabilir katalogları birlikte hazırlıyoruz."
+    },
+    {
+      "slug": "facebook-reklamciligi",
+      "why": "Instagram ve Facebook reklamlarında yaş, ilgi alanı ve konum hedeflemesiyle kampüs çevresindeki genç kitleye dönem başında ulaşmak mümkün."
+    },
+    {
+      "slug": "web-tasarim",
+      "why": "Teklif isteyen sanayi alıcısı için ürün sayfaları, kapasite bilgisi ve çok dilli yapı içeren kurumsal siteler tasarlıyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Bornova'da aramalar semt ve kampüs adıyla yapılıyor",
+    "text": "Öğrenciler “Ege Üniversitesi yakını kafe”, “Küçükpark kırtasiye” ya da “Erzene ev arkadaşı” gibi aramalar yapar. İşletme Profili'nizin açıklamasında yakınınızdaki kampüs ya da metro durağını belirtin, sitenizde yol tarifini bu noktalara göre yazın. Sanayi firmaları içinse yerel arama tek başına yetmez: ürün adı artı “üreticisi” kalıbındaki aramaları hedefleyen sayfalar ve profilde doğru kategori seçimi gerekir. Haritada doğru üretim adresinin görünmesi, numune almaya gelecek alıcı için de önemlidir."
+  },
+  "neighborhoods": [
+    "Küçükpark",
+    "Kazımdirik",
+    "Erzene",
+    "Evka 3",
+    "Altındağ",
+    "Pınarbaşı",
+    "Işıkkent"
+  ],
+  "faqs": [
+    {
+      "q": "Öğrencilere yönelik bir işletmeyiz; yaz aylarında reklamı durdurmalı mıyız?",
+      "a": "Tamamen durdurmak yerine bütçeyi düşürmenizi öneririz. Yaz okulu, kayıt dönemi hazırlığı ve yerleşim sonrası ev arayışı gibi küçük ama değerli talepler devam eder; asıl bütçeyi eylül ve ekim için ayırmak daha mantıklıdır."
+    },
+    {
+      "q": "Işıkkent'te toptan ayakkabı üretiyoruz; perakende satış yapmadan site işimize yarar mı?",
+      "a": "Yarar. Toptan alıcı için model galerisi, seri ve numara aralığı bilgisi, minimum sipariş koşulları ve iletişim formu içeren bir katalog sitesi kurulabilir. Fiyatları herkese açık göstermek zorunda değilsiniz."
+    },
+    {
+      "q": "Bornova'ya gelip ürünlerimizin fotoğrafını çekebilir misiniz?",
+      "a": "Hayır, İzmir'de ekibimiz yok. Fotoğrafları sizin çekmeniz ya da yerel bir fotoğrafçıyla çalışmanız gerekir. Hangi açılardan ve nasıl bir arka planla çekim yapılacağını görüntülü görüşmede ayrıntılı olarak anlatabiliriz."
+    }
+  ]
+}

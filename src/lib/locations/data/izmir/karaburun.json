@@ -1,0 +1,71 @@
+{
+  "slug": "karaburun",
+  "name": "Karaburun",
+  "title": "Karaburun'da Doğa Turizmine ve Üreticiye Web Sitesi",
+  "description": "Karaburun'da yürüyüş ve kamp misafirini ağırlayan pansiyonlar ile zeytinyağı üreticileri için içerik odaklı site, küçük mağaza ve sosyal medya.",
+  "h1": "Karaburun'un sessizliğini doğru anlatmak",
+  "lead": "Yürüyüşçü, bisikletçi ve kampçı ağırlayan Karaburunlu işletmeler ile yerel üreticiler için yavaş ama kararlı büyüyen bir internet varlığı kuruyoruz.",
+  "intro": [
+    "Karaburun Yarımadası, İzmir'in kalabalıktan uzak kalmış köşelerinden biridir. Dik yamaçlar, ıssız koylar ve yarımadayı dolanan yollar; yürüyüş, bisiklet ve kamp için gelen ziyaretçiyi çeker. Kışın açan nergisler ise yarımadanın simgesi hâline gelmiştir. Mordoğan'ın sahil yaşamı ile iç kesimdeki köylerin sakinliği aynı ilçede bir arada bulunur.",
+    "Yarımadada temsilcimiz bulunmuyor; tüm işi İstanbul'dan uzaktan yürütüyoruz. Görüşme saatini sizin işinize göre ayarlıyoruz: Bağ, bahçe ya da mutfak işinin ortasında uzun toplantılar yerine kısa telefon görüşmeleri ve WhatsApp yazışmalarıyla ilerliyoruz."
+  ],
+  "economy": {
+    "heading": "Küçük ölçek, seçici ziyaretçi",
+    "text": "Karaburun'da ekonomi balıkçılık, zeytincilik, küçük ölçekli tarım ve giderek önem kazanan doğa turizmine dayanır. Butik pansiyonlar, kamp alanları, ev yemeği sunan küçük lokantalar ve yerel ürün satan üreticiler, kitlesel turizmden çok belirli bir tatil anlayışına sahip misafire hitap eder. Bu misafir araştırmacıdır; yola çıkmadan önce rota, yol durumu ve konaklama hakkında okur. Dolayısıyla Karaburun'da iyi yazılmış içerik, kısa süreli reklamdan daha uzun ömürlüdür."
+  },
+  "needs": [
+    {
+      "heading": "Rota ve ulaşım bilgisi veren içerik",
+      "text": "Yürüyüş ya da bisiklet için gelen misafir, konaklayacağı yerin rotalara uzaklığını ve araçla nasıl ulaşılacağını bilmek ister. Sitenizde bunu anlatan kısa bir rehber sayfası hem misafire yardımcı olur hem de arama motorlarından uzun süre ziyaretçi getirir."
+    },
+    {
+      "heading": "Nergis ve zeytin dönemini değerlendirmek",
+      "text": "Kış aylarında nergis için gelen günübirlikçiler ve zeytin hasadına ilgi duyanlar, yaz dışındaki dönemi canlandırabilir. Bu dönemlere özel paketleri ya da ürünleri sosyal medyada önceden duyurmak, boş geçen haftaları azaltır."
+    },
+    {
+      "heading": "Yarımadanın ürününü uzaktaki alıcıya göndermek",
+      "text": "Zeytinyağı ya da ev yapımı ürünler satan üreticiler için küçük bir online mağaza, yarımadaya gelemeyen müşteriye ulaşmanın yoludur. Kargo ve paketleme koşullarını baştan netleştirmek, ilk siparişlerde sorun yaşanmasını önler."
+    }
+  ],
+  "services": [
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Karaburun'dan zeytinyağı ya da yöresel ürün satan üretici için az ürünlü, kargo hesaplı bir mağaza, yarımada dışındaki müşteriye doğrudan satış imkânı verir."
+    },
+    {
+      "slug": "web-tasarim",
+      "why": "Rota bilgisini, konaklamayı ve rezervasyon talebini tek yerde toplayan, içerikle büyüyen bir site araştırmacı misafiri size getirir."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Nergis mevsimi, zeytin hasadı ya da koylarda gün batımı gibi yarımadaya özgü anları düzenli paylaşmak, takipçiyi sezon dışında da canlı tutar."
+    }
+  ],
+  "localSeo": {
+    "heading": "Köy ve koy adlarıyla aranmak",
+    "text": "Karaburun'a gelen ziyaretçi genellikle belirli bir yerleşimi hedefler: Mordoğan, Eğlenhoca, Küçükbahçe ya da Saip gibi. İşletmeniz hangi yerleşimdeyse Google İşletme Profili'nde o adı açıkça kullanın ve konum iğnesini doğru yere koyun; kırsal adreslerde haritada kayık konum sık görülür. Açıklamada yürüyüş rotalarına ya da sahile uzaklığınızı belirtmek, araştırma yapan misafirin karar vermesini hızlandırır."
+  },
+  "neighborhoods": [
+    "Mordoğan",
+    "Eğlenhoca",
+    "Küçükbahçe",
+    "Saip",
+    "Parlak",
+    "Bozköy",
+    "Yaylaköy"
+  ],
+  "faqs": [
+    {
+      "q": "Karaburun'daki pansiyonum için hangi aramaları hedeflemeliyim?",
+      "a": "Genel “Karaburun otel” aramasından çok, “Karaburun yürüyüş konaklama” ya da “Mordoğan pansiyon” gibi belirli aramalar daha nitelikli misafir getirir. Sitenizin içeriğini bu tür aramaları karşılayacak şekilde planlarız."
+    },
+    {
+      "q": "Kış aylarında yarımadaya misafir gelir mi, reklama değer mi?",
+      "a": "Nergis döneminde hafta sonları yarımadaya ilgi artar. Bu haftalara özel, İzmir'deki kullanıcıları hedefleyen küçük bütçeli sosyal medya reklamları kış sezonunu değerlendirmenin makul bir yoludur."
+    },
+    {
+      "q": "Tek kişilik bir işletmeyim; sosyal medyayı tamamen size bırakabilir miyim?",
+      "a": "Evet. Siz ara sıra fotoğraf ve kısa notlar gönderirsiniz; biz bunları düzenleyip planlı biçimde paylaşırız. Böylece işinizi bırakmadan hesabınız düzenli kalır."
+    }
+  ]
+}

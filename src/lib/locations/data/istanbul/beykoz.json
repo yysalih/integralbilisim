@@ -1,0 +1,71 @@
+{
+  "slug": "beykoz",
+  "name": "Beykoz",
+  "title": "Beykoz'da Kır Mekânları ve Sahil İşletmeleri İçin Web",
+  "description": "Polonezköy, Riva, Kanlıca ve Anadolu Kavağı'ndaki kahvaltı mekânları, balık restoranları ve konaklama işletmeleri için web sitesi ve sosyal medya.",
+  "h1": "Beykoz'un doğası müşteri getiriyor, onu ekrana taşıyalım",
+  "lead": "Beykoz'a hafta sonu gelen İstanbullu, nereye gideceğine çoğu zaman bir gece önceden karar verir. Kahvaltı bahçenizi, balık lokantanızı ya da çiftlik evinizi o aramada görünür kılıyoruz.",
+  "intro": [
+    "Beykoz, İstanbul'un ormanla en iç içe ilçelerinden biri. Boğaz kıyısındaki Kanlıca, Çubuklu ve Anadolu Kavağı'ndan Karadeniz'e açılan Riva'ya, Polonezköy'ün yeşil yollarına kadar uzanan geniş bir alan; burada işletmelerin büyük kısmı şehirden kaçmak isteyen ziyaretçiye hizmet veriyor. Kahvaltı bahçeleri, balık restoranları, at çiftlikleri, kamp ve piknik alanları, kır düğünü yapılabilen mekânlar bunlardan bazıları.",
+    "Bu tür işletmelerde müşteri, fotoğrafa bakarak karar verir ve “nasıl gidilir, otopark var mı, rezervasyon gerekir mi” sorularının cevabını hemen ister. Biz de sitenizi ve sosyal medya hesaplarınızı bu sorulara göre kuruyoruz. Şişli'deki ofisimize gelmek zorunda değilsiniz; çalışmanın büyük kısmını görüntülü görüşmeyle yürütüyoruz."
+  ],
+  "economy": {
+    "heading": "Hafta sonu ekonomisi ve kıyı ticareti",
+    "text": "Beykoz'un iş hayatı iki ayrı ritimle işliyor. Boğaz köylerinde yerleşik esnaf, kafeler, balıkçılar ve Kanlıca'nın yoğurdu gibi yıllardır bilinen lezzetlerin satıldığı dükkânlar var. İç kesimlerde ve Karadeniz kıyısında ise hafta sonu ve tatil günlerinde dolan, hafta içi sakin geçen kır işletmeleri bulunuyor. Bu ikinci grup için dijital görünürlük hayati: ziyaretçi zaten araçla geleceği için mesafeye değil, deneyime bakarak seçim yapıyor. Hava durumu ve mevsim de talebi doğrudan etkiliyor; kışın kapalı alanı olan mekânlar bunu öne çıkarmalı."
+  },
+  "needs": [
+    {
+      "heading": "Yol tarifi ve otopark bilgisinin net olması",
+      "text": "Orman yollarında navigasyon bazen yanlış girişi gösterir. Sitede ve haritada doğru konum pini, park yeri bilgisi ve gerekiyorsa “şu tabeladan sonra sağa dönün” gibi pratik tarif, telefonla gelen soru sayısını azaltır."
+    },
+    {
+      "heading": "Grup ve organizasyon talepleri için ayrı sayfa",
+      "text": "Doğum günü, şirket pikniği ya da kır düğünü gibi talepler tek tek mesajla yönetilince kaybolur. Kapasite, paket seçenekleri ve iletişim formu içeren ayrı bir sayfa bu işleri düzenler."
+    },
+    {
+      "heading": "Hafta başında görünür olmak",
+      "text": "Hafta sonu planı çoğunlukla perşembe ve cuma yapılır. Paylaşımları ve reklamları bu günlere yoğunlaştırmak, aynı bütçeyle daha fazla rezervasyon almanızı sağlar."
+    }
+  ],
+  "services": [
+    {
+      "slug": "hazir-web-site",
+      "why": "Menü, galeri, konum ve rezervasyon bilgisinin yer aldığı bir siteye kısa sürede ihtiyaç duyan mekânlar için hazır altyapı uygun maliyetli bir başlangıç."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Kahvaltı sofrası, bahçe ve deniz manzarası Instagram'da kendini satar; paylaşım takvimini mevsime ve hafta sonu planına göre hazırlıyoruz."
+    },
+    {
+      "slug": "facebook-reklamciligi",
+      "why": "Meta reklamlarıyla Anadolu ve Avrupa yakasında, belirli semtlerde yaşayan ve hafta sonu etkinliği arayan kişilere ulaşmak mümkün."
+    }
+  ],
+  "localSeo": {
+    "heading": "Köy ve semt adlarıyla aranmak",
+    "text": "Beykoz'da insanlar ilçe adından çok semt adıyla arar: “Polonezköy kahvaltı”, “Riva balıkçı”, “Anadolu Kavağı restoran”. Google İşletme Profili'nde adresinizi semtle uyumlu girin ve kategori olarak asıl hizmetinizi seçin. Profile mevsimlik fotoğraf eklemeyi unutmayın; yazın yeşil bahçe, kışın şömineli iç mekân aynı profilde yer almalı. Yorum yanıtlarında da semt adını ve sunduğunuz deneyimi doğal biçimde anmanız, profilin bu aramalarla ilişkisini güçlendirir."
+  },
+  "neighborhoods": [
+    "Kanlıca",
+    "Çubuklu",
+    "Paşabahçe",
+    "Anadolu Hisarı",
+    "Anadolu Kavağı",
+    "Riva",
+    "Polonezköy"
+  ],
+  "faqs": [
+    {
+      "q": "Mekânımız orman içinde, haritada yanlış görünüyor. Ne yapabiliriz?",
+      "a": "Google İşletme Profili'nde konum pinini elle doğru noktaya taşıyabilirsiniz. Sitede de koordinatlı bir harita ve fotoğraflı kısa bir yol tarifi ekliyoruz; misafir yanlış yola sapmadan gelir."
+    },
+    {
+      "q": "Kır düğünü ve organizasyon taleplerini siteden toplayabilir miyiz?",
+      "a": "Evet. Tarih, kişi sayısı ve organizasyon türünün sorulduğu bir form hazırlıyoruz; başvurular e-postanıza ya da WhatsApp'a düşüyor. Fiyatı sitede yazmak istemezseniz form üzerinden teklif verebilirsiniz."
+    },
+    {
+      "q": "Kışın misafir azalıyor; reklamı tamamen kesmeli miyiz?",
+      "a": "Kapalı alanınız varsa kesmek yerine azaltıp mesajı değiştirmek daha doğru: soba başı kahvaltı, kar manzarası gibi mevsime özgü içerik kışın da talep yaratır. Tamamen kapanıyorsanız reklamı durdurur, sezon öncesi yeniden açarız."
+    }
+  ]
+}

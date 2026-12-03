@@ -1,0 +1,70 @@
+{
+  "slug": "ibradi",
+  "name": "İbradı",
+  "title": "İbradı'da Altınbeşik ve Ormana Turizmine Web Sitesi",
+  "description": "İbradı'daki köy evi konaklamaları, Altınbeşik Mağarası ziyaretçilerine hizmet veren işletmeler ve Ormana'daki yöresel ürün satıcıları için web sitesi.",
+  "h1": "Mağara, düğme evler ve dağ köyleri: İbradı'yı ziyaretçiye anlatmak",
+  "lead": "İbradı, Toroslar'da az nüfuslu ama kendine özgü bir ilçe. Altınbeşik Mağarası ve Ormana'nın geleneksel düğme evleri, doğa ve kültür meraklılarını giderek daha çok çekiyor.",
+  "intro": [
+    "Altınbeşik Mağarası Milli Parkı, yer altı gölüyle İbradı'yı Antalya'nın doğa rotalarına ekledi. Mağarayı görmeye gelen ziyaretçi çoğu zaman günü uzatmak, köyde yemek yemek ya da bir gece kalmak istiyor. Ormana'da taş ve ahşabın birlikte kullanıldığı düğme evler ise mimari ve kültür meraklıları için ayrı bir cazibe. Bu ziyaretçiler bilgiyi internetten topluyor, ama ilçedeki küçük işletmelerin çoğu çevrim içi ortamda neredeyse hiç yer almıyor.",
+    "Biz İstanbul'da, Şişli'de bulunuyoruz ve İbradı'daki işletmelerle tamamen uzaktan çalışıyoruz. Konuşmaları telefonla yapıyor, fotoğrafları mesajla alıyor, hazırladığımız taslağı size bağlantı olarak gönderiyoruz."
+  ],
+  "economy": {
+    "heading": "Doğa turizmi, köy konaklaması ve geleneksel üretim",
+    "text": "İlçenin ekonomisi uzun süre hayvancılık, küçük tarım ve ormancılığa dayandı. Son yıllarda Altınbeşik Mağarası'na ve Ormana'ya gelen ziyaretçiler, köy evi pansiyonlarına, yerel lokantalara ve el yapımı ürün satıcılarına yeni bir gelir kapısı açtı. Ürünlü ve Ormana gibi mahalleler bu hareketliliğin merkezinde. Ziyaretçinin büyük kısmı hafta sonu ve tatil dönemlerinde geliyor; bu da işletmelerin dar zaman pencerelerinde görünür olmasını önemli kılıyor."
+  },
+  "needs": [
+    {
+      "heading": "Mağara ziyaretçisine yol gösteren sayfa",
+      "text": "Mağaraya ulaşım, açık olunan günler ve köyde yemek ya da konaklama seçeneklerini bir araya getiren bir sayfa; ziyaretçinin tüm gününü planlamasına yardım eden işletme, tercih edilen işletme olur."
+    },
+    {
+      "heading": "Köy evi pansiyonları için güven",
+      "text": "Odaların gerçek fotoğrafları, banyo ve ısınma düzeni, kahvaltı ve araçla ulaşım bilgisi. Uzak bir köye gelecek misafir, sürprizle karşılaşmamak için bu ayrıntıları önceden görmek ister."
+    },
+    {
+      "heading": "El emeği ve yöresel ürünlerin tanıtımı",
+      "text": "Yöresel yiyecekler ve el işi ürünler için hikâyesini anlatan basit bir sosyal medya hesabı ve sipariş için iletişim bilgisi; ziyaretçi eve döndükten sonra da sipariş verebilir."
+    }
+  ],
+  "services": [
+    {
+      "slug": "hazir-web-site",
+      "why": "Köy evi pansiyonları ve küçük lokantalar için kısa sürede yayına çıkan, ekonomik ve bakımı kolay tanıtım sitesi."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Mağara, düğme evler ve dağ manzaraları paylaşıma çok uygun; düzenli içerik İbradı'yı henüz duymamış gezginlere tanıtır."
+    },
+    {
+      "slug": "grafik-tasarim",
+      "why": "Köy yolunda yön gösteren tabela, menü ve ürün etiketi tasarımları; küçük ama özenli görseller ziyaretçide güven yaratır."
+    }
+  ],
+  "localSeo": {
+    "heading": "“Altınbeşik” ve “Ormana” aramalarıyla eşleşin",
+    "text": "Ziyaretçiler çoğunlukla ilçe adını değil, mağarayı ya da Ormana'yı arıyor. İşletme Profili açıklamanızda ve sitenizde bu yerlere uzaklığınızı, araçla ulaşım süresini kesin rakam vermeden ama anlaşılır biçimde anlatın. Haritadaki konumunuzun doğru olduğundan emin olun; dağ yollarında yanlış bir pin, misafiri yanlış köye götürebilir. Ziyaretçilerden fotoğraflı yorum rica etmek, az sayıda işletmenin olduğu bölgelerde profilinizi hızla öne çıkarır."
+  },
+  "neighborhoods": [
+    "Ormana",
+    "Ürünlü",
+    "Başlar",
+    "Aydınyayla",
+    "Aşağı",
+    "Yukarı"
+  ],
+  "faqs": [
+    {
+      "q": "Birkaç odalı köy evimiz için web sitesi gerekli mi?",
+      "a": "Bir Google İşletme Profili ve tek sayfalık bir site birlikte iyi çalışır. Profil sizi haritada bulunur kılar, site ise odaları ve kuralları ayrıntılı anlatır; ikisi birlikte doğrudan rezervasyonu kolaylaştırır."
+    },
+    {
+      "q": "Mağara ziyaret saatlerini sitemizde yazmalı mıyız?",
+      "a": "Resmî saatler değişebileceği için kesin saat yerine ilgili kurumun duyurularına yönlendiren bir not koymayı ve kendi işletmenizin saatlerini güncel tutmayı öneririz."
+    },
+    {
+      "q": "Fotoğraf çekmek için profesyonel ekipman gerekir mi?",
+      "a": "Gerekmez. Gün ışığında, odaları toplanmış hâlde telefonla çekilen fotoğraflar çoğu zaman yeterlidir. Hangi açılardan çekmeniz gerektiğini kısa bir listeyle size iletiriz."
+    }
+  ]
+}

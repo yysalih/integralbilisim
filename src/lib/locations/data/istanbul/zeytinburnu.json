@@ -1,0 +1,72 @@
+{
+  "slug": "zeytinburnu",
+  "name": "Zeytinburnu",
+  "title": "Zeytinburnu'nda Deri ve Tekstil Firmalarına Web Sitesi",
+  "description": "Zeytinburnu'ndaki deri ve hazır giyim firmaları, ihracatçılar ve mahalle esnafı için çok dilli kurumsal site, fuar kataloğu ve marka tescil desteği.",
+  "h1": "Zeytinburnu'nun deri ve tekstil birikimini dijitale taşıyın",
+  "lead": "Deri konfeksiyonundan hazır giyime uzanan bir üretim geleneği ve Merter'e komşu bir konum: Zeytinburnu'nda alıcıyı ikna eden, firmanın kendini nasıl sunduğu.",
+  "intro": [
+    "Zeytinburnu uzun yıllar Kazlıçeşme'deki tabakhanelerle anıldı. Tabakhaneler bölgeden taşınsa da deri konfeksiyonu, deri ürünlerin toptan ticareti ve hazır giyim ilçenin ekonomik kimliğinin önemli parçası olmayı sürdürüyor. Merter'e yakınlığı tekstil firmalarını bu bölgeye çekiyor; showroomlar, atölyeler ve ihracat yapan firmalar mahallelerin arasına dağılmış durumda.",
+    "Sahil yolu ve Marmaray'ın Kazlıçeşme durağı ilçeyi şehrin farklı noktalarına bağlıyor; Olivium gibi outlet merkezleri de perakende tarafında hareket yaratıyor. Bu sayfada Zeytinburnu'ndaki üretici ve ihracatçı firmaların, aynı zamanda mahalle esnafının dijital ihtiyaçlarını ele alıyoruz."
+  ],
+  "economy": {
+    "heading": "Deri, tekstil ve ihracat",
+    "text": "İlçedeki deri ve tekstil firmalarının önemli bir kısmı yurt dışı alıcılarla çalışıyor. Bu firmalar için web sitesi, fuarda tanışılan alıcının sonradan baktığı bir referans noktası; ürün grupları, üretim kapasitesi, kullanılan malzemeler ve iletişim bilgileri burada eksiksiz olmalı. Özel üretim yapan firmalar, müşterilerinin markalarını göstermeden yetkinliklerini anlatmak zorunda; kendi markasıyla satanlar ise tescili ve ürün kataloglarını ön plana alıyor. Konut mahallelerinde de gıda, sağlık ve kişisel bakım işletmeleri yakın çevreye hizmet veriyor."
+  },
+  "needs": [
+    {
+      "heading": "Yurt dışı alıcıya hitap eden kurumsal site",
+      "text": "Deri ceket ya da çanta üreten bir firma için İngilizce, Rusça veya Arapça sürümü olan bir site alıcının güvenini kazanmanın ilk adımı. Üretim sürecini gösteren fotoğraflar, malzeme ve kalite kontrol bilgisi, asgari sipariş koşulları gibi alıcının ilk sorduğu konuların sitede yer alması yazışmaları kısaltır."
+    },
+    {
+      "heading": "Fuar ve showroom için tutarlı katalog",
+      "text": "Sezon koleksiyonlarını fuarda ve showroomda sunmak için basılı katalog, alıcıya e-postayla gönderilecek dijital katalog ve sitedeki ürün sayfaları aynı görsellerle hazırlanmalı. Model kodlarının üç ortamda da birebir aynı olması sipariş hatalarını azaltır."
+    },
+    {
+      "heading": "Fasondan kendi markasına geçiş",
+      "text": "Fason üretimden kendi markasına geçen firmalar için logo, etiket, ambalaj ve sosyal medya hesaplarının birlikte planlanması gerekir. Marka adını piyasaya sürmeden önce tescil başvurusunu yapmak, emeğinizi koruma altına alır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "marka-tescil",
+      "why": "Kendi deri ya da giyim markasını çıkaran Zeytinburnu firmaları için benzer marka araştırması yapıyor, başvuru sürecini sizin adınıza takip ediyoruz."
+    },
+    {
+      "slug": "web-tasarim",
+      "why": "İhracat yapan firmalar için çok dilli, üretim kabiliyetini öne çıkaran ve teklif talebi toplayan bir kurumsal site tasarlıyoruz."
+    },
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Fuar ve showroom için koleksiyon katalogları, ürün föyleri ve fiyat listelerini basılı ve dijital kullanıma uygun hazırlıyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Alıcı ilçeyi değil, ürünü arıyor",
+    "text": "Yurt dışı alıcılar çoğu zaman ilçe adıyla değil, ürün ve ülke adıyla arama yapıyor: “leather jacket manufacturer Turkey”, “Istanbul leather wholesale” gibi. Bu yüzden ihracatçı firmaların sitesinde ürün odaklı sayfalar ve İngilizce içerik ilçe adından daha belirleyici. Yine de Google İşletme Profili'nde showroom adresinizi doğru girmeniz, fotoğraf ve çalışma saatlerini güncel tutmanız İstanbul'a gelen alıcının sizi haritada bulmasını sağlar. Mahalle esnafı içinse Kazlıçeşme, Seyitnizam ya da Beştelsiz gibi mahalle adlarının profilde ve sitede doğru geçmesi, yakındaki müşterinin aramalarıyla eşleşmenize yardım eder."
+  },
+  "neighborhoods": [
+    "Kazlıçeşme",
+    "Merkezefendi",
+    "Seyitnizam",
+    "Beştelsiz",
+    "Telsiz",
+    "Sümer",
+    "Yeşiltepe",
+    "Nuripaşa"
+  ],
+  "faqs": [
+    {
+      "q": "Başka markalar için üretim yapıyoruz ve onların adını sitede gösteremiyoruz. Ne yapabiliriz?",
+      "a": "Marka adı vermeden ürün gruplarınızı, üretim kapasitenizi, makine parkınızı ve kalite kontrol süreçlerinizi anlatmak mümkün. Alıcı için önemli olan, neyi hangi kalitede üretebildiğinizi görmek. Etiketleri görünmeyen örnek ürün fotoğrafları da bu amaçla kullanılabilir."
+    },
+    {
+      "q": "Çok dilli sitede çevirileri kim hazırlıyor?",
+      "a": "Çevirileri anlaştığınız çevirmen ya da kendi ekibiniz hazırlayabilir; biz metinlerin siteye doğru yerleştirilmesini, her dil için ayrı sayfa yapısını ve arama motorlarına dil bilgisinin doğru iletilmesini sağlıyoruz. Sektör terimlerinin doğru çevrilmesi deri ve tekstilde özellikle önemli."
+    },
+    {
+      "q": "Numunelerimizi getirip ofisinizde konuşabilir miyiz?",
+      "a": "Mümkün; Şişli Esentepe'deki ofisimizde randevuyla görüşebiliriz. Numune ya da eski katalog örneklerinizi getirirseniz tasarımı konuşurken somut bir başlangıç noktamız olur. Uzaktan çalışmayı tercih ederseniz süreç görüntülü görüşme ve e-postayla da ilerleyebilir."
+    }
+  ]
+}

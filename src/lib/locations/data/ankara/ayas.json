@@ -1,0 +1,68 @@
+{
+  "slug": "ayas",
+  "name": "Ayaş",
+  "title": "Ayaş'ta Üretici ve Ilıca İşletmelerine Web Sitesi",
+  "description": "Ayaş domatesi üreticileri, ılıca çevresindeki tesisler ve yol üstü esnafı için sade web sitesi, Google İşletme Profili ve sipariş akışı kuruyoruz.",
+  "h1": "Ayaş domatesinin ve ılıcasının adını internette de duyurun",
+  "lead": "Ayaş'ta tarlasından ürün satan üretici, ılıca çevresinde konaklama veren işletme ya da çarşıdaki esnaf için küçük ama doğru kurulmuş bir dijital vitrin hazırlıyoruz. Görüşmeler telefon, WhatsApp ve görüntülü bağlantıyla yürüyor.",
+  "intro": [
+    "Ayaş adı, Ankara'da pek çok kişinin aklına önce domatesi getirir. Bu tanınırlık bir avantaj; ama yaz aylarında “Ayaş domatesi nereden alınır” diye arayan biri çoğu zaman karşısında bir üretici sitesi değil, dağınık sosyal medya paylaşımları bulur. Hasat dönemini bilen, ürününü kendi adıyla sunan bir üretici bu boşluğu kolayca doldurabilir.",
+    "İlçenin Ankara'dan Beypazarı'na uzanan yol üzerinde olması ve Ayaş İlıcası'nın hafta sonu ziyaretçisi çekmesi, satışın yalnızca tarlada değil yolda ve konaklamada da yapıldığını gösteriyor. İntegral Bilişim olarak 2007'den beri uzaktan çalıştığımız işletmelere uyguladığımız yöntemi burada da kullanıyoruz: önce ihtiyacı netleştiriyor, sonra bütçeye uyan küçük bir adımla başlıyoruz."
+  ],
+  "economy": {
+    "heading": "Bahçe tarımı, ılıca ve yol ticareti",
+    "text": "Ayaş ekonomisinin bel kemiği sebze ve meyve bahçeleridir; domates bunların en bilinenidir. Ürünün sezonu kısa olduğu için talep birkaç ayda yoğunlaşır ve alıcı, ürünün gerçekten Ayaş'tan geldiğinden emin olmak ister. Ilıca çevresindeki tesisler ise Ankara'dan günübirlik ya da hafta sonu gelen aileleri hedefler. Bu iki kitlenin ortak noktası, karar vermeden önce telefonda arama yapmalarıdır: hangi üretici kargo gönderiyor, tesis açık mı, yol tarifi nasıl. Bu sorulara internette net cevap veren işletme, komşusuna göre bir adım önde başlar."
+  },
+  "needs": [
+    {
+      "heading": "Hasat takvimine göre açılıp kapanan sipariş",
+      "text": "Domates ve diğer bahçe ürünlerini satan bir üretici için yıl boyu açık bir mağaza gerekmeyebilir. Sezon başında ürün ve teslimat bilgisini güncelleyen, sezon bitince ön kayıt formuna dönen basit bir sayfa çoğu zaman yeterlidir. WhatsApp sipariş butonu ve teslimat bölgesi bilgisi eklendiğinde Ankara'daki müşteriler aramadan sipariş bırakabilir."
+    },
+    {
+      "heading": "Ilıca ziyaretçisinin aradığı netlik",
+      "text": "Ilıca çevresinde hizmet veren bir işletmenin sitesinde çalışma saatleri, havuz ve oda seçenekleri, ulaşım tarifi ve güncel fotoğraflar ilk bakışta görünmelidir. Ziyaretçi bunları bulamazsa telefona sarılır ya da başka bir tesise geçer. Mobilde hızlı açılan tek bir sayfa bile bu soruların çoğunu karşılar."
+    },
+    {
+      "heading": "Kasa ve kutu üzerinde güven veren etiket",
+      "text": "Şehirdeki alıcı, “gerçek Ayaş ürünü mü” sorusunu etikete ve ambalaja bakarak cevaplar. Üreticinin adını, köyünü ve iletişim bilgisini taşıyan sade bir logo ve etiket, pazar tezgâhında da kargo kutusunda da aynı kimliği gösterir."
+    }
+  ],
+  "services": [
+    {
+      "slug": "hazir-web-site",
+      "why": "Sezonluk satış yapan bir üretici için sıfırdan yazılım yerine hazır altyapı daha hızlı ve daha az maliyetle yayına girer; ürün ve teslimat bilgisini kendiniz güncelleyebilirsiniz."
+    },
+    {
+      "slug": "logo-calismasi",
+      "why": "Ayaş ürününü pazarda ve kargoda tanınır kılan şey tutarlı bir isim ve işarettir; kasa etiketinden web sitesine kadar aynı logoyu kullanırsınız."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Hasat başladığında Ankara içinde ürün arayanlara kısa süreli, sınırlı bütçeli bir arama kampanyası açmak, sezon dışında para harcamadan talebi yakalamanın yoludur."
+    }
+  ],
+  "localSeo": {
+    "heading": "Ayaş aramalarında haritada çıkmak",
+    "text": "Google İşletme Profili açarken işletme türünü gerçeğe uygun seçin: üretici için çiftlik ya da sebze satışıyla ilgili bir kategori, tesis için kaplıca veya pansiyon. Teslimat yaptığınız Ankara ilçelerini hizmet alanına ekleyin. İşletme açıklamasında köyünüzün ya da mevkinizin adını geçirin; Başbereket veya Uğurçayırı gibi bir yer adıyla arama yapan kişi sizi bu sayede bulur. Sezon başında yeni fotoğraf yüklemek ve alıcılardan kısa yorum istemek, profilinizin canlı olduğunu gösterir."
+  },
+  "neighborhoods": [
+    "Başbereket",
+    "Ortabereket",
+    "Uğurçayırı",
+    "Ayaş İlıcası"
+  ],
+  "faqs": [
+    {
+      "q": "Domatesimi yalnızca yazın satıyorum, yine de web sitesi gerekli mi?",
+      "a": "Gerekli olan, yıl boyu çalışan büyük bir mağaza değil, sezonda bulunabilir olmaktır. Kış aylarında “gelecek sezon haber ver” formu açık kalan, hasatla birlikte ürün listesine dönen bir sayfa kurgulayabiliriz. Böylece önceki yılın alıcılarına sezon başında doğrudan ulaşırsınız."
+    },
+    {
+      "q": "Ayaş'a gelip bahçemizi görmeden nasıl çalışacaksınız?",
+      "a": "Ankara'da ofisimiz yok ve yerinde ziyaret vaat etmiyoruz. Bahçenin, ürünün ve tesisin fotoğraflarını telefonla nasıl çekeceğinizi görüntülü görüşmede birlikte planlıyoruz; içerik taslağını WhatsApp üzerinden onayınıza sunuyoruz. Profesyonel çekim isterseniz bölgeden bir fotoğrafçıyla çalışmanızı öneririz."
+    },
+    {
+      "q": "Ilıca yakınındaki küçük tesisimiz için çevrim içi rezervasyon şart mı?",
+      "a": "Oda sayısı az olan bir tesiste telefon ve WhatsApp üzerinden alınan rezervasyon çoğu zaman yeterlidir. Önemli olan müsaitlik, fiyat aralığı ve iptal koşullarının sitede açıkça yazmasıdır. Talep arttığında çevrim içi rezervasyon modülü sonradan eklenebilir."
+    }
+  ]
+}

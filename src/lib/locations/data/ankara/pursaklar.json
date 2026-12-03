@@ -1,0 +1,69 @@
+{
+  "slug": "pursaklar",
+  "name": "Pursaklar",
+  "title": "Pursaklar İşletmeleri İçin Web Sitesi ve Yerel Görünürlük",
+  "description": "Esenboğa yolundaki transfer, kiralama ve oto galeriler ile Saray tarafındaki yeni mahalle işletmeleri için mobil öncelikli site ve hedefli reklam.",
+  "h1": "Esenboğa yolunda büyüyen Pursaklar'da işletmenizi tanıtın",
+  "lead": "Pursaklar, Ankara'nın kuzeyinde havalimanı yolu üzerinde hızla gelişen genç bir ilçe. Yeni konutlar yeni müşteriler demek; bu müşterilerin çoğu sizi henüz tanımıyor.",
+  "intro": [
+    "Pursaklar, Keçiören ile Esenboğa Havalimanı arasındaki aks üzerinde, konut projeleriyle büyüyen bir ilçe. Merkezdeki eski çarşı ile Saray tarafındaki yeni yerleşimler arasında işletmelerin profili de farklılaşıyor: bir yanda yılların esnafı, diğer yanda yeni açılan kafeler, spor salonları, oto galeriler ve eğitim kurumları.",
+    "Biz İstanbul'dayız: İntegral Bilişim'in ofisi Şişli Esentepe'de ve Ankara'da bir şubemiz yok. Pursaklar'daki müşterilerimizle tanışmayı görüntülü görüşmeyle yapıyor, sonrasını telefon ve WhatsApp ile sürdürüyoruz. İhtiyacınızı dinledikten sonra size gerçekten gerekli olanı öneriyor, gereksiz paketler sunmuyoruz."
+  ],
+  "economy": {
+    "heading": "Havalimanı aksı ve yeni yerleşimler",
+    "text": "Pursaklar'ın konumu ekonomisini belirliyor. Esenboğa'ya giden yolun üzerinde bulunması; araç kiralama, otopark, transfer, lojistik ve oto servis gibi ulaşımla ilgili işletmeler için elverişli bir ortam oluşturuyor. Saray Fatih ve Saray Cumhuriyet gibi mahallelerde yükselen konut siteleri ise market, kafe, kreş, spor salonu ve sağlık hizmetlerine talebi artırıyor. İlçenin çeperlerinde tarım arazileri ile kentsel yapı hâlâ iç içe. Bu çeşitlilik, işletmelerin hedef kitlelerini net tanımlamasını gerektiriyor: havalimanı yolcusu ile mahalle sakini aynı şeyi aramaz, aynı saatte de aramaz."
+  },
+  "needs": [
+    {
+      "heading": "Ulaşım hizmetleri için hızlı rezervasyon",
+      "text": "Araç kiralama, havalimanı transferi ve otopark hizmeti veren işletmelerde müşteri çoğu zaman yoldayken ya da uçağa binmeden önce karar verir. Mobilde hızlı açılan, fiyat aralığını ve rezervasyon yolunu ilk ekranda gösteren bir sayfa burada belirleyicidir."
+    },
+    {
+      "heading": "Oto galeriler için düzenli araç listesi",
+      "text": "İlan sitelerindeki kayıtların yanında galerinizin kendi sitesinde araç listesinin bulunması, müşterinin sizi marka olarak hatırlamasını sağlar. Araç ekleyip çıkarmanın kolay olduğu bir yönetim paneli bu işletmelerde ciddi zaman kazandırır."
+    },
+    {
+      "heading": "Yeni sakinlere ilk tanıtım",
+      "text": "Yeni taşınan aileler çevrelerini kısa sürede keşfeder ve alışkanlıklarını oturtur. Bu dönemde sosyal medyada bölgeye hedeflenmiş tanıtımlar ve harita profilinde duyurulan bir açılış kampanyası, kalıcı müşteri kazanmak için uygun bir zamanlamadır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Transfer, kiralama ve oto galeri işletmeleri için rezervasyon formu ya da araç listesi yönetimi içeren, mobil öncelikli bir site."
+    },
+    {
+      "slug": "facebook-reklamciligi",
+      "why": "Yeni konut sitelerinin çevresine hedeflenmiş Instagram ve Facebook reklamlarıyla ilçeye yeni gelen sakinlere açılışınızı duyurabilirsiniz."
+    },
+    {
+      "slug": "hazir-web-site",
+      "why": "Kreş, spor salonu ya da kafe gibi mahalle odaklı işletmeler için kısa sürede kurulabilen, ileride büyütülebilecek sade bir başlangıç."
+    }
+  ],
+  "localSeo": {
+    "heading": "Hem havalimanı hem mahalle aramalarına hazırlanın",
+    "text": "Ulaşım hizmeti veriyorsanız müşterileriniz “Esenboğa araç kiralama” veya “Esenboğa otopark” gibi havalimanı adıyla arama yapar. Bu durumda web sitenizde teslimatı ya da karşılamayı nasıl yaptığınızı açıkça anlatın; kesinliği olmayan süre vaatlerinden kaçının. Mahalle işletmeleri içinse Google İşletme Profili'nde Pursaklar merkezini ve Saray tarafındaki mahalleleri hizmet bölgesi olarak tanımlamak, adresi doğru girmek ve ilk müşterilerden yorum istemek daha önceliklidir. Gece ve sabahın erken saatlerinde çalışan işletmeler, bu saatleri profilde mutlaka güncel tutmalı."
+  },
+  "neighborhoods": [
+    "Saray Fatih",
+    "Saray Cumhuriyet",
+    "Mimar Sinan",
+    "Yunus Emre",
+    "Yıldırımbeyazıt"
+  ],
+  "faqs": [
+    {
+      "q": "Havalimanı transferi işimiz için hangi aramaları hedeflemeliyiz?",
+      "a": "Havalimanı adı ile hizmet türünü birleştiren aramalar en anlamlı olanlardır: transfer, araç kiralama, otopark gibi. Reklamda bu aramaları ayrı gruplara ayırıp yoğun uçuş saatlerine göre zamanlamak bütçenin daha verimli kullanılmasını sağlar. Hangi aramaların size dönüş getirdiğini ilk haftalardan itibaren raporlarla izleriz."
+    },
+    {
+      "q": "Pursaklar'da yeni açılan spor salonumuz için hangi kanal daha uygun?",
+      "a": "Spor salonları için Instagram genellikle etkili bir kanaldır; salon görüntüleri, eğitmen tanıtımları ve üye deneyimleri ilgi çeker. Buna ek olarak harita profilinde ders programı ve fotoğraflar bulunmalı. Konut sitelerinin çevresine hedeflenen kısa süreli bir açılış reklamı da faydalı olabilir."
+    },
+    {
+      "q": "Hiç yüz yüze görüşmeden çalışmak sorun olur mu?",
+      "a": "İstanbul dışındaki müşterilerimizle zaten bu şekilde çalışıyoruz. Görüntülü toplantıda ekranları birlikte inceliyor, düzeltmeleri yazılı olarak kayda geçiriyoruz. Böylece kimin neyi istediği ve neyin onaylandığı her zaman açık kalıyor."
+    }
+  ]
+}

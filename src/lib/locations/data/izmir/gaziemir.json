@@ -1,0 +1,70 @@
+{
+  "slug": "gaziemir",
+  "name": "Gaziemir",
+  "title": "Gaziemir Serbest Bölge ve Havalimanı Çevresine Web Hizmeti",
+  "description": "Ege Serbest Bölgesi'ndeki ihracatçılar, havalimanı çevresindeki lojistik ve konaklama işletmeleri için web sitesi, reklam ve marka işleri, uzaktan.",
+  "h1": "Gaziemir'de dünyaya açılan firmalar ve yolcuya hizmet veren işletmeler",
+  "lead": "Gaziemir, serbest bölgesi, havalimanı ve fuar alanıyla İzmir'in dışa açılan kapısı. Dijital vitrininizi de bu ölçekte kurmanıza yardım ediyoruz.",
+  "intro": [
+    "Gaziemir sınırları içinde üç önemli ekonomik odak var: Ege Serbest Bölgesi, İzmir Adnan Menderes Havalimanı ve Fuar İzmir. Serbest bölgede elektronik, havacılık, otomotiv yan sanayi ve tekstil gibi alanlarda yabancı sermayeli ve ihracat odaklı firmalar çalışıyor. Havalimanının çevresinde araç kiralama, otopark, transfer ve konaklama işletmeleri, fuar alanının çevresinde ise etkinliklere bağlı hizmet sektörü gelişmiş durumda.",
+    "Bunlara ek olarak Sarnıç, Emrez, Aktepe ve Beyazevler gibi semtlerde ilçenin yerleşik nüfusuna hizmet veren esnaf bulunuyor. İntegral Bilişim, Gaziemir'deki firmalarla İstanbul Şişli'deki ofisinden, görüntülü görüşme ve e-posta trafiğiyle çalışıyor; İzmir'de ofisimiz yok ve bunu her görüşmede açıkça söylüyoruz."
+  ],
+  "economy": {
+    "heading": "Serbest bölge, havalimanı ve fuar ekonomisi",
+    "text": "Ege Serbest Bölgesi'ndeki firmaların müşterileri çoğunlukla yurt dışındadır; web sitesi, satış ekibinin uluslararası alıcıyla ilk temas noktasıdır. Havalimanı çevresindeki işletmeler ise anlık kararlar veren yolculara satış yapar: uçağı rötar yapan biri yakındaki otele, şehre ilk kez gelen biri araç kiralama ya da transfer hizmetine telefonundan bakar. Fuar İzmir'de düzenlenen etkinlikler de katılımcı firmalar için katalog, stant görseli ve etkinlik sonrası dijital takip ihtiyacı doğurur. Bu üç farklı müşteri tipi, Gaziemir'deki işletmelerin dijitalde farklı hızlarda düşünmesini gerektirir."
+  },
+  "needs": [
+    {
+      "heading": "Yolcunun anlık aramasına cevap vermek",
+      "text": "Havalimanı yakınındaki bir otel ya da araç kiralama firması için mobilde hızlı açılan bir site, tek dokunuşla arama ve WhatsApp butonları, haritada doğru konum ve güncel fiyat bilgisi temel gerekliliktir. Bu aramalar gece ve hafta sonu da yapılır."
+    },
+    {
+      "heading": "İngilizce ve kurumsal tutarlılık",
+      "text": "Serbest bölgedeki bir firmanın sitesi, yurt dışındaki ana şirketin ya da müşterinin beklediği kurumsal standartta olmalı. İngilizce içerik, gizlilik politikası ve çerez bildirimi gibi unsurlar ihmal edilmemeli."
+    },
+    {
+      "heading": "Fuar öncesi ve sonrası iletişim",
+      "text": "Fuar İzmir'de stant açan bir firma için fuardan önce duyuru, fuarda dağıtılacak katalog ve fuardan sonra ziyaretçilere gönderilecek e-posta aynı planın parçaları olmalıdır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "google-ads-reklami",
+      "why": "Havalimanı çevresindeki otel, transfer ve araç kiralama işletmeleri için konum ve saat hedeflemesiyle çalışan arama reklamları, yolcunun anlık ihtiyacını yakalar."
+    },
+    {
+      "slug": "web-tasarim",
+      "why": "Serbest bölgedeki ihracatçılar için çok dilli, kurumsal standartlara uygun ve teklif sürecini kolaylaştıran siteler tasarlıyoruz."
+    },
+    {
+      "slug": "grafik-tasarim",
+      "why": "Fuar İzmir'deki etkinliklere katılan firmalar için stant görselleri, roll-up, el ilanı ve sosyal medya duyurularını aynı görsel dilde hazırlıyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Gaziemir'de yolcu ve ziyaretçi aramalarında öne çıkmak",
+    "text": "Havalimanına hizmet veren işletmeler için yerel aramalar çoğu zaman ilçe adıyla değil “İzmir havalimanı yakını otel” ya da “Adnan Menderes araç kiralama” gibi ifadelerle yapılır. İşletme Profili'nizde kategoriyi doğru seçin, açıklamada havalimanına ve fuar alanına olan yakınlığınızı belirtin, yabancı ziyaretçiler için İngilizce açıklama da ekleyin. Yorumların dili çeşitli olacaktır; yabancı dildeki yorumlara da aynı dilde cevap vermek profilin güvenilirliğini artırır."
+  },
+  "neighborhoods": [
+    "Sarnıç",
+    "Emrez",
+    "Aktepe",
+    "Beyazevler",
+    "Atıfbey",
+    "Gazikent"
+  ],
+  "faqs": [
+    {
+      "q": "Serbest bölgedeki firmamızın sitesini yabancı ana şirket onaylamalı; süreç nasıl işliyor?",
+      "a": "Taslakları paylaşılabilir bağlantılar hâlinde hazırlıyor, gerekirse İngilizce sunum toplantısı yapıyoruz. Ana şirketin marka kılavuzu varsa tasarımı ona göre kuruyor, onay adımlarını e-postayla yürütüyoruz."
+    },
+    {
+      "q": "Havalimanına yakın küçük bir otelimiz var; büyük rezervasyon sitelerine bağımlılığı azaltabilir miyiz?",
+      "a": "Tamamen vazgeçmek gerçekçi olmayabilir, ama doğrudan rezervasyon formu olan bir site ve doğru kurulmuş harita kaydı, misafirin size doğrudan ulaşmasını kolaylaştırır. Tekrar gelen misafirler için bu fark zamanla hissedilir."
+    },
+    {
+      "q": "Fuar katılımı için ne kadar önceden hazırlık yapmalıyız?",
+      "a": "Katalog ve stant görselleri baskı süresi de düşünülerek birkaç hafta önceden hazırlanmalıdır. Kesin bir süre vermek zor; tasarımın kapsamına ve matbaanın takvimine göre birlikte bir plan çıkarıyoruz."
+    }
+  ]
+}

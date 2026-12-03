@@ -1,0 +1,70 @@
+{
+  "slug": "kinik",
+  "name": "Kınık",
+  "title": "Kınık'ta Tarım ve Çarşı Esnafına Web Sitesi ve Tasarım",
+  "description": "Kınık'taki ziraat bayileri, süt üreticileri ve çarşı esnafı için logo, kartvizit, hazır web sitesi ve Google Haritalar kaydıyla ilk dijital adım.",
+  "h1": "Kınık esnafının dijitaldeki ilk adımı",
+  "lead": "Bakırçay havzasında tarım ve hayvancılıkla geçinen Kınık'taki işletmeler için yalın, ihtiyacı karşılayan ve büyümeye açık dijital çözümler hazırlıyoruz.",
+  "intro": [
+    "Kınık, İzmir'in kuzeydoğusunda, Bergama ile Manisa'nın Soma ilçesi arasında yer alan bir tarım ilçesidir. Bakırçay havzasının verimli toprakları, tarla tarımı ve hayvancılık ilçenin geçim kaynaklarının başında gelir. Merkezdeki esnaf ise büyük ölçüde çevre mahallelerden gelen müşteriye hizmet verir.",
+    "Kınık'ta ofisimiz yok. 2007'den bu yana farklı şehirlerdeki işletmelerle telefon, WhatsApp ve görüntülü görüşme üzerinden çalışıyoruz; merkezimiz İstanbul Şişli'de. Kınık gibi bir ilçede genellikle tek bir ihtiyaçla başlarız: bir logo, bir tabela tasarımı ya da basit bir site. Gerisi işletmenin temposuna göre gelir."
+  ],
+  "economy": {
+    "heading": "Ova tarımı ve çevresine hizmet veren çarşı",
+    "text": "Kınık ekonomisi tarım ve hayvancılığa dayanır; ilçe merkezi ise ziraat malzemesi, yem, gübre, tamir ve günlük ihtiyaç satan esnafın toplandığı bir hizmet noktasıdır. Poyracık ve Yayakent gibi eski beldeler de kendi küçük ticaret odaklarını taşır. Bu yapıda dijital iletişim büyük şehir pazarlamasından farklı işler: Müşteriler sizi zaten tanır, ama telefon numaranızı, çalışma saatinizi ya da yeni gelen ürünü internetten öğrenmek ister. Basit ve güncel bir dijital varlık, telefonla gelen soruların yükünü hafifletir."
+  },
+  "needs": [
+    {
+      "heading": "Ziraat bayisinin ürün ve kampanya duyurusu",
+      "text": "Tohum, gübre ya da ekipman satan bayiler için sezon başında gelen ürünleri ve dönemsel kampanyaları duyurmak önemlidir. WhatsApp kanalı ya da basit bir sosyal medya hesabıyla bu duyuruları düzenli yapmak, çiftçinin aradığı ürünü önce sizde bulmasını sağlar."
+    },
+    {
+      "heading": "Süt ve et ürünlerinde güven veren tanıtım",
+      "text": "Hayvancılık yapan ya da süt işleyen işletmeler için üretim yerini, hijyen koşullarını ve belgeleri gösteren bir tanıtım sayfası, toptan alıcılarla görüşmede elinizi güçlendirir."
+    },
+    {
+      "heading": "Tabeladan kartvizite tutarlı görünüm",
+      "text": "Küçük bir ilçede işletmenin yüzü tabelası, kartviziti ve araç giydirmesidir. Bunların hepsini aynı logo ve renklerle hazırlamak sizi rakiplerinizden ayırır ve derli toplu bir izlenim bırakır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "logo-calismasi",
+      "why": "Yıllardır aynı adla bilinen bir Kınık esnafı için o adı modern ama tanıdık bir logoya dönüştürmek, yeni nesil müşteriye ulaşmanın ilk adımıdır."
+    },
+    {
+      "slug": "kartvizit-tasarimi",
+      "why": "Çiftçiyle yüz yüze ticaret yapan bayi ve tüccar için kartvizit hâlâ en çok kullanılan iletişim aracıdır; üzerine eklenen QR kodla WhatsApp'a bağlanabilir."
+    },
+    {
+      "slug": "hazir-web-site",
+      "why": "Adresi, ürün gruplarını ve iletişim bilgisini gösteren hazır altyapılı bir site, küçük işletme için uygun maliyetli bir başlangıçtır."
+    }
+  ],
+  "localSeo": {
+    "heading": "Mahalle adı, doğru kategori, güncel saat",
+    "text": "Kınık'ta yerel arama birkaç kelimeyle yapılır: işletme türü ve ilçe adı. Google İşletme Profili'nizi açarken kategoriyi en doğru biçimde seçmek, örneğin “ziraat malzemeleri mağazası” ya da “yem satıcısı”, bu kısa aramalarda görünmenizi sağlar. Poyracık ya da Yayakent'e de hizmet veriyorsanız açıklamada bu adlara yer verin. Bayram ve hasat dönemlerinde değişen çalışma saatlerini profile yansıtmak da müşteri kaybını önler."
+  },
+  "neighborhoods": [
+    "Cumhuriyet",
+    "Fatih",
+    "Osmaniye",
+    "Poyracık",
+    "Yayakent",
+    "Yaylaköy"
+  ],
+  "faqs": [
+    {
+      "q": "Müşterilerimin çoğu yaşlı çiftçiler; internet onlar için anlamlı mı?",
+      "a": "Çiftçilerin önemli bir kısmı artık WhatsApp kullanıyor, çocukları ve torunları da sık sık internetten bilgi arıyor. Toptancılar ve şehirdeki alıcılar da sizi internette arar. Bu yüzden basit bir dijital varlık, müşterinizin yaşından bağımsız olarak işinize yarar."
+    },
+    {
+      "q": "Site olmadan yalnızca logo ve tabela yaptırabilir miyim?",
+      "a": "Elbette. Birçok işletme kimlik çalışmasıyla başlar, siteye daha sonra geçer. Logoyu ileride siteye ve sosyal medyaya uyacak şekilde, farklı ölçülerde kullanılabilir hazırlarız."
+    },
+    {
+      "q": "Basılı işlerin baskısı nasıl olacak?",
+      "a": "Tasarım dosyalarını baskıya hazır hâlde teslim ederiz; dilediğiniz yerel matbaada bastırabilirsiniz. Matbaanın istediği ölçü ve formatı bize iletirseniz dosyaları ona göre hazırlarız."
+    }
+  ]
+}

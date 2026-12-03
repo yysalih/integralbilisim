@@ -1,0 +1,69 @@
+{
+  "slug": "korkuteli",
+  "name": "Korkuteli",
+  "title": "Korkuteli'nde Mantar ve Armut Üreticisine Web Sitesi",
+  "description": "Korkuteli'ndeki kültür mantarı üreticileri, Karyağdı armudu bahçeleri, nakliye ve tarım işletmeleri için web sitesi, katalog ve marka tescili desteği.",
+  "h1": "Korkuteli'nin tarım üreticileri için alıcıya ulaşan dijital kanal",
+  "lead": "Korkuteli, sahile göre daha yüksek ve serin bir ilçe. Ekonomisi turizmden çok tarıma dayanıyor; kültür mantarı üretimi ve coğrafi işaretli Karyağdı armudu bu yapının öne çıkan iki ürünü.",
+  "intro": [
+    "Korkuteli'nde mantar üretimi, büyük ölçüde aile işletmelerinin yürüttüğü ve yıllar içinde ilçenin adıyla özdeşleşen bir faaliyet hâline geldi. Ürünün büyük kısmı toptancılar ve hal aracılığıyla başka şehirlere gidiyor. Bahçelerde yetişen Karyağdı armudu ise coğrafi işaret belgesiyle korunan, adı bilinen bir ürün. Her iki üründe de alıcıyla doğrudan bağ kurmak, üreticinin pazarlık gücünü artırabilecek bir fırsat.",
+    "Korkuteli'ndeki üretici ve firmalarla İstanbul'dan, uzaktan çalışıyoruz. Bir telefon görüşmesiyle başlıyor, sonra ürün fotoğraflarını ve bilgilerini WhatsApp'tan toplayarak sitenizi ya da kataloğunuzu hazırlıyoruz; yerinde ziyaret yapmıyoruz."
+  ],
+  "economy": {
+    "heading": "Mantar tesisleri, meyve bahçeleri ve hayvancılık",
+    "text": "İlçenin ekonomisi tarım ve hayvancılığa dayanıyor. Kültür mantarı tesisleri yıl boyu üretim yapabildiği için ilçeye sürekli bir iş hacmi sağlıyor; kompost, ambalaj ve soğuk zincir nakliyesi gibi yan işler de bu üretimin çevresinde gelişiyor. Armut başta olmak üzere meyve bahçeleri hasat döneminde yoğun bir hareketlilik yaratıyor. Korkuteli'nin Antalya'yı iç bölgelere bağlayan yol üzerinde bulunması, nakliye ve lojistik işletmeleri için de avantaj. Bu yapıda dijitalin işlevi, üreticiyi doğrudan ve düzenli alıcıyla buluşturmak."
+  },
+  "needs": [
+    {
+      "heading": "Mantar üreticileri için tedarikçi sayfası",
+      "text": "Market zincirleri, restoranlar ve gıda işleyicileri düzenli tedarik arıyor. Üretim kapasitesini sayıya boğmadan, ürün çeşitlerini, paketleme seçeneklerini ve sevkiyat bölgelerini anlatan bir sayfa bu alıcılarla ilk temas için yeterli."
+    },
+    {
+      "heading": "Coğrafi işaretli ürünü doğru anlatmak",
+      "text": "Karyağdı armudu satan üreticiler, coğrafi işaretin ne anlama geldiğini, ürünün nerede yetiştiğini ve hasat zamanını açıkça yazmalı. Bu bilgiler alıcıyı taklit ürünlere karşı bilinçlendirir."
+    },
+    {
+      "heading": "Nakliye firmaları için hızlı iletişim",
+      "text": "Soğuk zincir ve tarım ürünü taşıyan firmalar için araç tipleri, güzergâhlar ve teklif formu içeren sade, mobil uyumlu bir site."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Mantar ve meyve üreticileri, nakliye firmaları için toptan alıcıya hitap eden, sade ve güven veren kurumsal site."
+    },
+    {
+      "slug": "marka-tescil",
+      "why": "Kendi markasıyla paketli mantar ya da armut satmak isteyen üretici için marka tescili, rafta tanınmanın ve korunmanın ön şartı."
+    },
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Alıcı ziyaretlerinde ve gıda fuarlarında kullanılacak ürün kataloğu ile e-postayla gönderilebilen PDF sürümü."
+    }
+  ],
+  "localSeo": {
+    "heading": "Ürün ve ilçe adını birlikte kullanın",
+    "text": "“Korkuteli mantarı” ya da “Karyağdı armudu” gibi aramalar, ürün sayfalarında ilçe ve ürün adı doğal biçimde birlikte geçtiğinde sizi bulur. Tesisinizin Google İşletme Profili'nde doğru kategoride ve haritada tam konumda olması, nakliyecilerin ve ilk kez gelecek alıcıların işini kolaylaştırır. Bayatbademleri, Kızılaliler gibi bulunduğunuz mahallenin adını iletişim sayfasında yazmak da kırsal adreslerde karışıklığı önler."
+  },
+  "neighborhoods": [
+    "Bayatbademleri",
+    "Kızılaliler",
+    "Karabayır",
+    "Yelten",
+    "Mamatlar"
+  ],
+  "faqs": [
+    {
+      "q": "Mantarı hep toptancıya satıyoruz; web sitesi bize ne kazandırır?",
+      "a": "Site, yeni alıcıların sizi bulmasını ve araştırmasını sağlar. Tek bir toptancıya bağımlı kalmak yerine birkaç doğrudan alıcıyla çalışabilmek, fiyat dalgalanmalarına karşı işletmenizi daha dayanıklı yapar."
+    },
+    {
+      "q": "Coğrafi işaret logosunu ambalajımızda ve sitemizde kullanabilir miyiz?",
+      "a": "Coğrafi işaretin kullanımı belirli koşullara ve denetime bağlıdır. Kullanım hakkınız olup olmadığını tescil sahibi kuruluşla teyit etmenizi, ardından ambalaj ve site tasarımında bu kurallara uygun biçimde yer vermeyi öneririz."
+    },
+    {
+      "q": "Sitenin güncellemelerini kim yapacak?",
+      "a": "Ürün ve iletişim bilgilerini sizin değiştirebileceğiniz basit bir panel kuruyoruz. Zamanınız yoksa güncellemeleri WhatsApp'tan iletmeniz yeterli; biz yayına alırız."
+    }
+  ]
+}

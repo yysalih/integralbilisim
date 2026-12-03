@@ -1,0 +1,70 @@
+{
+  "slug": "bayrampasa",
+  "name": "Bayrampaşa",
+  "title": "Bayrampaşa Toptancılarına E-Ticaret ve Reklam",
+  "description": "Otogar çevresindeki firmalar, toptancılar ve Forum İstanbul yakınındaki işletmeler için Bayrampaşa'da e-ticaret sitesi, Google reklamı ve kartvizit.",
+  "h1": "Bayrampaşa'da toptan ticareti internete uyarlamak",
+  "lead": "Bayrampaşa'da iş uzun yıllardır yüz yüze ilişkiler ve telefonla döner. Bu ilişkileri koruyarak siparişi kolaylaştıran bir dijital düzen kurmak mümkün.",
+  "intro": [
+    "Bayrampaşa, Büyük İstanbul Otogarı'nın çevresinde, Anadolu'ya ve Trakya'ya giden yolcunun, kargonun ve malın geçtiği bir noktada yer alıyor. Bu konum ilçeyi uzun süredir toptan ticaretin ve taşımacılığın merkezlerinden biri yapmış. İlçenin adı bugün hâlâ enginarla birlikte anılsa da ekonomisini artık ticaret ve hizmet belirliyor.",
+    "Biz 2007'den beri Şişli Esentepe'den çalışan bir ekibiz; Bayrampaşa'daki toptancılar ve taşımacılık firmalarıyla telefon, WhatsApp ve görüntülü görüşmeyle rahatça ilerliyoruz. İsterseniz ürün listenizi ve fiyat yapınızı konuşmak için ofisimize gelebilirsiniz."
+  ],
+  "economy": {
+    "heading": "Otogar trafiği ve depo raflarından dijital vitrine",
+    "text": "Otogar çevresinde bilet ve kargo acenteleri, yolculara hizmet eden lokanta ve büfeler, araç bakım ve yedek parça dükkânları yoğun biçimde yer alır. İlçenin iç kesimlerinde ise toptan satış yapan depolar, küçük imalathaneler ve Forum İstanbul gibi büyük bir alışveriş merkezinin çevresinde gelişen perakende bulunur. Toptancıların müşterisi çoğunlukla Anadolu'daki bayi ve perakendecilerdir; siparişin büyük kısmı telefonla, fotoğraf gönderilerek alınır. Bu düzen işler ama büyümez: her yeni müşteri için aynı ürün fotoğrafları tekrar tekrar gönderilir. Kapalı bir bayi kataloğu veya B2B sipariş sitesi bu yükü azaltır."
+  },
+  "needs": [
+    {
+      "heading": "Anadolu'daki bayilere uzaktan sipariş",
+      "text": "Bayi ürünü elinde tutmadan, fotoğrafını ve fiyatını görerek sipariş verir. Kullanıcı girişiyle fiyat ve stok gösteren, sepete ekleyip siparişi tek seferde ileten bir sistem, sabah gelen onlarca mesajı tek bir listeye çevirir."
+    },
+    {
+      "heading": "Otogar çevresindeki işletmeler için anlık bulunurluk",
+      "text": "Yolcu, otobüsü beklerken yemek yiyecek yer, emanet ya da kargo noktası arar. Haritada doğru konumlanmış, çalışma saatleri güncel ve fotoğrafları gerçek bir işletme profili, bu kısa süreli ziyaretçiyi müşteriye çevirir."
+    },
+    {
+      "heading": "Basılı malzeme hâlâ iş yapıyor",
+      "text": "Toptan ticarette kartvizit, fiyat listesi ve sipariş fişi masadan kalkmadı. Bunların sitenizle aynı görünümde olması ve kartvizitte QR kodla kataloğa yönlendirme yapılması, eski alışkanlıkla yeni düzeni birbirine bağlar."
+    }
+  ],
+  "services": [
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Bayrampaşa'daki toptancılar için bayi girişi, adet bazlı fiyat ve toplu sipariş özelliklerine sahip bir B2B satış sitesi kurarız; perakende satış isterseniz aynı altyapıya eklenebilir."
+    },
+    {
+      "slug": "kartvizit-tasarimi",
+      "why": "Depoda, otogarda ya da fuarda elden ele dolaşan kartvizitinizi firma kimliğinizle uyumlu, QR kodla kataloğa bağlanan sade bir tasarımla hazırlarız."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Toptan ürün arayan perakendecileri yakalamak için “toptan” ve ürün adı içeren aramalarda, Türkiye genelinde ya da seçtiğiniz illerde reklam yayınlarız."
+    }
+  ],
+  "localSeo": {
+    "heading": "Otogar yakınlığını tarifinize ekleyin",
+    "text": "Bayrampaşa'da bir işletmeyi tarif etmenin en kolay yolu otogara ya da Forum İstanbul'a göre konum vermektir; müşterileriniz de aramayı çoğu zaman böyle yapar. Google İşletme Profili açıklamanızda ve sitenizin iletişim sayfasında bu yer işaretlerini kullanın, mahalle adınızı (Yıldırım, Kocatepe, Altıntepsi gibi) adreste eksiksiz yazın. Toptan satış yapıyorsanız profilde bunu açıkça belirtin; perakende beklentisiyle gelen aramalar azalır, bayi aramaları doğru yere ulaşır."
+  },
+  "neighborhoods": [
+    "Yıldırım",
+    "Kocatepe",
+    "Altıntepsi",
+    "Muratpaşa",
+    "Terazidere",
+    "Cevatpaşa"
+  ],
+  "faqs": [
+    {
+      "q": "Müşterilerimiz yıllardır WhatsApp'tan sipariş veriyor; siteye alışırlar mı?",
+      "a": "Alışkanlıklar bir anda değişmez, bu yüzden WhatsApp'ı kapatmanızı önermiyoruz. Sitede her ürünün altına “WhatsApp ile sor” bağlantısı ekleyebilir, bayilerin bir kısmını önce sipariş paneline geçirebilirsiniz. Panelin kolaylığını gören bayiler zamanla oraya yönelebilir."
+    },
+    {
+      "q": "Bayrampaşa'daki firmamızın Türkiye genelinde reklam vermesi mantıklı mı?",
+      "a": "Toptan satış yapıyorsanız evet; müşteriniz ilçede değil, Anadolu'daki illerdedir. Reklamı bayilerinizin yoğun olduğu illerle sınırlayarak başlar, sonuçlara göre yeni bölgeler ekleriz."
+    },
+    {
+      "q": "Ürün sayımız sık değişiyor; siteyi kim güncelleyecek?",
+      "a": "Yönetim panelinden fiyat ve stok bilgisini kendiniz güncelleyebilirsiniz; ekibinize kısa bir kullanım eğitimi veririz. Yoğun dönemlerde toplu güncelleme için Excel ile içe aktarma da kullanılabilir."
+    }
+  ]
+}

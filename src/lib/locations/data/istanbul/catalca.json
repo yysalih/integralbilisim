@@ -1,0 +1,70 @@
+{
+  "slug": "catalca",
+  "name": "Çatalca",
+  "title": "Çatalca'da Çiftlik ve Üreticilere Online Satış",
+  "description": "Çatalca'nın bağcıları, süt ve peynir üreticileri, köy kahvaltısı mekânları ve çiftlikleri için e-ticaret sitesi, marka tescili ve etiket tasarımı.",
+  "h1": "Çatalca'nın ürününü şehirdeki sofraya ulaştıran dijital yol",
+  "lead": "Çatalca'da üretilen peynirin, üzümün ya da balın alıcısı çoğu zaman İstanbul'un merkezinde yaşıyor ve üreticiyi ilk kez internette tanıyor.",
+  "intro": [
+    "Çatalca, İstanbul'un yüzölçümü en geniş ilçelerinden biri ve büyük bölümü hâlâ kırsal. Köylerinde tarım, hayvancılık ve bağcılık sürüyor; süt ürünleri, sebze ve meyve üretimi ilçenin bilinen yüzü. Terkos Gölü çevresi, ormanlık alanlar ve İnceğiz'deki tarihi mağaralar da doğa ve kırsal turizm için ilgi çekiyor.",
+    "Şehirde yaşayan pek çok kişi üreticiden doğrudan alışveriş yapmak ve hafta sonu kırsala çıkmak istiyor; bu da Çatalca'daki üreticilere yeni bir pazar sunuyor. Biz Şişli'den, 2007'den beri çalışıyoruz; Çatalca'daki bir çiftlik ya da kooperatifle süreci telefon, WhatsApp ve görüntülü görüşmeyle yürütüyoruz. Şehre indiğiniz bir gün Esentepe'deki ofisimizde de oturabiliriz."
+  ],
+  "economy": {
+    "heading": "Bağ, mandıra ve hafta sonu misafiri",
+    "text": "Çatalca'nın ekonomisinde tarım ve hayvancılık hâlâ önemli bir yer tutar. Bağcılık ilçenin köklü uğraşlarından biridir; süt hayvancılığı ve buna bağlı peynir, yoğurt gibi ürünler de yaygındır. Köy kahvaltısı sunan mekânlar, çiftlik ziyaretleri, doğa yürüyüşleri ve kamp alanları hafta sonları İstanbul'dan ziyaretçi çeker. İlçede arsa ve çiftlik evi alım satımıyla uğraşan emlakçılar da bulunur. Bu işletmelerin çoğu küçük ölçekli aile işletmesidir; dijital tarafta ihtiyaç basit, güvenilir ve kolay yönetilebilir araçlardır."
+  },
+  "needs": [
+    {
+      "heading": "Üreticiden doğrudan satış",
+      "text": "Peynir, bal, reçel veya mevsim ürünlerini şehre göndermek isteyen üretici için küçük bir online mağaza, siparişleri telefonla tek tek almaktan çok daha düzenli bir yol sunar. Soğuk zincir gerektiren ürünlerde kargo bölgesi ve gönderim günleri sitede açıkça yazılmalıdır."
+    },
+    {
+      "heading": "Ürüne ad ve etiket",
+      "text": "Pazarda “köy peyniri” olarak satılan ürün, raflarda ve internette kendi adıyla anıldığında değer kazanır. Ürün adının tescil edilmesi ve etiketin gıda mevzuatının istediği bilgileri içerecek şekilde tasarlanması, satış kanalları genişledikçe önem kazanır."
+    },
+    {
+      "heading": "Hafta sonu ziyaretçisine yol göstermek",
+      "text": "Köy kahvaltısı ya da çiftlik ziyareti için yola çıkan kişi menüyü, rezervasyon gerekip gerekmediğini ve yol tarifini önceden görmek ister. Kırsal adreslerde harita konumunun doğru işaretlenmesi özellikle önemlidir; yanlış bir pin misafiri köy yollarında kaybettirebilir."
+    }
+  ],
+  "services": [
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Çatalca'daki mandıra veya bağ için mevsimlik ürünleri stok ve gönderim bölgesi bilgisiyle listeleyen, ödeme ve kargo ayarları yapılmış küçük bir mağaza kurarız."
+    },
+    {
+      "slug": "marka-tescil",
+      "why": "Ürünlerinizi kendi adınızla satmaya başlamadan önce marka araştırmasını yapar, başvuruyu ilgili sınıflarda sizin adınıza takip ederiz."
+    },
+    {
+      "slug": "grafik-tasarim",
+      "why": "Peynir, bal veya reçel kavanozunun etiketi, kutu tasarımı ve pazarda kullanılacak tanıtım kartları gibi ürünle birlikte giden görselleri hazırlarız."
+    }
+  ],
+  "localSeo": {
+    "heading": "Köy adı, yol tarifi ve doğru pin",
+    "text": "Çatalca'da arama yapan kişiler çoğu zaman köy veya mahalle adını kullanır: “İnceğiz kahvaltı” ya da “Binkılıç çiftlik” gibi. Google İşletme Profili'nde adresinizi köy adıyla girin, harita pinini bizzat kontrol edin ve ana yoldan sapılacak noktayı tarif eden bir açıklama ekleyin. Ürün satışı yapıyorsanız profildeki ürün bölümünü kullanın. Misafirlerinizden yorum isterken fotoğraf eklemelerini rica edin; manzara ve sofra fotoğrafları kırsal mekânlarda en güçlü ikna aracıdır."
+  },
+  "neighborhoods": [
+    "Ferhatpaşa",
+    "Kaleiçi",
+    "İnceğiz",
+    "Binkılıç",
+    "Muratbey",
+    "Subaşı"
+  ],
+  "faqs": [
+    {
+      "q": "Peynir ve süt ürünlerini internetten satabilir miyiz?",
+      "a": "Satabilirsiniz, ancak gıda satışı için gerekli işletme kayıtlarınızın ve soğuk zincire uygun kargo düzeninizin hazır olması gerekir. Siteyi kurarken gönderim yapılacak bölgeleri, kargo günlerini ve paketleme bilgisini açıkça belirtiriz; mevzuat konusunda ilgili kurumdan teyit almanızı öneririz."
+    },
+    {
+      "q": "Bağımızın ürünlerine bir marka adı vermek istiyoruz; nereden başlamalıyız?",
+      "a": "Önce aklınızdaki adların daha önce tescil edilip edilmediğini araştırırız. Uygun bir ad belirlendikten sonra logo ve etiket tasarımına geçer, aynı anda tescil başvurusunu başlatırız. Böylece etiket basıldıktan sonra ad değiştirmek zorunda kalmazsınız."
+    },
+    {
+      "q": "Köy kahvaltısı mekânımız için web sitesi şart mı?",
+      "a": "Şart değil, ama işinizi kolaylaştırır. Menü, fiyat, rezervasyon yöntemi ve yol tarifi tek sayfada toplanırsa telefonda aynı soruları tekrar tekrar yanıtlamak zorunda kalmazsınız. Küçük bir sayfa ve iyi doldurulmuş bir harita kaydı çoğu mekân için yeterlidir."
+    }
+  ]
+}

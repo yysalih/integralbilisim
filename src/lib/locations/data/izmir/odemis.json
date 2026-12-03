@@ -1,0 +1,70 @@
+{
+  "slug": "odemis",
+  "name": "Ödemiş",
+  "title": "Ödemiş'te Üretici, Esnaf ve Birgi Turizmine Web Sitesi",
+  "description": "Ödemiş'te patates tüccarı, ziraat bayisi, Birgi'deki konak ve Bozdağ'daki kış işletmeleri için web sitesi, katalog ve sosyal medya hizmeti.",
+  "h1": "Ödemiş'in tarlası, çarşısı ve tarihi aynı ekranda",
+  "lead": "Coğrafi işaretli patatesiyle bilinen Ödemiş'te üreticiye, çarşı esnafına ve Birgi'deki konaklama işletmelerine özgü dijital çözümler sunuyoruz.",
+  "intro": [
+    "Ödemiş, Küçük Menderes ovasının en büyük ilçelerinden biridir ve çevresindeki daha küçük ilçeler için bir ticaret merkezi işlevi görür. Ödemiş patatesi coğrafi işaretle korunur; ovanın verimi ilçe ekonomisinin temelidir. Bozdağ'daki kayak merkezi, Gölcük'ün yaylası ve Osmanlı dönemi mimarisini koruyan Birgi ise ilçeye turizm boyutu katar.",
+    "Ödemiş'te ofisimiz bulunmuyor; İstanbul'daki ekibimizle uzaktan çalışıyoruz. İlk görüşmede işletmenizin hangi kesimde olduğunu, kime sattığını ve yılın hangi döneminde yoğunlaştığını konuşur, buna göre bir plan çıkarırız. Sonraki adımlar görüntülü görüşme, telefon ve WhatsApp üzerinden ilerler."
+  ],
+  "economy": {
+    "heading": "Ovanın ortasında bir ticaret kenti",
+    "text": "Ödemiş'te tarım, özellikle patates, ilçenin kimliğini belirler; tarımı destekleyen bayiler, depolar, nakliyeciler ve tüccarlar da ekonominin önemli parçalarıdır. Çarşıdaki esnaf, Kiraz ve Beydağ gibi komşu ilçelerden gelen müşterilere de hizmet verir. Ege Üniversitesi'ne bağlı meslek yüksekokulu ilçeye genç bir nüfus katar. Turizm tarafında Birgi'nin tarihi dokusu ile Bozdağ'ın kış sezonu farklı takvimlerle çalışır. Bu çeşitlilik, Ödemiş'teki işletmelerin dijital ihtiyaçlarının da birbirinden ayrıştığını gösterir."
+  },
+  "needs": [
+    {
+      "heading": "Tüccar ve toptancı için güven veren profil",
+      "text": "Patates ya da başka ürünlerin ticaretini yapan firmalar için depolama imkânlarını, çalıştıkları bölgeleri ve iletişim bilgilerini net biçimde anlatan kurumsal bir site, yeni alıcıyla ilk temasta güven sağlar. Rakam vermek zorunda değilsiniz; açık ve düzenli bir anlatım yeterlidir."
+    },
+    {
+      "heading": "Birgi'de konak ve pansiyon tanıtımı",
+      "text": "Birgi'ye gelen ziyaretçi tarihi dokuyu yaşamak ister; konaklama işletmelerinin fotoğrafları ve anlatımı bu beklentiyi karşılamalıdır. Çakırağa Konağı gibi ilgi noktalarına yürüme mesafesini ve evin hikâyesini anlatan bir site, misafiri platformlara gitmeden size getirir."
+    },
+    {
+      "heading": "Bozdağ'da kış sezonuna hazırlık",
+      "text": "Kayak sezonunda Bozdağ'a gelenler konaklama, ekipman kiralama ve yemek için hızlı karar verir. Kar ve yol durumu gibi güncel bilgileri sosyal medyada paylaşmak, bu ziyaretçiyi işletmenize yönlendirir."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Ödemiş'teki tüccar, bayi ya da konak işletmesi için hedef kitlesine göre kurgulanmış, mobilde hızlı açılan bir site hazırlarız."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Birgi'nin sokakları ve Bozdağ'ın karlı manzarası güçlü görsel malzemedir; bunu düzenli ve planlı paylaşımlara dönüştürürüz."
+    },
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Ziraat bayileri ve tohum firmaları için basılı ürün kataloğu, çiftçiyle yüz yüze görüşmede hâlâ en etkili satış aracıdır."
+    }
+  ],
+  "localSeo": {
+    "heading": "Birgi, Bozdağ ve Gölcük ayrı aramalar",
+    "text": "Ödemiş'te turizm aramaları çoğu zaman ilçe adıyla değil, yer adıyla yapılır: “Birgi konaklama”, “Bozdağ kayak otel”, “Gölcük kahvaltı” gibi. Google İşletme Profili'nizi bulunduğunuz yere göre açın ve açıklamada yakın ilgi noktalarını belirtin. Çarşı esnafıysanız ilçe merkezindeki konumunuzu ve otopark bilgisini eklemek, komşu ilçelerden gelen müşteriniz için faydalıdır. Fotoğrafları mevsime göre yenilemek profili canlı gösterir."
+  },
+  "neighborhoods": [
+    "Birgi",
+    "Bozdağ",
+    "Gölcük",
+    "Bayırlı",
+    "Kaymakçı",
+    "Ovakent"
+  ],
+  "faqs": [
+    {
+      "q": "Patates ticareti yapıyoruz; web sitesi gerçekten iş getirir mi?",
+      "a": "Bir site tek başına satış yapmaz, ama yeni bir alıcı sizi araştırdığında karşısına çıkacak ilk yerdir. Derli toplu bir kurumsal görünüm, özellikle başka şehirlerden gelen sorgularda ciddiyetinizi gösterir ve görüşmeye zemin hazırlar."
+    },
+    {
+      "q": "Birgi'deki konağımızı tanıtmak için hangi dilleri kullanmalıyız?",
+      "a": "Birgi'ye yerli ziyaretçinin yanında yabancı turist de gelir. Türkçe ve İngilizce çoğu işletme için yeterlidir; misafir profilinize göre ekleme yapabiliriz."
+    },
+    {
+      "q": "Bozdağ'da yalnızca kışın çalışıyoruz; reklamı ne zaman başlatmalıyız?",
+      "a": "Kar yağışı başlamadan, sezonun ilk haftalarına yakın bir dönemde başlatmak mantıklıdır. Kampanyayı kar durumuna göre esnek tutar, ilk karın ardından bütçeyi artırırız."
+    }
+  ]
+}

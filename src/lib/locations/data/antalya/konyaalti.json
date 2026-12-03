@@ -1,0 +1,72 @@
+{
+  "slug": "konyaalti",
+  "name": "Konyaaltı",
+  "title": "Konyaaltı'nda Web Sitesi: Sahil, Konut ve Hizmet",
+  "description": "Konyaaltı'ndaki emlak ofisi, plaj işletmesi, spor salonu ya da klinik için mahalle aramalarında görünen web sitesi ve reklam. Görüntülü görüşmeyle çalışırız.",
+  "h1": "Sahil ve yeni konut alanlarıyla büyüyen Konyaaltı'nda dijital görünürlük",
+  "lead": "Konyaaltı'nda işletmelerin önemli bir kısmı turistten çok burada yaşayan, yeni taşınan ya da ev arayan insanlara hizmet veriyor. Bu kitle internette çoğunlukla mahalle adıyla arama yapıyor.",
+  "intro": [
+    "Konyaaltı Plajı boyunca uzanan sahil, yazın plaj işletmeleri ve kafelerle hareketleniyor; ama ilçenin asıl büyüyen yüzü Hurma, Sarısu, Uncalı ve Gürsu gibi mahallelerdeki site ve apartmanlar. Burada yeni açılan bir pilates stüdyosu, veteriner kliniği ya da çocuk etkinlik merkezi, müşterisini “Uncalı'da kreş” veya “Hurma'da diyetisyen” gibi aramalardan buluyor.",
+    "Bizim ofisimiz İstanbul'da, Şişli Esentepe'de. Konyaaltı'ndaki işletmelerle ilk görüşmeyi görüntülü yapıyoruz; site taslağı, reklam raporu ve sosyal medya planı gibi her aşamayı paylaşılan bağlantılar ve kısa toplantılarla ilerletiyoruz. Siz işinize odaklanırken web, alan adı, reklam ve tasarım tarafını tek muhatapla yürütürsünüz."
+  ],
+  "economy": {
+    "heading": "Plaj, liman ve yaşam alanı ekonomisi",
+    "text": "İlçenin batısında Antalya Limanı ve Serbest Bölge lojistik ve dış ticaret firmalarını, sahil bandı otel, restoran ve plaj işletmelerini barındırıyor. Akdeniz Üniversitesi'nin kampüsü ise çevresinde öğrenci yurtları, kırtasiye, yayınevi ve sağlıkla ilgili işletmelerin oluşmasına katkı veriyor. Konut tarafında hızla genişleyen mahalleler emlak ofislerini, inşaat firmalarını, iç mimarları ve günlük hizmet işletmelerini büyütüyor. Bu karışımda dijital ihtiyaç da ikiye ayrılıyor: sezonluk turistik işletmeler ile yıl boyu çalışan mahalle işletmeleri farklı stratejiler istiyor."
+  },
+  "needs": [
+    {
+      "heading": "Emlak ve proje tanıtım sayfaları",
+      "text": "Konut projeleri ve satılık-kiralık portföy için ilan sitelerine ek olarak kendi sitenizde düzenli bir portföy sayfası; yabancı alıcıya yönelik İngilizce veya Rusça açıklamalar ve harita üzerinde konum."
+    },
+    {
+      "heading": "Randevulu hizmetler için kolay iletişim",
+      "text": "Spor salonu, güzellik merkezi, fizyoterapi ya da özel ders veren işletmeler için tek dokunuşla WhatsApp'tan yazılabilen, ders saatlerini ve fiyat aralığını gösteren mobil öncelikli bir site."
+    },
+    {
+      "heading": "Liman ve serbest bölge firmaları için kurumsal yüz",
+      "text": "Dış ticaret ve lojistik firmalarının yurt dışındaki muhatapları ilk izlenimi web sitesinden edinir. İngilizce kurumsal sayfa, kurumsal e-posta ve düzgün bir katalog bu firmalar için temel gereksinim."
+    }
+  ],
+  "services": [
+    {
+      "slug": "hazir-web-site",
+      "why": "Yeni açılan mahalle işletmeleri için kısa sürede yayına çıkan, sonradan büyütülebilen ekonomik bir başlangıç."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Hizmet bölgesini birkaç mahalleyle sınırlayan reklamlar, yalnızca gerçekten ulaşabileceğiniz müşteriye para harcamanızı sağlar."
+    },
+    {
+      "slug": "domain-hosting",
+      "why": "Serbest bölgedeki ya da limandaki firmalar için kurumsal e-posta, SSL ve güvenilir barındırma; yabancı muhataplarla yazışmada kişisel e-posta adresi yerine şirket alan adı."
+    }
+  ],
+  "localSeo": {
+    "heading": "Mahalle adını sitenizde ve profilinizde kullanın",
+    "text": "Konyaaltı'nda arama yapan kişi ilçeden çok mahalleyi yazıyor. Google İşletme Profili'nde hizmet bölgesi olarak gerçekten gittiğiniz mahalleleri (Hurma, Sarısu, Liman, Uncalı, Arapsuyu gibi) tek tek seçin. Sitenizde “Konyaaltı” ile birlikte bu adların geçtiği bir bölge sayfası açın, yol tarifi ve otopark bilgisini ekleyin. Fotoğraflarınızda tabelanızın ve girişinizin görünmesi, ilk kez gelecek müşterinin sizi kolay bulmasına yardım eder."
+  },
+  "neighborhoods": [
+    "Hurma",
+    "Sarısu",
+    "Liman",
+    "Uncalı",
+    "Gürsu",
+    "Arapsuyu",
+    "Altınkum",
+    "Pınarbaşı"
+  ],
+  "faqs": [
+    {
+      "q": "Plaj işletmemiz yalnızca yazın açık; site kışın ne işe yarar?",
+      "a": "Kışın da rezervasyon, organizasyon ve düğün-nişan gibi talepler için aranırsınız. Ayrıca sezon öncesinde siteyi güncel tutmak, ilk sıcak günlerde arama yapanların karşısına hazır çıkmanızı sağlar."
+    },
+    {
+      "q": "Emlak ofisimiz için ilan sitelerindeki portföyü kendi sitemize aktarabilir miyiz?",
+      "a": "Portföyünüzü kendi sitenizde de yayınlayabilecek bir yapı kurarız. Aktarımın otomatik olup olamayacağı kullandığınız ilan sitesinin ve yazılımın izin verdiği yöntemlere bağlıdır; bunu birlikte kontrol ederiz."
+    },
+    {
+      "q": "Konyaaltı'ndaki ofisinize uğrayabilir miyiz?",
+      "a": "Antalya'da ofisimiz yok; tek ofisimiz İstanbul Şişli'de. Bütün süreci görüntülü görüşme, telefon ve WhatsApp üzerinden yürütüyoruz, isterseniz toplantıları kayda alıp size gönderiyoruz."
+    }
+  ]
+}

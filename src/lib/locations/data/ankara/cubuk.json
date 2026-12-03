@@ -1,0 +1,68 @@
+{
+  "slug": "cubuk",
+  "name": "Çubuk",
+  "title": "Çubuk'ta Turşu Üreticilerine E-Ticaret ve Web Sitesi",
+  "description": "Çubuk turşusu ve sebze üreticileri, Esenboğa çevresi esnafı ve Karagöl yolundaki işletmeler için e-ticaret, etiket tasarımı ve yerel görünürlük.",
+  "h1": "Çubuk turşusunu sofradan sepete taşıyan dijital adımlar",
+  "lead": "Çubuk'un adı Türkiye'de turşuyla birlikte anılır; bu tanınırlığı satışa dönüştürmek için ürününüzü kendi markanızla, güvenle sipariş verilebilir biçimde sunmanız gerekir. Kurulumu uzaktan, adım adım yapıyoruz.",
+  "intro": [
+    "Turşuluk sebze yetiştiren bahçeleri, imalathaneleri ve turşu festivaliyle Çubuk, adını bir ürüne bağlamış bir ilçedir. Ancak “Çubuk turşusu” diye arama yapan kişi, çoğu zaman hangi üreticinin gerçekten Çubuk'ta üretim yaptığını ayırt edemez. Kendi sitesinde üretim yerini, malzemesini ve iletişim bilgisini açıkça gösteren üretici bu karışıklıktan kazançlı çıkar.",
+    "Çubuk aynı zamanda Esenboğa Havalimanı'na komşu ve Ankara merkeziyle gündelik bağı güçlü bir ilçe. Bu da çarşıdaki esnaf, yapı malzemecileri, oto servisleri ve yeme içme işletmeleri için yerel aramayı önemli kılıyor. Ankara'da ofisi olmayan, İstanbul'dan uzaktan çalışan bir ekip olarak bu iki farklı ihtiyaca ayrı çözümler öneriyoruz."
+  ],
+  "economy": {
+    "heading": "Sebze bahçelerinden imalathaneye",
+    "text": "İlçedeki sebze tarımı, ekonominin bilinen yüzüdür; bu ürünlerin bir kısmı turşuya dönüşerek hem yerel pazarda hem büyük şehirlerde satılır. Küçük aile imalathaneleri ile daha büyük üreticiler aynı pazarda yarışır. Dijital tarafta fark yaratan şey ölçek değil güvendir: üretim tarihi, içerik bilgisi, kargo koşulları ve gerekli izinlerin açıkça gösterilmesi. Çubuk Barajı ve Karagöl gibi gezi noktaları ise hafta sonu Ankara'dan gelen ziyaretçiyle yol üstü işletmelere ayrı bir müşteri kitlesi sunar."
+  },
+  "needs": [
+    {
+      "heading": "Kavanozlu ürün için güvenli çevrim içi satış",
+      "text": "Cam kavanozda gönderilen ürünlerde kırılma, sızıntı ve iade, üreticinin en çok çekindiği konulardır. Kargo bölgesini, asgari sipariş tutarını ve paketleme yöntemini en baştan netleştiren bir mağaza bu riskleri yönetilebilir hâle getirir."
+    },
+    {
+      "heading": "Ürünü anlatan etiket ve ambalaj",
+      "text": "Market rafında ya da kargo kutusunda ürününüzü komşu imalathaneden ayıran şey etikettir. Üretim yerini, içeriği ve iletişim bilgisini düzgün gösteren bir etiket ve logo, perakende satışta da çevrim içi satışta da aynı güveni verir."
+    },
+    {
+      "heading": "İlçe esnafı için harita kaydı",
+      "text": "Çarşıdaki lokanta, oto tamircisi ya da yapı malzemesi satıcısı için ilk müşteri teması çoğu zaman haritada gerçekleşir. Doğru kategori, telefon ve çalışma saatleri, yoldan geçen sürücünün sizi bulmasını sağlar."
+    }
+  ],
+  "services": [
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Turşu, salça ya da konserve gönderen bir üretici için kargo kurallarını ve stok takibini barındıran bir mağaza, sipariş yükünü telefondan alıp düzenli bir akışa çevirir."
+    },
+    {
+      "slug": "grafik-tasarim",
+      "why": "Kavanoz etiketi, koli baskısı ve festival standı görselleri aynı tasarım dilinde hazırlandığında ürününüz hem rafta hem fotoğrafta tanınır."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Turşu sezonunda ve kış öncesinde “Çubuk turşusu sipariş” gibi aramalarda sınırlı bütçeli bir kampanya, ürünü arayan kişinin karşısına doğrudan sizi çıkarır."
+    }
+  ],
+  "localSeo": {
+    "heading": "Çubuk'ta yerel aramalarda görünürlük",
+    "text": "Üretici olarak Google İşletme Profili'nde imalathanenizi ya da satış noktanızı kaydedin; kategori olarak gıda üreticisi ya da gıda mağazası gibi gerçek faaliyetinize yakın olanı seçin. İlçe merkezinde değilseniz bulunduğunuz yeri, örneğin Yukarıçavundur ya da Karagöl yönünü, açıklamada belirtin. Ürün bölümüne kavanoz fotoğraflarını ve fiyatları ekleyin. Kargo yapıyorsanız bunu açıkça yazın; haritada sizi bulan kişi aynı zamanda internetten sipariş vermek isteyebilir."
+  },
+  "neighborhoods": [
+    "Yukarıçavundur",
+    "Aşağıçavundur",
+    "Karagöl",
+    "Esenboğa"
+  ],
+  "faqs": [
+    {
+      "q": "Gıda ürünü satan bir sitede hangi bilgiler bulunmalı?",
+      "a": "İşletme unvanı, adres, iletişim bilgisi, mesafeli satış sözleşmesi, iade koşulları ve ürünlerin içerik bilgisi sitede yer almalıdır. Gıda işletmesi kaydınız gibi resmi belgeleri görünür kılmanız da güven verir. Yasal metinlerin size özel hâlini bir hukukçuya kontrol ettirmenizi öneririz; biz sayfa yapısını ve yerleşimini hazırlarız."
+    },
+    {
+      "q": "Pazaryerlerinde satarken ayrıca kendi mağazamız gerekir mi?",
+      "a": "Pazaryerleri hızlı satış getirir ama müşteri bilgisini ve markanızı sizinle paylaşmaz. Kendi mağazanız, tekrar sipariş veren müşteriyle doğrudan ilişki kurmanızı sağlar. Pek çok üretici ikisini birlikte kullanır; başlangıçta hangisine ağırlık verileceğini ürün çeşidinize göre birlikte belirleriz."
+    },
+    {
+      "q": "Turşu sezonundan önce siteyi yetiştirmek mümkün mü?",
+      "a": "Süre taahhüdü vermiyoruz; çünkü takvimi en çok içeriklerin hazır olması belirler. Ürün fotoğrafları, fiyatlar ve metinler erken toplanırsa hazır altyapıyla kurulan bir mağaza kısa sürede yayına alınabilir. Takvimi ilk görüntülü görüşmede gerçekçi biçimde birlikte çıkarıyoruz."
+    }
+  ]
+}

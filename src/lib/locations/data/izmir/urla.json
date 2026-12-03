@@ -1,0 +1,72 @@
+{
+  "slug": "urla",
+  "name": "Urla",
+  "title": "Urla'da Bağ Evi, Restoran ve Atölyelere Web Sitesi",
+  "description": "Urla'daki bağ evleri, restoranlar, sanat atölyeleri ve Teknopark girişimleri için şablon görüntüsünden uzak, özel tasarım site ve kurumsal kimlik.",
+  "h1": "Urla'nın bağlarından sanat sokağına özenli bir dijital dil",
+  "lead": "Bağ Yolu'ndaki üreticiler, enginarıyla anılan mutfaklar, sanat atölyeleri ve teknoloji girişimleri için Urla'nın zevkli kimliğine uyan siteler tasarlıyoruz.",
+  "intro": [
+    "Urla, son yıllarda İzmir'in en çok konuşulan ilçelerinden biri oldu. Bağ Yolu boyunca sıralanan şarap üreticileri, iskele çevresindeki restoranlar ve sanat sokağındaki galeriler ilçeye kendine özgü bir karakter kazandırdı. Klazomenai antik kentindeki zeytinyağı işliği bu topraklardaki üretim geleneğinin ne kadar eski olduğunu hatırlatır. Gülbahçe'deki İzmir Yüksek Teknoloji Enstitüsü ve Teknopark İzmir ise ilçeye bambaşka bir boyut ekler.",
+    "Urla'da ofisimiz bulunmuyor; İstanbul'daki ekibimizle uzaktan çalışıyoruz. Urlalı işletmeler genellikle estetik konusunda net fikirlere sahiptir; bu yüzden tasarım sürecini görüntülü görüşmelerde ekran paylaşarak, taslaklar üzerinde birlikte düşünerek yürütürüz. Gündelik iletişim WhatsApp ve e-posta üzerinden ilerler."
+  ],
+  "economy": {
+    "heading": "Şarap, gastronomi, sanat ve teknoloji",
+    "text": "Urla'nın ekonomisi tarım geleneği üzerine kurulu ama bugün çok katmanlıdır: Bağcılık ve şarapçılık, enginar ve zeytin gibi ürünler, gastronomi odaklı restoranlar, butik konaklama, sanat atölyeleri ve galeriler bir arada bulunur. Gülbahçe'deki üniversite kampüsü ve teknopark da yazılım ve teknoloji girişimlerini barındırır. Bu müşteri kitlesi seçicidir; tasarıma, fotoğraf kalitesine ve anlatımın inceliğine önem verir. Urla'da dijital varlık, sıradan bir şablon siteyle değil, işletmenin karakterini yansıtan özenli bir tasarımla anlam kazanır."
+  },
+  "needs": [
+    {
+      "heading": "Bağ evinde ziyaret ve etkinlik talebi",
+      "text": "Bağ Yolu'ndaki üreticiler için ziyaretçinin açık olduğunuz günleri görüp ziyaret talebi bırakabildiği bir sayfa önemlidir. Türkiye'de alkollü içkinin reklamı ve internetten satışı yasak olduğundan, siteyi ürün satışı yerine bağın hikâyesini, ziyaret koşullarını ve etkinlikleri anlatacak şekilde kurgularız."
+    },
+    {
+      "heading": "Restoranda mevsimle değişen menü",
+      "text": "Urla'daki restoranlar mevsimsel ve yerel ürünle çalışır; menü sık değişir. Menüyü kolayca güncelleyebileceğiniz bir site ve enginar gibi mevsim ürünlerini öne çıkaran paylaşımlar, gastronomi meraklısı misafiri çeker."
+    },
+    {
+      "heading": "Sanatçı ve atölyeler için portfolyo",
+      "text": "Sanat sokağındaki galeriler ve atölyeler için temiz, eserleri öne çıkaran bir portfolyo sitesi hem ziyaretçinin hem de koleksiyoncunun dikkatini çeker. Atölye ve kurs duyurularını aynı sitede yayınlamak da mümkündür."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Urla'nın seçici kitlesi için şablon görüntüsünden uzak, fotoğraf ve tipografiye özen gösteren özel bir site tasarlarız."
+    },
+    {
+      "slug": "kurumsal-kimlik",
+      "why": "Bağ evinden butik otele kadar etiket, menü, tabela ve dijital kanallarda tutarlı bir kimlik, işletmenin karakterini her temas noktasında taşır."
+    },
+    {
+      "slug": "mobil-uygulama",
+      "why": "Teknopark'taki girişimlerin ürün fikrini çalışan bir mobil uygulamaya dönüştürmesinde tasarım ve yazılım tarafını üstleniriz."
+    }
+  ],
+  "localSeo": {
+    "heading": "İskele, Bağ Yolu ve köy adları",
+    "text": "Urla'ya gelen ziyaretçi “Urla restoran” aramasının yanı sıra “Urla iskele balık”, “Bağ Yolu tadım” ya da “Zeytinalanı kahvaltı” gibi aramalar yapar. Google İşletme Profili'nizin açıklamasında bulunduğunuz bölgeyi, örneğin Çeşmealtı, Kuşçular ya da Bademler'i belirtin. Bağ evleri için randevu gerekliliğini ve ziyaret saatlerini profilde açıkça yazmak, kapıda kalan misafir sayısını azaltır. Fotoğrafları mevsime göre yenilemek, özellikle bağ bozumu ve enginar döneminde ilgiyi artırır."
+  },
+  "neighborhoods": [
+    "İskele",
+    "Çeşmealtı",
+    "Zeytinalanı",
+    "Kuşçular",
+    "Bademler",
+    "Gülbahçe",
+    "Balıklıova",
+    "Barbaros"
+  ],
+  "faqs": [
+    {
+      "q": "Şarap üretiyoruz; sitede ürünlerimizi gösterebilir miyiz?",
+      "a": "Mevzuat alkollü içkilerin tanıtımına ve satışına sıkı sınırlamalar getirir. Bu nedenle içeriği kurmadan önce hukuk danışmanınızla çerçeveyi belirlemenizi öneririz; biz de bağın hikâyesi, ziyaret ve etkinlik bilgisi gibi izin verilen içeriklerle siteyi şekillendiririz."
+    },
+    {
+      "q": "Urla'da sanat atölyemiz var; kurs kayıtlarını online alabilir miyiz?",
+      "a": "Evet. Kurs takvimini, kontenjanı ve ücreti gösteren bir sayfayla online kayıt formu ya da ödeme sistemi kurabiliriz. Kayıtlar e-postayla size bildirilir."
+    },
+    {
+      "q": "Teknopark'taki girişimimiz için yalnızca tanıtım sitesi mi, ürün mü geliştirirsiniz?",
+      "a": "İkisini de yapabiliriz. Yatırımcıya ve müşteriye yönelik tanıtım sitesinin yanında web ya da mobil ürününüzün tasarımını ve yazılımını da üstlenebiliriz. Kapsamı ilk görüşmede birlikte belirleriz."
+    }
+  ]
+}

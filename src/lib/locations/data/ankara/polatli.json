@@ -1,0 +1,70 @@
+{
+  "slug": "polatli",
+  "name": "Polatlı",
+  "title": "Polatlı'da Tarım, Gıda ve Esnaf İçin Dijital Hizmetler",
+  "description": "Polatlı'nın hububat tüccarları, tarım bayileri, un üreticileri ve Gordion yolundaki işletmeler için katalog, ambalaj tasarımı ve mobil uyumlu site.",
+  "h1": "Polatlı'nın tarım ve ticaret birikimini dijitale taşıyın",
+  "lead": "Polatlı; geniş tarım arazileri, hububat ticareti ve Gordion antik kentiyle Ankara'nın batısında kendine yeten bir ilçe merkezi. İşletmelerin çoğu çevredeki köy ve kasabalara da hizmet veriyor.",
+  "intro": [
+    "Polatlı'da bir zirai ilaç bayisi, bir un fabrikası ya da bir traktör yedek parça dükkânı yalnızca ilçe merkezine değil, çevredeki geniş kırsal alana hizmet eder. Çiftçi ürünü önce telefonla sorar, stokta olup olmadığını öğrenir, sonra yola çıkar. Bu yüzden Polatlı'daki işletmeler için doğru telefon numarası, güncel ürün listesi ve WhatsApp'tan hızlı yanıt, gösterişli bir siteden daha değerlidir.",
+    "İntegral Bilişim İstanbul Şişli'de bulunuyor; Polatlı'ya yerinde ziyaret yapmıyoruz. Görüşmelerimizi telefon ve görüntülü aramayla yapıyor, ürün listelerini, fotoğrafları ve belgeleri WhatsApp ya da e-postayla alıyoruz. Taslakları telefonunuzdan açabileceğiniz bir bağlantıyla gönderiyoruz; bilgisayar başında olmanız gerekmiyor."
+  ],
+  "economy": {
+    "heading": "Hububat, un sanayii ve tarihi miras",
+    "text": "Polatlı, Ankara'nın batısındaki geniş ovalarda buğday ve arpa başta olmak üzere hububat üretimiyle bilinir. Bu üretim; un fabrikaları, hububat alım-satımı, depolama, tarım makineleri ve zirai girdi ticareti etrafında geniş bir yerel ekonomi oluşturur. İlçede hızlı tren istasyonu bulunur ve Ankara ile bağlantı güçlüdür. Polatlı aynı zamanda Frig başkenti Gordion'un kalıntılarına ve Sakarya Meydan Muharebesi'nin yaşandığı tarihi alana ev sahipliği yapar; Gordion'un UNESCO Dünya Mirası Listesi'ne girmesi ilçeye kültür turizmi açısından yeni bir görünürlük kazandırdı. İlçe merkezinde askeri okul ve birlikler ile çevre köylerden gelen nüfus, perakende ve hizmet sektörünü canlı tutar."
+  },
+  "needs": [
+    {
+      "heading": "Tarım girdisi bayileri için ürün ve stok bilgisi",
+      "text": "Tohum, gübre, zirai ilaç ve yedek parça satan işletmelerde müşterinin ilk sorusu “var mı?” olur. Ürün gruplarını, temsil ettiğiniz markaları ve sezonluk ürünleri listeleyen bir site, WhatsApp üzerinden fiyat ve stok sorma alışkanlığıyla birleştiğinde telefon trafiğini düzenler."
+    },
+    {
+      "heading": "Un ve gıda üreticileri için marka ve ambalaj",
+      "text": "Kendi markasıyla un, bulgur ya da makarna gibi ürünler satan işletmeler için ambalaj tasarımı, ürün kataloğu ve kurumsal site bir bütündür. Toptan alıcıya ve market zincirine sunulacak dosyalarda tutarlı bir görsel dil güven verir."
+    },
+    {
+      "heading": "Gordion ziyaretçilerine yönelik işletmeler",
+      "text": "Gordion'u ve tarihi alanları gezmeye gelenler yol üzerinde yemek, dinlenme ve hediyelik için yer arar. Restoran ve kafeler için harita profilinde fotoğraflar, çalışma saatleri ve yol tarifi; tur hizmeti verenler için ise basit bir tanıtım sayfası yeterli bir başlangıçtır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Tarım makinesi ve girdi bayileri için ürün katalogları, sezon broşürleri ve tarım fuarlarında dağıtılacak basılı materyaller."
+    },
+    {
+      "slug": "grafik-tasarim",
+      "why": "Un, bakliyat ve diğer gıda ürünleri için ambalaj ve etiket tasarımı; rafta okunabilir, zorunlu bilgileri doğru yerleştirilmiş biçimde."
+    },
+    {
+      "slug": "web-tasarim",
+      "why": "Bayi ya da üretici olarak ürün gruplarınızı, temsil ettiğiniz markaları ve iletişim kanallarınızı derli toplu sunan, mobil öncelikli bir site."
+    }
+  ],
+  "localSeo": {
+    "heading": "Kırsal müşteriye ulaşan yerel profil",
+    "text": "Polatlı'daki işletmeler çoğu zaman çevre köylerden ve komşu ilçelerden de müşteri alır. Google İşletme Profili'nde hizmet bölgesini yalnızca ilçe merkeziyle sınırlamayın; gerçekten hizmet verdiğiniz kırsal alanları ve yakın ilçeleri ekleyin. Hasat ve ekim dönemlerinde çalışma saatleriniz değişiyorsa profili zamanında güncelleyin; bu dönemlerde kapalı bulunan bir bayi müşteri kaybeder. Şehitlik, Şentepe ve Cumhuriyet gibi merkez mahallelerdeki perakende işletmeleri ise adres ve fotoğraflarını güncel tutmalı. Gordion'a yakın işletmeler, açıklamalarında antik kente yakınlıklarını doğal bir dille belirtebilir."
+  },
+  "neighborhoods": [
+    "Şehitlik",
+    "Şentepe",
+    "Cumhuriyet",
+    "Zafer",
+    "Fatih",
+    "Yassıhöyük"
+  ],
+  "faqs": [
+    {
+      "q": "Hububat alım-satımı yapıyoruz; internette neye ihtiyacımız var?",
+      "a": "Alım-satım işinde güven ve ulaşılabilirlik önemlidir. Firmanızı, depolama imkânlarınızı ve iletişim bilgilerinizi anlatan sade bir kurumsal site ile güncel bir harita profili iyi bir başlangıçtır. Fiyatlar sık değiştiği için güncel fiyatı sitede değil telefonda ya da WhatsApp'ta paylaşmak daha doğru olabilir."
+    },
+    {
+      "q": "Ekim ve hasat dönemlerinde reklam vermek mantıklı mı?",
+      "a": "Tarım girdisi satan işletmeler için evet; talep bu dönemlerde yoğunlaşır. Reklamları ilgili ürünlere ve sezonun başına yoğunlaştırıp sezon dışında bütçeyi azaltmak, yıl boyu sabit harcamadan daha verimli olur. Hedef bölgeyi Polatlı ve çevresiyle sınırlamak da gereksiz gösterimleri önler."
+    },
+    {
+      "q": "Gordion'a gelen turistlere ulaşmak için ne yapabiliriz?",
+      "a": "Ziyaretçiler genellikle gezi öncesinde harita ve sosyal medyada araştırma yapar. Harita profilinizde fotoğraf ve doğru çalışma saatleri bulunması, Instagram'da bölgeyle ilgili içerik paylaşmanız ve yabancı ziyaretçiler için kısa İngilizce bilgi vermeniz faydalı olur."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "iznik",
+  "name": "İznik",
+  "title": "İznik'te Çini Atölyesi, Turizm ve Zeytin İçin Web Sitesi",
+  "description": "İznik'teki çini atölyeleri, pansiyonlar, rehberler ve zeytin üreticileri için çok dilli web sitesi, online satış ve sosyal medya; tarihe yakışan anlatım.",
+  "h1": "Çininin ve tarihin kenti İznik'te el emeğini dünyaya anlatmak",
+  "lead": "İznik'te bir çini tabak, bir göl manzaralı pansiyon ya da bir şişe zeytinyağı, arkasında uzun bir hikâye taşır. O hikâyeyi doğru anlatan bir site, ziyaretçiyi ve alıcıyı size getirir.",
+  "intro": [
+    "İznik, Roma, Bizans, Selçuklu ve Osmanlı katmanlarını aynı surların içinde barındıran bir tarih kentidir. MS 325'te toplanan Birinci Ekümenik Konsil'e ev sahipliği yapması, Ayasofya ve Yeşil Cami gibi yapıları, kent surları ve kapıları, İznik'i yerli ve yabancı ziyaretçiler için önemli bir durak yapar. Osmanlı döneminde ünlenen İznik çinisi ise bugün atölyelerde yeniden üretilerek hem hediyelik hem de sanat eseri olarak satılır.",
+    "İznik Gölü kıyısındaki zeytinlikler ve tarım alanları da ilçenin ekonomisinin bir parçasıdır. Bu yapı içinde çini atölyelerinin, pansiyonların, rehberlerin ve üreticilerin müşterisi çoğunlukla dışarıdan gelir: İstanbul'dan, yurt dışından, inanç turizmi için gelen gruplardan. Ofisimiz İstanbul'da; İznik'teki işletmelerle tasarım sürecini ekran paylaşımlı görüşmelerle, onayları yazılı olarak yürütüyoruz."
+  ],
+  "economy": {
+    "heading": "Turizm, el sanatı ve göl kıyısı tarımı",
+    "text": "İznik'in ekonomisinde turizm, çini üretimi ve tarım iç içedir. Ziyaretçi kenti çoğu zaman günübirlik gezer; bu yüzden ziyaretten önce internette gördüğü atölye, restoran veya pansiyon, gün içindeki rotasını belirler. Çini atölyeleri için online satış ve yurt dışına gönderim önemli bir gelir kapısıdır. Zeytin ve zeytinyağı üreticileri de ürünlerini İznik adıyla birlikte pazarlamanın değerini bilir. Bu tabloda dil seçeneği, fotoğraf kalitesi ve haritada doğru konum belirleyicidir."
+  },
+  "needs": [
+    {
+      "heading": "Çini eserlerini hikâyesiyle satmak",
+      "text": "El yapımı bir çininin motifini, üretim aşamalarını ve ustasını anlatan ürün sayfaları, onu fabrika üretimi taklitlerden ayırır. Kırılabilir ürünün paketleme ve kargo bilgisi de açıkça yazılmalıdır."
+    },
+    {
+      "heading": "İnanç ve kültür turizmine yabancı dilde hitap",
+      "text": "Konsil geçmişi nedeniyle İznik'e gelen Hristiyan grupları ve yabancı turistler için İngilizce başta olmak üzere çok dilli içerik, rehberlik ve konaklama işletmeleri için neredeyse zorunludur."
+    },
+    {
+      "heading": "Atölye deneyimi ve rezervasyon",
+      "text": "Ziyaretçilerin çini boyama deneyimine katılabileceği atölyeler, saat ve kontenjan bilgisini sitede göstermeli; basit bir rezervasyon formu, telefonla yürüyen düzensiz kayıtların yerini alır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "İznik çinisini yurt içine ve yurt dışına satan atölyeler için tek parça ürünleri, özel siparişleri ve kırılabilir ürün kargosunu yöneten bir online mağaza kuruyoruz."
+    },
+    {
+      "slug": "web-tasarim",
+      "why": "Göl kıyısındaki pansiyonlar ve rehberlik hizmetleri için çok dilli, fotoğraf ağırlıklı ve rezervasyon talebi alan bir site, ziyaretçinin rotasına girmenin yoludur."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Çini motiflerinin oluşum aşamaları ve göl manzaraları Instagram'da güçlü içerik üretir; düzenli bir paylaşım takvimi, atölyenizi ziyaretten önce tanıtır."
+    }
+  ],
+  "localSeo": {
+    "heading": "İznik'i gezen ziyaretçinin haritasına girmek",
+    "text": "Ziyaretçiler kent içinde çoğunlukla Google Haritalar ile dolaşır. Atölye ve dükkânların profilinde İngilizce açıklama, gerçek fotoğraflar ve tarihi yapılara yakınlığı belirten bir not bulunmalı. “Iznik tiles workshop” ve “İznik çini atölyesi” gibi hem Türkçe hem İngilizce aramaları hedefleyin. Göl kıyısındaki işletmeler Boyalıca veya Elbeyli gibi yer adlarını açıklamaya eklemeli, yabancı ziyaretçilerden gelen yorumlara kendi dillerinde cevap vermelidir."
+  },
+  "neighborhoods": [
+    "Mahmut Çelebi",
+    "Eşrefzade",
+    "Boyalıca",
+    "Elbeyli"
+  ],
+  "faqs": [
+    {
+      "q": "Çini atölyemiz yurt dışına satış yapmak istiyor; site bunu destekler mi?",
+      "a": "Destekler. Döviz cinsinden fiyat gösterimi, uluslararası kargo seçenekleri ve İngilizce ürün sayfalarıyla bir mağaza kurulabilir. Gümrük ve kargo sigortası gibi konuları sizin anlaşmalı firmanıza göre sayfaya yansıtıyoruz."
+    },
+    {
+      "q": "Turist grupları için İngilizce dışında hangi dilleri eklemeliyiz?",
+      "a": "Bu, size gelen misafirlere bağlıdır. Rezervasyon ve sorgu kayıtlarınıza bakarak hangi dillerin talep gördüğünü birlikte belirliyoruz; gereksiz dil eklemek yerine birkaç dili iyi yapmayı öneriyoruz."
+    },
+    {
+      "q": "Zeytinyağımızı İznik adıyla markalaştırmak için nereden başlamalıyız?",
+      "a": "Önce bir isim ve logo belirleyip marka tescili için başvuru yapmanızı öneriyoruz. Ardından etiket ve ambalaj tasarımı, son olarak da online satış gelir. Bu adımların hepsinde destek veriyoruz."
+    }
+  ]
+}

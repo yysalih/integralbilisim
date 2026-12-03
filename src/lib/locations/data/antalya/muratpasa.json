@@ -1,0 +1,72 @@
+{
+  "slug": "muratpasa",
+  "name": "Muratpaşa",
+  "title": "Muratpaşa Web Tasarım: Kaleiçi'nden Lara'ya",
+  "description": "Kaleiçi'ndeki butik otel, Işıklar'daki muayenehane ya da Lara'daki mağaza için hızlı, çok dilli ve rezervasyon alan web siteleri; uzaktan, tek elden.",
+  "h1": "Muratpaşa'nın kent merkezi işletmeleri için web sitesi ve reklam",
+  "lead": "Muratpaşa, Antalya'nın hem tarihî çekirdeğini hem de en yoğun ticaret akslarını barındırıyor. Kaleiçi'ndeki taş konaktan Lara'daki kafeye kadar burada müşteri önce telefonda arıyor, sonra kapıya geliyor.",
+  "intro": [
+    "Kaleiçi'nin dar sokaklarındaki butik otel ve pansiyonlar, misafirini çoğu zaman büyük rezervasyon platformlarına komisyon ödeyerek buluyor. Kendi sitesinden doğrudan rezervasyon alabilen bir işletme, hem kazancını hem de misafiriyle kurduğu ilişkiyi elinde tutar. Aynı ilçede Işıklar Caddesi çevresindeki doktor, avukat ve danışmanlık büroları ise bambaşka bir dertle uğraşıyor: güven veren, sade ve hızlı açılan bir tanıtım sayfası.",
+    "Şişli'deki ofisimizden 2007'den beri faaliyet gösteriyoruz; Antalya'da şubemiz bulunmuyor. Muratpaşa'daki işletmelerle tanışma toplantısını görüntülü yapıyor, taslakları ekran paylaşarak birlikte inceliyor, günlük soruları WhatsApp ve e-postayla hallediyoruz. Tasarımdan alan adına, reklamdan basılı menüye kadar her şey tek ekipte toplandığı için sizin birden fazla firmayı koordine etmeniz gerekmiyor."
+  ],
+  "economy": {
+    "heading": "Tarihî merkez, sahil şeridi ve şehir ticareti bir arada",
+    "text": "Muratpaşa'da üç farklı iş dünyası yan yana yaşıyor. Kaleiçi ve Kaleiçi Yat Limanı çevresi turistik konaklama, restoran ve hediyelik eşyayla; Lara ve Güzeloba hattı sahil otelleri, kafeler ve kiralık dairelerle; Şirinyalı, Fener ve Meltem gibi semtler ise kentte yaşayanlara hizmet veren klinikler, kuaförler, emlak ofisleri ve mağazalarla dolu. Bu çeşitlilik dijitalde tek bir reçetenin işe yaramadığı anlamına geliyor: turiste yabancı dilde ve haritada görünmek, kentliye ise yakınlık ve güven vermek gerekiyor."
+  },
+  "needs": [
+    {
+      "heading": "Komisyonsuz doğrudan rezervasyon",
+      "text": "Kaleiçi'nin butik otelleri için oda fotoğraflarını, konumu ve iptal koşullarını net anlatan, rezervasyon talebini doğrudan size ileten bir site. Platformlardaki ilanı kapatmanız gerekmez; amaç tekrar gelen misafiri kendi kanalınıza çekmek."
+    },
+    {
+      "heading": "Muayenehane ve büro için güven sayfası",
+      "text": "Hekim, diş kliniği ya da hukuk bürosu gibi meslekler reklam kurallarına tabidir. Abartısız, uzmanlık alanlarını ve iletişim bilgisini açıkça veren, mobilde hızlı açılan bir sayfa bu işletmeler için çoğu zaman yeterli ve doğru başlangıçtır."
+    },
+    {
+      "heading": "Menü, kampanya ve sosyal medya düzeni",
+      "text": "Lara ve Kaleiçi'ndeki restoran ve kafelerde misafir masaya oturmadan önce Instagram'a ve Google yorumlarına bakıyor. Güncel menü, düzenli paylaşım ve QR kodlu basılı malzeme birbirini tamamladığında işletmenin dağınık görünmesi engellenir."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Butik otel ya da klinik için Türkçe ve İngilizce, gerekirse Almanca ve Rusça sürümleri olan, kendi alan adınızda çalışan bir site."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "Sezon başında Kaleiçi'nde konaklama arayan yabancı ziyaretçiye ya da yıl boyu “yakınımdaki diş hekimi” diye arayan kentliye bütçeyi ayrı kampanyalarla ayırmak mümkün."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Kafe, restoran ve butik mağazalar için görsel ağırlıklı, düzenli ve sezona göre tonu değişen bir paylaşım takvimi."
+    }
+  ],
+  "localSeo": {
+    "heading": "Haritada doğru semtle görünmek",
+    "text": "Google İşletme Profili'nde adresinizi tam girin ve kategoriyi işinizi anlatacak kadar dar seçin (ör. “butik otel”, “ortodonti kliniği”). Kaleiçi'ndeki bir otelin sayfasında Hadrian Kapısı'na, Yat Limanı'na ya da Karaalioğlu Parkı'na yürüme mesafesini yazması, aramada bu yerleri anan ziyaretçiyle eşleşmeyi kolaylaştırır. Kentliye hizmet veren işletmeler Lara, Şirinyalı veya Meltem gibi semt adlarını hizmet sayfalarında doğal biçimde geçirmeli. Yorumlara, özellikle yabancı dildekilere, aynı dilde kısa ve kişisel yanıt vermek profilin canlı görünmesini sağlar."
+  },
+  "neighborhoods": [
+    "Kaleiçi",
+    "Lara",
+    "Şirinyalı",
+    "Fener",
+    "Meltem",
+    "Güzeloba",
+    "Kızıltoprak",
+    "Çağlayan"
+  ],
+  "faqs": [
+    {
+      "q": "Kaleiçi'ndeki pansiyonumuz için rezervasyon platformlarını bırakmamız mı gerekir?",
+      "a": "Hayır. Kendi siteniz platformlarla birlikte çalışır. Önceki misafirlerinize, sosyal medya takipçilerinize ve sizi adınızla arayanlara doğrudan rezervasyon imkânı sunar; böylece komisyon ödediğiniz rezervasyonların payı zamanla azalabilir."
+    },
+    {
+      "q": "Antalya'ya gelmeden sitenin fotoğrafları nasıl çekilecek?",
+      "a": "Elinizde kaliteli fotoğraf varsa onları düzenleyerek kullanırız. Yoksa Antalya'da çalışan bir fotoğrafçıyla sizin anlaşmanızı öneririz; hangi karelerin gerektiğini bir çekim listesiyle önceden iletiriz."
+    },
+    {
+      "q": "Klinik sitesinde nelere dikkat etmek gerekiyor?",
+      "a": "Sağlık alanında tanıtım kuralları sıkıdır; önce-sonra görselleri, iddialı vaatler ve fiyat ilanları sorun yaratabilir. Metinleri bu çerçevede sade tutar, uzmanlık alanlarını ve randevu yolunu öne çıkarırız."
+    }
+  ]
+}

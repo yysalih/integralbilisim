@@ -1,0 +1,71 @@
+{
+  "slug": "menderes",
+  "name": "Menderes",
+  "title": "Menderes'te Yazlık Sahil ve Yerel İşletmelere Web Sitesi",
+  "description": "Menderes'te Gümüldür, Özdere ve Değirmendere'deki işletmeler için yazlık sezonuna göre reklam, emlak ve hizmet sitesi, belde bazlı yerel SEO.",
+  "h1": "Gümüldür'den Değirmendere'ye Menderes işletmeleri internette",
+  "lead": "Menderes'in sahil beldelerindeki yaz işletmeleri ile iç kesimdeki üretici ve esnaf için, iki farklı müşteriye birden hitap eden dijital çözümler hazırlıyoruz.",
+  "intro": [
+    "Menderes, İzmir merkezinin güneyinde, hem sahili hem de tarım alanları olan geniş bir ilçedir. Gümüldür ve Özdere yazın yazlıkçılarla dolarken, Değirmendere, Görece ve Tekeli gibi iç kesim yerleşimleri yıl boyu süren bir yaşama sahiptir. Ahmetbeyli yakınlarındaki Notion ve Klaros antik kentleri ilçeye tarih meraklısı ziyaretçi de çeker. İlçe merkezinin eski adı Cumaovası'dır ve birçok kişi hâlâ bu adı kullanır.",
+    "Menderes'te ofisimiz yok; çalışmalarımızı Şişli Esentepe'den uzaktan yürütüyoruz. Görüşmeleri görüntülü arama ve telefonla yapar, içerik ve onayları WhatsApp ile e-posta üzerinden ilerletiriz. Böylece sezon yoğunluğunda bile işinizi bırakmadan dijital işlerinizi sürdürebilirsiniz."
+  ],
+  "economy": {
+    "heading": "Yazlık nüfus ve kentin genişleyen sınırı",
+    "text": "Menderes, İzmir'in büyüyen nüfusundan pay alan bir ilçedir. Kent merkezine yakın kesimlerde konut ve küçük sanayi gelişirken, sahil beldelerinde yazlık konut ve turizm ağır basar. Bu, işletmelerin iki ayrı müşteri profiline hizmet etmesi demektir: yılın tamamında yerleşik halk, yazın ise kısa süreliğine gelen yazlıkçı. Market, emlak, tadilat ve restoran gibi işletmeler için dijitalde bu iki kitleye ayrı mesajlar vermek gerekir."
+  },
+  "needs": [
+    {
+      "heading": "Yazlıkçıya sezon öncesi hatırlatma",
+      "text": "Gümüldür ya da Özdere'de yazlığı olan aileler, sezon açılmadan önce tadilat, temizlik, bahçe bakımı ve klima servisi gibi hizmetleri arar. Bu işleri yapan işletmeler için bahar aylarında başlayan kısa süreli reklamlar ve hızlı yanıt veren bir iletişim kanalı önemlidir."
+    },
+    {
+      "heading": "Emlakçının ilan ve bölge tanıtımı",
+      "text": "Menderes'te emlak işi hem yerleşik konut hem de yazlık pazarına hitap eder. Portföyü kendi sitenizde göstermek ve beldeleri anlatan rehber sayfalar hazırlamak, ilan sitelerinin dışında da bulunabilir olmanızı sağlar."
+    },
+    {
+      "heading": "Sahil restoranında sezonluk menü",
+      "text": "Yaz aylarında açılan sahil restoranları ve beach işletmeleri için güncel menü, çalışma saatleri ve yol tarifinin internette doğru görünmesi, misafirin sizi tercih etmesini kolaylaştırır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "google-ads-reklami",
+      "why": "Sahil beldelerinde yazlık bakım ve servis işi yapanlar için, sezon öncesi haftalara sıkıştırılmış konum hedefli reklamlar bütçeyi verimli kullanır."
+    },
+    {
+      "slug": "web-tasarim",
+      "why": "Emlak portföyü, hizmet listesi ya da menü gösteren, mobilde hızlı açılan bir site; Menderes'teki iki farklı müşteri kitlesini aynı çatı altında karşılar."
+    },
+    {
+      "slug": "kurumsal-kimlik",
+      "why": "Yeni açılan ya da büyüyen bir işletmenin tabelasının, aracının ve sosyal medya profilinin tutarlı görünmesi, kalabalık bir pazarda hatırlanmayı kolaylaştırır."
+    }
+  ],
+  "localSeo": {
+    "heading": "Belde adlarını hizmet alanına ekleyin",
+    "text": "Menderes'te müşteriler çoğu zaman ilçe adıyla değil, belde adıyla arama yapar: “Gümüldür tesisatçı”, “Özdere market”, “Değirmendere emlak” gibi. Google İşletme Profili'nde hizmet verdiğiniz beldeleri hizmet alanı olarak tek tek ekleyin. Sitenizde bu beldeler için ayrı sayfalar hazırlayacaksanız her birini yalnızca ad değiştirerek değil, o yerin ihtiyacına göre yazın; ancak o zaman aramalarda kalıcı bir görünürlük sağlar."
+  },
+  "neighborhoods": [
+    "Gümüldür",
+    "Özdere",
+    "Ahmetbeyli",
+    "Değirmendere",
+    "Görece",
+    "Tekeli",
+    "Cumaovası"
+  ],
+  "faqs": [
+    {
+      "q": "Yazlık sezonu bitince müşterim azalıyor; reklamı nasıl planlamalıyım?",
+      "a": "Bütçenin büyük kısmını sezon öncesine ve sezon başına ayırmak, kalan dönemde ise yerleşik halka yönelik daha küçük kampanyalarla devam etmek mantıklıdır. Reklam ayarlarını aylara göre birlikte planlarız."
+    },
+    {
+      "q": "Gümüldür ve Özdere'de ayrı şubelerimiz var; tek profil yeterli mi?",
+      "a": "Her şube için ayrı bir Google İşletme Profili açmak gerekir. Sitenizde de her şubenin adresini, çalışma saatini ve iletişim bilgisini ayrı bir bölümde göstermenizi öneririz."
+    },
+    {
+      "q": "Menderes ile Cumaovası adı karışıyor; sitede hangisini kullanmalıyız?",
+      "a": "Resmî ad Menderes'tir ve onu esas almalısınız. Yerel halk arasında eski ad hâlâ kullanıldığı için metinlerde bir iki yerde doğal biçimde anmak, bu adla arama yapanları da yakalamanıza yardımcı olur."
+    }
+  ]
+}

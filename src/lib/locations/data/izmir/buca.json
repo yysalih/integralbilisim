@@ -1,0 +1,71 @@
+{
+  "slug": "buca",
+  "name": "Buca",
+  "title": "Buca'da Mahalle İşletmelerine Web ve Harita Desteği",
+  "description": "Buca'nın kalabalık mahallelerinde kuaför, kurs, klinik ve dükkânlar için haritada görünürlük, sade web sitesi ve sosyal medya; uzaktan çalışıyoruz.",
+  "h1": "Buca'da müşteriniz çoğu zaman iki sokak ötede oturuyor",
+  "lead": "Buca'da iş, mahalleden mahalleye yayılan bir müşteri ağıyla döner. Yakınınızdaki insanın sizi telefonundan hemen bulmasını sağlıyoruz.",
+  "intro": [
+    "Buca, İzmir'in en kalabalık ilçelerinden biri ve büyük ölçüde bir yaşam alanı. Şirinyer, Kozağaç, Adatepe, Yıldız ve Tınaztepe gibi semtlerde apartmanlar arasında kuaförler, eczaneler, diş klinikleri, etüt merkezleri, pastaneler ve tamirciler sıralanıyor. Dokuz Eylül Üniversitesi'nin Tınaztepe yerleşkesi ve Buca'daki fakülteleri ilçeye ayrıca öğrenci hareketi katıyor.",
+    "Böyle bir ilçede müşteri genellikle yakında oturan biridir ve kararını “şimdi açık mı, kaç dakika uzakta, yorumları nasıl” sorularına göre verir. İntegral Bilişim bu soruların cevabını internette hazır tutmanıza yardım ediyor. İstanbul Şişli'deki ofisimizden, Buca'daki işletmelerle telefon, görüntülü görüşme ve WhatsApp üzerinden çalışıyoruz."
+  ],
+  "economy": {
+    "heading": "Konut yoğunluğunun yarattığı hizmet ekonomisi",
+    "text": "Buca'nın ticareti büyük sanayi tesislerinden çok mahalle ölçeğindeki hizmetlere dayanır. Çocuk sahibi aileler kurs, kreş ve oyun alanı arar; yaşlı nüfus eczane, fizik tedavi ve evde bakım hizmetine ihtiyaç duyar; öğrenciler uygun fiyatlı yemek ve kırtasiye ister. Bu talepler internette çok kısa ve yerel aramalara dönüşür: “yakınımdaki kuaför”, “Şirinyer diş hekimi”, “Buca etüt merkezi”. Rakip sayısı fazla olduğu için küçük farklar belirleyici olur: doğru çalışma saatleri, güncel fotoğraflar, telefona hızlı dönüş ve düzenli toplanmış yorumlar."
+  },
+  "needs": [
+    {
+      "heading": "Yorumlarla güven kazanmak",
+      "text": "Mahalle işletmesinde ağızdan ağıza tavsiye internete taşındı. Memnun müşteriye, işlem bitince kısa bir bağlantıyla yorum bırakmasını rica etmek ve gelen her yoruma birkaç cümleyle cevap vermek, haritadaki sıralamanızı ve tıklanma oranınızı olumlu etkiler."
+    },
+    {
+      "heading": "Randevu ve sipariş için kısa yol",
+      "text": "Kuaför, güzellik salonu ya da pastane için müşteriyi telefonda bekletmek yerine WhatsApp üzerinden randevu ya da sipariş almak çoğu zaman yeterlidir. Sitenizde bu butonun ilk ekranda görünmesi işi kolaylaştırır."
+    },
+    {
+      "heading": "Az bütçeyle düzenli görünürlük",
+      "text": "Buca'daki küçük işletmelerin çoğu büyük reklam bütçesi ayırmaz. Hazır bir web sitesi paketi, iyi kurulmuş bir İşletme Profili ve haftada birkaç düzenli paylaşım, mahalle ölçeğinde fark yaratmaya yetebilir."
+    }
+  ],
+  "services": [
+    {
+      "slug": "hazir-web-site",
+      "why": "Buca'daki bir kuaför, kurs ya da klinik için hızlı yayına giren, hizmet listesi, fotoğraf galerisi ve harita içeren hazır bir site çoğu zaman ihtiyacın tamamını karşılar."
+    },
+    {
+      "slug": "sosyal-medya-yonetimi",
+      "why": "Yeni dönem kayıtları, kampanya günleri ve önce-sonra görselleri düzenli paylaşıldığında aynı mahalledeki takipçiler müşteriye dönüşür."
+    },
+    {
+      "slug": "kartvizit-tasarimi",
+      "why": "Mahalle işletmesinde basılı kartvizit hâlâ işe yarar; üzerine eklenen bir karekodla müşteriyi doğrudan yorum sayfanıza ya da WhatsApp hattınıza yönlendirebilirsiniz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Buca'da haritada öne çıkmanın pratik yolu",
+    "text": "Buca geniş bir ilçe; Şirinyer'deki bir işletmeyle Kaynaklar'daki işletme aynı müşteriye hitap etmez. İşletme Profili'nde hizmet alanını gerçekten gidebildiğiniz ya da müşterinizin gelebildiği semtlerle sınırlayın. Kategoriyi doğru seçin, ana kategori olarak işinizi en dar biçimde tanımlayanı kullanın. Web sitenizde semt adını iletişim bölümünde ve sayfa başlığında bir kez geçirin; her paragrafa tekrar tekrar yazmayın. Haftalık bir gönderi ve dönemsel fotoğraf güncellemesi, profilin aktif olduğunu gösterir."
+  },
+  "neighborhoods": [
+    "Şirinyer",
+    "Kozağaç",
+    "Adatepe",
+    "Yıldız",
+    "Tınaztepe",
+    "Kuruçeşme",
+    "Çamlıkule"
+  ],
+  "faqs": [
+    {
+      "q": "Buca'da birden fazla şubemiz var; her biri için ayrı harita kaydı açabilir miyiz?",
+      "a": "Evet, müşteriyi kabul eden her fiziksel şube için ayrı bir İşletme Profili açılabilir. Sitenizde de her şubeye ait adres, çalışma saati ve telefonu ayrı bir sayfada vermek, doğru şubenin aramada çıkmasına yardımcı olur."
+    },
+    {
+      "q": "Evden çalışan bir hizmet işletmesiyim; adresimi göstermek zorunda mıyım?",
+      "a": "Hayır. Müşteriye kendiniz gidiyorsanız profili hizmet alanı işletmesi olarak kurup adresi gizleyebilir, yalnızca hizmet verdiğiniz semtleri belirtebilirsiniz."
+    },
+    {
+      "q": "Bütçemiz küçük; nereden başlamamızı önerirsiniz?",
+      "a": "Önce ücretsiz olan İşletme Profili'ni eksiksiz hâle getirin, ardından hazır bir web sitesiyle temel bilgileri tek yerde toplayın. Reklam bütçesini ancak bu ikisi oturduktan sonra, en çok kazandıran hizmetiniz için açmanızı öneririz."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "harmancik",
+  "name": "Harmancık",
+  "title": "Harmancık İşletmelerine Sade Web Sitesi ve Logo",
+  "description": "Harmancık'ta madencilik, hayvancılık ve küçük ölçekli tarımla uğraşan işletmeler ile esnaf için sade site, logo ve tanıtım materyali; telefon ve WhatsApp ile.",
+  "h1": "Harmancık'ta küçük işletmeye büyük şehir kadar düzgün bir dijital görünüm",
+  "lead": "Harmancık, Bursa'nın Kütahya ve Balıkesir sınırına yakın, sakin bir dağ ilçesi. Burada dijital iş, gösterişten çok doğru bilgiye ve kolay ulaşılabilirliğe dayanır.",
+  "intro": [
+    "Harmancık'ın ekonomisi madencilik, hayvancılık ve aile ihtiyacına yönelik küçük ölçekli tarım üzerine kuruludur. İlçe, özellikle krom yataklarıyla bilinir; madencilik faaliyetleri çevresinde nakliye, iş makinesi, yedek parça ve yemek gibi hizmetler oluşur. Köylerde ise büyükbaş ve küçükbaş hayvancılık önemli bir geçim kaynağıdır.",
+    "Bu ölçekte bir yerde işletmeler genellikle birbirini tanır; dışarıdan gelen müşteri ise sizi önce internette arar. Bir nakliyecinin, bir lokantanın ya da hayvan ürünleri satan bir ailenin telefon numarasının ve adresinin doğru görünmesi bile çok şey değiştirir. İntegral Bilişim olarak Harmancık'taki işletmelerle tamamen uzaktan, çoğunlukla WhatsApp üzerinden çalışıyoruz."
+  ],
+  "economy": {
+    "heading": "Maden sahası, mera ve köy ekonomisi",
+    "text": "Madencilik, ilçeye dışarıdan mühendis, şoför ve tedarikçi getirir; bu kişiler kalacak yer, yemek, araç tamiri ve yedek parça için internette arama yapar. Hayvancılıkla uğraşan aileler ise süt, peynir, et ve yün gibi ürünleri çoğunlukla yakın çevreye satar. Tarım arazisinin sınırlı olması, ürün çeşitliliğini azaltır ama kalite hikâyesini güçlendirir. Dijital tarafta öncelik, bu küçük işletmelerin haritada ve aramada eksiksiz, güncel bilgiyle yer almasıdır."
+  },
+  "needs": [
+    {
+      "heading": "Madencilik çevresindeki hizmet firmalarının bulunabilirliği",
+      "text": "Nakliye, iş makinesi kiralama, oto tamir ve yedek parça işletmeleri için güncel telefon, çalışma saatleri ve konum bilgisi, dışarıdan gelen ekiplerin ilk aradığı şeydir."
+    },
+    {
+      "heading": "Hayvansal ürünleri tanıtmak",
+      "text": "Peynir, tereyağı veya kurban dönemi satışı yapan aileler, ürünlerini ve iletişim bilgilerini gösteren tek sayfalık bir tanıtımla şehirdeki müşteriye ulaşabilir."
+    },
+    {
+      "heading": "Basılı materyalle desteklenen tanıtım",
+      "text": "Yaşlı nüfusun yoğun olduğu kırsal bölgelerde kartvizit ve el ilanı hâlâ işe yarar. Basılı malzemenin internet bilgileriyle aynı olması karışıklığı önler."
+    }
+  ],
+  "services": [
+    {
+      "slug": "hazir-web-site",
+      "why": "Harmancık'taki küçük bir işletme için teknik bakım gerektirmeyen, telefon numarası ve konumu öne çıkaran hazır bir site, maliyet açısından en makul başlangıçtır."
+    },
+    {
+      "slug": "kartvizit-tasarimi",
+      "why": "Maden sahasındaki ekiplere ya da pazarda müşteriye verilen bir kartvizit, QR kod ile web sitesine ve WhatsApp hattına yönlendirerek basılı ile dijitali birleştirir."
+    },
+    {
+      "slug": "domain-hosting",
+      "why": "Kendi alan adınız ve kurumsal e-posta adresiniz, madencilik şirketleri gibi kurumsal müşterilere teklif gönderirken daha güvenilir görünmenizi sağlar."
+    }
+  ],
+  "localSeo": {
+    "heading": "Küçük bir ilçede haritada eksiksiz olmak",
+    "text": "Harmancık'ta rakip sayısı az olduğu için Google İşletme Profili'ni eksiksiz dolduran işletme kolayca öne çıkar. Doğru kategori, gerçek fotoğraflar, güncel telefon ve çalışma saatleri yeterli bir başlangıçtır. Köy veya mahalle adınızı (ör. Akpınar, Dedebali, Gökçeler) açıklamaya ekleyin; dışarıdan gelen ziyaretçinin yol tarifi alabilmesi için iğnenin doğru yerde olduğundan emin olun."
+  },
+  "neighborhoods": [
+    "Akpınar",
+    "Alutça",
+    "Bekdemirler",
+    "Dedebali",
+    "Gökçeler",
+    "Gülözü",
+    "Nalbant"
+  ],
+  "faqs": [
+    {
+      "q": "Harmancık gibi küçük bir yerde web sitesine gerçekten ihtiyaç var mı?",
+      "a": "Her işletmenin tam bir siteye ihtiyacı yok. Bazen eksiksiz bir Google İşletme Profili ve tek sayfalık bir tanıtım yeterlidir. Hangisinin size uygun olduğunu ilk görüşmede birlikte değerlendiriyoruz."
+    },
+    {
+      "q": "Madencilik firmalarına teklif verirken nasıl bir sunum hazırlamalıyım?",
+      "a": "Araç ve ekipman listesi, daha önce yaptığınız iş türleri, sigorta ve belge bilgileri ile iletişim kanallarını içeren kısa bir PDF tanıtım dosyası işinizi görür. Tasarımını ve düzenini biz hazırlarız."
+    },
+    {
+      "q": "Bilgisayar kullanmıyorum; süreci telefonla yürütebilir miyiz?",
+      "a": "Yürütebiliriz. Fotoğraf ve bilgileri WhatsApp'tan gönderirsiniz, taslağı da telefonunuza ekran görüntüsü olarak yollarız. Onayı sesli mesajla vermeniz bile yeterli."
+    }
+  ]
+}

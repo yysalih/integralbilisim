@@ -1,0 +1,68 @@
+{
+  "slug": "orhangazi",
+  "name": "Orhangazi",
+  "title": "Orhangazi'de Zeytin, Turşu ve Sanayi Firmalarına Web",
+  "description": "Orhangazi'deki zeytin üreticileri, Gedelek turşucuları, gıda ve sanayi firmaları için kurumsal site, e-ticaret, marka tescili ve ihracat odaklı tanıtım.",
+  "h1": "İznik Gölü kıyısında zeytinden turşuya, Orhangazi ürünlerini dijitalde markalaştırmak",
+  "lead": "Orhangazi'de zeytin bir gelenek, Gedelek'te turşu bir sanayi. Bu ürünlerin raf ve ekranda da tanınan markalara dönüşmesi için web, tasarım ve tescil işini tek elden yürütüyoruz.",
+  "intro": [
+    "Orhangazi, İznik Gölü'nün batı ucunda, Bursa ile Yalova ve İstanbul arasındaki güzergâh üzerinde yer alır. İlçenin tarımsal kimliği zeytincilikle şekillenir; zeytin kooperatifleri ve işleme tesisleri uzun yıllardır bu ekonominin merkezindedir. Keramet mahallesinde yetişen zeytin ayrıca aranan bir üründür. Gedelek ise coğrafi işaretli turşusuyla bilinir; küçük bir yerleşimde çok sayıda imalathane, yurt içine ve yurt dışına turşu gönderir.",
+    "Otoyol bağlantısı ve konumu, Orhangazi'ye sanayi tesisleri de kazandırmıştır. Bu ekonomide dijital iş, ürünü raftan önce internette tanıtmak, ihracat alıcısına güven vermek ve markayı korumak anlamına gelir. İntegral Bilişim, Orhangazi'deki üreticilerle İstanbul'daki ofisinden, görüntülü toplantılar ve dosya paylaşımıyla çalışır; ürün fotoğrafları için size yol gösteren bir çekim listesi hazırlar."
+  ],
+  "economy": {
+    "heading": "Zeytin, turşu ve gıda işleme etrafında bir ekonomi",
+    "text": "Orhangazi'de ekonomi tarımla başlar ama işlenmiş gıdayla büyür. Zeytin hasadı, salamura ve paketleme süreçleri; turşu imalathanelerinin yıl boyu süren üretimi; bunlara eşlik eden ambalaj, nakliye ve depolama hizmetleri, ilçenin iş hacminin önemli kısmını oluşturur. Bu firmaların alıcıları zincir marketler, toptancılar ve yurt dışındaki ithalatçılardır. Hepsi tedarikçiyi önce internette inceler. Göl kıyısındaki tarım ve doğa ise ilçeye küçük ölçekli turizm ve yeme-içme işletmeleri de kazandırır."
+  },
+  "needs": [
+    {
+      "heading": "Coğrafi işaretli ürünü doğru anlatmak",
+      "text": "Gedelek turşusu veya bölge zeytini gibi ürünlerde coğrafi işaretin anlamını, üretim yöntemini ve belgeleri açıklayan sayfalar, ürünü benzerlerinden ayırır ve fiyat farkını gerekçelendirir."
+    },
+    {
+      "heading": "İhracat alıcısı için çok dilli ürün kataloğu",
+      "text": "Ambalaj boyutları, koli içi adetleri ve raf ömrü gibi bilgileri İngilizce ve gerektiğinde başka dillerde sunan bir katalog, ithalatçıyla yazışmaları kısaltır."
+    },
+    {
+      "heading": "Marka adının korunması",
+      "text": "Aynı köyden çıkan pek çok firma benzer isimler kullanabilir. Kendi marka adınızı tescil ettirmek, yıllar içinde kazandığınız bilinirliği güvence altına alır."
+    }
+  ],
+  "services": [
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Orhangazi zeytini ya da Gedelek turşusunu doğrudan tüketiciye satmak isteyen üreticiler için kavanoz ve koli seçenekli, kırılabilir ürün kargosuna uygun bir mağaza kuruyoruz."
+    },
+    {
+      "slug": "marka-tescil",
+      "why": "Yöresel ürüne kendi adını veren firmalar için marka araştırması ve tescil başvurusu, ürün tanındıkça değeri artan isminizi korur."
+    },
+    {
+      "slug": "brosur-katalog-tasarimi",
+      "why": "Zincir market ve ihracat görüşmelerinde kullanılan, ürün gamını ambalaj ve lojistik bilgileriyle anlatan bir katalog tasarlıyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Orhangazi ürünlerini aramada görünür kılmak",
+    "text": "“Gedelek turşusu satın al” veya “Orhangazi zeytini” gibi aramalar ilçe dışından yapılır; bu ifadeler ürün sayfalarında doğal biçimde geçmeli. Fabrika satış noktası olan firmalar Google İşletme Profili'nde mahalle adını (Gedelek, Keramet, Gölyaka, Sölöz) belirtmeli ve ziyaret saatlerini yazmalıdır. Göl kıyısındaki yeme-içme işletmeleri ise hafta sonu ve yaz saatlerini güncel tutmalı, fotoğraflarında göl manzarasını göstermelidir."
+  },
+  "neighborhoods": [
+    "Gedelek",
+    "Keramet",
+    "Gölyaka",
+    "Sölöz"
+  ],
+  "faqs": [
+    {
+      "q": "Turşu imalathanemiz yurt dışına satış yapıyor; siteye ne eklemeliyiz?",
+      "a": "İngilizce ürün sayfaları, ambalaj ve palet bilgileri, gıda güvenliği belgeleri ve bir toptan teklif formu temel ihtiyaçlardır. Hedef pazarınıza göre ek dil de düşünülebilir; bunu sipariş geçmişinize bakarak belirliyoruz."
+    },
+    {
+      "q": "Zeytin hasadı döneminde sosyal medyada ne paylaşmalıyız?",
+      "a": "Hasat, seçme, salamuraya yatırma gibi aşamaları gösteren kısa videolar hem güven verir hem de ilgi çeker. Bu içerikleri ön sipariş duyurusuyla birleştirmek, hasat sonrası satışları hızlandırır."
+    },
+    {
+      "q": "Marka tescili için firmamızın büyük olması gerekir mi?",
+      "a": "Gerekmez. Tek kişilik bir işletme de marka tescil başvurusu yapabilir. Önce benzer marka araştırması yapıyor, ardından uygun sınıflarda başvuruyu hazırlıyoruz."
+    }
+  ]
+}

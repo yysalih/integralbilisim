@@ -1,0 +1,71 @@
+{
+  "slug": "pendik",
+  "name": "Pendik",
+  "title": "Pendik Web Tasarım: Havalimanı, Teknopark ve Sanayi",
+  "description": "Sabiha Gökçen çevresindeki transfer ve otel işletmeleri, Kurtköy'ün sanayi firmaları ve Teknopark girişimleri için web sitesi, reklam ve mobil uygulama.",
+  "h1": "Havalimanından teknoparka, Pendik'in hareketli iş dünyası için dijital çözümler",
+  "lead": "Pendik'te müşteriniz bazen uçaktan yeni inmiş bir yolcu, bazen bir tedarik zinciri müdürü, bazen de yatırımcı arayan bir girişimci. Her biri için ayrı bir dil ve yapı kuruyoruz.",
+  "intro": [
+    "Pendik, ulaşım altyapısı en yoğun Anadolu yakası ilçelerinden biri. Sabiha Gökçen Havalimanı, hızlı tren istasyonu, Marmaray, metro hattı ve Yalova'ya giden arabalı feribot ilçeyi bir geçiş noktasına dönüştürüyor. Kurtköy çevresinde sanayi ve lojistik firmaları, havalimanının yanı başında ise Teknopark İstanbul'daki teknoloji şirketleri bulunuyor.",
+    "Bu çeşitlilik tek tip bir web sitesi yaklaşımını işe yaramaz kılıyor. Havalimanı transferi yapan bir firmanın ihtiyacı çok dilli ve mobilde hızlı bir rezervasyon sayfası; bir yazılım girişiminin ihtiyacı ise ürününü anlatan, belki bir de mobil uygulamaya uzanan bir yapı. Yüz yüze görüşmek isterseniz Şişli'deki ofisimize davet ederiz; ama görüşmelerin çoğunu zaman kaybetmemek için görüntülü yapıyoruz."
+  ],
+  "economy": {
+    "heading": "Ulaşım, sanayi ve teknolojinin kesiştiği nokta",
+    "text": "Pendik'in iş dünyası üç ana eksende şekilleniyor. Havalimanı çevresinde otel, araç kiralama, transfer, otopark ve kargo hizmetleri gelişmiş durumda. Kurtköy ve çevresindeki sanayi alanlarında üretim, depolama ve dağıtım yapan firmalar bulunuyor. Teknopark İstanbul ise yazılım, savunma ve elektronik alanında çalışan şirketleri ve girişimleri bir araya getiriyor. Sahil tarafında ise Pendik'in köklü çarşısı, balık lokantaları ve mahalle esnafı yaşamaya devam ediyor. Havalimanına bağlı işletmeler için müşteri çoğu zaman İstanbul dışından, hatta yurt dışından geldiği için yabancı dilde arama ve yorum büyük önem taşıyor."
+  },
+  "needs": [
+    {
+      "heading": "Yolcuya göre tasarlanmış rezervasyon sayfaları",
+      "text": "Transfer, otel ve araç kiralama firmalarının sitesi, havalimanında telefonla bakan yolcu için yazılmalı: büyük düğmeler, birkaç dilde net fiyat açıklaması ve WhatsApp üzerinden hızlı iletişim."
+    },
+    {
+      "heading": "Sanayi firmalarında güvenilir bir kurumsal yüz",
+      "text": "Kurtköy'deki bir üretici için site, yeni bir tedarikçinin ya da yurt dışı alıcının ilk kontrol ettiği yerdir. Üretim kapasitesini abartmadan, ürün gruplarını ve sertifikaları açıkça gösteren bir yapı tercih edilmeli."
+    },
+    {
+      "heading": "Ürün geliştiren girişimler için uygulama",
+      "text": "Teknopark'taki girişimler çoğu zaman bir web paneli ve buna bağlı mobil uygulama ister. İlk sürümü sade tutup kullanıcı geri bildirimine göre büyütmek, bütçeyi korur."
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-tasarim",
+      "why": "Havalimanı odaklı işletmeler için çok dilli, sanayi firmaları için ürün kataloğu içeren, girişimler için ürün tanıtımına odaklanan siteler tasarlıyoruz."
+    },
+    {
+      "slug": "google-ads-reklami",
+      "why": "“Sabiha Gökçen transfer” veya “Kurtköy otel” gibi aramalarda, farklı dillerde ve uçuş saatlerine göre zamanlanmış kampanyalar kuruyoruz."
+    },
+    {
+      "slug": "mobil-uygulama",
+      "why": "Rezervasyon, filo takibi ya da kendi ürününüz için iOS ve Android uygulamasını web paneliyle birlikte geliştiriyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Havalimanı aramalarında doğru yerde durmak",
+    "text": "Havalimanı çevresindeki işletmeler için en değerli aramalar “Sabiha Gökçen” ifadesini içerenlerdir. Google İşletme Profili'nde adresinizi Kurtköy veya bulunduğunuz mahalleyle eksiksiz girin, profil açıklamasında havalimanına olan ilişkinizi (servis, yakınlık, transfer) açıkça yazın. Yabancı misafirlerinizden İngilizce, Arapça ya da Rusça yorum gelirse bunları teşvik edin; farklı dillerdeki yorumlar o dillerdeki aramalarda yardımcı olur. Sahil tarafındaki esnaf ise Güzelyalı, Yenişehir veya Kaynarca gibi semt adlarını öne çıkarmalı."
+  },
+  "neighborhoods": [
+    "Kurtköy",
+    "Kaynarca",
+    "Güzelyalı",
+    "Yenişehir",
+    "Esenyalı",
+    "Velibaba",
+    "Çamçeşme"
+  ],
+  "faqs": [
+    {
+      "q": "Transfer firmamız için sitede online ödeme alabilir miyiz?",
+      "a": "Evet, sanal POS veya ödeme kuruluşu altyapısıyla online ödeme ekleyebiliyoruz. Bazı firmalar ödemeyi araçta almayı tercih ediyor; iki seçeneği birlikte sunmak da mümkün."
+    },
+    {
+      "q": "Teknoparktaki girişimimiz için önce web mi, mobil uygulama mı?",
+      "a": "Ürününüz kullanıcının sürekli yanında olmasını gerektirmiyorsa önce web ile başlamak daha hızlı ve ucuzdur. Bildirim, konum ya da kamera gibi özellikler ürünün merkezindeyse uygulamayı erken planlamak gerekir; bunu birlikte değerlendiririz."
+    },
+    {
+      "q": "Sanayi firması olarak yurt dışından talep almak istiyoruz; site nasıl kurulmalı?",
+      "a": "İngilizce sürüm şart, hedef pazarınıza göre başka diller de eklenebilir. Ürün sayfalarında teknik özellikleri, sertifikaları ve teklif formunu açıkça vermek, yabancı alıcının sizi ciddiye almasını sağlar."
+    }
+  ]
+}

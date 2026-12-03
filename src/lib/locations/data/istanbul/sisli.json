@@ -1,0 +1,72 @@
+{
+  "slug": "sisli",
+  "name": "Şişli",
+  "title": "Şişli Web Tasarım: Ofisimizin Bulunduğu İlçeden",
+  "description": "Ofisimiz Şişli Esentepe'de. Mecidiyeköy plazalarından Nişantaşı butiklerine ve Osmanbey'in giyim firmalarına web sitesi, e-ticaret ve marka tasarımı.",
+  "h1": "Şişli'deyiz: Esentepe'deki ofisimizden komşu işletmelere",
+  "lead": "2007'den beri faaliyet gösteren İntegral Bilişim'in ofisi Şişli Esentepe'de. Mecidiyeköy'deki bir şirketle, Nişantaşı'ndaki bir butikle ya da Osmanbey'deki bir giyim firmasıyla aynı ilçeyi paylaşıyoruz.",
+  "intro": [
+    "Şişli, İstanbul'un iş hayatının yoğunlaştığı ilçelerden biri. Büyükdere Caddesi boyunca Mecidiyeköy ve Esentepe'de yükselen plazalar şirket merkezlerine ev sahipliği yapıyor. Nişantaşı ve Teşvikiye moda markalarının, tasarımcı butiklerinin, güzellik ve estetik kliniklerinin adresi. Osmanbey ve Halaskargazi Caddesi çevresi hazır giyim ve tekstil ticaretiyle biliniyor. Bomonti, Kurtuluş ve Feriköy ise oteller, kafeler ve köklü mahalle yaşamıyla ilçenin başka bir yüzünü gösteriyor.",
+    "Ofisimiz Esentepe'de olduğu için Şişli'deki işletmelerle yüz yüze çalışmak bizim için olağan bir düzen. İlk görüşmeyi ofisimizde yapabilir, tasarım aşamalarını masa başında birlikte değerlendirebiliriz. Bu sayfada ilçedeki farklı işletme tiplerine göre neler önerdiğimizi bulacaksınız."
+  ],
+  "economy": {
+    "heading": "Plaza, moda ve tekstilin buluştuğu ilçe",
+    "text": "Şişli'nin iş dünyası üç ana eksen etrafında şekilleniyor. Mecidiyeköy, Esentepe ve Fulya'daki şirketler kurumsal site, işe alım sayfaları ve dijital reklam yönetimi gibi ihtiyaçlarla geliyor. Nişantaşı'ndaki moda ve güzellik işletmeleri için görsel kalite, marka tutarlılığı ve Instagram vitrini belirleyici. Osmanbey'de ise toptan ve perakende hazır giyim firmaları bayiye ve son tüketiciye aynı anda satış yapabilen altyapılar arıyor. Harbiye'deki kongre ve kültür mekânları, Bomonti'deki oteller ve ilçedeki özel hastaneler de etkinlik, konaklama ve sağlık odaklı bir hareketlilik yaratıyor."
+  },
+  "needs": [
+    {
+      "heading": "Plazadaki şirketin dijital yüzü",
+      "text": "Esentepe ya da Mecidiyeköy'deki bir şirket için web sitesi genellikle aday çalışanın, iş ortağının ve yatırımcının ilk baktığı yer. Hizmetleri net anlatan, ekibi tanıtan, kariyer başvurusu alan ve İngilizce sürümü bulunan bir site bu kitlenin beklentisini karşılar. Kurumsal e-posta ve barındırmanın aynı yerden yönetilmesi de bilgi işlem yükünü hafifletir."
+    },
+    {
+      "heading": "Nişantaşı butikleri için marka bütünlüğü",
+      "text": "Bir tasarımcı butiğinde ya da güzellik salonunda logo, mağaza poşeti, Instagram şablonu ve web sitesi aynı dili konuşmalı. Ürün ve hizmet fotoğraflarının sitede yüksek kalitede ama hızlı açılacak şekilde sunulması, lüks segmentte göz ardı edilemeyecek bir ayrıntı."
+    },
+    {
+      "heading": "Osmanbey'de toptan ve perakendeyi birleştirmek",
+      "text": "Osmanbey'deki giyim firmaları için bayiye seri bazında, son kullanıcıya adet bazında satış yapabilen bir e-ticaret yapısı stokların tek yerden yönetilmesini sağlar. Pazaryerlerine ürün aktarımı ve kargo entegrasyonu da bu yapının parçası olabilir."
+    }
+  ],
+  "services": [
+    {
+      "slug": "e-ticaret-web-siteleri",
+      "why": "Osmanbey ve Nişantaşı'ndaki giyim ve moda işletmeleri için bayi ve perakende satışını birlikte yöneten, kargo ve ödeme altyapısı hazır bir mağaza kuruyoruz."
+    },
+    {
+      "slug": "kurumsal-kimlik",
+      "why": "Nişantaşı'nda yeni açılan bir butikten Esentepe'deki bir danışmanlık firmasına, tabeladan sunum dosyasına kadar tutarlı bir görsel kimlik hazırlıyoruz."
+    },
+    {
+      "slug": "web-tasarim",
+      "why": "Aynı ilçede olduğumuz için tasarım sürecini ofiste yüz yüze toplantılarla yürütmek kolay; kurumsal sitenizi adım adım birlikte şekillendiriyoruz."
+    }
+  ],
+  "localSeo": {
+    "heading": "Şişli içinde semt rekabeti",
+    "text": "Şişli kelimesi tek başına geniş kalıyor; insanlar “Nişantaşı kuaför”, “Mecidiyeköy diş kliniği”, “Osmanbey toptan gömlek” gibi semt adlarıyla arıyor. Google İşletme Profili'nizde adresinizi tam ve semtle uyumlu yazın, sitenizin iletişim sayfasında da aynı biçimi kullanın. Osmanbey, Şişli-Mecidiyeköy ya da Gayrettepe gibi yakındaki metro istasyonunu yol tarifinde anmak hem ziyaretçiye yardımcı olur hem de semtle eşleşmeyi güçlendirir. Plazadaki ofislerde bina ve kat bilgisini eklemeyi, yorum yanıtlarında ise müşterinin aldığı hizmeti anmayı unutmayın."
+  },
+  "neighborhoods": [
+    "Mecidiyeköy",
+    "Esentepe",
+    "Nişantaşı",
+    "Teşvikiye",
+    "Osmanbey",
+    "Bomonti",
+    "Kurtuluş",
+    "Fulya"
+  ],
+  "faqs": [
+    {
+      "q": "Ofisinize gelip toplantı yapabilir miyiz?",
+      "a": "Evet, Esentepe'deki ofisimizde hafta içi çalışma saatlerinde randevuyla görüşüyoruz. Şişli içinden gelen işletmelerle tasarım aşamalarını da çoğu zaman ofiste birlikte değerlendiriyoruz; isteyene görüntülü görüşme seçeneği her zaman açık."
+    },
+    {
+      "q": "Nişantaşı'ndaki kliniğimiz için Instagram mı, Google mı daha önemli?",
+      "a": "Estetik ve güzellik alanında Instagram işlerinizi görsel olarak sergilediğiniz yer; Google ise kliniğin adını ya da hizmeti arayan kişinin sizi bulduğu yer. İkisi birbirini tamamlıyor. Sağlıkla ilgili tanıtımlarda mevzuattan kaynaklanan sınırlamalar bulunduğu için içerikleri bu çerçevede hazırlıyoruz."
+    },
+    {
+      "q": "Osmanbey'deki firmamız pazaryerlerinde satıyor; ayrıca kendi sitemiz gerekir mi?",
+      "a": "Pazaryerleri satış hacmi için önemli, ancak müşteri ilişkisi ve marka orada sınırlı kalıyor. Kendi siteniz komisyonsuz satış, kendi müşteri listeniz ve bayilerinize özel fiyatlandırma gibi imkânlar sunar. Stokların pazaryerleriyle eşitlenmesi de kurulumda planlanabilir."
+    }
+  ]
+}
