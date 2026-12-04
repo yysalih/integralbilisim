@@ -1,0 +1,117 @@
+{
+  "slug": "meta-title-ve-meta-description-nasil-yazilir",
+  "title": "Meta Title ve Meta Description Nasıl Yazılır? Örneklerle Rehber",
+  "category": "SEO",
+  "accent": "#3B82F6",
+  "excerpt": "Google'da sayfanızın başlığını ve açıklamasını nasıl yazacağınızı öğrenin. Örnekler, sık yapılan hatalar ve KOBİ'ler için kısa bir kontrol listesi bu yazıda.",
+  "body": [
+    {
+      "text": "Google'da bir sayfa çıktığında kullanıcının ilk gördüğü şey iki metindir: sayfanın başlığı ve altındaki kısa açıklama. Teknik dilde bunlar başlık etiketi (title) ve meta açıklama (meta description) olarak geçer. Bu metinler tek başına sıralamanızı belirlemez, ama aramada sizin sayfanızın tıklanıp tıklanmayacağını doğrudan etkiler. Bu yazıda, web sitesini kendisi yöneten KOBİ sahipleri ve ekipleri için bu iki metnin nasıl yazılacağını, örneklerle ve sade bir dille anlatıyoruz."
+    },
+    {
+      "heading": "Başlık etiketi ve meta açıklama nedir?",
+      "text": "Başlık etiketi, sayfanın adıdır. Tarayıcı sekmesinde görünür ve çoğu zaman arama sonuçlarında ana bağlantı metni olarak çıkar. Meta açıklama ise sayfanın kısa özetidir ve başlığın altında yer alır. Google, arama sonuçlarındaki başlığı yazarken yalnızca başlık etiketine bakmaz; sayfadaki büyük başlıklara, bağlantı metinlerine ve diğer öğelere de bakabilir. Meta açıklama için de benzer bir durum vardır: Google önce sayfa içeriğine bakar, ama meta açıklama sayfayı daha iyi anlatıyorsa onu kullanabilir."
+    },
+    {
+      "heading": "Meta title nasıl yazılır?",
+      "text": "Kısa cevap: sayfanın konusunu dürüstçe, kısa ve sorgunuzdaki ana kelimeyle yazın, marka adını sona ekleyin. Google'ın başlık bağlantısı yönergeleri her sayfanın kısa ve açıklayıcı bir başlığı olmasını, 'Ana sayfa' gibi belirsiz ifadelerden kaçınılmasını istiyor. Sabit bir karakter sınırı yoktur; ama uzun başlıklar cihaz genişliğine göre kısaltılabilir. Bu yüzden önemli kelimeleri başa yazmak iyi bir alışkanlıktır."
+    },
+    {
+      "text": "Başlığı yazarken şu beş adımı izleyebilirsiniz."
+    },
+    {
+      "text": "1. Sayfanın tek bir ana konusunu seçin. Bir sayfa hem hizmetleri, hem iletişim bilgilerini, hem de şirket hikâyesini aynı başlıkta anlatmaya çalışmamalıdır."
+    },
+    {
+      "text": "2. Ana anahtar kelimenizi başa yakın yazın ve müşterinizin kullandığı dili seçin. Hangi kelimelerle arandığını bilmiyorsanız Anahtar Kelime Araştırması Nasıl Yapılır? Adım Adım Rehber yazımıza bakabilirsiniz."
+    },
+    {
+      "text": "3. Başlığı kısa tutun. Kesilme riskini azaltmak için en önemli bilgiyi ilk yarıya koyun."
+    },
+    {
+      "text": "4. Marka adını sona ekleyin ve arasına bir ayraç koyun. Ana sayfada marka tanıtımı biraz daha uzun olabilir."
+    },
+    {
+      "text": "5. Her sayfa için farklı bir başlık yazın. Tüm sayfalarda aynı kalıbı kullanıp yalnızca bir kelimeyi değiştirmek, her sayfanın kendi konusunu anlatmasını engeller."
+    },
+    {
+      "text": "Bir mobilya mağazasında koltuk kılıfı sayfasını örnek alalım. 'Ana Sayfa | Örnek Mobilya' başlığı sayfa hakkında hiçbir bilgi vermez. 'Koltuk Kılıfı Ölçü Rehberi | Örnek Mobilya' ise okuyucuya sayfada ne bulacağını söyler. Buna karşılık 'koltuk kılıfı, koltuk kılıfı modelleri, ucuz koltuk kılıfı, koltuk kılıfı çeşitleri' gibi bir kelime yığını anahtar kelime doldurmadır. Hem okuyucuya bir şey kazandırmaz, hem de Google'ın spam politikalarına aykırıdır."
+    },
+    {
+      "heading": "Meta açıklama nasıl yazılır?",
+      "text": "Meta açıklama, sayfanın ne sunduğunu ve okuyucunun neden tıklaması gerektiğini birkaç cümlede anlatmalıdır. Google meta açıklama için bir üst sınır belirtmez, ancak arama sonuçlarında metin cihaza göre kesilir. Bu nedenle ilk cümlede sorunun cevabını ya da net bir faydayı verin. Her sayfa için özgün bir açıklama yazmak da önemlidir; Google, sayfalar arasında aynı ya da çok benzer açıklamaların arama sonuçlarında işe yaramadığını belirtiyor."
+    },
+    {
+      "text": "Yazarken dört soruya cevap verin: Bu sayfa ne sunuyor? Kime yönelik? Okuyucu ne kazanır? Sonraki adım ne? Örnek olarak bir kahve atölyesinin toptan sipariş sayfasını düşünelim: 'Toptan kahve siparişi nasıl verilir? Sipariş adımları, teslimat ve ödeme bilgileri ile sık sorulan soruların cevapları bu sayfada.' Bu açıklama sayfa içeriğiyle uyumludur ve okuyucuya ne bulacağını açıkça söyler."
+    },
+    {
+      "text": "Dikkat edilmesi gereken bir nokta var: Google her zaman sizin yazdığınız metni göstermeyebilir. Arama sorgusuyla sayfanın başka bir bölümü daha uyumluysa, sonuçta o parça görünebilir. Bu yüzden açıklamada abartılı vaatler yazmak yerine sayfadaki gerçek içeriği özetleyin."
+    },
+    {
+      "heading": "Ana sayfa için başlık ve açıklama nasıl farklı olmalı?",
+      "text": "Ana sayfa, sitenizin en çok ziyaret edilen ve markanızı en iyi anlatan sayfasıdır. Burada başlık, işletmenin adını ve ne yaptığını birlikte anlatmalıdır. Açıklama ise kime hizmet verdiğinizi ve nasıl bir hizmet sunduğunuzu söylemelidir. Google, ana sayfa için site geneline dair bir açıklama kullanmayı öneriyor. Ana sayfada marka tanıtımı, diğer sayfalardaki başlıklardan biraz daha uzun olabilir."
+    },
+    {
+      "text": "Örnek bir mobilya mağazasının ana sayfası için başlık 'Örnek Mobilya | Özel Ölçü Koltuk Kılıfı ve Döşeme' olabilir. Açıklama ise 'Koltuk kılıfı, minder ve döşeme işlerinde ölçüye göre üretim yapıyoruz. Ölçü alma adımlarını, malzeme seçeneklerini ve teslim sürecini bu sayfadan öğrenebilirsiniz.' gibi bir metin olur. Bu iki metin de sayfanın gerçekten ne yaptığını söyler ve arama sorgusuyla uyumludur. Metni yazdıktan sonra, sayfanın başına gelen bir ziyaretçinin ne bulacağını tahmin edip edemediğini kendinize sorun."
+    },
+    {
+      "heading": "Hangi sayfalardan başlamalısınız?",
+      "text": "Önce arama trafiği alan ve müşteri teklifi ya da satışı getiren sayfalardan başlayın: ana sayfa, hizmet sayfaları, ürün sayfaları ve en çok okunan blog yazıları. Tüm siteyi tek seferde değiştirmeye çalışmak yerine sayfaları gruplar halinde düzenlemek, sonucu izlemeyi kolaylaştırır."
+    },
+    {
+      "text": "Hangi sayfaların düzeltilmesi gerektiğini Google Search Console'daki Performans raporundan görebilirsiniz. Gösterim sayısı yüksek ama tıklama sayısı düşük olan sayfalar, çoğu zaman başlığı ya da açıklamayı yeniden yazmanın en kolay kazanımıdır. Search Console'un kurulumu için Google Search Console Nasıl Kurulur? KOBİ'ler İçin Adım Adım Rehber yazımıza bakabilirsiniz."
+    },
+    {
+      "text": "Mevcut bir sitenin başlıklarını değiştirirken dikkatli olun. Google, güncellemelerin yansımasının günler ya da haftalar sürebileceğini belirtiyor. Değişikliği birkaç sayfayla başlatıp sonuçları birkaç hafta izlemek, hangi değişikliğin işe yaradığını anlamanızı sağlar. Sayfa adresleri de değişiyorsa eski adreslerden yeni adreslere yönlendirme kurmayı ihmal etmeyin. Bu konuda Web Sitesi Yenilerken SEO Kaybı Nasıl Önlenir? KOBİ'ler İçin Rehber yazımıza bakabilirsiniz."
+    },
+    {
+      "heading": "En sık yapılan hatalar nelerdir?",
+      "text": "Başlık ve açıklama çalışmalarında en sık görülen hatalar şunlardır. Sayfalarınızı kontrol ederken her birini aklınızda tutun."
+    },
+    {
+      "text": "1. Tüm sayfalarda aynı başlığı kullanmak. Şablon başlık, sayfaların birbirinden ayrılmasını zorlaştırır. Her sayfanın kendi konusunu yansıtması gerekir."
+    },
+    {
+      "text": "2. Tek kelimelik başlıklar. 'Hizmetlerimiz', 'Hakkımızda' ya da 'Ürünler' gibi başlıklar, sayfanın hangi hizmeti ya da ürünü anlattığını göstermez. Konuyu ve markayı birlikte yazın."
+    },
+    {
+      "text": "3. Anahtar kelime yığını oluşturmak. Başlığa ya da açıklamaya aynı kelimeleri sıralamak hem okumayı zorlaştırır hem de spam olarak değerlendirilebilir."
+    },
+    {
+      "text": "4. Başlıkla içerik arasında uyumsuzluk. Başlıkta vaat edilen bilgi sayfada yoksa okuyucu hayal kırıklığına uğrar ve geri döner. Başlık, içeriğin dürüst bir özeti olmalıdır."
+    },
+    {
+      "text": "5. Açıklamayı hiç yazmamak. Yazmadığınızda Google sayfadan kendi metnini seçer ve metin üzerindeki kontrol sizden çıkar."
+    },
+    {
+      "text": "6. Eski meta keywords etiketine emek harcamak. Google, bu etiketi arama sıralamasında kullanmadığını 2009'da Search Central blogunda duyurdu. Bu alanı doldurmak sıralamanıza katkı sağlamaz; zamanınızı başlık ve açıklamaya ayırın."
+    },
+    {
+      "heading": "E-ticaret ve hazır sitelerde nerede düzenlenir?",
+      "text": "Birçok site yönetim panelinde her sayfa için ayrı bir SEO başlığı ve meta açıklama alanı bulunur. Bu alanlar boş bırakıldığında sistem sayfa adından ya da site adından otomatik bir metin üretebilir; bu da birçok sayfanın aynı görünmesine yol açabilir. Panelinizde bu alanları bulamazsanız, sitenizi hazırlayan ekibe sormanız yeterlidir."
+    },
+    {
+      "text": "E-ticaret sitelerinde ürün sayfası için ürün adı, ayırt edici bir özellik ve marka adını birlikte kullanabilirsiniz. Örneğin 'Kablosuz Kulaklık, Siyah | Örnek Mağaza' gibi bir başlık, ürünün ne olduğunu hemen anlatır. Yüzlerce ürününüz varsa hepsini bir anda değiştirmeye çalışmayın. Önce en çok satan ve en çok ziyaret alan ürünlerden başlayın. Ürün sayfası SEO'su için E-Ticaret Ürün Sayfası SEO'su Nasıl Yapılır? Adım Adım Rehber yazımıza da bakabilirsiniz."
+    },
+    {
+      "heading": "Yazdıktan sonra nasıl kontrol edersiniz?",
+      "text": "Yayından sonra üç kontrol yapın. Önce sayfanın başlığını tarayıcı sekmesinde okuyun; kesilmiş ya da anlamsız görünüyorsa düzeltin. Sonra Google Search Console'da URL denetimi aracıyla sayfanın Google tarafından nasıl görüldüğüne bakın. Son olarak birkaç hafta sonra Performans raporunda o sayfanın tıklama sayısını ve tıklama oranını önceki dönemle karşılaştırın."
+    },
+    {
+      "text": "Sayfa sayınız fazlaysa her sayfayı tek tek açmak zaman alır. Bu durumda bir site tarama aracıyla eksik, yinelenen ya da çok uzun başlıkları toplu halde bulabilirsiniz. Bu liste, düzeltmelere başlamak için iyi bir çıkış noktasıdır."
+    },
+    {
+      "heading": "Sık sorulan sorular",
+      "text": "Meta keywords etiketini doldurmam gerekir mi? Gerekmez. Google bu etiketi arama sıralamasında kullanmadığını 2009'da duyurdu. Eski panelinizde bu alan varsa doldurmanız ya da boş bırakmanız sıralamanızı değiştirmez. Önceliğiniz başlık ve meta açıklama olmalıdır."
+    },
+    {
+      "text": "Başlığı değiştirirsem sıralamam düşer mi? Bunu kesin olarak söylemek mümkün değil. Google sayfayı yeniden taradıktan sonra yeni başlık görünür ve bu birkaç gün ya da hafta sürebilir. Değişiklikten sonra Performans raporunu birkaç hafta izleyin ve tıklama ile gösterim değişimine bakarak değerlendirin."
+    },
+    {
+      "text": "Meta açıklamayı yazmazsam ne olur? Google sayfa içeriğinden bir açıklama üretebilir, yani sayfanız yine görünür. Ancak metnin ne olacağı sizin kontrolünüzde olmaz. Önemli sayfalar için kendi açıklamanızı yazmak, arama sonuçlarındaki mesajı sizin belirlemenizi sağlar."
+    },
+    {
+      "text": "Web sitenizdeki başlık ve açıklamaları düzenlemek, sitenin genel SEO durumunu anlamakla başlar. Sayfalarınızın durumunu birlikte değerlendirmek isterseniz İletişim sayfamız üzerinden bize ulaşabilirsiniz. Hangi sayfadan başlamanız gerektiğini birlikte belirleyebiliriz."
+    }
+  ]
+}
