@@ -6,11 +6,15 @@ import { COMPANY } from "@/lib/company";
 import { mediaUrl } from "@/lib/media";
 import { cn } from "@/lib/utils";
 
-/** Kurumsal menüsü. href verilen öğeler yeni sekmede açılan dış bağlantıdır. */
+/**
+ * Kurumsal menüsü. href verilen öğeler yeni sekmede açılır.
+ * Tanıtım broşürü public/integralbilisim.pdf dosyasından sunulur.
+ */
 const KURUMSAL_LINKS: { label: string; to?: string; href?: string; hash?: string }[] = [
   { label: "Hizmetler", to: "/hizmetler" },
   { label: "Hizmet Bölgeleri", to: "/hizmet-bolgeleri" },
   { label: "Misyon & Vizyon", to: "/hakkimizda", hash: "misyon-vizyon" },
+  { label: "Tanıtım", href: "/integralbilisim.pdf" },
   { label: "Gizlilik Politikası", to: "/gizlilik-politikasi" },
 ];
 
