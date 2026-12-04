@@ -9,6 +9,7 @@ import { cn } from "@/lib/utils";
 /** Kurumsal menüsü. Tanıtım dosyası dış bağlantıdır. */
 const KURUMSAL_LINKS: { label: string; to?: string; href?: string; hash?: string }[] = [
   { label: "Hizmetler", to: "/hizmetler" },
+  { label: "Hizmet Bölgeleri", to: "/hizmet-bolgeleri" },
   { label: "Misyon & Vizyon", to: "/hakkimizda", hash: "misyon-vizyon" },
   { label: "Tanıtım", href: "https://integralbilisim.com/integralbilisim.pdf" },
   { label: "Gizlilik Politikası", to: "/gizlilik-politikasi" },
