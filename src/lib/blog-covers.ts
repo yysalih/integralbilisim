@@ -72,6 +72,10 @@ export const BLOG_COVERS: Record<string, BlogCover> = {
     "image": "/blog/kimler-web-sitesi-yaptirmali-kapak.jpg",
     "alt": "Kimler Web Sitesi Yaptırmalı? yazısının kapak görseli: web sayfası taslağı gösteren tarayıcı penceresi; Esnaf ve mağazalar, Şirketler ve Klinikler başlıkları."
   },
+  "meta-title-ve-meta-description-nasil-yazilir": {
+    "image": "/blog/meta-title-ve-meta-description-nasil-yazilir-kapak.jpg",
+    "alt": "Meta Title ve Meta Description Nasıl Yazılır? yazısının kapak görseli: arama sonuçlarını gösteren tarayıcı penceresi; Başlık ve açıklama, Kontrol listesi ve Sıralama başlıkları."
+  },
   "mobil-uygulamalarda-en-cok-yapilan-10-guvenlik-hatasi": {
     "image": "/blog/mobil-uygulamalarda-en-cok-yapilan-10-guvenlik-hatasi-kapak.jpg",
     "alt": "Mobil Uygulamalarda En Çok Yapılan 10 Güvenlik Hatası yazısının kapak görseli: güvenlik uyarısı gösteren telefon ekranı; Şifreleme, Kimlik doğrulama ve Güvenlik açıkları başlıkları."

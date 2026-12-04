@@ -287,7 +287,7 @@ const TOPIC_RULES: { re: RegExp; chip: Chip; kind?: Kind }[] = [
   { re: /reklam|google ads/i, chip: ["Megaphone", "Reklam"], kind: "chart" },
   { re: /içerik|blog/i, chip: ["FileText", "İçerik"] },
   { re: /bağlantı|backlink|link/i, chip: ["Link", "Bağlantılar"] },
-  { re: /başlık etiketi|meta|title/i, chip: ["Type", "Başlık ve açıklama"] },
+  { re: /başlık etiketi|meta|title/i, chip: ["Type", "Başlık ve açıklama"], kind: "search" },
   { re: /görsel|fotoğraf|alt metin/i, chip: ["Image", "Görseller"] },
   { re: /trafik|ziyaretçi/i, chip: ["TrendingUp", "Trafik"] },
   { re: /maliyet|fiyat|bütçe/i, chip: ["Wallet", "Bütçe"] },
@@ -308,13 +308,28 @@ const CATEGORY_COLORS: Record<string, string[]> = {
 };
 const hash = (s: string) => [...s].reduce((h, ch) => (h * 31 + ch.charCodeAt(0)) >>> 0, 7);
 
+/** Başlığın soru kısmından kısa arama ifadesi: "Meta Title ve ... Nasıl Yazılır?" → "meta title ve meta description". */
+const searchQuery = (title: string, max = 32) => {
+  const q = (/^(.+?)\?/.exec(title)?.[1] ?? title)
+    .replace(/\s+(nedir|nasıl\s+\S+|neden\s+\S+|ne\s+kadar\s+\S+)$/i, "")
+    .toLocaleLowerCase("tr");
+  if (q.length <= max) return q;
+  return q.slice(0, max).replace(/\s+\S*$/, "");
+};
+
 const autoSpec = (p: PostLite): Spec => {
   const base = CATEGORY_DEFAULTS[p.category] ?? CATEGORY_DEFAULTS["Web Tasarım"];
   const head = p.title;
-  const rest = [p.excerpt ?? "", ...(p.body ?? []).map((b) => b.heading ?? "")].join(" ");
+  const excerpt = p.excerpt ?? "";
+  const headings = (p.body ?? []).flatMap((b) => (b.heading ? [b.heading] : []));
+  // Metinde geçen bir kavram ancak özette ya da en az iki ara başlıkta geçiyorsa
+  // konudur; tek bir örnek bölümü (ör. "E-ticaret sitesi için örnek") kapağı
+  // başka konuya kaydırmasın.
+  const inRest = (re: RegExp) =>
+    re.test(excerpt) || headings.filter((h) => re.test(h)).length >= 2;
   const hits = [
     ...TOPIC_RULES.filter((r) => r.re.test(head)),
-    ...TOPIC_RULES.filter((r) => !r.re.test(head) && r.re.test(rest)),
+    ...TOPIC_RULES.filter((r) => !r.re.test(head) && inRest(r.re)),
   ];
   const chips: Chip[] = [];
   for (const h of hits) if (!chips.some(([, l]) => l === h.chip[1])) chips.push(h.chip);
@@ -322,11 +337,14 @@ const autoSpec = (p: PostLite): Spec => {
   const lead = hits[0];
   const colors = CATEGORY_COLORS[p.category] ?? [base.bg];
   const bg = colors[hash(p.slug) % colors.length];
+  const kind = hits.find((h) => h.kind)?.kind ?? base.kind;
   return {
     ...base,
     bg,
     ink: bg === C.coral ? "#1B2A6B" : undefined,
-    kind: hits.find((h) => h.kind)?.kind ?? base.kind,
+    kind,
+    // Arama çizimindeki kutuya yazının kendi sorusu yazılır ("meta title ve meta description").
+    url: kind === "search" ? searchQuery(p.title) : base.url,
     icon: lead?.chip[0] ?? base.icon,
     chips: chips.slice(0, 3) as Spec["chips"],
   };
