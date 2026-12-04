@@ -66,7 +66,17 @@ const toSummaryWithCover = (r: Omit<PostRow, "body">) => withCover(toSummary(r))
  * Supabase istemcisi yalnızca sunucuda yüklenir. Statik içe aktarım, bu modül
  * rotalardan çağrıldığı için istemci paketinde yasaklanıyor.
  */
-const readClient = async () => (await import("@/lib/supabase.server")).supabaseRead();
+let warned = false;
+const readClient = async () => {
+  const db = (await import("@/lib/supabase.server")).supabaseRead();
+  if (!db && !warned) {
+    warned = true;
+    console.warn(
+      "[blog] Supabase yapılandırılmamış (SUPABASE_URL / SUPABASE_ANON_KEY yok); koddaki statik yazılar gösteriliyor.",
+    );
+  }
+  return db;
+};
 
 /**
  * Yazı listesi.

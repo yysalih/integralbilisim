@@ -8,9 +8,12 @@ import { createClient, type SupabaseClient } from "@supabase/supabase-js";
  * Okuma için anon anahtar + RLS yeterlidir (yalnızca yayımlanmış içerik gelir).
  * Yazma işlemleri service_role ister; o anahtar hiçbir zaman tarayıcıya inmez.
  */
-const url = process.env.SUPABASE_URL;
-const anonKey = process.env.SUPABASE_ANON_KEY;
-const serviceKey = process.env.SUPABASE_SERVICE_ROLE_KEY;
+/** Panele yapıştırılırken kalan boşluk ya da tırnaklar bağlantıyı bozmasın. */
+const clean = (v: string | undefined) => v?.trim().replace(/^["']|["']$/g, "") || undefined;
+
+const url = clean(process.env.SUPABASE_URL);
+const anonKey = clean(process.env.SUPABASE_ANON_KEY);
+const serviceKey = clean(process.env.SUPABASE_SERVICE_ROLE_KEY);
 
 /** Supabase yapılandırılmadıysa uygulama statik içerikle çalışmaya devam eder. */
 export const isSupabaseConfigured = Boolean(url && anonKey);
