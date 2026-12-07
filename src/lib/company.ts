@@ -39,3 +39,32 @@ export const yearsInBusiness = () => new Date().getFullYear() - COMPANY.foundedY
 
 export const whatsappLink = (message?: string) =>
   `https://wa.me/${COMPANY.whatsappNumber}${message ? `?text=${encodeURIComponent(message)}` : ""}`;
+
+/**
+ * Aynı gruptaki şirketler. Gerçek ve karşılıklı bir ilişki: integralgeo.ai de
+ * /referanslar sayfasında integralbilisim.com'a "Grup şirketi" olarak bağlanır.
+ * Bağlantılara nofollow/sponsored konmaz; metin her yerde yalnızca marka adıdır.
+ */
+export const GROUP_COMPANIES = [
+  {
+    name: "Integral GEO",
+    url: "https://integralgeo.ai/",
+    field: "Yapay zeka görünürlüğü (GEO)",
+  },
+] as const;
+
+export const INTEGRAL_GEO = GROUP_COMPANIES[0];
+/** Integral GEO'daki kavram rehberi; hizmetler sayfasındaki GEO bölümünden bağlanır. */
+export const GEO_GUIDE_URL = "https://integralgeo.ai/geo-nedir";
+
+/**
+ * Hizmetler sayfasındaki "Yapay zeka görünürlüğü (GEO)" bölümünün metni.
+ * llms-full.txt de aynı metni kullanır; ikisi ayrışmasın diye tek yerde durur.
+ */
+export const GEO_SERVICE = {
+  heading: "Yapay zeka görünürlüğü (GEO)",
+  paragraphs: [
+    "Müşterileriniz bir ürünü ya da hizmeti artık yalnızca arama motorunda aramıyor; ChatGPT ve Gemini gibi yapay zeka asistanlarına da soruyor. Bu asistanların verdiği cevapta markanızın adı geçiyor mu, işiniz doğru anlatılıyor mu, siteniz kaynak olarak gösteriliyor mu? GEO (generative engine optimization), bu üç sorunun cevabını takip edip iyileştirme çalışmasıdır.",
+    "Bu hizmeti grup şirketimiz Integral GEO'nun platformuyla birlikte sunuyoruz. Platform, markanızın yapay zeka cevaplarındaki yerini düzenli olarak takip eder; biz de çıkan bulgulara göre sitenizin içeriğini, teknik yapısını ve yapısal verisini düzenliyoruz.",
+  ],
+} as const;

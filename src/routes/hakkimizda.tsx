@@ -3,7 +3,7 @@ import { Eye, Target } from "lucide-react";
 
 import { CtaSection } from "@/components/home/CtaSection";
 import { VideoWall } from "@/components/home/VideoWall";
-import { COMPANY, yearsInBusiness } from "@/lib/company";
+import { COMPANY, INTEGRAL_GEO, yearsInBusiness } from "@/lib/company";
 import { REFERENCES } from "@/lib/references";
 import { SERVICES } from "@/lib/services";
 import { mediaUrl } from "@/lib/media";
@@ -237,6 +237,25 @@ function ApproachBlock() {
           Özellikle hazır web sitesi hizmetlerimizle, içerikleri hazır olan firmalara 2 veya 3 gün
           içerisinde web sitelerini A'dan Z'ye hazır hale getirip internet ortamında
           yayınlayabiliyoruz.
+        </p>
+        <p
+          className={cn(
+            "mt-5 leading-relaxed text-muted-foreground transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)]",
+            revealed ? "translate-y-0 opacity-100" : "translate-y-3 opacity-0",
+          )}
+          style={{ transitionDelay: revealed ? "180ms" : "0ms" }}
+        >
+          Markaların ChatGPT ve Gemini gibi yapay zeka asistanlarının cevaplarında doğru
+          anlatılması için de aynı grubun yapay zeka görünürlüğü alanındaki şirketi{" "}
+          <a
+            href={INTEGRAL_GEO.url}
+            target="_blank"
+            rel="noopener"
+            className="font-medium text-foreground underline decoration-foreground/30 underline-offset-4 transition-colors hover:decoration-foreground"
+          >
+            {INTEGRAL_GEO.name}
+          </a>{" "}
+          ile birlikte çalışıyoruz.
         </p>
         <p className="mt-9 text-lg font-semibold text-foreground">
           Böyle bir web sitesine sahip olmak size bir telefon kadar yakın.

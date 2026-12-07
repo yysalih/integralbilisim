@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { Clock, Mail, MapPin, Phone } from "lucide-react";
 
-import { COMPANY } from "@/lib/company";
+import { COMPANY, GROUP_COMPANIES } from "@/lib/company";
 import { mediaUrl } from "@/lib/media";
 import { OPEN_COOKIE_SETTINGS } from "@/components/CookieNotice";
 import { SERVICES } from "@/lib/services";
@@ -110,6 +110,25 @@ export function Footer({ ga4Id }: { ga4Id: string | null }) {
                   Gizlilik Politikası
                 </Link>
               </li>
+            </ul>
+
+            {/* Her sayfada tekrarlandığı için bağlantı metni yalnızca marka adıdır. */}
+            <h2 className="mt-9 text-[11px] font-semibold uppercase tracking-[0.25em] text-white/60">
+              Grup şirketlerimiz
+            </h2>
+            <ul className="mt-5 space-y-2.5 text-sm">
+              {GROUP_COMPANIES.map((g) => (
+                <li key={g.url}>
+                  <a
+                    href={g.url}
+                    target="_blank"
+                    rel="noopener"
+                    className="text-white/60 transition-colors hover:text-white"
+                  >
+                    {g.name}
+                  </a>
+                </li>
+              ))}
             </ul>
           </div>
 

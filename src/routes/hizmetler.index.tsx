@@ -2,6 +2,7 @@ import { Link, createFileRoute } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 
 import { CtaSection } from "@/components/home/CtaSection";
+import { GEO_GUIDE_URL, GEO_SERVICE, INTEGRAL_GEO } from "@/lib/company";
 import { mediaUrl } from "@/lib/media";
 import { CATEGORY_LABELS, SERVICES, type ServiceCategory, type ServiceMeta } from "@/lib/services";
 import { useRevealOnce } from "@/hooks/useRevealOnce";
@@ -63,7 +64,9 @@ function ServicesIndexPage() {
 
         <div className="relative container mx-auto px-4 pb-24 md:pb-32">
           {CATEGORIES.map((cat) => (
-            <CategoryBlock key={cat} category={cat} />
+            <CategoryBlock key={cat} category={cat}>
+              {cat === "pazarlama" && <GeoBlock />}
+            </CategoryBlock>
           ))}
         </div>
       </div>
@@ -103,7 +106,14 @@ function PageAurora() {
   );
 }
 
-function CategoryBlock({ category }: { category: ServiceCategory }) {
+function CategoryBlock({
+  category,
+  children,
+}: {
+  category: ServiceCategory;
+  /** Kart ızgarasının altına gelen, kategoriye ait ek içerik. */
+  children?: React.ReactNode;
+}) {
   const { ref, revealed } = useRevealOnce<HTMLDivElement>(0.08);
   const items = SERVICES.filter((s) => s.category === category);
 
@@ -137,7 +147,51 @@ function CategoryBlock({ category }: { category: ServiceCategory }) {
           />
         ))}
       </div>
+      {children}
     </div>
+  );
+}
+
+/**
+ * Grup şirketi Integral GEO ile birlikte sunulan yapay zeka görünürlüğü işi.
+ * Ayrı bir hizmet sayfası yok; dijital pazarlama kartlarının altında durur.
+ */
+function GeoBlock() {
+  const [before, after] = GEO_SERVICE.paragraphs[1].split(INTEGRAL_GEO.name);
+  const linkClass =
+    "font-semibold text-white underline decoration-white/35 underline-offset-4 transition-colors hover:decoration-white";
+
+  return (
+    <section
+      id="yapay-zeka-gorunurlugu"
+      aria-labelledby="geo-baslik"
+      className="mt-5 scroll-mt-24 rounded-3xl p-7 ring-1 ring-white/10 md:p-10"
+      style={{ background: "linear-gradient(155deg, #3B82F626 0%, #14141f 55%, #0d0d16 100%)" }}
+    >
+      <h3
+        id="geo-baslik"
+        className="text-xl font-bold text-white md:text-2xl"
+        style={{ letterSpacing: "-0.02em" }}
+      >
+        {GEO_SERVICE.heading}
+      </h3>
+      <div className="mt-4 max-w-3xl space-y-4 text-sm leading-relaxed text-white/65 md:text-base">
+        <p>{GEO_SERVICE.paragraphs[0]}</p>
+        <p>
+          {before}
+          <a href={INTEGRAL_GEO.url} target="_blank" rel="noopener" className={linkClass}>
+            {INTEGRAL_GEO.name}
+          </a>
+          {after}
+        </p>
+        <p>
+          Kavramı ve nasıl ölçüldüğünü ayrıntılı okumak isterseniz:{" "}
+          <a href={GEO_GUIDE_URL} target="_blank" rel="noopener" className={linkClass}>
+            GEO nedir?
+          </a>
+        </p>
+      </div>
+    </section>
   );
 }
 

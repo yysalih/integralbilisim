@@ -1,4 +1,4 @@
-import { COMPANY } from "@/lib/company";
+import { COMPANY, GEO_GUIDE_URL, GEO_SERVICE, GROUP_COMPANIES } from "@/lib/company";
 import { CITIES, locationPaths } from "@/lib/locations";
 import { FAQ_ITEMS } from "@/lib/faq";
 import { SERVICES } from "@/lib/services";
@@ -89,8 +89,12 @@ export const renderLlms = (posts: FeedPost[]): string => {
 - Çalışma saatleri: ${COMPANY.workingHours}
 - Hizmet bölgesi: Türkiye geneli (ofis yalnızca İstanbul Şişli'de; diğer illerde uzaktan çalışılır)
 
+## Grup şirketleri
+${GROUP_COMPANIES.map((g) => `- [${g.name}](${g.url}): ${g.field}`).join("\n")}
+
 ## Hizmetler
 ${SERVICES.map((s) => `- [${s.title}](${SITE_URL}/hizmetler/${s.slug}): ${s.short}`).join("\n")}
+- [${GEO_SERVICE.heading}](${SITE_URL}/hizmetler#yapay-zeka-gorunurlugu): grup şirketi Integral GEO'nun platformuyla birlikte sunulur
 
 ## Sayfalar
 - [Ana sayfa](${SITE_URL}/)
@@ -144,6 +148,7 @@ export const renderLlmsFull = (posts: FullFeedPost[]): string => {
     `- Teklif: ${SITE_URL}/teklif`,
     "",
   );
+  out.push("## Grup şirketleri", ...GROUP_COMPANIES.map((g) => `- ${g.name} (${g.url}): ${g.field}`), "");
 
   out.push("## Hizmetler", "");
   for (const s of SERVICES) {
@@ -165,6 +170,15 @@ export const renderLlmsFull = (posts: FullFeedPost[]): string => {
       for (const f of c.faqs) out.push(`**${f.q}**`, f.a, "");
     }
   }
+
+  out.push(
+    `### ${GEO_SERVICE.heading}`,
+    `Adres: ${SITE_URL}/hizmetler#yapay-zeka-gorunurlugu`,
+    "",
+    ...GEO_SERVICE.paragraphs.flatMap((p) => [p, ""]),
+    `GEO nedir? ${GEO_GUIDE_URL}`,
+    "",
+  );
 
   out.push("## Sık sorulan sorular", "");
   for (const f of FAQ_ITEMS) out.push(`**${f.question}**`, f.answer, "");
