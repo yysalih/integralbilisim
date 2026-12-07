@@ -1,0 +1,161 @@
+{
+  "slug": "teknik-seo-kontrolu-nasil-yapilir",
+  "title": "Teknik SEO Kontrolü Nasıl Yapılır? KOBİ'ler İçin Adım Adım Rehber",
+  "category": "SEO",
+  "accent": "#3B82F6",
+  "excerpt": "Web siteniz Google tarafından taranıyor ve doğru dizinleniyor mu? robots, noindex, canonical, site haritası, hız ve mobil uyum kontrollerini sade adımlarla anlatıyoruz.",
+  "body": [
+    {
+      "text": "Teknik SEO kontrolü, sitenizin arama motorları tarafından taranabildiğini, doğru adreslerle dizinlendiğini ve ziyaretçiler için yeterince hızlı çalıştığını denetlemek demektir. Bu kontroller içerik yazmak kadar görünür değildir, ama bir kez bozulduğunda sitenizin büyük bölümü aramadan kaybolabilir. Bu yazıda web siteniz için yapabileceğiniz teknik denetimi, robots dosyasından hız ölçümüne kadar, uzman olmasanız da takip edebileceğiniz adımlarla anlatıyoruz."
+    },
+    {
+      "heading": "Teknik SEO kontrolü neden önemlidir?",
+      "text": "Google önce sayfanızı tarar, sonra içeriğini anlayıp dizinine ekler. Bu adımların herhangi birinde engel varsa, ne kadar iyi bir yazı ya da ürün sayfası hazırlamış olursanız olun o sayfa aramada görünmez. Tersine, teknik olarak temiz bir site içerik kalitenizin ortaya çıkmasını kolaylaştırır. SEO'nun genel mantığını SEO Nedir? yazımızda anlattık; burada ise bu bilgiyi kendi sitenizde nasıl sınayacağınıza odaklanıyoruz."
+    },
+    {
+      "heading": "Denetime başlamadan önce hangi araçlara ihtiyacınız var?",
+      "text": "Denetimin büyük bölümü ücretsiz araçlarla yapılabilir. Öncelikle sitenizin Google Search Console'a eklenmiş olması gerekir; kurulum adımları için Google Search Console Nasıl Kurulur? yazımıza bakabilirsiniz. Ayrıca Google PageSpeed Insights ile sayfalarınızın hız ölçümlerine, tarayıcınızın geliştirici araçlarına ve adreslerinizi listeleyebileceğiniz basit bir tabloya ihtiyacınız olur."
+    },
+    {
+      "text": "Tabloya her önemli sayfanın adresini, başlığını, dizinlenip dizinlenmediğini ve yaptığınız kontrolün sonucunu yazın. Bu tablo işi düzenli tutar ve bir sonraki denetimde neyin değiştiğini gösterir."
+    },
+    {
+      "heading": "1. robots.txt dosyanız doğru mu?",
+      "text": "robots.txt, arama motoru tarayıcılarına sitenizin hangi bölümlerine erişebileceklerini bildiren bir metin dosyasıdır. Dosya sitenizin kök adresinde bulunmalıdır; alt dizinlerdeki robots.txt dosyaları geçerli sayılmaz. Tarayıcınızda adresinizin sonuna /robots.txt yazarak dosyayı açabilirsiniz."
+    },
+    {
+      "text": "Dosyada üç noktaya bakın. Birincisi, sitenin tamamını engelleyen bir satır kalmış mı? Yenileme ya da test döneminden kalan Disallow: / satırı siteyi taranamaz hâle getirir. İkincisi, CSS ve JavaScript dosyalarınız engellenmiş mi? Google sayfanızı doğru anlayabilmek için bu dosyalara ihtiyaç duyabilir. Üçüncüsü, dosyada sitemap satırı var mı ve bu satır https:// ile başlayan tam bir adres mi?"
+    },
+    {
+      "text": "Dosya hiç yoksa Google taramada bir kısıtlama olmadığını varsayar. Ancak sunucunuz robots.txt istediğinde sürekli hata veriyorsa Google taramayı geçici olarak durdurabilir. Bu yüzden dosyanın her zaman erişilebilir olması önemlidir. robots.txt'yi sayfaları arama sonuçlarından çıkarmak için kullanmayın; bu konuyu bir sonraki bölümde ayrıca ele alıyoruz."
+    },
+    {
+      "heading": "2. noindex etiketi yanlışlıkla mı kullanılmış?",
+      "text": "noindex, bir sayfanın arama sonuçlarında gösterilmemesini isteyen bir yönergedir. İki yolla uygulanır: sayfanın HTML başlığına eklenen meta robots etiketiyle ya da sunucunun gönderdiği X-Robots-Tag HTTP başlığıyla. İkisinin etkisi aynıdır; PDF gibi HTML olmayan dosyalarda ise başlık yöntemi kullanılır."
+    },
+    {
+      "text": "Denetimde iki şeye bakın. Önemli bir sayfada noindex kalmış mı? Özellikle site yenilenirken test ortamındaki noindex ayarının canlı siteye taşınması sık görülen bir hatadır. İkincisi, bir sayfayı arama dışı tutmak istediğinizde robots.txt ile engellemek yeterli değildir. Robots.txt'de engellenen sayfayı Google tarayamaz ve içindeki noindex etiketini göremez. Sayfa başka sitelerden bağlantı aldıysa yine de sonuçlarda sadece URL olarak görünebilir."
+    },
+    {
+      "heading": "3. Canonical etiketi ve aynı içeriğin farklı adresleri",
+      "text": "Aynı içeriğe birden fazla adresten ulaşılabiliyorsa Google'ın hangisini asıl sayacağını bilmesi gerekir. rel=canonical etiketi bu tercihi bildirir. Etiket bir yönlendirme değil, bir tercih sinyalidir; Google bunu dikkate alır ama her zaman aynen uygulamayabilir. Bu yüzden etiketi doğru kurmak önemlidir."
+    },
+    {
+      "text": "Kontrol listeniz şöyle olsun: her sayfanın canonical etiketi olmalı ve kendi adresini ya da doğru asıl sayfayı göstermeli; etikette tam (mutlak) adres kullanılmalı; ana sayfa dahil hiçbir önemli sayfa yanlışlıkla başka bir sayfaya işaret etmemeli. Ayrıca sitenizin http ile https, www ile www'siz sürümleri tek bir adrese yönlendirilmiş olmalı. Örneğin www olmayan adres www'li adrese yönlendiriliyorsa, iki sürümün de ayrı ayrı açık kalmadığından emin olun."
+    },
+    {
+      "text": "Ürün ve filtre sayfaları için bu kontrol daha da önemlidir. Bir e-ticaret sitesinde aynı ürün renk ve beden seçimlerine göre farklı adreslerle açılabilir. Bu durumda hangi adresin asıl olduğunu belirtmek gerekir. Bu konuyu E-Ticaret Ürün Sayfası SEO'su Nasıl Yapılır? yazımızda ayrıntılı ele aldık."
+    },
+    {
+      "heading": "4. Site haritası güncel ve temiz mi?",
+      "text": "Site haritası (sitemap), sitenizde hangi sayfaların yayında olduğunu Google'a bildiren XML dosyasıdır. Tek bir site haritası en fazla 50.000 adres içerebilir ve sıkıştırılmamış hâlde 50 MB'ı geçemez; daha büyük siteler birden fazla dosya kullanır. Dosya UTF-8 kodlamalı olmalı ve adresleri tam (mutlak) biçimde yazmalıdır."
+    },
+    {
+      "text": "Site haritasında yalnızca yayındaki ve asıl adresleri bulunmalıdır. Yönlendirilmiş, silinmiş ya da noindex olan adresleri eklemeyin. priority ve changefreq etiketlerini Google yok saydığı için bunlara zaman harcamanıza gerek yoktur. lastmod etiketi ise yalnızca sayfanın gerçek değişiklik tarihini yansıtıyorsa işe yarar. Google bu değeri tutarlı ve doğruysa kullanır; her gün aynı tarihi yazmak değerini ortadan kaldırır."
+    },
+    {
+      "text": "Son olarak Search Console'daki Sitemaps raporunda haritanızın gönderildiğini ve hata göstermediğini kontrol edin. Dosyayı robots.txt içine bir Sitemap satırı ekleyerek de duyurabilirsiniz."
+    },
+    {
+      "heading": "5. İç bağlantılar ve yetim sayfalar",
+      "text": "Bir sayfa sitenizin başka hiçbir yerinden bağlantı almıyorsa, yalnızca site haritasında kalan bir yetim sayfa olur. Google bu tür sayfaları bulmakta zorlanabilir ve sitenizdeki önemini düşük değerlendirebilir. Denetimde ana sayfadan başlayıp önemli sayfalara kaç tıklamada ulaştığınızı sayın. Pratik bir hedef, önemli sayfaların ana sayfadan en fazla üç tıkla erişilebilir olmasıdır."
+    },
+    {
+      "text": "Bu aşamada kırık bağlantıları da bulun. Silinmiş ya da adresi değişmiş sayfalara giden bağlantılar hem ziyaretçiyi hem de taramayı boşa harcar. Bağlantı metinlerine de bakın: 'buraya tıklayın' yerine sayfanın konusunu anlatan metinler hem kullanıcı hem de arama motoru için daha açıklayıcıdır."
+    },
+    {
+      "heading": "6. Sayfa hızı ve Core Web Vitals",
+      "text": "Google sayfa deneyimini üç temel metrikle ölçer. LCP, sayfanın ana içeriğinin ne kadar sürede göründüğünü ölçer; iyi kabul edilen eşik 2,5 saniye ve altıdır. INP, kullanıcı bir tıklamada ya da tuşa bastığında sayfanın ne kadar hızlı yanıt verdiğini ölçer; iyi eşik 200 milisaniye ve altıdır. CLS, sayfa yüklenirken öğelerin ne kadar kaydığını ölçer; iyi eşik 0,1 ve altıdır."
+    },
+    {
+      "text": "Bu değerler gerçek kullanıcı verisinde sayfa görüntülemelerinin yüzde 75'lik diliminde değerlendirilir. Yani ziyaretçilerinizin en az dörtte üçü iyi bir deneyim yaşamalıdır. Mobil ve masaüstü sonuçlarını ayrı ayrı okuyun. Pratikte PageSpeed Insights'ta ana sayfanızı ve en çok ziyaret edilen üç dört sayfayı test edin. Sonuç yavaşsa, en büyük görseli sıkıştırmak, görsellere genişlik ve yükseklik bilgisi eklemek ve kullanılmayan üçüncü taraf betikleri kaldırmak genellikle ilk adımlardır."
+    },
+    {
+      "text": "Search Console'daki Core Web Vitals raporu gerçek kullanıcı verisini gösterir. Test sonuçlarıyla birlikte okuyun: test size bir sayfanın potansiyelini, rapor ise ziyaretçilerinizin gerçek deneyimini anlatır."
+    },
+    {
+      "heading": "7. Mobil uyum",
+      "text": "Google sitenizi öncelikle mobil sürümüyle dizinler. Bu nedenle sitenizi telefondan açıp kontrol etmeniz gerekir. Mobil sürümdeki içerik masaüstündeki içerikle eşdeğer olmalıdır. Tasarım farklı olabilir, ancak içerik sekmeler ya da açılır bölümlerle gizlenmiş olabilir; silinmemelidir. Başlıklar ve sayfa başlığı (title) her iki sürümde de aynı ve anlamlı olmalıdır."
+    },
+    {
+      "text": "Telefondan kontrol ederken menünün ulaşılabilir olduğunu, düğmelerin parmakla kolayca basılabilecek büyüklükte olduğunu ve telefon numaranızın ile iletişim formunun birkaç dokunuşta bulunabildiğini görün. Bu hem arama sonuçlarında hem de ziyaretçinin sizi aramasında doğrudan fark yaratır. Konunun genel çerçevesi için Responsive Tasarım Nedir? yazımızı okuyabilirsiniz."
+    },
+    {
+      "heading": "8. Başlık ve açıklama etiketleri tekrar ediyor mu?",
+      "text": "Her sayfanın kendine özgü bir başlığı (title) ve açıklaması (meta description) olmalıdır. Denetimde birkaç sayfanın aynı başlığı taşıdığını, bazı sayfalarda bu etiketlerin boş kaldığını ya da şablon yüzünden her sayfada aynı metnin çıktığını sık görürsünüz. Bu durumda Google hangi sayfanın hangi aramaya ait olduğunu anlamakta zorlanır. Etiketlerin nasıl yazılacağını Meta Title ve Meta Description Nasıl Yazılır? yazımızda örneklerle anlattık."
+    },
+    {
+      "heading": "Denetimi hangi sırayla yapmalısınız?",
+      "text": "Kontrolleri şu sırayla yapmanızı öneriyoruz: önce erişim, sonra dizinleme, sonra hız ve yapı. Önce sitenin taranabildiğinden emin olun, çünkü taranamayan bir sitede hız iyileştirmesinin aramaya etkisi görünmez. Ardından hangi sayfaların dizinde olduğunu kontrol edin. En sonda hız ve iç bağlantı yapısına bakın."
+    },
+    {
+      "text": "Sitenizde tasarım, altyapı ya da adres değişikliği yaptıysanız denetimi o değişikliğin hemen ardından yapın. Sorunları en kısa sürede yakalamanızın en iyi yolu budur. Değişikliği yapan kişi ile denetimi yapan kişi aynıysa, ikinci bir gözle bir kez daha bakmak da işe yarar."
+    },
+    {
+      "heading": "Sık yapılan hatalar",
+      "text": "Denetimlerde en sık karşılaşılan sorunlar birbirine benzer. Birincisi, yenileme sırasında test ortamındaki engellerin, yani noindex ya da Disallow: / satırının canlı siteye taşınmasıdır. Bu hata sitenin tamamını etkileyebildiği için en pahalı olanıdır. İkincisi, birçok sayfanın canonical etiketinin ana sayfaya işaret etmesidir. Bu durumda Google'ın sayfalarınızı birbirinden ayırt etmesi zorlaşır."
+    },
+    {
+      "text": "Üçüncüsü, site haritasına silinmiş ya da yönlendirilmiş adreslerin eklenmesidir. Dördüncüsü, sitenin www'lü ve www'süz iki sürümünün de açık kalmasıdır; bu da sinyallerin tek bir asıl adres yerine bölünmesine yol açar. Her birini düzeltmeden önce sorunun kaynağını bulun. Çoğu zaman bir CMS ayarı ya da bir eklenti değişikliği sorumludur."
+    },
+    {
+      "heading": "KOBİ'ler için kısa kontrol listesi",
+      "text": "1. robots.txt adresinize tarayıcıdan erişin ve sitenin tamamını engelleyen bir satır olmadığından emin olun."
+    },
+    {
+      "text": "2. Önemli sayfalarda noindex etiketi ya da X-Robots-Tag başlığı olmadığını kontrol edin."
+    },
+    {
+      "text": "3. Her sayfanın canonical adresinin doğru ve tam adres olduğunu görün; www ve https sürümlerini tek adrese yönlendirin."
+    },
+    {
+      "text": "4. Site haritanızın yalnızca yayındaki ve asıl adresleri içerdiğini doğrulayın ve Search Console'a gönderin."
+    },
+    {
+      "text": "5. Ana sayfadan önemli sayfalara birkaç tıklamada ulaşılabildiğini ve kırık bağlantı kalmadığını kontrol edin."
+    },
+    {
+      "text": "6. Ana sayfa ve en çok ziyaret edilen sayfalarda LCP, INP ve CLS değerlerini PageSpeed Insights ile ölçün."
+    },
+    {
+      "text": "7. Sitenizi telefondan gezin; menü, iletişim bilgisi ve formların kolayca ulaşılabilir olduğundan emin olun."
+    },
+    {
+      "text": "8. Her sayfanın tek bir başlığı ve kendine özgü bir açıklaması olduğunu görün."
+    },
+    {
+      "text": "9. Sonuçları bir tabloda tutun ve büyük değişikliklerden sonra, bir de düzenli aralıklarla denetimi tekrarlayın."
+    },
+    {
+      "heading": "Sık sorulan sorular",
+      "text": "Aşağıda, denetimle ilgili en sık gelen soruları yanıtladık."
+    },
+    {
+      "heading": "Teknik SEO kontrolünü kendim yapabilir miyim?",
+      "text": "Evet. Yukarıdaki adımların çoğu Search Console, PageSpeed Insights ve tarayıcınızla yapılabilir. Sunucu ayarları, yönlendirme kuralları ya da site haritası üretimi gibi işlerde hosting ya da yazılım sağlayıcınızın desteği gerekebilir. Kendi sitenizi denetlerken emin olmadığınız bir ayarı değiştirmeden önce mutlaka yedek alın."
+    },
+    {
+      "heading": "Teknik denetimi ne sıklıkla yapmalıyım?",
+      "text": "Sitenizde tasarım, altyapı ya da adres değişikliği yaptığınızda denetimi mutlaka tekrarlayın. Bunun dışında üç ayda bir temel kontrolleri gözden geçirmek iyi bir alışkanlıktır. Az değişen küçük sitelerde kapsamlı denetim daha seyrek yapılabilir, ancak Search Console raporlarına ara sıra göz atmak yine de faydalıdır."
+    },
+    {
+      "heading": "Teknik bir sorunu düzelttim, sıralamam hemen yükselir mi?",
+      "text": "Bunu garanti edemeyiz. Google'ın sayfanızı yeniden taraması ve değişikliği işlemesi zaman alır. Düzeltmenin etkisini Search Console'daki sayfa indeksleme ve performans raporlarında haftalar içinde izleyebilirsiniz. Sabırlı olmak ve yapılan değişiklikleri bir tabloda kayıt altında tutmak en doğru yaklaşımdır."
+    },
+    {
+      "heading": "robots.txt ile bir sayfayı aramadan çıkarabilir miyim?",
+      "text": "Hayır. robots.txt taramayı yönetmek içindir, aramadan çıkarmak için değildir. Bir sayfayı arama sonuçlarından uzak tutmak istiyorsanız noindex etiketi kullanın ve sayfanın taranabilir kaldığından emin olun. Google noindex etiketini görebilmek için sayfayı taramak zorundadır."
+    },
+    {
+      "heading": "Bu işi bir ajansa yaptırmak mantıklı mı?",
+      "text": "Site küçükse ve bu adımları kendiniz takip edebiliyorsanız denetimi kendiniz yapabilirsiniz. Ancak çok sayıda sayfası olan, sık değişen ya da yenilenme sürecindeki bir e-ticaret sitesinde uzman desteği zaman ve kayıp açısından değerlidir. İntegral Bilişim olarak 2007'den beri Kadıköy ve İstanbul merkezli web siteleri üzerinde çalışıyoruz. SEO kapsamında mevcut sitenizin teknik durumunu birlikte inceleyebiliriz. Ayrıntılar ve teklif için iletişim sayfamızdan bize ulaşabilirsiniz."
+    },
+    {
+      "heading": "Sonuç",
+      "text": "Teknik SEO kontrolü bir kerelik iş değil, sitenizin sağlığına bakmanın düzenli bir yoludur. robots dosyası, noindex, canonical, site haritası, iç bağlantılar, hız ve mobil uyum: bu altı başlığı sırayla kontrol ettiğinizde sorunların çoğunu aramadan kaybolmadan yakalarsınız."
+    },
+    {
+      "text": "Yazıda geçen kavramlar için Anahtar Kelime Araştırması Nasıl Yapılır? yazımıza da göz atabilirsiniz. Teknik temel sağlam olduğunda içerik ve anahtar kelime çalışmaları çok daha fazla karşılık verir."
+    }
+  ]
+}
