@@ -100,6 +100,10 @@ export const BLOG_COVERS: Record<string, BlogCover> = {
     "image": "/blog/sosyal-medya-yonetimi-nedir-kapak.jpg",
     "alt": "Sosyal Medya Yönetimi Nedir? yazısının kapak görseli: sosyal medya paylaşımlarını gösteren telefon ekranı; Etkileşim, İçerik takvimi ve Takipçi başlıkları."
   },
+  "teknik-seo-kontrolu-nasil-yapilir": {
+    "image": "/blog/teknik-seo-kontrolu-nasil-yapilir-kapak.jpg",
+    "alt": "Teknik SEO Kontrolü Nasıl Yapılır? yazısının kapak görseli: arama sonuçlarını gösteren tarayıcı penceresi; Site haritası, İndeksleme ve Sayfa hızı başlıkları."
+  },
   "turkiyede-internet-sitelerinin-tarihi": {
     "image": "/blog/turkiyede-internet-sitelerinin-tarihi-kapak.jpg",
     "alt": "Türkiye'de İnternet Sitelerinin Tarihi yazısının kapak görseli: eski ve yeni ekranlarda web siteleri; 1993: İlk bağlantı, İlk siteler ve Mobil dönem başlıkları."
