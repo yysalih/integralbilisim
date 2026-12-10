@@ -1,0 +1,139 @@
+{
+  "slug": "ic-baglanti-nedir-nasil-yapilir",
+  "title": "İç Bağlantı Nedir? Nasıl Yapılır? KOBİ'ler İçin Adım Adım Rehber",
+  "category": "SEO",
+  "accent": "#3B82F6",
+  "excerpt": "Sitenizdeki sayfaları birbirine nasıl bağlamalısınız? İç bağlantının ne olduğunu, bağlantı metni seçimini, yetim sayfaları ve sık yapılan hataları sade adımlarla anlatıyoruz.",
+  "body": [
+    {
+      "text": "İç bağlantı, sitenizdeki bir sayfadan aynı sitedeki başka bir sayfaya verilen bağlantıdır. Örneğin bir hizmet sayfasındaki bir cümleden ilgili rehber yazısına giden link bir iç bağlantıdır. Bu küçük ayrıntı, ziyaretçinin sitenizde yolunu bulmasını ve Google'ın sayfalarınızı keşfetmesini kolaylaştırır. Bu yazıda iç bağlantının ne olduğunu, nasıl kurulacağını, hangi bağlantı metinlerinin işe yaradığını ve bağlantı kopukluklarını nasıl bulacağınızı adım adım anlatıyoruz."
+    },
+    {
+      "heading": "İç bağlantı nedir ve neden önemlidir?",
+      "text": "İç bağlantı, bir sayfanın kendi sitenizin başka bir sayfasına verdiği bağlantıdır. Menüdeki bir kalem, alt bilgideki (footer) bir bağlantı ve yazının içinde geçen bir link, hepsi bu gruba girer. Okur bağlantıya tıkladığında sitenizde bir sonraki adıma geçer; bu yüzden iç bağlantılar ziyaretçiyi doğru bilgiye yönlendirir."
+    },
+    {
+      "text": "Google'ın resmi SEO başlangıç rehberi, Google'ın her gün bulduğu yeni sayfaların büyük çoğunluğunun bağlantılar üzerinden keşfedildiğini belirtiyor. Yani sitenizin hiçbir sayfasından bağlantı almayan bir sayfa, sitenizin içinde olsa bile Google için gizli kalabilir. Bağlantılar ayrıca iki sayfanın konu olarak birbiriyle ilişkili olduğunu gösterir. 'SEO Nedir?' yazısından Anahtar Kelime Araştırması Nasıl Yapılır? Adım Adım Rehber yazısına giden bağlantı, okura ve arama motoruna bu iki konunun birbirini tamamladığını söyler."
+    },
+    {
+      "heading": "İç bağlantı ile dış bağlantı arasındaki fark nedir?",
+      "text": "İç bağlantı sitenizin içindeki bir sayfaya, dış bağlantı ise başka bir sitedeki sayfaya gider. Bu yazı iç bağlantıya odaklanıyor. Bir ayrıntıyı bilmekte fayda var: Google, güvenmediğiniz dış bağlantılara nofollow gibi ek işaretler eklemenizi öneriyor. Sitenizin kendi sayfalarını birbirine bağladığı iç bağlantılarda bu tür işaretler genellikle kullanılmaz."
+    },
+    {
+      "heading": "İç bağlantılar nasıl kurulur? Adım adım uygulama",
+      "text": "İç bağlantı kurmadan önce hangi sayfaların sitenizde önemli olduğuna karar verin. Ardından her önemli sayfa için aşağıdaki sırayla ilerleyin."
+    },
+    {
+      "text": "1. Önemli sayfalarınızı listeleyin. Hizmet sayfaları, kategoriler, ürün sayfaları ve müşterinin sorusuna cevap veren rehber yazıları bu listenin çekirdeğini oluşturur."
+    },
+    {
+      "text": "2. Her sayfa için 'bu sayfayla hangi sayfalar ilgili?' sorusunu sorun. Bu soru, bağlantı kurulacak doğal yerleri gösterir. Ürün sayfası ile kategori sayfası, hizmet sayfası ile ilgili rehber yazısı çoğu zaman ilgilidir."
+    },
+    {
+      "text": "3. Bağlantıyı cümlenin içine yerleştirin. Okurun 'bunu daha ayrıntılı nereden öğrenebilirim?' diye düşüneceği yer en doğru yerdir."
+    },
+    {
+      "text": "4. Bağlantı metnini hedef sayfanın konusunu anlatacak şekilde yazın. Bu konuyu bir sonraki başlıkta ayrıntılı olarak ele alıyoruz."
+    },
+    {
+      "text": "5. Bağlantıyı standart bir bağlantı etiketiyle yazın. Google, bağlantıların gerçek bağlantı olarak işaretlenmesini öneriyor. Yalnızca tıklama olayıyla çalışan bir kutu ya da metin parçası, arama motoru için güvenilir bir bağlantı sayılmaz."
+    },
+    {
+      "text": "6. Yayından sonra bağlantıyı kendiniz deneyin. Tıklayın, adresin açıldığını ve doğru sayfaya gittiğini görün. Bu kontrol, sitenizdeki kırık bağlantıları en erken aşamada yakalar."
+    },
+    {
+      "heading": "Bağlantı metni (anchor text) nasıl yazılır?",
+      "text": "Bağlantı metni, yani tıklanabilir kısım, bağlantının nereye gittiğini okura ve arama motoruna söyler. Google'ın rehberine göre bu metin, bağlanılan sayfa hakkında hem kullanıcılara hem de Google'a bilgi verir. Bu yüzden 'buraya tıklayın', 'devamını oku' ya da 'burası' gibi genel ifadeler yerine hedef sayfanın konusunu anlatan kısa bir ifade seçin."
+    },
+    {
+      "text": "Somut bir fark görmek için iki bağlantı metnini düşünün. Birincisi: 'Daha fazla bilgi için buraya tıklayın.' İkincisi: 'Teknik SEO kontrol adımları'. İkincisinde okur, tıklamadan önce hangi konuya gideceğini bilir. Hem okur hem de arama motoru, bağlantının ne hakkında olduğunu bu metinden anlar."
+    },
+    {
+      "text": "Bir tuzağa dikkat edin: her bağlantıda aynı anahtar kelimeyi tekrarlamak ya da bağlantı metnine anahtar kelime doldurmak doğal görünmez ve Google'ın spam politikalarıyla çelişir. Aynı sayfaya birden fazla bağlantı veriyorsanız ifadeyi cümleye göre biraz çeşitlendirin. Metin, bağlantının geçtiği cümlenin doğal akışına uysun."
+    },
+    {
+      "text": "Bağlantı metni tek başına okunduğunda da anlaşılır olmalıdır. Görsel bir bağlantıda ise görselin alt metni bağlantı metni gibi değerlendirilir. Bu yüzden görsel bağlantılarda alt metni de hedef sayfayı tarif edecek şekilde yazın."
+    },
+    {
+      "heading": "Hangi sayfalar birbirine bağlanmalı?",
+      "text": "Her sayfayı her sayfaya bağlamanız gerekmez. Bağlantılar konu ilişkisine göre kurulmalıdır. Sık kullanılan pratik bir model, bir konuyu geniş anlatan ana sayfa (pillar) ile o konunun alt başlıklarını işleyen yazılar (cluster) arasında kurulan bağlantılardır. Ana sayfa alt konulara bağlanır, alt konular da ana sayfaya ve birbirlerinin ilgili olanlarına geri bağlanır."
+    },
+    {
+      "text": "Kurgusal bir örnek düşünelim: bir e-ticaret mağazası, E-Ticaret Sitesi Nasıl Kurulur? KOBİ'ler İçin Adım Adım Rehber yazısında E-Ticaret Ürün Sayfası SEO'su Nasıl Yapılır? Adım Adım Rehber yazısına ve ilgili hizmet sayfasına bağlantı verebilir. Ürün açıklamalarından kategori sayfasına giden bağlantılar ise müşteriyi aradığı ürün grubuna doğrudan götürür. Bu tür bağlantılar, okura ve arama motoruna sitenin hangi konuda uzman olduğunu da gösterir."
+    },
+    {
+      "text": "Bir hedef olarak, önemli sayfalarınıza ana sayfadan en fazla üç tıkla ulaşılabilmesini planlayın. Bu, Google'ın açıkça koyduğu bir kural değildir; ziyaretçi açısından makul bir ölçüttür. Üç tıklamadan daha derine gömülen bir sayfa, hem okurun hem de taramanın onu bulmasını zorlaştırır."
+    },
+    {
+      "heading": "Menü, alt bilgi ve içerik içi bağlantılar: hangisi önemli?",
+      "text": "Menü ve alt bilgi bağlantıları sitenin her sayfasında tekrar eder. Bu, sitenizin ana bölümlerini herkese görünür kılar ve gezinmeyi kolaylaştırır. Ancak bu bağlantılar genellikle o anda okunan sayfanın konusuyla doğrudan ilgili değildir. İçerik içindeki bağlantılar ise okurun ilgilendiği konuda, tam o cümlenin yanında bir devam yolu sunar."
+    },
+    {
+      "text": "Bizim önerimiz şu: menüyü ve alt bilgiyi sitenizin omurgası olarak düşünün, ama asıl konu bağlantılarını yazıların içine, ilgili cümlelerin yanına yerleştirin. Alt bilgiyi onlarca bağlantıyla doldurmak ne okura ne de arama motoruna fayda sağlar."
+    },
+    {
+      "heading": "Yetim sayfalar nasıl bulunur?",
+      "text": "Yetim sayfa, sitenizin hiçbir yerinden iç bağlantı almayan sayfadır. Site haritasında görünebilir, ama kimse ona bağlantı vermiyorsa ziyaretçi de Google da onu zor bulur. Yetim sayfalar çoğunlukla eski kampanya sayfaları, bir dönem menüde olup sonra kaldırılmış hizmetler ya da yayınlandıktan sonra unutulmuş yazılardır."
+    },
+    {
+      "text": "1. Önemli sayfalarınızın kısa bir listesini çıkarın."
+    },
+    {
+      "text": "2. Her birine, sitenizin başka hangi sayfalarından bağlantı verildiğini kontrol edin. Küçük sitelerde bunu ilgili sayfaları tek tek açarak yapabilirsiniz. Daha büyük sitelerde bir site tarama aracı, bu işi çok daha hızlı ve eksiksiz yapar."
+    },
+    {
+      "text": "3. Hiçbir sayfadan bağlantı almayan ama önemli olan sayfaları, konusuna en yakın yazı ya da hizmet sayfasından bağlayın."
+    },
+    {
+      "text": "4. Artık önemi kalmamış bir sayfa varsa içeriğini güncelleyin ya da kaldırın. Kaldırdığınız sayfanın adresinden ilgili bir sayfaya yönlendirme kurmayı unutmayın."
+    },
+    {
+      "heading": "İç bağlantılarda sık yapılan hatalar nelerdir?",
+      "text": "Birincisi, her yere aynı bağlantıyı yığmaktır. Her yazının sonuna ya da alt bilgiye aynı bağlantıların dizilmesi, bağlantıların değerini ve okurun dikkatini düşürür. İkincisi, alakasız sayfalara bağlantı vermektir. Yalnızca ortak bir kelime geçiyor diye yapılan bağlantı, okuru yanıltır ve sitenizin konusunu bulanıklaştırır."
+    },
+    {
+      "text": "Üçüncüsü kırık bağlantılardır. Silinmiş ya da adresi değişmiş sayfalara giden bağlantılar, ziyaretçiyi hata sayfasıyla karşılaştırır. Sitenizi düzenli aralıklarla bir tarama aracıyla kontrol edip bu bağlantıları düzeltin. Dördüncüsü yönlendirme zincirleridir. Bir bağlantı A adresinden B'ye, oradan da C'ye gidiyorsa hem okur hem de tarama zaman kaybeder. Bağlantıyı doğrudan son adresine verin."
+    },
+    {
+      "text": "Beşincisi, aramada görünmesini istemediğiniz bir sayfaya ana menüden ya da yazılarınızdan bağlantı vermektir. Bu, sitenizin kendi içinde çelişkili bir mesaj göndermesi demektir. Altıncısı ise bağlantıyı görünmez yapmak ya da yalnızca bir tıklama olayıyla çalışan öğelere koymaktır. Bu tür bağlantılar Google için güvenilir değildir."
+    },
+    {
+      "text": "Yeni tasarıma geçerken iç bağlantıların kopması en sık görülen sorunlardan biridir. Bu konuyu Web Sitesi Yenilerken SEO Kaybı Nasıl Önlenir? KOBİ'ler İçin Rehber yazımızda ayrıntılı olarak ele aldık."
+    },
+    {
+      "heading": "Bir sayfada kaç iç bağlantı olmalı?",
+      "text": "Google, iç bağlantılar için sabit bir sayı vermiyor. Ölçüt okura fayda sağlamasıdır. Bir paragrafta beş bağlantı varsa okur hangisine tıklayacağını şaşırır ve sayfanın asıl mesajı kaybolur. Konuyla doğrudan ilgili yerlerde, makul sayıda bağlantı yeterlidir. Bağlantılar arasında yeterli metin bırakın ki her biri ayrı ayrı öne çıksın."
+    },
+    {
+      "heading": "Yeni bir yazı yayınladığınızda ne yapmalısınız?",
+      "text": "Yeni yazıyı yayınladıktan sonra iki şey yapın. Birincisi, yeni yazıya bağlantı verebilecek eski ve ilgili yazıları bulup uygun bir cümleye bağlantı ekleyin. İkincisi, yeni yazınızın içinden de ilgili eski yazılara bağlantı verin. Böylece yeni yazı sitenizde yalnız kalmaz ve hem okur hem arama motoru ona ulaşmanın bir yolunu bulur."
+    },
+    {
+      "heading": "Sık sorulan sorular",
+      "text": "İç bağlantıya dair sık sorulan soruların kısa yanıtları aşağıda."
+    },
+    {
+      "heading": "İç bağlantılar doğrudan sıralamayı yükseltir mi?",
+      "text": "Google, sıralamayı belirleyen sistemler hakkında kesin bir garanti vermiyor. Bildiğimiz şu: Google bağlantıları sayfaları keşfetmek ve anlamak için kullanıyor. Bağlantı yapısı düzgünse sayfalarınız daha kolay bulunur ve hangi konuda olduklarını daha net anlaşılır. Bu doğrudan bir sıralama vaadi değil, sağlam bir temel."
+    },
+    {
+      "heading": "Menü ve alt bilgideki bağlantılar iç bağlantı sayılır mı?",
+      "text": "Evet, sitenizin içindeki her bağlantı iç bağlantıdır. Ancak menü ve alt bilgi aynı bağlantıları her sayfada tekrar eder. Bu yüzden içerik içindeki bağlantılar, sayfanın konusunu daha iyi anlatır. İkisini birlikte kullanmak en sağlıklı yaklaşımdır."
+    },
+    {
+      "heading": "Kendi sitemde iç bağlantıları nasıl kontrol ederim?",
+      "text": "Önce önemli sayfalarınızı listeleyin, sonra her birinin hangi sayfalardan bağlantı aldığını kontrol edin. Kırık bağlantıları ve yetim sayfaları ayıklayın. Bu adımları, Teknik SEO Kontrolü Nasıl Yapılır? KOBİ'ler İçin Adım Adım Rehber yazısındaki genel teknik kontrollerle birlikte yapmak işi kolaylaştırır. Site büyüdükçe ve yeni sayfalar eklendikçe bu kontrolü tekrarlamanız gerekir; bir kez yapmak yeterli değildir."
+    },
+    {
+      "heading": "Bu işi bir ajansa yaptırmak mantıklı mı?",
+      "text": "Küçük bir site için adımların çoğunu kendiniz yapabilirsiniz. Ancak site büyüdüğünde, yeniden tasarım yapıldığında ya da çok sayıda ürünü olan bir mağazada kategoriler karmaşıklaştığında, bağlantı yapısını bir uzmanla birlikte planlamak zaman kazandırır. Menüler, sayfa şablonları ve içerik akışı birbiriyle bağlıdır. Baştan doğru kurulan bir yapı, sonradan düzeltmekten çok daha kolaydır."
+    },
+    {
+      "heading": "Sonuç",
+      "text": "İç bağlantı, sitenizi tek tek sayfalar olarak değil, birbirine bağlı bir yol haritası olarak kurmanızı sağlar. Önce önemli sayfalarınızı belirleyin, sonra her birine ilgili yerlerden açıklayıcı bağlantılar verin ve yetim sayfa kalmamasına dikkat edin. Bu düzeni bir kez kurup düzenli olarak kontrol ettiğinizde, hem ziyaretçileriniz hem de arama motorları sitenizi daha kolay anlar."
+    },
+    {
+      "text": "Sitenizin bağlantı yapısını birlikte gözden geçirmek ya da web tasarım hizmetimiz hakkında bilgi almak isterseniz iletişim sayfamızdan bize ulaşabilir, dilerseniz teklif formumuzu doldurabilirsiniz."
+    }
+  ]
+}
