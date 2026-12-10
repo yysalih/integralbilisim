@@ -64,6 +64,10 @@ export const BLOG_COVERS: Record<string, BlogCover> = {
     "image": "/blog/hosting-nedir-kapak.jpg",
     "alt": "Hosting Nedir? yazısının kapak görseli: sunucu kabinleri; Disk alanı, Kesintisiz çalışma ve Yedekleme başlıkları."
   },
+  "ic-baglanti-nedir-nasil-yapilir": {
+    "image": "/blog/ic-baglanti-nedir-nasil-yapilir-kapak.jpg",
+    "alt": "İç Bağlantı Nedir? yazısının kapak görseli: arama sonuçlarını gösteren tarayıcı penceresi; Bağlantılar, Sıralama ve İçerik başlıkları."
+  },
   "internette-nasil-reklam-verilir": {
     "image": "/blog/internette-nasil-reklam-verilir-kapak.jpg",
     "alt": "İnternette Nasıl Reklam Verilir? yazısının kapak görseli: yükselen grafikli analiz paneli; Arama reklamları, Sosyal medya reklamı ve Bütçe ve ölçüm başlıkları."
