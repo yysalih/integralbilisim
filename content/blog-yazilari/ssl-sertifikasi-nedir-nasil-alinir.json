@@ -1,0 +1,155 @@
+{
+  "slug": "ssl-sertifikasi-nedir-nasil-alinir",
+  "title": "SSL Sertifikası Nedir? KOBİ'ler İçin Adım Adım Rehber",
+  "category": "Altyapı",
+  "accent": "#06B6D4",
+  "excerpt": "SSL sertifikası nedir, HTTPS neden önemli ve sertifika nasıl alınır? Türleri, geçerlilik süreleri, yönlendirme ve karışık içerik hatalarıyla KOBİ'ler için rehber.",
+  "body": [
+    {
+      "text": "SSL sertifikası, web sitenizle ziyaretçinin tarayıcısı arasındaki bağlantıyı şifreleyen ve sitenizin kimliğini doğrulayan dijital bir belgedir. Sertifika kurulu bir site https:// ile açılır ve adres çubuğunda kilit simgesi görünür. Teknik olarak SSL protokolünün yerini bugün TLS aldı; ancak günlük dilde hâlâ 'SSL sertifikası' adı kullanılıyor, bu yazıda da aynı adı kullanacağız."
+    },
+    {
+      "text": "Bu rehberde sertifikanın ne işe yaradığını, HTTPS'in arama motorlarındaki yerini, sertifika türlerini, nasıl alınıp kurulacağını ve geçiş sırasında sık yapılan hataları anlatıyoruz. Çoğu işletme sahibinin aklındaki soru 'sertifikayı nasıl alırım?' olsa da önce neden gerektiğini anlamak, doğru kurulumu yapmanın da yoludur."
+    },
+    {
+      "heading": "SSL sertifikası ne işe yarar?",
+      "text": "Sertifikanın iki temel görevi var. Birincisi şifreleme: ziyaretçinin formla gönderdiği bilgiler, yani iletişim formu, üyelik ya da sipariş verileri, sunucuya giderken okunamaz hâle gelir. İkincisi kimlik doğrulama: tarayıcı, adresteki alan adının gerçekten o sitenin sahibine ait olduğunu sertifika üzerinden kontrol eder."
+    },
+    {
+      "text": "Bir noktayı baştan netleştirelim: SSL sertifikası verinin yolculuğunu korur, ama sunucuya ya da yazılıma yapılan saldırılara karşı tek başına bir kalkan değildir. Güncel yazılımlar, güçlü şifreler ve düzenli yedekleme ayrı ihtiyaçlardır."
+    },
+    {
+      "text": "Kilit simgesi olmayan bir site ziyaretçide şüphe uyandırabilir. Özellikle kişisel bilgi istenen sayfalarda bu durum güveni zedeler ve iletişim formu doldurma ya da sipariş verme gibi adımları olumsuz etkileyebilir."
+    },
+    {
+      "heading": "HTTPS SEO için neden önemli?",
+      "text": "Google, 2014 yılında HTTPS'i bir sıralama sinyali olarak duyurduğunda bunun çok hafif bir etki olduğunu söylemişti. O açıklamaya göre sinyal dünya genelindeki sorguların %1'inden azını etkiliyordu ve kaliteli içerik gibi sinyallerden daha az ağırlık taşıyordu."
+    },
+    {
+      "text": "Bugünkü resmi dokümanlar da bu çizgiyi koruyor. Google'ın sayfa deneyimi rehberi, Core Web Vitals dışındaki deneyim unsurlarının doğrudan sıralamayı yükseltmediğini belirtir. Aynı rehberdeki öz değerlendirme listesinde ise 'Sayfalarınız güvenli bir şekilde mi sunuluyor?' sorusu yer alır."
+    },
+    {
+      "text": "Sonuç olarak HTTPS tek başına bir sıralama garantisi değil, sağlıklı bir sitenin temel koşuludur. Pratikte asıl risk, HTTPS'e geçerken yapılan hatalardır. Yanlış yönlendirmeler, süresi dolmuş bir sertifika ya da karışık içerik, hem arama motorları hem ziyaretçiler için sorun yaratabilir."
+    },
+    {
+      "heading": "SSL sertifikası türleri nelerdir?",
+      "text": "Sertifikalar doğrulama düzeyine göre ayrılır. Alan adı doğrulamalı (DV) sertifika, alan adının sizin kontrolünüzde olduğunu doğrular. Kurum doğrulamalı türlerde (OV ve EV) ise sertifika sahibi firmanın kimliği de kontrol edilir."
+    },
+    {
+      "text": "Let's Encrypt gibi ücretsiz sertifika yetkilileri standart alan adı doğrulamalı (DV) sertifika verir; OV ve EV türlerini sunmazlar. Kurum doğrulamalı bir sertifikaya ihtiyacınız varsa başka bir sertifika yetkilisine ya da hosting firmanızın sunduğu seçeneklere bakmanız gerekir."
+    },
+    {
+      "text": "Kapsam açısından bakıldığında ise tek alan adı, alt alan adlarını da kapsayan (wildcard) ya da birden fazla alan adını tek sertifikada toplayan türler vardır. Hangi türün gerektiğini, sitenizin kaç alan adı ve alt alan adı kullandığına bakarak belirleyin. Örneğin hem www'lu hem www'siz adres açılıyorsa, her iki adresin de sertifikada yer aldığından emin olun."
+    },
+    {
+      "heading": "Sertifika süreleri ve yenileme",
+      "text": "SSL sertifikalarının geçerlilik süresi kısalıyor. CA/Browser Forum'un resmi temel gereksinimlerine göre abone sertifikalarının azami geçerlilik süresi 15 Mart 2026'dan itibaren 200 gün, 15 Mart 2027'den itibaren 100 gün ve 15 Mart 2029'dan itibaren 47 gündür."
+    },
+    {
+      "text": "Let's Encrypt ise varsayılan olarak 90 günlük sertifika verir ve bu sertifikaların 60 günde bir yenilenmesini önerir. Süreler kısaldıkça yenilemeyi elle takip etmek giderek riskli hâle geliyor."
+    },
+    {
+      "text": "Sertifika dolduğunda tarayıcı ziyaretçiye güvenlik uyarısı gösterir ve site güvenli görünmez. Hosting paneliniz sertifikayı otomatik yeniliyorsa bu özelliğin açık olduğunu kontrol edin. Yenileme özelliği yoksa bitiş tarihini takvime ekleyip hatırlatıcı kurmanız gerekir."
+    },
+    {
+      "heading": "SSL sertifikası nasıl alınır ve kurulur?",
+      "text": "Çoğu KOBİ için en kolay yol, hosting paketinin sertifikayı sizin yerinize kurmasıdır. Aşağıdaki adımlar süreci baştan sona kontrol etmenize yardımcı olur."
+    },
+    {
+      "text": "1. Hosting panelinize girin ve SSL/TLS ya da sertifika yönetimi bölümünü bulun. Bu bölüm yoksa hosting firmanızdan destek isteyin."
+    },
+    {
+      "text": "2. Panelde ücretsiz ve otomatik kurulan bir sertifika olup olmadığına bakın. Let's Encrypt gibi ücretsiz sertifikalar bu yolla kurulabilir. Hosting firmaları bu hizmet için küçük bir ücret alabilir; fiyatı kendi firmanızın paket bilgisinden öğrenin."
+    },
+    {
+      "text": "3. Kurum doğrulamalı bir sertifika gerekiyorsa sertifika yetkilisinden talep oluşturun. Manuel kurulumda sunucuda bir CSR (sertifika imzalama talebi) dosyası üretilir ve yetkiliye gönderilir. Onaylanan sertifika sunucuya yüklenir."
+    },
+    {
+      "text": "4. Sertifikayı alan adınız için etkinleştirin. Hem www'lu hem www'siz adresinizin kapsandığından emin olun."
+    },
+    {
+      "text": "5. Sitenizi https:// ile açın ve tarayıcıda kilit simgesinin göründüğünü kontrol edin."
+    },
+    {
+      "text": "6. Eski http:// adreslerinizi https:// adreslerine kalıcı (301) yönlendirmeyle taşıyın. Bu adım, geçiş sırasında hem ziyaretçiler hem arama motorları için kritik önemdedir."
+    },
+    {
+      "text": "7. Otomatik yenilemenin açık olduğunu doğrulayın ve sertifika bitiş tarihini takvime ekleyin."
+    },
+    {
+      "heading": "HTTP'den HTTPS'e geçerken yönlendirme nasıl kurulur?",
+      "text": "Google'ın site taşıma rehberine göre HTTP'den HTTPS'e geçiş bir URL değişikliğidir ve bunun düzgün yönetilmesi gerekir. Rehber, mümkünse sunucu tarafında kalıcı yönlendirmeler (301 ve 308 gibi) kullanılmasını önerir. Aynı rehber, kalıcı yönlendirmelerin PageRank kaybına yol açmadığını da belirtir."
+    },
+    {
+      "text": "Üç noktaya dikkat edin. Birincisi, yönlendirmeleri zincirlemeyin: birden fazla adım atlayan bir yönlendirme yerine doğrudan son adrese gidin. İkincisi, eski adresleri alakasız tek bir sayfaya toplamayın; her eski sayfanın karşılığı kendi yeni adresi olmalı. Üçüncüsü, yeni sayfaların her birinde kendini gösteren bir canonical etiketi bulunmalı ve bu etiket yeni HTTPS adresini göstermelidir."
+    },
+    {
+      "text": "Geçişin tüm teknik kontrollerini bir listeyle takip etmek isterseniz Teknik SEO Kontrolü Nasıl Yapılır? yazımız size yol gösterir. Sitenizi yenilerken sıralama kaybını önlemek için Web Sitesi Yenilerken SEO Kaybı Nasıl Önlenir? yazımızdaki adımlara da göz atabilirsiniz."
+    },
+    {
+      "heading": "Karışık içerik nedir ve neden sorun olur?",
+      "text": "Bir sayfa HTTPS ile açılmasına rağmen içinde HTTP üzerinden yüklenen kaynaklar varsa buna karışık içerik (mixed content) denir. MDN'nin tarayıcı belgelerine göre bu kaynakları bir saldırgan okuyabilir ya da değiştirebilir. Script ve stil dosyaları sayfanın her yanını değiştirebildiği için en tehlikeli olanlardır."
+    },
+    {
+      "text": "Modern tarayıcılar bu durumu kaynak türüne göre farklı ele alır. Görsel, video ve ses isteklerini çoğunlukla otomatik olarak HTTPS'e yükseltir; script ve stil gibi diğer kaynakları ise engeller. Bu nedenle engellenen bir stil dosyası sayfanın bozuk görünmesine, engellenen bir script ise menü ya da formun çalışmamasına yol açabilir."
+    },
+    {
+      "text": "Karışık içeriği bulmak ve düzeltmek için şu adımları izleyebilirsiniz."
+    },
+    {
+      "text": "1. Tarayıcınızın geliştirici araçlarını açın ve Konsol sekmesindeki karışık içerik uyarılarına bakın."
+    },
+    {
+      "text": "2. Sayfa kaynağında ve tema dosyalarında http:// ile başlayan adresleri arayın ve bunları https:// olarak güncelleyin ya da göreli yollar kullanın."
+    },
+    {
+      "text": "3. Harita, video gibi üçüncü taraf gömülü içerikleri ve analiz araçlarını HTTPS destekleyen adreslerle kullandığınızdan emin olun."
+    },
+    {
+      "heading": "Sık yapılan hatalar",
+      "text": "1. Sertifikanın süresinin dolması. Yenileme takip edilmezse site bir süre sonra güvenli görünmeyebilir ve ziyaretçiler uyarı ile karşılaşabilir."
+    },
+    {
+      "text": "2. Yalnızca ana sayfanın HTTPS'e taşınması. İç bağlantılar, görseller ve eski http:// adresleri hâlâ çalışıyorsa her sayfa ayrıca kontrol edilmelidir."
+    },
+    {
+      "text": "3. Sertifikanın kapsamadığı adresle açılış. Sertifika www'siz alan adını kapsıyor ama www'li adres de açılıyorsa tarayıcı uyarı gösterebilir."
+    },
+    {
+      "text": "4. Karışık içeriğin atlanması. Görseller düzgün göründüğü için script ve stil kaynaklarının kontrol edilmemesi sık karşılaşılan bir hatadır."
+    },
+    {
+      "text": "5. Yönlendirme zincirleri ve toplu yönlendirmeler. Bu durum hem ziyaretçi için yavaşlık hem de arama motorları için karışıklık yaratır."
+    },
+    {
+      "heading": "E-ticaret ve kurumsal sitelerde nereye dikkat edilmeli?",
+      "text": "Ziyaretçinin kişisel bilgi girdiği her sayfa, yani iletişim formu, üyelik, sepet, ödeme ve müşteri paneli HTTPS üzerinden açılmalıdır. Google'ın sayfa deneyimi kontrol listesi de güvenli sunumu bu kapsamda değerlendirir."
+    },
+    {
+      "text": "E-ticaret sitelerinde bu, ödeme sürecinin güvenilirliği için doğrudan önemlidir. Mağaza kurulumunun tüm adımlarını, ödeme ve yasal metin hazırlığı dahil, E-Ticaret Sitesi Nasıl Kurulur? yazımızda bulabilirsiniz."
+    },
+    {
+      "heading": "Sık sorulan sorular",
+      "text": "SSL sertifikası ücretsiz mi? Let's Encrypt gibi sertifika yetkilileri ücretsiz sertifika verir ve birçok hosting panelinde bu sertifikalar otomatik kurulabilir. Kurum doğrulamalı ya da farklı kapsamdaki sertifikalar için ücret ödemeniz gerekebilir. Hangi seçeneğin paketinize dahil olduğunu hosting firmanızdan öğrenmek en doğru yoldur."
+    },
+    {
+      "heading": "SSL sertifikası olmadan site çalışır mı?",
+      "text": "Çalışır, ancak adres http:// ile başlar ve tarayıcı bağlantının güvenli olmadığını gösterebilir. Ziyaretçi güveni ve Google'ın sayfa deneyimi değerlendirmesi için HTTPS kullanmanız önerilir."
+    },
+    {
+      "heading": "SSL ile TLS aynı şey mi?",
+      "text": "Teknik olarak TLS, SSL'in yerini alan protokoldür. Günlük dilde 'SSL sertifikası' ifadesi yaygın olarak kullanılmaya devam ediyor ve kastedilen şey genellikle HTTPS'i sağlayan sertifikadır."
+    },
+    {
+      "heading": "Sertifika ne sıklıkla yenilenmeli?",
+      "text": "Let's Encrypt varsayılan olarak 90 günlük sertifika verir ve 60 günde bir yenilenmesini önerir. Kurum sertifikalarında ise CA/Browser Forum kurallarına göre süreler 2026'dan itibaren kısalmaktadır. Yenilemeyi otomatikleştirmek en güvenli yoldur."
+    },
+    {
+      "heading": "Sonuç",
+      "text": "SSL sertifikası, sitenizin kimliğini doğrulayan ve ziyaretçinin verisini koruyan temel bir yapı taşıdır. Hosting paketinize göre alma yöntemi değişse de süreç çoğu zaman birkaç ayarla tamamlanır. Asıl dikkat edilmesi gereken, geçişin yönlendirme, karışık içerik ve yenileme adımlarında doğru yapılmasıdır."
+    },
+    {
+      "text": "Web siteniz için HTTPS geçişi, yönlendirme kontrolü ya da hosting düzeni konusunda destek almak isterseniz İntegral Bilişim olarak hizmetlerimizi inceleyebilir, İletişim sayfamızdan bize yazabilirsiniz."
+    }
+  ]
+}
